@@ -21,8 +21,10 @@
 .resource details{border:1px solid var(--line);border-radius:6px;padding:10px;background:var(--panel)}
 .resource summary{cursor:pointer;font-weight:600}
 .resource .sheet-frame{display:block;width:100%;height:clamp(460px,70vh,820px);margin-top:12px;border:1px solid var(--line);background:#fff}
-.resource .map-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
-.resource .map-card{margin:0;padding:8px;border:1px solid var(--line);border-radius:7px;background:var(--panel)}
-.resource .map-card img{display:block;max-width:100%;width:100%;height:auto}
+.resource .map-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px;justify-content:start}
+.resource .map-card{width:100%;max-width:356px;min-width:0;margin:0;padding:8px;border:1px solid var(--line);border-radius:7px;background:var(--panel)}
+.resource .map-card > a{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;background:var(--page);border-radius:4px;overflow:hidden}.resource .map-card img{display:block;width:100%;height:100%;object-fit:contain}
 .resource figcaption{padding:10px 4px 4px;color:var(--ink);font-weight:600}
-@media(max-width:600px){.resource .category-main{width:calc(100% - 24px)}.resource .reference-section{margin:22px 0}.resource table{font-size:13px}.resource th,.resource td{padding:7px}.resource .map-grid{grid-template-columns:1fr}.resource .resource-actions .nav-button{flex:1 1 100%}.resource .sheet-frame{height:480px}}
+@media(max-width:600px){.resource .category-main{width:calc(100% - 24px)}.resource .reference-section{margin:22px 0}.resource table{font-size:13px}.resource th,.resource td{padding:7px}.resource .map-grid{grid-template-columns:minmax(0,356px)}.resource .resource-actions .nav-button{flex:1 1 100%}.resource .sheet-frame{height:480px}}
+
+.resource .map-status{display:block;font-weight:700;color:var(--ink);line-height:1.35}.resource .map-note{margin-top:6px}.resource .world-context{display:block;margin-top:4px;font-size:12px;font-weight:400;color:var(--muted)}

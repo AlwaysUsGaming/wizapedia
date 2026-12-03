@@ -10,6 +10,14 @@ Updated December 3, 2026. This is the consolidated Wizapedia migration and resea
 - Keep one canonical current reference per topic, with historical copies preserved separately.
 - Mark a research item complete only when the evidence and resulting page are recorded. New research and unrelated migration require separate authorization.
 
+## Site-wide world progression standard
+
+All world-based navigation, tables, sections and lists follow the main-story quest sequence, never alphabetical order or completeness. Filter out unavailable worlds without changing the relative order. Optional areas are positioned at their approximate unlock milestone and labelled as optional; they have no single mandatory story position. Story hubs are labelled separately. Use the following canonical editorial sequence as of December 3, 2026:
+
+Wizard City → Krokotopia → Grizzleheim (optional, level 20 onward) → Marleybone → Wysteria (optional, level 25 onward) → MooShu → Dragonspyre → Wintertusk (optional, after Grizzleheim, around the end of Arc 1) → Celestia → Zafaria → Avalon → Azteca → Khrysalis → Polaris → Arcanum (story hub, unlocked during Polaris) → Mirage → Empyrea → Karamelle → Lemuria → Novus → Wallaru → Selenopolis (late story after Wallaru; earlier spell-weaving introduction after Dragonspyre is not this storyline) → Darkmoor 2.0 → Ahmarra. Other optional areas (e.g. Aquila, Castle Darkmoor) belong at their unlock milestone, with an explicit side-content label; Castle Darkmoor is not Darkmoor 2.0. Preserve historic source order in archival copies and original workbooks.
+
+Sources checked December 3, 2026: [KingsIsle Worlds of the Spiral](https://akamaieu.wizard101.com/game/worlds-spiral), [Wizard404 Quest Atlas](https://www.wizard404.com/quests/tree/Ahmarra), [KingsIsle Selenopolis update notes](https://eu.wizard101.com/game/community/updatenotes/selenopolis), [Grizzleheim quest guide](https://finalbastion.com/wizard101-guides/w101-quest-guides/grizzleheim-main-quest-line-guide/), [Wysteria/Grizzleheim unlock discussion](https://www.wizard101.com/forum/wizard-city/wizard-city-8ad6a41c4491899b0144dbf467e836df), [Arcanum unlock discussion](https://www.wizard101.com/forum/ravenwood-commons/arcana-8ad6a42756e4cd2b015707c8a7bc4dc9). Optional placement is a consistent editorial convention based on unlock milestones, not an official forced quest sequence.
+
 ## Phase 2: Spellements and Cantrips
 
 ### Research needed
@@ -28,6 +36,7 @@ Updated December 3, 2026. This is the consolidated Wizapedia migration and resea
 - [x] Current Spellements guide includes all seven recovered worksheet farming tables, school-specific spell names, direct workbook links and embedded source workbook. Original spreadsheet remains unchanged.
 - [x] Cantrip map page contains nine unmodified, visibly marked images: Marleybone (Knight’s Court, Newgate Prison, Chelsea Court); Zafaria (Drum Jungle); Mirage (Aggrobah); Novus (La Ville Rose, Stone of Heaven, New Vicorgia, Puerto Nuovo).
 - [x] Homepage Cantrip button, Spells category, and the Spellements map index point to the local Cantrip reference. Map links are provided only for worlds with confirmed marked assets.
+- [x] Phase 2 presentation corrections: uniform bounded map cards, progression-order navigation and chest rewards, explicit map status labels, farming before Retriever and source links at the bottom.
 - [ ] Live browser QA: check deployed desktop/mobile scrolling, embedded Google Sheets preview and map zoom. Repository checks and public reader permission are separate from live browser verification.
 
 ## Later migration inventory (not authorized for this phase)
