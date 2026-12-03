@@ -95,6 +95,53 @@ December 3, 2026. **Active assignment: Monstrology only (P1).** Spell Conditions
 
 **Deployment evidence:** Previous checkpoint `6c76153` deployed successfully, [run 47222950901](https://github.com/AlwaysUsGaming/wizapedia/actions/runs/47222950901). Verify new deployment separately.
 
+### Alternate-source identity verification — December 3, 2026 (latest checkpoint)
+
+**Active: Monstrology only.** Previous revision `831d549` deployed successfully ([Pages run 47224767292](https://github.com/AlwaysUsGaming/wizapedia/actions/runs/47224767292)). The table below supersedes the chart row counts and roster-access statements in the preceding historical checkpoint. Do not repeat completed source comparisons without updated evidence or a particular discrepancy.
+
+**New source:** [The Monstrology Value Guide / Anima Chambers](https://docs.google.com/spreadsheets/d/1FiM95eJ4KCSByj1A5FzIqDr_7HGdJy91D5-zoFSSGyY/edit), modified March 22, 2026. Public workbook accessed read-only through Google Sheets; 26 relevant tabs, 1,606 usable source rows (includes variants and overlapping groups). Source cells for creature, location, rank, school and extraction code were compared; prices of summon cards and illustrations were not imported. Matched by normalized name, then compared location and extraction-code sets; same-name ranks/schools remain attached in notes rather than asserting template equivalence. Cross-group exact name/location matches were not duplicated. Counts below are source-comparison diagnostics from the two import commits (before alias review); conflicts count matched name groups where location/code details differ, not confirmed mistakes. Dash = no distinct workbook tab.
+
+| World / reference grouping | Final guide rows | Workbook rows | Name-matched source rows | Cross-group matches | Conflict groups |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Wizard City | 65 | 78 | 19 | 10 | 11 |
+| Krokotopia | 70 | 74 | 25 | 2 | 5 |
+| Grizzleheim / Wintertusk | 56 | 56 | 19 | 0 | 4 |
+| Marleybone | 37 | 38 | 23 | 0 | 4 |
+| Wysteria | 10 | 15 | 5 | 9 | 0 |
+| MooShu | 69 | 79 | 6 | 9 | 1 |
+| Dragonspyre | 118 | 118 | 48 | 0 | 36 |
+| Aquila | 13 | 13 | 12 | 0 | 2 |
+| Celestia | 42 | 39 | 29 | 0 | 4 |
+| Zafaria | 34 | 34 | 34 | 0 | 8 |
+| Avalon | 23 | 19 | 18 | 0 | 6 |
+| Azteca | 72 | 66 | 64 | 0 | 33 |
+| Khrysalis | 121 | 129 | 120 | 0 | 22 |
+| Polaris | 38 | 38 | 38 | 0 | 6 |
+| Mirage | 35 | 35 | 34 | 0 | 6 |
+| Empyrea | 49 | 56 | 41 | 0 | 6 |
+| Karamelle | 49 | 56 | 46 | 0 | 6 |
+| Lemuria | 74 | 90 | 74 | 0 | 29 |
+| Novus | 24 | 31 | 28 | 0 | 9 |
+| Wallaru | 13 | 22 | 21 | 0 | 5 |
+| Selenopolis | 4 | — | — | — | — |
+| Darkmoor | 66 | 68 | 11 | 0 | 5 |
+| Ahmarra | 15 | — | — | — | — |
+| Dungeons | 64 | 39 | 31 | 1 | 26 |
+| Housing Gauntlets | 65 | 264 | 34 | 0 | 5 |
+| Catacombs | 37 | 43 | 0 | 0 | 0 |
+| One-shot Gauntlets | 7 | 41 | 0 | 2 | 0 |
+| Skeleton Key encounters | 65 | 65 | 0 | 0 | 0 |
+
+**Seven historical world rosters:** Wysteria (9), Aquila (13), Zafaria (34), Avalon (23), Azteca (72), Polaris (38), Mirage (35): 224 dated Final Bastion name/extraction-code entries compared as normalized multisets, preserving duplicate names as separate roster entries. All matched, including historical codes that are a subset of later published codes (Bronze Hoplite and three Ghulture rows). This is identity/name-code reconciliation of the historical roster, not proof of every current template, encounter, mode, or tier. Workbook second-source conflicts remain annotated. Crazy Eye, Crying Sky Priestess, and other same-name templates require individual IDs. Wysteria additional workbook entry is not part of the original nine-entry historical set. Do not infer live eligibility from counts. Praetorian Guard current published Standard Mode record corroborates Golem and Parrot, rank 7 Storm; dated workbook says rank 12 and Golem. Record mode/rank conflict, not universal eligibility.
+
+**Distinct reference categories:** Dungeon historical roster (61 rows recovered from dated Final Bastion index) and Housing Gauntlets now have separate charts. Supplementary Catacombs, one-shot gauntlet, and Skeleton Key groupings reflect the alternate workbook, not additional official Tome groups. Housing Gauntlet workbook includes 264 rows; grouped variants preserve source rank/school/location and codes in notes. Newer Wizard404 index reports 373 gauntlet records / 361 creatures and 62 dungeon records / 61 creatures; neither group certified complete. Gold-key tiers and source overlap remain open.
+
+**Trainer evidence:** all 19 extraction types included in comparison table, 18 ordinary extract spell references; Avian Immateria remains database classification only. Official level-12 Know Thine Enemy tutorial; Undead free in community source. Published individual records show 100,000 gold for Spider, Golems, Wyrm, Imp and Draconians. Other 100,000 entries are reported prices, not all independently confirmed. Colossus and Gobbler 10,000 vs 100,000 conflicting; Ravenwood/Oasis alternatives and Zocalo/Cenote locations unresolved. Rank 1 appears on historical cards/database trainer fields, but current learning gate not inferred. Original trainer notes and card illustrations retained. [Anima Chambers guide](https://www.animachambers.org/monstrology-guide.html), [Ravenwood Academy](https://ravenwoodacademy.com/introduction-to-monstrology/), [official Lemuria changes](https://akamaieu.wizard101.com/game/community/updatenotes/lemuria).
+
+**Source limits:** Wizard101 Central direct records failed through both attempted hostnames; do not repeat without evidence access has changed. Full Final Bastion pages and Wizard404 filtered roster/API inaccessible, but indexed dated rosters and individual records usable. Actual public workbook is now available through Sheets, not browser preview. March 2026 workbook predates Ahmarra, has spelling/variant discrepancies, and does not constitute a current-game roster. Next research should target specific unresolved IDs, trainer conflicts and missing post-March variants with genuinely new evidence; no live gameplay verification performed. Current source coverage is substantially expanded, not exhaustive; no world certified fully current.
+
+**Preservation and commits:** `7cadae6` trainer comparison; `692d413` Dungeon/Gauntlet separation; `9eb83bc` early-world workbook comparison; `5930397` later-world and special-group comparison; `ee2f393` spelling/variant review and individual trainer/mob evidence. 13 newly added possible spelling duplicates consolidated into existing notes; source names, schools, ranks, codes and locations retained, not counted independently until identity proven. Final QA: 1,097 progression rows (360 net additions), 238 special-category rows, 1,335 combined chart rows; 23 original progression headings retained in identical order, all 737 baseline row names present, all original image tags unchanged, 30 table pairs and 1,403 row pairs balanced. No artwork redistribution, personal spreadsheet modifications, or unrelated topic edits. Each content commit read back exactly. New deployment must be checked separately.
+
 ## 1. Remaining original content recovery
 
 | Priority / status | What is missing and why it matters | Next step / responsibility |
