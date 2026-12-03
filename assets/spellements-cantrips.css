@@ -1,0 +1,28 @@
+/* Phase 2 reference pages only; approved homepage and shared palette unchanged. */
+.resource .category-main{width:min(100% - 32px,1100px);min-width:0}
+.resource .resource-crumb{display:flex;flex-wrap:wrap;gap:4px 8px;font-size:14px;margin-bottom:16px}
+.resource .resource-actions{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.resource .resource-actions .nav-button{flex:0 1 auto;min-width:0;padding:9px 14px;min-height:44px;background:var(--panel);color:var(--link)!important;font-weight:600}
+.resource .jump-links{display:flex;flex-wrap:wrap;gap:8px 16px;padding:0;list-style:none}
+.resource .jump-links a{display:inline-block;padding:5px 0;font-weight:600}
+.resource .reference-section{margin:28px 0;scroll-margin-top:12px}
+.resource .reference-section h2{font-size:clamp(19px,3vw,25px);margin:0 0 10px}
+.resource .source-note{font-size:14px;color:var(--muted)}
+.resource .table-scroll{overflow-x:auto;max-width:100%;margin:12px 0;border:1px solid var(--line);border-radius:6px}
+.resource table{width:100%;border-collapse:collapse;font-size:14px}
+.resource caption{text-align:left;font-weight:700;padding:10px 12px;background:var(--panel);color:var(--ink)}
+.resource th,.resource td{padding:8px 10px;border:1px solid var(--line);vertical-align:top;text-align:left;overflow-wrap:normal}
+.resource thead th{background:var(--nav)!important;color:var(--ink)!important}
+.resource tbody th{background:var(--panel)!important;color:var(--ink)!important;font-weight:600;white-space:normal}
+.resource tbody td{min-width:100px}
+.resource .reward-table td:nth-child(2){min-width:210px}
+.resource .reward-table td:nth-child(3){min-width:175px}
+.resource .table-scroll:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.resource details{border:1px solid var(--line);border-radius:6px;padding:10px;background:var(--panel)}
+.resource summary{cursor:pointer;font-weight:600}
+.resource .sheet-frame{display:block;width:100%;height:clamp(460px,70vh,820px);margin-top:12px;border:1px solid var(--line);background:#fff}
+.resource .map-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
+.resource .map-card{margin:0;padding:8px;border:1px solid var(--line);border-radius:7px;background:var(--panel)}
+.resource .map-card img{display:block;max-width:100%;width:100%;height:auto}
+.resource figcaption{padding:10px 4px 4px;color:var(--ink);font-weight:600}
+@media(max-width:600px){.resource .category-main{width:calc(100% - 24px)}.resource .reference-section{margin:22px 0}.resource table{font-size:13px}.resource th,.resource td{padding:7px}.resource .map-grid{grid-template-columns:1fr}.resource .resource-actions .nav-button{flex:1 1 100%}.resource .sheet-frame{height:480px}}
