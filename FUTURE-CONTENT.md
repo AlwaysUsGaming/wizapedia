@@ -79,12 +79,14 @@ Update this file in place as future phases progress. Do not create separate comp
 - [x] AOE historical spell names and requirements, published Training Points recommendations and original workbook totals. Approved Spellements untouched.
 - [x] Reviewed Merciless and Aeon gear workbooks: personal tracking inventories, not comprehensive drop tables. Keep original private trackers unchanged.
 ### Remaining source migration (not new research)
-- [ ] F/G-01: Darkmoor Gear.docx recovered: Death gear drop locations and eight original images still require dedicated Castle Darkmoor gear reference. Do not confuse Castle Darkmoor with Darkmoor 2.0.
+- [x] F/G-01: Castle Darkmoor Death gear drop locations and all eight original source images migrated. Other schools require further source recovery or new research; Castle Darkmoor is distinct from Darkmoor 2.0.
 - [x] F/G-02: Restored all 38 original AOE card graphics and matched them to spell names and availability in original published order.
-- [ ] F/G-03: Dream Stone Farming Locations and Seed Farming exports link to embedded Dreamstone Guide and EMP Run; recover those linked documents and migrate reusable information, not their surrounding site navigation.
-- [ ] F/G-04: Karamelle Gear.docx contains only a heading; continue locating existing complete materials for Karamelle and other omitted sets. Training Points workbook detail beyond recorded totals requires inspection. Original published Gear Fight Guide and archive preserved.
+- [x] F/G-03: Recovered the original embedded Dreamstone Guide (including both marked maps) and EMP Run (recorded drops and incomplete fights preserved).
+- [ ] F/G-04: Karamelle Gear.docx contains only a heading; continue locating existing complete materials for Karamelle and other omitted sets. Training Points workbook contains only the three recorded totals, confirmed by inspecting all nonempty rows. Original published Gear Fight Guide and archive preserved.
 - [ ] F/G-05: Further original gear references (e.g. Max Gear Set, Healing Gear, Energy Gear, Recommended Gear, Aquila guides) and additional farming materials require inventory and recovery; do not invent missing rows.
 ### Future research (separate authorization)
 - [ ] F/G-R01: Verify present-day Waterworks drop rules, complete Merciless and Aeon drop tables, and resolve Dasein trap/Feint disagreement.
 - [ ] F/G-R02: Confirm Wallaru missing Montgomery defeat count and unrecorded gear slots, historical gear slot/name discrepancies and Vanguard scaling context; verify current AOE levels and training points only when authorized.
 - [ ] F/G-QA: Verify deployed public pages independently of local browser rendering and record deployment status.
+
+- [ ] F/G-R03: Verify possible 11th Dreamstone spawn, source terminology (Dream Stones / Dream Waters), and Crafting Benefit Elixir effect; seed-run observations are not drop-rate evidence.
