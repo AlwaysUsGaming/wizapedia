@@ -1,14 +1,113 @@
-# Future Content and Research
+# Wizapedia — Future Content and Research
 
-Updated December 3, 2026. This is the consolidated Wizapedia migration and research register. It is a planning record, not a claim that the listed game mechanics have been verified.
+Updated December 3, 2026. This is the single working register for remaining recovery, verification, research and website maintenance.
 
-## Working rules
+## Color legend
 
-- Recover and migrate existing knowledge first. Do not delay independent work for incomplete sections.
-- Missing information becomes a research item; do not repeatedly search for original materials already reviewed.
-- Preserve original sources, marked artwork, historic observations and uncertainty. Do not modify personal Quest Line documents.
-- Keep one canonical current reference per topic, with historical copies preserved separately.
-- Mark a research item complete only when the evidence and resulting page are recorded. New research and unrelated migration require separate authorization.
+| Symbol | Plain-language meaning |
+| --- | --- |
+| 🔴 | Missing or incomplete original content |
+| 🟠 | Existing information requiring verification |
+| 🔵 | New research the assistant can perform independently |
+| 🟣 | Requires Jason's assistance or firsthand gameplay |
+| 🟡 | Website improvements and maintenance |
+| 🟢 | Completed and verified against the stated evidence |
+| ⚪ | Blocked or currently unavailable |
+
+**Priority:** P1 = first, P2 = next, P3 = lower priority within each category. Priorities are proposed, not a requirement to play a particular world. **Assistant** = can work independently; **Jason** = firsthand observation or access; **Both** = assistant prepares/organizes and Jason supplies evidence where necessary.
+
+**Research hold:** No new gameplay research until Jason approves the migration. Existing materials are not automatically current-game verified. Original sources and personal tracking documents remain unchanged. Reuse one canonical guide rather than duplicating it. Do not mark an item complete without evidence and a resulting page or a documented resolution.
+
+## 1. Remaining original content recovery
+
+| Priority / status | What is missing and why it matters | Next step / responsibility |
+| --- | --- | --- |
+| P1 🔴 Partial — WORLD-01, WORLD-03 | Early-world combat and puzzle details, complex end bosses, Nightmare and other omitted encounters. These make guides useful beyond basic navigation. | Assistant: compare original world and encounter documents, extracting reusable mechanics without copying personal checklists. |
+| P1 🔴 Partial — F/G-04, F/G-05, F/G-01 follow-up | Karamelle gear (existing document is only a heading), Max Gear Set, Healing Gear, Energy Gear, Recommended Gear, Aquila, other Castle Darkmoor schools and additional farming material. Useful for choosing equipment and where to farm. | Assistant: recover actual source rows, linked references and images; leave absent values blank. |
+| P1 🔴 Partial — GARD-01 | Nine original planting illustrations are identified but not yet placed in the planting guide. The existing planting text and plant-needs notes are available. | Assistant: match each illustration to its source step, preserve exact image bytes and link full-size copies. |
+| P1 🔴 Partial — BEAST-01 | Beastmoon text is recovered, but original form, map, spell and symbol illustrations are not yet integrated. Numeric labels without their cards have no usable context. | Assistant: extract original DOCX images and associate with exact forms/cards; retain original document link. |
+| P1 🔴 Partial — HOUSE-01 | Decoration catalog (62 entries), tapestry catalog (54 entries) and crafted housing list (8 entries) are recovered as names and links. Original illustrations and additional housing subpages are not fully integrated. | Assistant: recover the artwork and remaining wallpaper, guests, games, music and ideas references; avoid duplicating identical images. |
+| P1 ⚪ Blocked — HOUSE-02 | The Furniture Drop Locations workbook's native export was denied; the existing XLSX backup is preserved but its tables/images have not yet been integrated. This is useful for finding furniture by world. | Assistant: inspect the existing backup instead of requesting a new copy. Jason only if source access is ultimately required. |
+| P2 🔴 Partial — PET-01 | Pet talent, boost, Maycast, exclusive pet and token tables recovered. Other pet pages and original linked resources still need comparison; unclear cells and duplicated token sections need source review. | Assistant: compare original pet pages and workbook tabs; retain distinct information and historical uncertainty. |
+| P2 🔴 Partial — CRAFT-01 | Common and school-specific crafting quest tables recovered. Original reagent notes have empty categories; housing recipes currently link to external item references. | Assistant: look for existing ingredient quantities, reagent routes, diagrams and related original crafting materials; no invented recipes. |
+| P2 🔴 Partial — RAID-01 | Ten original raid resources are linked, but the documents and slide contents have not been fully recovered. | Assistant: inspect accessible original documents and extract reusable strategies with credit. Jason only for inaccessible material where needed. |
+| P2 ⚪ Blocked — FISH-01 | Original Azteca fishing destination was not recovered. Other fishing links and archived text are retained. | Assistant: inspect remaining original exports; do not invent a destination. |
+| P2 ⚪ Unresolved — WORLD-02 follow-up | Krokopatra rematch source exists, but encounter-specific mechanics and graphics have not been recovered. | Assistant: inspect source and embedded links; never substitute the repeated universe banner for a diagram. |
+| P2 🔴 Partial — WORLD-04 follow-up | Trial of the Spheres has no illustrations in the native source; two extra Darkmoor screenshots lack confirmed encounter context. | Assistant: recover exact context if possible; Jason if identification requires firsthand recollection. Do not redraw or expose private checklists. |
+| P2 🔴 Partial — VID-01 | Eighteen original video URLs recovered, but titles and other source resources have not all been reconciled. Private recording plans are not published. | Assistant: compare remaining original resource pages and organize useful public links. |
+| P3 🔴 Partial — AUDIT-01 | Published export root inventoried (341 file/folder entries); a complete page-by-page comparison with draft, loose documents, nested assets and live site is not yet finished. | Assistant: finish inventory, record unique content or duplicate status, preserve source locations and document unavailable files. |
+
+## 2. Existing information requiring verification
+
+These are existing historical claims, not missing original files. Research only after migration approval.
+
+| Priority / status | What needs checking and why | Next step / responsibility |
+| --- | --- | --- |
+| P1 🟠 Open — SPL-03 | Arc 1 uncertain drop ranges, question marks/asterisks, badge restrictions and repeatability affect farming decisions. | Assistant: establish meaning and verify sources; preserve original values pending evidence. |
+| P1 🟠 Open — SPL-04 | Dragonspyre repeats Viktor Snowcrusher and Collector and has incomplete drop fields. | Assistant: reconcile duplicates and missing fields without silently deleting historical rows. |
+| P1 🟠 Open — F/G-R01 | Current Waterworks drop rules and conflicting Dasein trap/Feint tactics; inaccurate rules can waste farming runs. | Assistant: compare credible sources; Jason if controlled gameplay is needed. |
+| P1 🟠 Open — WORLD-03 verification | Conflicting Selenopolis tactics, The Rat and Doom Moon trap counts; older HP and cheats may be outdated. | Both: check documented evidence first, then observe disputed mechanics in game if needed. |
+| P2 🟠 Open — CAN-05 | Conflicting Selenopolis chest pools, newer-world rewards and recorded locations; distinguish “none recorded” from confirmed absence. | Both: compare records and confirm remaining uncertain rewards through gameplay evidence. |
+| P2 🟠 Open — F/G-R02 | Wallaru Montgomery defeat count, missing gear slots, gear slot/name differences, Vanguard scaling and AOE/training-point requirements. | Assistant: compare references; Jason for unresolved firsthand observations. |
+| P2 🟠 Open — F/G-R03 | Possible eleventh Dreamstone spawn, Dream Stones/Dream Waters terminology, Crafting Benefit Elixir effect. Seed-run observations alone do not establish drop rates. | Both: verify terminology and mechanics, record observations separately from conclusions. |
+| P2 🟠 Open — PET-02 | Maycast triggers and effects, boosted-talent uncertain values, missing exclusive-pet footnote and historical token amounts. | Assistant: verify current descriptions after approval; Jason for observed triggers not documented elsewhere. |
+| P2 🟠 Open — DECK-01 | Grave Goliath is recorded at 250 HP in a document and 230 in the workbook. | Both: retain both values and confirm applicable encounter/version. |
+| P2 🟠 Open — GARD-02, CRAFT-02, MON-01, BEAST-02 | Historical trainer prices, gardening requirements, crafting ranks/recipes, Monstrology extract types/locations, Beastmoon forms/rewards/card effects and deck values. | Assistant: compare current reliable sources after approval; do not treat historical tables as current facts until verified. |
+| P3 🟠 Open — LINK-01 | Original badge, fishing, housing, raid and video links may be outdated or permission-restricted. | Assistant: check link availability and titles without changing the original reference record. |
+
+## 3. New gameplay research
+
+| Priority / status | What information is needed and why | Next step / responsibility |
+| --- | --- | --- |
+| P1 🔵 On hold — SPL-01 | Avalon exact school-specific boss drop pools for ranks 5–8. Rank 9 is already recorded. | Assistant: research and cite complete drop pools once approved. |
+| P1 🔵 On hold — SPL-02 | Azteca exact school-specific boss drop pools for ranks 6–9. Rank 10 is recorded, including Myth Celestial Calendar. | Assistant: research missing pools once approved. |
+| P2 🔵 On hold — SPL-05 | Retriever reward probabilities, eligibility and the low-level War Oni observation. | Assistant: research documented rules; move unresolved probabilities to firsthand observation. |
+| P2 🔵 On hold — F/G-R01 expanded | Full Merciless and Aeon drop tables beyond the existing strategy/drop notes. | Assistant: research missing item/boss relationships once approved. |
+| P3 🔵 On hold — ACT-01 | Missing coverage in badges, fishing, raids, housing, crafting, pets, gardening and Monstrology after original recovery is exhausted. | Assistant: prioritize only genuinely missing information; use original references as the starting point. |
+
+## 4. Information requiring firsthand gameplay
+
+These are useful observations Jason can collect naturally while playing, not required assignments.
+
+| Priority / status | What to look for and why | Next step / responsibility |
+| --- | --- | --- |
+| P1 🟣 On hold — CAN-01 | Celestia chest spots: District of the Stars, Science Center, Stormriven, The Floating Land. | Jason: mark confirmed chest locations on screenshots/maps when visiting. Assistant: organize and label. |
+| P1 🟣 On hold — CAN-02 | Zafaria chest spots: Baobab Market, Savannah, Stone Town, Waterfront, Zamunda and Zamunda Outskirts. Drum Jungle is already marked. | Jason: record confirmed locations when convenient. Assistant: integrate maps. |
+| P1 🟣 On hold — CAN-03 | Mirage Caravan chest spots. Aggrobah is already marked. | Jason: capture marked locations; assistant: add map reference. |
+| P2 🟣 On hold — CAN-04 | Other worlds without confirmed marked maps. | Jason: mark only confirmed chest spots while playing; assistant: organize by progression. |
+| P2 🟣 On hold — WORLD-05 | Ahmarra encounter mechanics, cheats and puzzles beyond existing notes; Deep Water Trench is a recorded riddle answer, distinct from Dark Water Trench zone name. | Jason: record observed mechanics, rounds and puzzle answers; assistant: convert to searchable guides. |
+| P2 🟣 On hold — GAME-01 | Disputed mechanics remaining after independent verification, including Deckathalon HP, Dasein tactics, Maycast triggers and Dreamstone spawns. | Both: assistant identifies exact question; Jason supplies screenshots or recorded observations during ordinary play. |
+| P3 🟣 Optional — VID-02 | New footage, demonstrations or missing original video identification only where Jason chooses to make them. | Jason: supply footage/identity; assistant: organize existing material. |
+
+## 5. Website improvements and maintenance
+
+| Priority / status | What needs doing and why | Next step / responsibility |
+| --- | --- | --- |
+| P1 🟡 Open — WORLD-06, F/G-QA, QA-01 | Desktop and mobile light/dark visual verification, theme persistence, overflow, large tables, image cards, full-size links and embeds across all guides. Static source checks do not prove live rendering. | Assistant: test in a browser against the deployed site; report device sizes, failures and fixes. |
+| P1 🟡 Open — QA-02 | Comprehensive internal navigation and asset audit, duplicate detection and public external link checks. | Assistant: test routes and anchors, compare file hashes, repair broken internal links and preserve useful external references. |
+| P1 🟡 Open — DEPLOY-01 | Verify the latest migration commit is successfully served by GitHub Pages. | Assistant: confirm workflow result, deployed revision and actual site response separately. |
+| P2 🟡 Open — QA-03 | Verify that long tables and Beastmoon sections remain readable and easy to navigate; avoid excessive decorative styling. | Assistant: test mobile scrolling, desktop layout and content-specific headings. |
+| P3 🟡 Ongoing — MAINT-01 | Keep canonical pages, source credits and this register current; avoid duplicated reference content. | Assistant: maintain one working register and preserve original files and personal trackers. |
+
+## 6. Completed work
+
+Green denotes recovery or source checks completed, not current-game confirmation. Earlier phase entries carry forward the evidence recorded in the previous register.
+
+| Status | Completed work / evidence |
+| --- | --- |
+| 🟢 Completed — Phase 2 | [Spellements](guides/spellements.html): seven source farming worksheets, school-specific spell names, direct workbook links and embed. Nine marked Cantrip maps recovered: Marleybone (Knight’s Court, Newgate Prison, Chelsea Court), Zafaria (Drum Jungle), Mirage (Aggrobah), Novus (La Ville Rose, Stone of Heaven, New Vicorgia, Puerto Nuovo). Cantrip navigation and presentation standardized. |
+| 🟢 Completed — Phase 3 | Progression indexes; dedicated Karamelle, Novus and Ahmarra guides; preserved Selenopolis/Darkmoor notes; encounter and puzzle extraction across 13 worlds; linked prior references instead of copying them. Personal checklists not reproduced. |
+| 🟢 Completed — WORLD-02 | 19 original Nightshade, Meowiarty, Jade Oni and Malistaire PNGs restored; conditional and patched Nightshade strategy labeled. |
+| 🟢 Completed — WORLD-04 | Darkmoor room layout, Secret Lab bookcase and Shadow Photomancy controls restored with original byte matching. |
+| 🟢 Completed — Phase 4 | Waterworks 21 gear graphics and seven schools; Merciless ten-card/three-round strategy; Aeon locations and round tables plus two graphics; Dragoon and Vanguard notes, historical level 70–90 gear, Wallaru notes; Spell Conditions terminology and six visuals; AOE requirements and training points source totals. Merciless/Aeon private trackers preserved. |
+| 🟢 Completed — F/G-01, F/G-02, F/G-03 | Castle Darkmoor Death gear and eight images; 38 original AOE graphics; Dreamstone guide with two marked maps and EMP Run observations. Training Points workbook inspected, three recorded totals retained. |
+| 🟢 Completed — PET-03 | [Pet talents](guides/pet-talents.html), [pet reference](guides/pet-reference.html): original attributes, stat boosts, Maycast names, exclusive/retired pets, tokens and training data recovered; historic archives retained. |
+| 🟢 Completed — GARD-03 | [Garden spells](guides/garden-spells.html): 45 original spell-card images matched to source names, trainer locations, rank/quest requirements and prices. Raw image bytes matched committed blob hashes. Planting and plant-needs references retained; personal plant inventory remains private. |
+| 🟢 Completed — CRAFT-03 | [Crafting quests](guides/crafting-quests.html): four original worksheet sections, including common requirements and school-specific robes and weapons; [reagent notes](guides/crafting-reagents.html) recovered with empty categories left unfilled. |
+| 🟢 Completed — ACT-02 | [Monstrology](guides/monstrology.html): original trainer notes, extract code key and world tables; [Deckathalon](guides/deckathalon-tables.html): nine worksheet sections, plus [Death encounters](guides/death-deckathalon.html). Original values retained. |
+| 🟢 Completed — ACT-03 | [Beastmoon](guides/beastmoon.html): original guide text and existing references recovered; image-specific numerals separated from missing illustrations. [Badges](guides/badges.html), [Fishing](guides/fishing.html), [Raids](guides/raids.html), and [YouTube](guides/youtube.html) preserve original link collections; [housing](categories/housing.html) includes 62 decorations, 54 tapestries and eight crafted item links. External link availability is not yet verified. |
+| 🟢 Completed — NAV-01 | Homepage activity buttons changed to appropriate local reference or category destinations; original archive and site links retained. |
+| 🟢 Completed — REGISTER-01 | This register reorganized into six categories, with color-and-text legend, priorities, responsibilities, status and research hold. |
 
 ## Site-wide world progression standard
 
@@ -18,75 +117,10 @@ Wizard City → Krokotopia → Grizzleheim (optional, level 20 onward) → Marle
 
 Sources checked December 3, 2026: [KingsIsle Worlds of the Spiral](https://akamaieu.wizard101.com/game/worlds-spiral), [Wizard404 Quest Atlas](https://www.wizard404.com/quests/tree/Ahmarra), [KingsIsle Selenopolis update notes](https://eu.wizard101.com/game/community/updatenotes/selenopolis), [Grizzleheim quest guide](https://finalbastion.com/wizard101-guides/w101-quest-guides/grizzleheim-main-quest-line-guide/), [Wysteria/Grizzleheim unlock discussion](https://www.wizard101.com/forum/wizard-city/wizard-city-8ad6a41c4491899b0144dbf467e836df), [Arcanum unlock discussion](https://www.wizard101.com/forum/ravenwood-commons/arcana-8ad6a42756e4cd2b015707c8a7bc4dc9). Optional placement is a consistent editorial convention based on unlock milestones, not an official forced quest sequence.
 
-## Phase 2: Spellements and Cantrips
+---
 
-### Research needed
-- [ ] **SPL-01 — Avalon:** establish exact school-specific boss drop pools for ranks 5–8; the existing sheet records the seven rank 9 spells.
-- [ ] **SPL-02 — Azteca:** establish exact school-specific boss drop pools for ranks 6–9; rank 10 is recorded, including Celestial Calendar under Myth.
-- [ ] **SPL-03 — Arc 1:** verify uncertain drop ranges (question marks and asterisks), badge restrictions, repeatability and the meaning of historical drop notation. Preserve the recorded values meanwhile.
-- [ ] **SPL-04 — Dragonspyre:** reconcile repeated Viktor Snowcrusher and Collector entries and incomplete drop fields; do not silently remove them.
-- [ ] **SPL-05 — Retriever and low-level farming:** confirm current reward probabilities, eligibility and the level-dependent War Oni observation.
-- [ ] **CAN-01 — Celestia:** record confirmed Cantrip locations in District of the Stars, Science Center, Stormriven and The Floating Land. Recovered screenshots lack confirmed added location markings.
-- [ ] **CAN-02 — Zafaria:** record confirmed locations for Baobab Market, Savannah, Stone Town, Waterfront, Zamunda and Zamunda Outskirts. Drum Jungle has an original marked map.
-- [ ] **CAN-03 — Mirage:** record confirmed Caravan locations. Aggrobah has an original marked map.
-- [ ] **CAN-04 — Other worlds:** add marked maps only when locations have been established. Prioritize worlds used for farming; do not treat unmarked screenshots or absent maps as evidence of no chests.
-- [ ] **CAN-05 — Chest rewards:** reconcile conflicting Selenopolis chest-pool reports; verify newer-world rewards and recorded locations against current game evidence; distinguish historical entries and "None recorded" from confirmed absence. Add evidence links and dates when verified.
+Consistent presentation, flexible content.
 
-### Migrated / source-verified
-- [x] Current Spellements guide includes all seven recovered worksheet farming tables, school-specific spell names, direct workbook links and embedded source workbook. Original spreadsheet remains unchanged.
-- [x] Cantrip map page contains nine unmodified, visibly marked images: Marleybone (Knight’s Court, Newgate Prison, Chelsea Court); Zafaria (Drum Jungle); Mirage (Aggrobah); Novus (La Ville Rose, Stone of Heaven, New Vicorgia, Puerto Nuovo).
-- [x] Homepage Cantrip button, Spells category, and the Spellements map index point to the local Cantrip reference. Map links are provided only for worlds with confirmed marked assets.
-- [x] Phase 2 presentation corrections: uniform bounded map cards, progression-order navigation and chest rewards, explicit map status labels, farming before Retriever and source links at the bottom.
-- [ ] Live browser QA: check deployed desktop/mobile scrolling, embedded Google Sheets preview and map zoom. Repository checks and public reader permission are separate from live browser verification.
+Extract the knowledge, not the checklist.
 
-## Phase 3: World Guides
-
-### Migrated (source-reviewed, not current-game reverified)
-- [x] World Guides and Worlds of the Spiral indexes use progression order; optional destinations labeled. Existing Selenopolis and Darkmoor 2.0 guide text preserved; original Darkmoor visual references restored. Previous short Karamelle, Novus and Ahmarra reference notes moved into dedicated pages; old Ahmarra anchor retained as a link.
-- [x] Added world-specific encounter and puzzle references for Celestia, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru and Ahmarra. Original sources include the existing Trial of the Spheres, Medulla, Tumbler and Doom Moon documents and selected mechanics from world notes. Personal checklists were read-only and not reproduced; no personal tracking data or pair checklists published. Original gameplay screenshots may retain in-game character names.
-- [x] Linked existing Phase 2 references, archive and strategy pages rather than copying them.
-
-### Remaining source migration / research
-- [ ] **WORLD-01:** Early-world combat/puzzle coverage (Wizard City through Dragonspyre, optional Grizzleheim, Wysteria, Wintertusk, Aquila). Published world index and representative export pages primarily contain navigation. Existing Spellements tables are linked. Do not create invented guides.
-- [x] **WORLD-02 (recovered images):** Nightshade, Meowiarty, Jade Oni and Malistaire: 19 original embedded PNGs recovered and published in four historical world pages. Patched and conditional Nightshade strategies explicitly marked; source credits retained.
-- [ ] **WORLD-02 follow-up:** Krokopatra rematch export identified; mechanics and graphics not recovered. Do not use shared universe banner as encounter diagram.
-- [ ] **WORLD-03:** Complete additional encounter extraction and compare individual pair notes for non-duplicative reusable mechanics (read-only); migrated pages are partial references, not complete world walkthroughs. Verify older recorded HP and cheats only in a separately authorized research phase. Prioritize omitted complex end bosses and Nightmare, and unresolved conflicting tactics (e.g., Selenopolis, The Rat, Doom Moon trap count).
-- [x] **WORLD-04 (recovered assets):** Darkmoor original room layout, Secret Lab bookcase screenshot and Shadow Photomancy control restored to existing guide; PNGs match extracted original bytes.
-- [ ] **WORLD-04 follow-up:** Trial of the Spheres native source has no embedded illustrations; published folders inspected contain repeated universe banner. Two further Darkmoor screenshots recovered but not inserted pending precise encounter context. Do not recreate missing diagrams or expose personal checklist images without inspection.
-- [ ] **WORLD-05:** Ahmarra firsthand encounters remain limited; record new puzzle/cheat knowledge in future research. Distinguish riddle answer Deep Water Trench from external zone name Dark Water Trench.
-- [ ] **WORLD-06:** Live browser QA for desktop/mobile rendering and theme persistence on new pages; source checks are separate.
-
-## Later migration inventory (remaining scope)
-
-| Priority | Topic | Remaining work |
-| --- | --- | --- |
-| 2 | World Guides | Initial migration completed; see WORLD-01 through WORLD-06 above for remaining extraction and research. |
-| 3 | Farming and Gear | Phase 4 partial migration; see detailed register below. |
-| 3 | Spell Conditions / spell references | Phase 4 reference recovered; see detailed register below. |
-| 4 | Pets and Gardening | Finish partial reference sections; retain historical Maycast, Boosted Talents and garden references. |
-| 4 | Crafting | Migrate existing material from the legacy destination when authorized. |
-| 5 | Activities | Badges, Housing, Fishing, Beastmoon, Deckathalon, Monstrology, Raid and YouTube; preserve historical or original links until their local references are ready. |
-
-Update this file in place as future phases progress. Do not create separate competing backlog documents.
-
-## Phase 4: Farming, Gear and Spell Conditions
-### Recovered and migrated (historical source knowledge; not current-game research)
-- [x] Waterworks published drop text, seven schools, 21 original gear images with full-size links.
-- [x] Merciless published ten-card strategy and three-round sequence; existing Lemuria World Guide linked.
-- [x] Aeon drop locations, Maxine and Rententen round tables, two native source graphics, Dasein conflicting Feint/trap notes; existing Manticore, farming and Novus references linked.
-- [x] Dragoon drop/name reference, Vanguard recorded scaling observations, level 70–90 historical gear recommendations, Wallaru badge/drop notes.
-- [x] Spell Conditions document terminology and six original visual references; placeholder replaced.
-- [x] AOE historical spell names and requirements, published Training Points recommendations and original workbook totals. Approved Spellements untouched.
-- [x] Reviewed Merciless and Aeon gear workbooks: personal tracking inventories, not comprehensive drop tables. Keep original private trackers unchanged.
-### Remaining source migration (not new research)
-- [x] F/G-01: Castle Darkmoor Death gear drop locations and all eight original source images migrated. Other schools require further source recovery or new research; Castle Darkmoor is distinct from Darkmoor 2.0.
-- [x] F/G-02: Restored all 38 original AOE card graphics and matched them to spell names and availability in original published order.
-- [x] F/G-03: Recovered the original embedded Dreamstone Guide (including both marked maps) and EMP Run (recorded drops and incomplete fights preserved).
-- [ ] F/G-04: Karamelle Gear.docx contains only a heading; continue locating existing complete materials for Karamelle and other omitted sets. Training Points workbook contains only the three recorded totals, confirmed by inspecting all nonempty rows. Original published Gear Fight Guide and archive preserved.
-- [ ] F/G-05: Further original gear references (e.g. Max Gear Set, Healing Gear, Energy Gear, Recommended Gear, Aquila guides) and additional farming materials require inventory and recovery; do not invent missing rows.
-### Future research (separate authorization)
-- [ ] F/G-R01: Verify present-day Waterworks drop rules, complete Merciless and Aeon drop tables, and resolve Dasein trap/Feint disagreement.
-- [ ] F/G-R02: Confirm Wallaru missing Montgomery defeat count and unrecorded gear slots, historical gear slot/name discrepancies and Vanguard scaling context; verify current AOE levels and training points only when authorized.
-- [ ] F/G-QA: Verify deployed public pages independently of local browser rendering and record deployment status.
-
-- [ ] F/G-R03: Verify possible 11th Dreamstone spawn, source terminology (Dream Stones / Dream Waters), and Crafting Benefit Elixir effect; seed-run observations are not drop-rate evidence.
+Find the answer once. Preserve it. Make it easy to find again.
