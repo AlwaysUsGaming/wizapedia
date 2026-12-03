@@ -125,6 +125,10 @@ Green denotes recovery or source checks completed, not current-game confirmation
 | 🟢 Completed — QA-02 static source audit | At content revision [15364c0](https://github.com/AlwaysUsGaming/wizapedia/commit/15364c0243382843314839ddaf1958159369f0c3), all 90 HTML pages were inspected for local path/anchor existence, duplicate IDs and theme-control markup. 1,483 local references resolved; 163 image asset paths had distinct Git blob hashes. No approved archive pages or asset blobs were modified in the resumed migration. Live visual and external-link testing remain open. |
 | 🟢 Completed — REGISTER-01 | This register reorganized into six categories, with the approved color-and-text legend, priorities, responsibilities, status and research hold. Responsibility terminology updated to PJAL Chatty Jr, Jason and Both without reassigning work. |
 
+## Site-wide embedded artwork standard
+
+Display verified original images directly alongside or above the corresponding searchable item name and reference information wherever appropriate, including previously migrated reference pages. Use compact, consistent responsive thumbnails with preserved aspect ratios (no cropping or stretching), lazy loading for image-heavy catalogs, and clickable links to the full-resolution original. Preserve original image bytes and quality. Check desktop and mobile in Light and Dark Mode. Where artwork is missing or its association is unconfirmed, retain the text reference and record unresolved artwork in the working register; never generate replacements or guess associations. Apply during remaining recovery and targeted presentation review without restarting approved migration work.
+
 ## Site-wide world progression standard
 
 All world-based navigation, tables, sections and lists follow the main-story quest sequence, never alphabetical order or completeness. Filter out unavailable worlds without changing the relative order. Optional areas are positioned at their approximate unlock milestone and labelled as optional; they have no single mandatory story position. Story hubs are labelled separately. Use the following canonical editorial sequence as of December 3, 2026:
