@@ -39,11 +39,26 @@ Sources checked December 3, 2026: [KingsIsle Worlds of the Spiral](https://akama
 - [x] Phase 2 presentation corrections: uniform bounded map cards, progression-order navigation and chest rewards, explicit map status labels, farming before Retriever and source links at the bottom.
 - [ ] Live browser QA: check deployed desktop/mobile scrolling, embedded Google Sheets preview and map zoom. Repository checks and public reader permission are separate from live browser verification.
 
+## Phase 3: World Guides
+
+### Migrated (source-reviewed, not current-game reverified)
+- [x] World Guides and Worlds of the Spiral indexes use progression order; optional destinations labeled. Existing Selenopolis and Darkmoor 2.0 guides preserved. Previous short Karamelle, Novus and Ahmarra reference notes moved into dedicated pages; old Ahmarra anchor retained as a link.
+- [x] Added world-specific encounter and puzzle references for Celestia, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru and Ahmarra. Original sources include the existing Trial of the Spheres, Medulla, Tumbler and Doom Moon documents and selected mechanics from world notes. Personal checklists were read-only and not reproduced; no individual wizard names or personal tracking data published.
+- [x] Linked existing Phase 2 references, archive and strategy pages rather than copying them.
+
+### Remaining source migration / research
+- [ ] **WORLD-01:** Early-world combat/puzzle coverage (Wizard City through Dragonspyre, optional Grizzleheim, Wysteria, Wintertusk, Aquila). Published world index and representative export pages primarily contain navigation. Existing Spellements tables are linked. Do not create invented guides.
+- [ ] **WORLD-02:** Original image-only rematch references: Nightshade, Meowiarty, Jade Oni, Malistaire. Text fetch was empty or almost empty; retrieve and visually inspect original embedded images before migration. Krokopatra rematch export identified; mechanics not extracted. Do not use shared universe banner as encounter diagram.
+- [ ] **WORLD-03:** Complete additional encounter extraction and compare individual pair notes for non-duplicative reusable mechanics (read-only); migrated pages are partial references, not complete world walkthroughs. Verify older recorded HP and cheats only in a separately authorized research phase. Prioritize omitted complex end bosses and Nightmare, and unresolved conflicting tactics (e.g., Selenopolis, The Rat, Doom Moon trap count).
+- [ ] **WORLD-04:** Recover and visually verify original embedded puzzle/diagram assets, including Trial of the Spheres illustrations and the Darkmoor bookcase image. Published folders inspected for World Guides, Worlds, Trial of the Spheres, Medulla, Karamelle and Wallaru contain the repeated original universe banner rather than gameplay diagrams. Do not recreate missing diagrams or expose personal checklist images without inspection.
+- [ ] **WORLD-05:** Ahmarra firsthand encounters remain limited; record new puzzle/cheat knowledge in future research. Distinguish riddle answer Deep Water Trench from external zone name Dark Water Trench.
+- [ ] **WORLD-06:** Live browser QA for desktop/mobile rendering and theme persistence on new pages; source checks are separate.
+
 ## Later migration inventory (not authorized for this phase)
 
 | Priority | Topic | Remaining work |
 | --- | --- | --- |
-| 2 | World Guides | Expand limited Karamelle and Ahmarra references; recover missing Darkmoor bookcase visual aid when evidence is available; inventory remaining worlds. |
+| 2 | World Guides | Initial migration completed; see WORLD-01 through WORLD-06 above for remaining extraction and research. |
 | 3 | Farming and Gear | Complete remaining original farming pages; reconcile historical Waterworks, Merciless and Aeon materials and verify current mechanics. |
 | 3 | Spell Conditions / spell references | Replace the placeholder with a source-backed reference; complete historical AOE, Training Points and Spellement Spells presentation as appropriate. |
 | 4 | Pets and Gardening | Finish partial reference sections; retain historical Maycast, Boosted Talents and garden references. |
