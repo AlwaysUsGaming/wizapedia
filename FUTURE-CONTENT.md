@@ -80,7 +80,7 @@ Update this file in place as future phases progress. Do not create separate comp
 - [x] Reviewed Merciless and Aeon gear workbooks: personal tracking inventories, not comprehensive drop tables. Keep original private trackers unchanged.
 ### Remaining source migration (not new research)
 - [ ] F/G-01: Darkmoor Gear.docx recovered: Death gear drop locations and eight original images still require dedicated Castle Darkmoor gear reference. Do not confuse Castle Darkmoor with Darkmoor 2.0.
-- [ ] F/G-02: AOE export identifies 38 original card graphics; restore original images and associate each with its original spell.
+- [x] F/G-02: Restored all 38 original AOE card graphics and matched them to spell names and availability in original published order.
 - [ ] F/G-03: Dream Stone Farming Locations and Seed Farming exports link to embedded Dreamstone Guide and EMP Run; recover those linked documents and migrate reusable information, not their surrounding site navigation.
 - [ ] F/G-04: Karamelle Gear.docx contains only a heading; continue locating existing complete materials for Karamelle and other omitted sets. Training Points workbook detail beyond recorded totals requires inspection. Original published Gear Fight Guide and archive preserved.
 - [ ] F/G-05: Further original gear references (e.g. Max Gear Set, Healing Gear, Energy Gear, Recommended Gear, Aquila guides) and additional farming materials require inventory and recovery; do not invent missing rows.
