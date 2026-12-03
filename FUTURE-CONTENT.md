@@ -341,3 +341,10 @@ The approved Phase 8 register structure is retained. Phases 1–4 remain approve
 | ⚪ Deferred — personal tracking redesign | Correct original spreadsheet confirmed by management; no contents, formatting or permissions changed. | Separate management input required. |
 
 Final Monstrology revision 0be0701: push workflow lookup returned no runs; deployment superseding cancelled #204 is not yet confirmed. No Monstrology research reopened.
+
+
+### Pets expansion — evidence batch (December 3, 2026)
+
+- [Talent encyclopedia](guides/pet-talents.html#talent-index): 118 indexed records after two expansion batches. Added seven school assistants, four trained combat talents with historical token costs, four fixed energy bonuses, Spell-Proof historical formula, seven official Omen talents, Sprite Queen and Elemental Retriever. Powerful and Mighty cap increases corroborated; Fairy Friend historical trigger observations labelled as such.
+- Sources: Final Bastion indexed excerpts (combat/adventure, energy, selfish talents, Deckathalon), official KingsIsle guild-era and Novus-era update notes, and dated community forum observations. Full Final Bastion calculator and combat article opens failed; indexed excerpts were usable but full database coverage was not established. Wizard404 and community spreadsheet discovery did not yield a complete auditable export in this pass. No claim of exhaustive current talent verification.
+- Remaining: complete individual May Cast triggers and probabilities, Will Cast happiness/cooldown and token values, wizard-stat formulas, newer talent roster, individual artwork and live visual verification. Historical values remain labelled. No private tracker edits or raid research.
