@@ -1,0 +1,25 @@
+/* Phase 4 reference styling, scoped to new reference pages. */
+.reference-guide .category-main{max-width:1000px;margin:auto;padding:22px 18px 40px;width:100%;font:16px/1.55 Arial,sans-serif}
+.reference-guide h1{font-size:clamp(25px,4vw,34px);margin:10px 0 8px}
+.reference-guide h2{font-size:21px;margin:0 0 10px}
+.reference-guide h3{font-size:17px;margin:14px 0 6px}
+.reference-guide p{margin:7px 0 12px}
+.reference-guide .ref-back{font-size:14px}
+.ref-card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px;margin:15px 0;scroll-margin-top:12px;min-width:0}
+.ref-card ul,.ref-card ol{padding-left:22px;margin:8px 0 12px}
+.ref-index{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.ref-index a{padding:7px 12px;border:1px solid var(--line);border-radius:5px;background:var(--nav);font-weight:600;font-size:14px}
+.ref-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:12px;margin:12px 0}
+.ref-image{margin:0;min-width:0;border:1px solid var(--line);border-radius:6px;background:var(--page);overflow:hidden}
+.ref-image>a{display:flex;align-items:center;justify-content:center;height:185px;padding:6px;background:var(--panel)}
+.ref-image img{max-width:100%;max-height:100%;object-fit:contain}
+.ref-image figcaption{padding:8px;font-size:14px;overflow-wrap:anywhere}
+.ref-image figcaption a{display:block;font-size:13px;margin-top:4px}
+.ref-sources{border-top:1px solid var(--line);padding-top:16px;margin-top:24px;font-size:14px}
+.reference-guide .table-scroll{overflow-x:auto;max-width:100%}
+.reference-guide table{width:100%;border-collapse:collapse;font-size:14px}
+.reference-guide th,.reference-guide td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+.ref-alert{border-left:4px solid var(--cheat);padding:8px 12px;background:var(--panel)}
+.reference-guide .historical-notes{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;margin:0}
+@media(max-width:600px){.reference-guide .category-main{padding:16px 12px 28px}.ref-card{padding:12px}.ref-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.ref-image>a{height:145px}.ref-image figcaption{font-size:12px}.reference-guide th,.reference-guide td{padding:6px}}
+@media(max-width:340px){.ref-grid{grid-template-columns:1fr}}

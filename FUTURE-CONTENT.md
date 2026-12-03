@@ -56,15 +56,35 @@ Sources checked December 3, 2026: [KingsIsle Worlds of the Spiral](https://akama
 - [ ] **WORLD-05:** Ahmarra firsthand encounters remain limited; record new puzzle/cheat knowledge in future research. Distinguish riddle answer Deep Water Trench from external zone name Dark Water Trench.
 - [ ] **WORLD-06:** Live browser QA for desktop/mobile rendering and theme persistence on new pages; source checks are separate.
 
-## Later migration inventory (not authorized for this phase)
+## Later migration inventory (remaining scope)
 
 | Priority | Topic | Remaining work |
 | --- | --- | --- |
 | 2 | World Guides | Initial migration completed; see WORLD-01 through WORLD-06 above for remaining extraction and research. |
-| 3 | Farming and Gear | Complete remaining original farming pages; reconcile historical Waterworks, Merciless and Aeon materials and verify current mechanics. |
-| 3 | Spell Conditions / spell references | Replace the placeholder with a source-backed reference; complete historical AOE, Training Points and Spellement Spells presentation as appropriate. |
+| 3 | Farming and Gear | Phase 4 partial migration; see detailed register below. |
+| 3 | Spell Conditions / spell references | Phase 4 reference recovered; see detailed register below. |
 | 4 | Pets and Gardening | Finish partial reference sections; retain historical Maycast, Boosted Talents and garden references. |
 | 4 | Crafting | Migrate existing material from the legacy destination when authorized. |
 | 5 | Activities | Badges, Housing, Fishing, Beastmoon, Deckathalon, Monstrology, Raid and YouTube; preserve historical or original links until their local references are ready. |
 
 Update this file in place as future phases progress. Do not create separate competing backlog documents.
+
+## Phase 4: Farming, Gear and Spell Conditions
+### Recovered and migrated (historical source knowledge; not current-game research)
+- [x] Waterworks published drop text, seven schools, 21 original gear images with full-size links.
+- [x] Merciless published ten-card strategy and three-round sequence; existing Lemuria World Guide linked.
+- [x] Aeon drop locations, Maxine and Rententen round tables, two native source graphics, Dasein conflicting Feint/trap notes; existing Manticore, farming and Novus references linked.
+- [x] Dragoon drop/name reference, Vanguard recorded scaling observations, level 70–90 historical gear recommendations, Wallaru badge/drop notes.
+- [x] Spell Conditions document terminology and six original visual references; placeholder replaced.
+- [x] AOE historical spell names and requirements, published Training Points recommendations and original workbook totals. Approved Spellements untouched.
+- [x] Reviewed Merciless and Aeon gear workbooks: personal tracking inventories, not comprehensive drop tables. Keep original private trackers unchanged.
+### Remaining source migration (not new research)
+- [ ] F/G-01: Darkmoor Gear.docx recovered: Death gear drop locations and eight original images still require dedicated Castle Darkmoor gear reference. Do not confuse Castle Darkmoor with Darkmoor 2.0.
+- [ ] F/G-02: AOE export identifies 38 original card graphics; restore original images and associate each with its original spell.
+- [ ] F/G-03: Dream Stone Farming Locations and Seed Farming exports link to embedded Dreamstone Guide and EMP Run; recover those linked documents and migrate reusable information, not their surrounding site navigation.
+- [ ] F/G-04: Karamelle Gear.docx contains only a heading; continue locating existing complete materials for Karamelle and other omitted sets. Training Points workbook detail beyond recorded totals requires inspection. Original published Gear Fight Guide and archive preserved.
+- [ ] F/G-05: Further original gear references (e.g. Max Gear Set, Healing Gear, Energy Gear, Recommended Gear, Aquila guides) and additional farming materials require inventory and recovery; do not invent missing rows.
+### Future research (separate authorization)
+- [ ] F/G-R01: Verify present-day Waterworks drop rules, complete Merciless and Aeon drop tables, and resolve Dasein trap/Feint disagreement.
+- [ ] F/G-R02: Confirm Wallaru missing Montgomery defeat count and unrecorded gear slots, historical gear slot/name discrepancies and Vanguard scaling context; verify current AOE levels and training points only when authorized.
+- [ ] F/G-QA: Verify deployed public pages independently of local browser rendering and record deployment status.
