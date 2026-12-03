@@ -20,7 +20,7 @@ Updated December 3, 2026. This is the single working register for remaining reco
 - **Jason** — Requires firsthand gameplay or personal knowledge.
 - **Both** — Collaborative effort.
 
-**Research hold:** Phase 9 targeted gameplay research is authorized only for Spell Conditions, Monstrology, Pets and Raids. All unrelated new gameplay research remains on hold. The newly assigned Housing Catalog Expansion, Badge Encyclopedia and Individual Wizard Badge Tracking projects remain on hold until separately authorized. Existing materials are not automatically current-game verified. Original sources and personal tracking documents remain unchanged. Reuse one canonical guide rather than duplicating it. Do not mark an item complete without evidence and a resulting page or a documented resolution.
+**Research hold:** Current Phase 9 gameplay research is restricted to Monstrology. Spell Conditions firsthand confirmation is assigned to management; Pets and Raids research is deferred. All unrelated new gameplay research remains on hold. The newly assigned Housing Catalog Expansion, Badge Encyclopedia and Individual Wizard Badge Tracking projects remain on hold until separately authorized. Existing materials are not automatically current-game verified. Original sources and personal tracking documents remain unchanged. Reuse one canonical guide rather than duplicating it. Do not mark an item complete without evidence and a resulting page or a documented resolution.
 
 ## Phase 9 — authorized knowledge verification (December 3, 2026)
 
@@ -50,6 +50,48 @@ Management authorized targeted research only for Spell Conditions, Monstrology, 
 | P1 🟢 Deployment — DEPLOY-02 | [Pages run 47221376883](https://github.com/AlwaysUsGaming/wizapedia/actions/runs/47221376883) confirms successful deployment of checkpoint `47a71cd`. | Later commits have separate deployment records; live appearance and external image access not established by repository readback. |
 
 All unrelated assignments remain on hold. This continuation is a bounded public-source research pass; the remaining creature and talent rows require further individual research and are not labeled as completed. Conflicting or unavailable evidence is preserved rather than guessed.
+
+## Monstrology world verification ledger
+
+December 3, 2026. **Active assignment: Monstrology only (P1).** Spell Conditions firsthand work remains assigned to management (Jason); Pets and Raids are deferred to subsequent assignments. No artwork redistribution. This ledger supersedes older Monstrology progress descriptions above; do not repeat the dated-roster comparison for reconciled sections unless new evidence or a specific discrepancy warrants it.
+
+[Canonical guide](guides/monstrology.html) · [Final Bastion dated world lists](https://finalbastion.com/w101-monstrology-guides/) (May 2024) · [Wizard404 current public index](https://wizard404.com/monstrology) · [Official player guide](https://eu.wizard101.com/home5/w101playersguide/page_8ad6a42a71941d3201719d97c6be2e87).
+
+**Evidence tiers:** 🟢 dated roster reconciled (not current-world certification); 🟠 partial source comparison; ⚪ complete roster inaccessible. Linked individual database records are current published evidence, not live encounter tests. Counts below are guide rows, which sometimes group variants, versus source database records, which can include several templates for one creature. Equal counts alone are not proof of exact identity or current eligibility. Historical-only and current-record evidence are distinguished in the chart. No world is certified fully current. Original rows and art retained; no third-party assets copied.
+
+| World / Tome group | Guide rows | Current database records | Evidence and next work |
+| --- | ---: | ---: | --- |
+| 🟠 Wizard City | 21 | 125 | Seasonal encounters and remaining roster; 124 unique database creatures. |
+| 🟠 Krokotopia | 25 | 77 | Hall Servant location conflict; Selenopolis Tome grouping; missing variants. |
+| 🟠 Grizzleheim / Wintertusk (optional) | 20 | 60 | Remaining dated creatures and Wintertusk variants. |
+| 🟠 Marleybone | 23 | 38 | Remaining dated roster and exact instances. |
+| 🟢 Wysteria (optional) | 9 | 9 | Historical roster 9/9 reconciled; current individual records and eligibility still open. |
+| 🟠 MooShu | 6 | 72 | Remaining historical and current creatures; early-game and dungeon variants. |
+| 🟠 Dragonspyre | 48 | 121 | Remaining historical roster and gold-key variants. |
+| 🟢 Aquila (optional) | 13 | 13 | Historical roster 13/13 reconciled; current individual records and eligibility still open. |
+| 🟠 Celestia | 34 | 43 | Remaining historical roster and individual variants. |
+| 🟢 Zafaria | 34 | 34 | Historical roster 34/34 reconciled; current individual records and eligibility still open. |
+| 🟢 Avalon | 23 | 23 | Historical roster 23/23 reconciled; Disloyal Knight variant issue and current individual records remain. |
+| 🟢 Azteca | 72 | 72 | Historical roster 72/72 reconciled by row count; Tzeltan Cohort and other variant eligibility remain unresolved. |
+| 🟠 Khrysalis | 118 | 129 | Unresolved dated same-name variants and missing records; Royal Guard location pending. |
+| 🟢 Polaris | 38 | 39 | Historical roster 38/38 reconciled; newer database has 39 records / 38 creatures. |
+| 🟢 Mirage | 35 | 35 | Historical roster 35/35 reconciled; individual current and summoned-only eligibility still open. |
+| 🟠 Empyrea | 42 | 55 | Historical list 56; current database 55 records / 54 creatures; grouped variants and challenge encounters. |
+| 🟠 Karamelle | 46 | 56 | Historical list 56; grouped Gummy Worm, Gobbler and other variants; Bundozer location discrepancy. |
+| 🟠 Lemuria | 63 | 91 | Historical list 90; current database 91 records / 90 creatures; grouped creature variants. |
+| 🟠 Novus | 23 | 41 | Historical list 40; Atavus Unicorn later addition; grouped variants and Dasein Duelist eligibility. |
+| 🟠 Wallaru | 13 | 22 | Remaining additions since 2024 and Nightmare variants. |
+| 🟠 Selenopolis | 4 | Included in Krokotopia | Krokotopia Tome group; remaining encounters and spelling/variant identities. |
+| 🟠 Darkmoor | 12 | 68 | Remaining individual records, encounter-mode distinctions and patch fixes. |
+| 🟠 Ahmarra | 15 | 18 | Remaining records, exact Avian Immateria trainer/card/cost and live extraction availability. |
+| ⚪ Gauntlets | — | 373 | Separate Tome group; 361 creature identities reported; roster not recovered. |
+| ⚪ Dungeons | — | 62 | Separate Tome group; 61 creature identities reported; roster not recovered. |
+
+**Checkpoint:** 737 progression-chart rows, 516 added since `6c76153`. Incremental commits `1feb2ff` (early worlds, 65), `4fb8d01` (Wysteria through Avalon, 103), `0500b20` (Azteca through Mirage, 230), `690c809` (Empyrea through Wallaru, 96), `51eb6df` (later-world current records, 22); exact repository readback matched each write. All 23 existing world sections covered in this pass, not every original row individually validated. Image tags identical to baseline; 24 tables and 780 opening/closing row tags balanced. Historical spelling, category codes, and uncertain groupings retained where evidence was insufficient.
+
+**Source limitations and resumption:** Wizard404 reports 1,676 extractable records across 24 Tome groups and 19 types. Its complete filtered roster requires JavaScript; API not retrievable in this session. Final Bastion full pages and downloadable workbook were not accessible; accessible dated search excerpts and individual published records support selected entries. Wizard101 Central did not supply usable direct records during this pass. Continue with actual per-world roster access, reconcile record IDs / school / mode / encounter, compare against existing rows before adding. Do not count grouped variants as unique, or mark a world complete without individual reconciliation. Use a live Tome only to resolve remaining eligibility and trainer conflicts when needed. Rank requirements, trainer prices, gold-key tiers, quest-only and seasonal availability, and ability to create summon cards are separate checks. Known community-reported extraction or reward bugs remain qualified as reports. No permission for artwork redistribution established.
+
+**Deployment evidence:** Previous checkpoint `6c76153` deployed successfully, [run 47222950901](https://github.com/AlwaysUsGaming/wizapedia/actions/runs/47222950901). Verify new deployment separately.
 
 ## 1. Remaining original content recovery
 
