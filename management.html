@@ -25,7 +25,8 @@ function countPortraits(d){if(!Array.isArray(d.creatures)||!d.creatures.length||
   for(const [key,label] of Object.entries(labels)){
    const items=rows.filter(r=>r[0]===key),card=el("section",undefined,"dash-panel "+key);
    const h=el("h2",label+" ");h.append(el("span",String(items.length),"count"));card.append(h);
-   const deferred=items.filter(r=>r[1].startsWith("Deferred")),visible=items.filter(r=>!r[1].startsWith("Deferred"));
+   const isDeferred=r=>/^(Deferred|Proposed\s*\/\s*not authorized)/i.test(r[1]);
+   const deferred=items.filter(isDeferred),visible=items.filter(r=>!isDeferred(r));
    if(key==="jr"&&!visible.some(r=>r[1]==="Active"))card.append(el("p","No independent research currently authorized.","muted"));
    if(key==="completed"&&visible.length>3){
     addList(card,visible.slice(0,3));const more=el("details");more.append(el("summary","More completed work ("+(visible.length-3)+")"));addList(more,visible.slice(3));card.append(more);
