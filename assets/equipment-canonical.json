@@ -28078,6 +28078,42 @@
               "raw": ""
             }
           ]
+        },
+        {
+          "source": "https://www.wizard404.com/gear/819534",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 515,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 8,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Life Damage",
+              "value": 19,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Pierce",
+              "value": 2,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Life Critical",
+              "value": 55,
+              "unit": "rating",
+              "raw": ""
+            }
+          ]
         }
       ],
       "sockets": [],
@@ -28124,7 +28160,29 @@
       "aliases": [],
       "availability": null,
       "levelEvidence": "original artwork",
-      "auctionable": false
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Partial published base-stat verification",
+        "identity": "Life-only; level 70+; Robe",
+        "itemSource": "https://www.wizard404.com/gear/819534",
+        "sources": [
+          "https://www.wizard404.com/gear/819534"
+        ],
+        "baseStats": [
+          "Max Health +515",
+          "Power Pip Chance +8%",
+          "Life Damage +19%",
+          "Universal Pierce +2%",
+          "Life Critical +55"
+        ],
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 3,
+          "complete": false
+        },
+        "properties": "Explicitly no pins, item cards, may cast or item set bonus. Three historical stats remain independently unconfirmed."
+      }
     },
     {
       "id": "gear-uber%20dreamsearcher%20cap%7CUnknown%7CHat%7C%3F%7C%3F%7C",
@@ -30002,7 +30060,26 @@
       "set": "Poseidon / Atlantea",
       "tier": null,
       "variant": null,
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/819712",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Universal Critical",
+              "value": 25,
+              "unit": "rating",
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [],
       "acquisition": [
@@ -30012,6 +30089,13 @@
           "detail": "Level 70+; 20 Poseidon defeats in Atlantea; 140 Olympian Dust",
           "source": "https://www.wizard404.com/recipe/4611686018612833706",
           "status": "published individual recipe"
+        },
+        {
+          "method": "Drop",
+          "location": "Palace of Atlantea, Aquila",
+          "detail": "Poseidon Earth Shaker (two published encounter listings)",
+          "source": "https://www.wizard404.com/gear/819712",
+          "status": "published individual route"
         }
       ],
       "artwork": [],
@@ -30031,12 +30115,26 @@
       "availability": null,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Vendor identity and crafting verified; individual statistics and properties unresolved",
+        "status": "Complete published base-stat profile; card identity pending",
         "sources": [
           "https://www.wizard404.com/recipe/4611686018612833706",
-          "https://www.wizard404.com/npc/1206001"
-        ]
-      }
+          "https://www.wizard404.com/npc/1206001",
+          "https://www.wizard404.com/gear/819712"
+        ],
+        "identity": "Life-only; level 70+; Wand",
+        "itemSource": "https://www.wizard404.com/gear/819712",
+        "baseStats": [
+          "Starting Power Pip +1",
+          "Universal Critical +25"
+        ],
+        "statCoverage": {
+          "shown": 2,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "Five granted cards indicated; identity unresolved. Explicitly no jewel sockets, may cast, or item set bonus."
+      },
+      "auctionable": false
     },
     {
       "id": "gear-trident%20of%20poseidon's%20fury%7CDeath%7CWand%7C70%7C%3F%7C",
@@ -30047,7 +30145,26 @@
       "set": "Poseidon / Atlantea",
       "tier": null,
       "variant": null,
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/819713",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Universal Critical",
+              "value": 29,
+              "unit": "rating",
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [],
       "acquisition": [
@@ -30057,6 +30174,13 @@
           "detail": "Level 70+; 20 Poseidon defeats in Atlantea; 140 Olympian Dust",
           "source": "https://www.wizard404.com/recipe/4611686018612817322",
           "status": "published individual recipe"
+        },
+        {
+          "method": "Drop",
+          "location": "Palace of Atlantea, Aquila",
+          "detail": "Poseidon Earth Shaker (two published encounter listings)",
+          "source": "https://www.wizard404.com/gear/819713",
+          "status": "published individual route"
         }
       ],
       "artwork": [],
@@ -30076,12 +30200,26 @@
       "availability": null,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Vendor identity and crafting verified; individual statistics and properties unresolved",
+        "status": "Complete published base-stat profile; card identity pending",
         "sources": [
           "https://www.wizard404.com/recipe/4611686018612817322",
-          "https://www.wizard404.com/npc/1206001"
-        ]
-      }
+          "https://www.wizard404.com/npc/1206001",
+          "https://www.wizard404.com/gear/819713"
+        ],
+        "identity": "Death-only; level 70+; Wand",
+        "itemSource": "https://www.wizard404.com/gear/819713",
+        "baseStats": [
+          "Starting Power Pip +1",
+          "Universal Critical +29"
+        ],
+        "statCoverage": {
+          "shown": 2,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "Five granted cards indicated; identity unresolved. Explicitly no jewel sockets, may cast, or item set bonus."
+      },
+      "auctionable": false
     },
     {
       "id": "gear-poseidon's%20staff%20of%20tides%7CBalance%7CWand%7C70%7C%3F%7C",
@@ -30165,6 +30303,103 @@
         },
         "properties": "Five item cards indicated; identities unresolved; no jewel sockets or may cast listed."
       }
+    },
+    {
+      "id": "gear-staff%20of%20zeus'%20curses%7CDeath%7CWand%7C90%7C%3F%7C",
+      "name": "Staff of Zeus' Curses",
+      "school": "Death",
+      "level": 90,
+      "slot": "Wand",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/819706",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Death Critical",
+              "value": 84,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Outgoing Healing",
+              "value": 5,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Incoming Healing",
+              "value": 10,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Level 90+; 20 Hades defeats in Tartarus; 140 Olympian Dust",
+          "source": "https://www.wizard404.com/recipe/4611686019258651094",
+          "status": "published individual recipe"
+        },
+        {
+          "method": "Drop",
+          "location": "Aquila",
+          "detail": "Cronus; Gladiator Dimachaerus; Hades the Unseen (two listings); Zeus Sky Father",
+          "source": "https://www.wizard404.com/gear/819706",
+          "status": "published individual route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/819706",
+          "raw": "Staff of Zeus' Curses",
+          "status": "published individual reference"
+        },
+        {
+          "page": "https://www.wizard404.com/recipe/4611686019258651094",
+          "raw": "Staff of Zeus' Curses",
+          "status": "published recipe"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; card identity pending",
+        "identity": "Death-only; level 90+; Wand",
+        "itemSource": "https://www.wizard404.com/gear/819706",
+        "sources": [
+          "https://www.wizard404.com/gear/819706"
+        ],
+        "baseStats": [
+          "Death Critical +84",
+          "Outgoing Healing +5%",
+          "Incoming Healing +10%",
+          "Starting Power Pip +1"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "Five granted cards indicated; identity unresolved. Explicitly no jewel sockets, may cast or item set bonus."
+      },
+      "auctionable": false
     }
   ],
   "setLeads": [
