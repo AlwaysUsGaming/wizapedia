@@ -32781,7 +32781,44 @@
       "set": "Mount Olympus",
       "tier": null,
       "variant": "Senator",
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://wizard404.com/gear/819566",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 220,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 3,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Ice Damage",
+              "value": 3,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Resistance",
+              "value": 2,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Fire Resistance",
+              "value": 8,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [],
       "acquisition": [
@@ -32791,6 +32828,13 @@
           "detail": "Various dungeon encounters; exact item-specific sources pending",
           "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "status": "published set/slot route"
+        },
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Apollo Bright One; Ares Savage Spear; Carthaginian Elephant Warrior; Crescent Moon Centaur; Elite Cyclops Guard; Minotaur Warrior; Ophidian Archer; Praetorian Guard; Zeus Sky Father",
+          "source": "https://wizard404.com/gear/819566",
+          "status": "published individual route"
         }
       ],
       "artwork": [],
@@ -32805,11 +32849,20 @@
       "availability": null,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published identity and set route; individual statistics and properties pending",
+        "status": "Partial published base-stat profile",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
-        ]
-      }
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "https://wizard404.com/gear/819566"
+        ],
+        "itemSource": "https://wizard404.com/gear/819566",
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 1,
+          "complete": false
+        },
+        "properties": "No pins, item cards, May Cast or item set bonus; socket status unresolved."
+      },
+      "auctionable": false
     },
     {
       "id": "gear-senator's%20wintry%20toga%7CIce%7CRobe%7C30%7C%3F%7C",
@@ -33938,6 +33991,81 @@
           "complete": true
         },
         "properties": "Five Minor Fire Scorch cards, 85 Fire Damage each; sockets and set bonus not established."
+      }
+    },
+    {
+      "id": "gear-ares'%20spear%20of%20fortitude%7CLife%7CWand%7C30%7C%3F%7C",
+      "name": "Ares' Spear of Fortitude",
+      "school": "Life",
+      "level": 30,
+      "slot": "Wand",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Ares",
+      "stats": [
+        {
+          "source": "https://wizard404.com/gear/819733",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Outgoing Healing",
+              "value": 2,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Starting Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Carthaginian Elephant Warrior; Crescent Moon Centaur; Elite Cyclops Guard; Minotaur Warrior; Ophidian Archer; Praetorian Guard; Zeus Sky Father",
+          "source": "https://wizard404.com/gear/819733",
+          "status": "published individual route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://wizard404.com/gear/819733",
+          "raw": "Ares' Spear of Fortitude",
+          "status": "published individual reference"
+        },
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Life Ares Spear of Destiny (conflicting historical label)",
+          "status": "historical identity conflict"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; granted card identity pending",
+        "itemSource": "https://wizard404.com/gear/819733",
+        "sources": [
+          "https://wizard404.com/gear/819733"
+        ],
+        "baseStats": [
+          "Outgoing Healing +2%",
+          "Starting Pip +1"
+        ],
+        "statCoverage": {
+          "shown": 2,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "Five granted cards; no jewel sockets, May Cast or item set bonus."
       }
     }
   ],
