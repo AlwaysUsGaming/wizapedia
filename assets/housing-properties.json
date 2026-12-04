@@ -11,11 +11,24 @@
       "image": null,
       "sources": [
         "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
-        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://wizard404.com/fishing"
       ],
       "daily": null,
       "rewards": null,
-      "fishing": null
+      "fishing": "Fishing pools and fishing chest drops documented."
+    },
+    {
+      "id": "amber-estate",
+      "name": "Amber Estate",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://wizard404.com/fishing"
+      ],
+      "fishing": "Fishing pools and fishing chest drops documented."
     },
     {
       "id": "arcanum-apartment",
@@ -73,11 +86,12 @@
       "image": null,
       "sources": [
         "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
-        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://wizard404.com/fishing"
       ],
       "daily": null,
       "rewards": null,
-      "fishing": null
+      "fishing": "Fishing pools and fishing chest drops documented."
     },
     {
       "id": "blacksmith-s-fjord",
@@ -89,11 +103,12 @@
       "sources": [
         "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
         "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
-        "https://finalbastion.com/wizard101-guides/w101-housing-gardening-guides/wizard101-daily-rewards/"
+        "https://finalbastion.com/wizard101-guides/w101-housing-gardening-guides/wizard101-daily-rewards/",
+        "https://wizard404.com/fishing"
       ],
       "daily": "Forge",
       "rewards": "Amber possible",
-      "fishing": null
+      "fishing": "Fishing pools and fishing chest drops documented."
     },
     {
       "id": "botanical-gardens",
@@ -104,11 +119,12 @@
       "image": null,
       "sources": [
         "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
-        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://wizard404.com/fishing"
       ],
       "daily": null,
       "rewards": null,
-      "fishing": null
+      "fishing": "Fishing pools and fishing chest drops documented."
     },
     {
       "id": "briny-deep-retreat",
@@ -119,26 +135,40 @@
       "image": null,
       "sources": [
         "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
-        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://wizard404.com/fishing"
       ],
       "daily": null,
       "rewards": null,
-      "fishing": null
+      "fishing": "Fishing pools and fishing chest drops documented."
     },
     {
       "id": "candied-isles",
-      "name": "Candied Isles",
+      "name": "Candied Isles Village",
       "category": "Other documented properties",
       "acquisition": "Exact acquisition route requires confirmation.",
       "availability": "Availability not confirmed",
       "image": null,
       "sources": [
         "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
-        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://wizard404.com/fishing"
       ],
       "daily": null,
       "rewards": null,
-      "fishing": null
+      "fishing": "Fishing pools and fishing chest drops documented."
+    },
+    {
+      "id": "castaway-s-bungalow",
+      "name": "Castaway's Bungalow",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://wizard404.com/fishing"
+      ],
+      "fishing": "Fishing pools and fishing chest drops documented."
     },
     {
       "id": "castle-tours-apartment",
@@ -194,11 +224,24 @@
       "sources": [
         "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
         "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
-        "https://www.wizard101.com/giftcert/SelectGift/8ad6a4041b4fd6c1011b5160b0670010?context=gcbuy"
+        "https://www.wizard101.com/giftcert/SelectGift/8ad6a4041b4fd6c1011b5160b0670010?context=gcbuy",
+        "https://wizard404.com/fishing"
       ],
       "daily": null,
       "rewards": null,
-      "fishing": null
+      "fishing": "Fishing pools and fishing chest drops documented."
+    },
+    {
+      "id": "country-cottage",
+      "name": "Country Cottage",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://wizard404.com/fishing"
+      ],
+      "fishing": "Fishing pools and fishing chest drops documented."
     },
     {
       "id": "darkmoor-manor",
@@ -209,11 +252,12 @@
       "image": null,
       "sources": [
         "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
-        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://wizard404.com/fishing"
       ],
       "daily": null,
       "rewards": null,
-      "fishing": null
+      "fishing": "Fishing pools and fishing chest drops documented."
     },
     {
       "id": "death-house",
@@ -232,7 +276,7 @@
       "indoor": 250,
       "outdoor": 250,
       "priceNote": "Published historical list price; check current shop.",
-      "fishing": null
+      "fishing": "Fishing pools and fishing chest drops documented."
     },
     {
       "id": "desert-villa",
@@ -341,27 +385,12 @@
         "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
         "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
         "https://finalbastion.com/wizard101-guides/w101-housing-gardening-guides/wizard101-daily-rewards/",
-        "https://www.play.wizard101.com/news/fantastic-fairytale-bundle"
+        "https://www.play.wizard101.com/news/fantastic-fairytale-bundle",
+        "https://wizard404.com/fishing"
       ],
       "daily": "Wishing Well",
       "rewards": "Assorted rewards",
-      "fishing": null
-    },
-    {
-      "id": "fantastic-fish-bowl",
-      "name": "Fantastic Fish Bowl",
-      "category": "Other documented properties",
-      "acquisition": "Exact acquisition route requires confirmation.",
-      "availability": "Availability not confirmed",
-      "image": null,
-      "sources": [
-        "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
-        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
-        "https://finalbastion.com/wizard101-guides/w101-housing-gardening-guides/wizard101-daily-rewards/"
-      ],
-      "daily": "Treasure Chest",
-      "rewards": null,
-      "fishing": null
+      "fishing": "Fishing pools and fishing chest drops documented."
     },
     {
       "id": "fire-house",
@@ -380,7 +409,7 @@
       "indoor": 250,
       "outdoor": 250,
       "priceNote": "Published historical list price; check current shop.",
-      "fishing": null
+      "fishing": "Fishing pools and fishing chest drops documented."
     },
     {
       "id": "grand-fortress",
@@ -402,6 +431,18 @@
       "priceNote": null
     },
     {
+      "id": "graveholm-inn",
+      "name": "Graveholm Inn",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://wizard404.com/fishing"
+      ],
+      "fishing": "Fishing pools and fishing chest drops documented."
+    },
+    {
       "id": "great-citadel",
       "name": "Great Citadel",
       "category": "Other documented properties",
@@ -415,6 +456,23 @@
       "daily": null,
       "rewards": null,
       "fishing": null
+    },
+    {
+      "id": "heavenly-palace",
+      "name": "Heavenly Palace",
+      "category": "Bundle properties",
+      "acquisition": "Heavenly Palace Bundle; check current rotation.",
+      "availability": "Bundle availability may rotate; current stock not checked",
+      "image": null,
+      "sources": [
+        "https://wizard404.com/fishing",
+        "https://akamaieu.wizard101.com/game/heavenly-palace-bundle",
+        "https://finalbastion.com/wizard101-guides/w101-housing-gardening-guides/wizard101-daily-rewards/"
+      ],
+      "fishing": "Fishing pools and fishing chest drops documented.",
+      "daily": "Sky Castle Shrine, across the palace and through the far doorway.",
+      "rewards": "Gold, reagents, snacks, treasure cards, seeds and pets.",
+      "features": "Duel circle."
     },
     {
       "id": "hoods-hideout",
@@ -485,7 +543,7 @@
       "indoor": 250,
       "outdoor": 250,
       "priceNote": "Published historical list price; check current shop.",
-      "fishing": null
+      "fishing": "Fishing pools and fishing chest drops documented."
     },
     {
       "id": "imperial-palace",
@@ -598,11 +656,12 @@
       "image": null,
       "sources": [
         "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
-        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://wizard404.com/fishing"
       ],
       "daily": null,
       "rewards": null,
-      "fishing": null
+      "fishing": "Fishing pools and fishing chest drops documented."
     },
     {
       "id": "massive-fantasy-palace",
@@ -613,11 +672,12 @@
       "image": null,
       "sources": [
         "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
-        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://wizard404.com/fishing"
       ],
       "daily": null,
       "rewards": null,
-      "fishing": null
+      "fishing": "Fishing pools and fishing chest drops documented."
     },
     {
       "id": "meadows-at-dusk",
@@ -629,11 +689,13 @@
       "sources": [
         "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
         "https://www.reddit.com/r/Wizard101/comments/11eppus",
-        "https://www.reddit.com/r/Wizard101/comments/1o4jky7"
+        "https://www.reddit.com/r/Wizard101/comments/1o4jky7",
+        "https://wizard404.com/fishing"
       ],
       "features": null,
       "gold": null,
-      "priceNote": null
+      "priceNote": null,
+      "fishing": "Fishing pools and fishing chest drops documented."
     },
     {
       "id": "metropolitan-manor",
@@ -664,11 +726,13 @@
       "sources": [
         "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
         "https://www.reddit.com/r/Wizard101/comments/11eppus",
-        "https://www.reddit.com/r/Wizard101/comments/1o4jky7"
+        "https://www.reddit.com/r/Wizard101/comments/1o4jky7",
+        "https://wizard404.com/fishing"
       ],
       "features": null,
       "gold": null,
-      "priceNote": null
+      "priceNote": null,
+      "fishing": "Fishing pools and fishing chest drops documented."
     },
     {
       "id": "myth-house",
@@ -687,7 +751,7 @@
       "indoor": 250,
       "outdoor": 250,
       "priceNote": "Published historical list price; check current shop.",
-      "fishing": null
+      "fishing": "Fishing pools and fishing chest drops documented."
     },
     {
       "id": "night-garden",
@@ -699,11 +763,25 @@
       "sources": [
         "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
         "https://www.reddit.com/r/Wizard101/comments/11eppus",
-        "https://www.reddit.com/r/Wizard101/comments/1o4jky7"
+        "https://www.reddit.com/r/Wizard101/comments/1o4jky7",
+        "https://wizard404.com/fishing"
       ],
       "features": null,
       "gold": null,
-      "priceNote": null
+      "priceNote": null,
+      "fishing": "Fishing pools and fishing chest drops documented."
+    },
+    {
+      "id": "nomad-s-camp",
+      "name": "Nomad's Camp",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://wizard404.com/fishing"
+      ],
+      "fishing": "Fishing pools and fishing chest drops documented."
     },
     {
       "id": "oasis-camp",
@@ -719,6 +797,30 @@
       "daily": null,
       "rewards": null,
       "fishing": null
+    },
+    {
+      "id": "outback-ranch",
+      "name": "Outback Ranch",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://wizard404.com/fishing"
+      ],
+      "fishing": "Fishing pools and fishing chest drops documented."
+    },
+    {
+      "id": "outlaw-s-refuge",
+      "name": "Outlaw's Refuge",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://wizard404.com/fishing"
+      ],
+      "fishing": "Fishing pools and fishing chest drops documented."
     },
     {
       "id": "peppergrass-glen",
@@ -737,6 +839,18 @@
       "daily": "Cliff dive",
       "rewards": null,
       "fishing": "Dyvim WhiteHart Doodlefish"
+    },
+    {
+      "id": "polarian-shipwreck",
+      "name": "Polarian Shipwreck",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://wizard404.com/fishing"
+      ],
+      "fishing": "Fishing pools and fishing chest drops documented."
     },
     {
       "id": "private-fishing-retreat",
@@ -764,11 +878,12 @@
       "image": null,
       "sources": [
         "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
-        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://wizard404.com/fishing"
       ],
       "daily": null,
       "rewards": null,
-      "fishing": null
+      "fishing": "Fishing pools and fishing chest drops documented."
     },
     {
       "id": "red-barn-farm",
@@ -785,6 +900,18 @@
       "features": "Gardening-oriented property; plant affinity",
       "gold": 100000,
       "priceNote": "Community-reported historical price."
+    },
+    {
+      "id": "river-palace",
+      "name": "River Palace",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://wizard404.com/fishing"
+      ],
+      "fishing": "Fishing pools and fishing chest drops documented."
     },
     {
       "id": "royal-estate",
@@ -834,11 +961,12 @@
       "image": null,
       "sources": [
         "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
-        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://wizard404.com/fishing"
       ],
       "daily": null,
       "rewards": null,
-      "fishing": null
+      "fishing": "Fishing pools and fishing chest drops documented."
     },
     {
       "id": "serpentine-empire-den",
@@ -862,11 +990,24 @@
       "image": null,
       "sources": [
         "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
-        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://wizard404.com/fishing"
       ],
       "daily": null,
       "rewards": null,
-      "fishing": null
+      "fishing": "Fishing pools and fishing chest drops documented."
+    },
+    {
+      "id": "sky-city-estates",
+      "name": "Sky City Estates",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://wizard404.com/fishing"
+      ],
+      "fishing": "Fishing pools and fishing chest drops documented."
     },
     {
       "id": "storm-house",
@@ -897,11 +1038,12 @@
       "sources": [
         "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
         "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
-        "https://finalbastion.com/wizard101-guides/w101-housing-gardening-guides/wizard101-daily-rewards/"
+        "https://finalbastion.com/wizard101-guides/w101-housing-gardening-guides/wizard101-daily-rewards/",
+        "https://wizard404.com/fishing"
       ],
       "daily": "Magic Lamp",
       "rewards": "Gold and assorted items",
-      "fishing": null
+      "fishing": "Fishing pools and fishing chest drops documented."
     },
     {
       "id": "sun-palace",
@@ -912,11 +1054,12 @@
       "image": null,
       "sources": [
         "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
-        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://wizard404.com/fishing"
       ],
       "daily": null,
       "rewards": null,
-      "fishing": null
+      "fishing": "Fishing pools and fishing chest drops documented."
     },
     {
       "id": "sunken-palace",
@@ -933,6 +1076,18 @@
       "features": null,
       "gold": null,
       "priceNote": null
+    },
+    {
+      "id": "the-acropolis",
+      "name": "The Acropolis",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://wizard404.com/fishing"
+      ],
+      "fishing": "Fishing pools and fishing chest drops documented."
     },
     {
       "id": "tranquil-cottage",
@@ -984,6 +1139,18 @@
       "priceNote": "Recipe price, not finished property price."
     },
     {
+      "id": "water-mole-tropical-resort",
+      "name": "Water Mole Tropical Resort",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://wizard404.com/fishing"
+      ],
+      "fishing": "Fishing pools and fishing chest drops documented."
+    },
+    {
       "id": "winter-wind-tower",
       "name": "Winter Wind Tower",
       "category": "Other documented properties",
@@ -992,11 +1159,12 @@
       "image": null,
       "sources": [
         "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
-        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://wizard404.com/fishing"
       ],
       "daily": null,
       "rewards": null,
-      "fishing": null
+      "fishing": "Fishing pools and fishing chest drops documented."
     },
     {
       "id": "wizard-s-watchtower",
@@ -1065,14 +1233,33 @@
       "priceNote": null
     }
   ],
-  "historicalExclusions": [],
+  "historicalExclusions": [
+    {
+      "id": "fantastic-fish-bowl",
+      "name": "Fantastic Fish Bowl",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://finalbastion.com/wizard101-guides/w101-housing-gardening-guides/wizard101-daily-rewards/"
+      ],
+      "daily": "Treasure Chest",
+      "rewards": null,
+      "fishing": null,
+      "reason": "Interactive housing item, not a property",
+      "source": "https://www.wizard101.com/forum/fishing/player-house-fishing-8ad6a42b668124ca016690509e447e07"
+    }
+  ],
   "stats": {
-    "total": 66,
-    "acquisition": 43,
+    "total": 78,
+    "acquisition": 44,
     "price": 14,
     "capacity": 17,
     "daily": 5,
-    "fishing": 6,
+    "fishing": 43,
     "art": 0
   }
 }
