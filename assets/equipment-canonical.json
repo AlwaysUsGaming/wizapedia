@@ -47,7 +47,18 @@
       "stats": [],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Historical drop",
+          "location": "Aquila",
+          "detail": "Gladiator Dimachaerus, Mount Olympus; current drop rates not confirmed",
+          "source": "https://www.wizard101.com/forum/ravenwood-commons/about-death-scholl-newbie-questions-8ad6a426668124cb01669ce4dfd706a1/8ad6a42b668124ca0166af030ff5405a",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": [
+            "https://www.swordroll.com/2017/01/best-storm-gear-level-120-wizard101.html"
+          ]
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -106,7 +117,18 @@
       "stats": [],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Historical drop",
+          "location": "Aquila",
+          "detail": "Hades, Tartarus; current drop rates not confirmed",
+          "source": "https://www.wizard101.com/forum/ravenwood-commons/about-death-scholl-newbie-questions-8ad6a426668124cb01669ce4dfd706a1/8ad6a42b668124ca0166af030ff5405a",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": [
+            "https://www.swordroll.com/2017/01/best-storm-gear-level-120-wizard101.html"
+          ]
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -179,7 +201,16 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Darkmoor Graveyard",
+          "detail": "Aphrodite II, Gold Skeleton Key encounter",
+          "source": "https://wizard101folio.com/max-energy-gear-guide/",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": []
+        }
+      ],
       "artwork": [
         {
           "path": "../assets/reference/energy/b8734cf634c1386207e7d3c8fea4fc31.png",
@@ -228,7 +259,16 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Darkmoor Graveyard",
+          "detail": "Aphrodite II, Gold Skeleton Key encounter",
+          "source": "https://wizard101folio.com/max-energy-gear-guide/",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": []
+        }
+      ],
       "artwork": [
         {
           "path": "../assets/reference/energy/b8734cf634c1386207e7d3c8fea4fc31.png",
@@ -277,7 +317,16 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Darkmoor Graveyard",
+          "detail": "Aphrodite II, Gold Skeleton Key encounter",
+          "source": "https://wizard101folio.com/max-energy-gear-guide/",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": []
+        }
+      ],
       "artwork": [
         {
           "path": "../assets/reference/energy/b8734cf634c1386207e7d3c8fea4fc31.png",
@@ -2515,7 +2564,18 @@
       "stats": [],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Historical drop",
+          "location": "Aquila",
+          "detail": "Cronus, Tartarus; current drop rates not confirmed",
+          "source": "https://www.wizard101.com/forum/ravenwood-commons/about-death-scholl-newbie-questions-8ad6a426668124cb01669ce4dfd706a1/8ad6a42b668124ca0166af030ff5405a",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": [
+            "https://www.swordroll.com/2017/01/best-storm-gear-level-120-wizard101.html"
+          ]
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -6404,7 +6464,18 @@
       "stats": [],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Zasha Emberforge; corresponding Vanguard item and alchemical reagents",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-catacombs-gear-level-130/",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": [
+            "https://www.wizard404.com/reagent/1479460"
+          ]
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -6436,7 +6507,18 @@
       "stats": [],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Zasha Emberforge; corresponding Vanguard item and alchemical reagents",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-catacombs-gear-level-130/",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": [
+            "https://www.wizard404.com/reagent/1479460"
+          ]
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -6461,7 +6543,18 @@
       "stats": [],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Zasha Emberforge; corresponding Vanguard item and alchemical reagents",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-catacombs-gear-level-130/",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": [
+            "https://www.wizard404.com/reagent/1479460"
+          ]
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -6522,7 +6615,18 @@
       "stats": [],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Zasha Emberforge; corresponding Vanguard item and alchemical reagents",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-catacombs-gear-level-130/",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": [
+            "https://www.wizard404.com/reagent/1479460"
+          ]
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -7743,7 +7847,11 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Unresolved historical identity",
+        "identity": "Sword name appears in conflicting wand and amulet records; do not assign an unverified recipe."
+      }
     },
     {
       "id": "gear-dragoon's%20fiery%20sword%7CFire%7CWand%7C130%7C%3F%7C",
@@ -7834,7 +7942,11 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Unresolved historical identity",
+        "identity": "Sword name appears in conflicting wand and amulet records; do not assign an unverified recipe."
+      }
     },
     {
       "id": "gear-dragoon's%20icy%20armor%7CIce%7CRobe%7C130%7C%3F%7C",
@@ -9055,7 +9167,11 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Unresolved historical identity",
+        "identity": "Sword name appears in conflicting wand and amulet records; do not assign an unverified recipe."
+      }
     },
     {
       "id": "gear-dragoon's%20shocking%20sword%7CStorm%7CWand%7C130%7C%3F%7C",
@@ -9146,7 +9262,11 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Unresolved historical identity",
+        "identity": "Sword name appears in conflicting wand and amulet records; do not assign an unverified recipe."
+      }
     },
     {
       "id": "gear-dragoon's%20vibrant%20armor%7CLife%7CRobe%7C130%7C%3F%7C",
@@ -18226,7 +18346,19 @@
       "stats": [],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Lemuria",
+          "detail": "Hall of Heroes, Telos; Standard Mode offers gear; Challenge Mode also available",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/lemuria-level-150-gear-guide/",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/community/updatenotes/selenopolis",
+            "https://www.reddit.com/r/Wizard101/comments/1r32evx/lemuria_level_150_merciless_gear_farming_locations/"
+          ]
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -18262,7 +18394,19 @@
       "stats": [],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Lemuria",
+          "detail": "Scion of the Old One, Telos; Hall of Heroes alternative item-specific drops uncertain",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/lemuria-level-150-gear-guide/",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/community/updatenotes/selenopolis",
+            "https://www.reddit.com/r/Wizard101/comments/1r32evx/lemuria_level_150_merciless_gear_farming_locations/"
+          ]
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -18364,7 +18508,19 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Lemuria",
+          "detail": "Power Draconian, Heap; Hall of Heroes alternative item-specific drops uncertain",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/lemuria-level-150-gear-guide/",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/community/updatenotes/selenopolis",
+            "https://www.reddit.com/r/Wizard101/comments/1r32evx/lemuria_level_150_merciless_gear_farming_locations/"
+          ]
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -18465,7 +18621,19 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Lemuria",
+          "detail": "Hall of Heroes, Telos; Standard Mode offers gear; Challenge Mode also available",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/lemuria-level-150-gear-guide/",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/community/updatenotes/selenopolis",
+            "https://www.reddit.com/r/Wizard101/comments/1r32evx/lemuria_level_150_merciless_gear_farming_locations/"
+          ]
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -18566,7 +18734,19 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Lemuria",
+          "detail": "Scion of the Old One, Telos; Hall of Heroes alternative item-specific drops uncertain",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/lemuria-level-150-gear-guide/",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/community/updatenotes/selenopolis",
+            "https://www.reddit.com/r/Wizard101/comments/1r32evx/lemuria_level_150_merciless_gear_farming_locations/"
+          ]
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -18667,7 +18847,19 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Lemuria",
+          "detail": "Hall of Heroes, Telos; Standard Mode offers gear; Challenge Mode also available",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/lemuria-level-150-gear-guide/",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/community/updatenotes/selenopolis",
+            "https://www.reddit.com/r/Wizard101/comments/1r32evx/lemuria_level_150_merciless_gear_farming_locations/"
+          ]
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -18869,7 +19061,19 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Lemuria",
+          "detail": "Hall of Heroes, Telos; Standard Mode offers gear; Challenge Mode also available",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/lemuria-level-150-gear-guide/",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/community/updatenotes/selenopolis",
+            "https://www.reddit.com/r/Wizard101/comments/1r32evx/lemuria_level_150_merciless_gear_farming_locations/"
+          ]
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -18977,7 +19181,19 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Lemuria",
+          "detail": "Power Draconian, Heap; Hall of Heroes alternative item-specific drops uncertain",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/lemuria-level-150-gear-guide/",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/community/updatenotes/selenopolis",
+            "https://www.reddit.com/r/Wizard101/comments/1r32evx/lemuria_level_150_merciless_gear_farming_locations/"
+          ]
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -19078,7 +19294,19 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Lemuria",
+          "detail": "Scion of the Old One, Telos; Hall of Heroes alternative item-specific drops uncertain",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/lemuria-level-150-gear-guide/",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/community/updatenotes/selenopolis",
+            "https://www.reddit.com/r/Wizard101/comments/1r32evx/lemuria_level_150_merciless_gear_farming_locations/"
+          ]
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -19113,7 +19341,19 @@
       "stats": [],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Lemuria",
+          "detail": "Hall of Heroes, Telos; Standard Mode offers gear; Challenge Mode also available",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/lemuria-level-150-gear-guide/",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/community/updatenotes/selenopolis",
+            "https://www.reddit.com/r/Wizard101/comments/1r32evx/lemuria_level_150_merciless_gear_farming_locations/"
+          ]
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -19215,7 +19455,19 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Lemuria",
+          "detail": "Power Draconian, Heap; Hall of Heroes alternative item-specific drops uncertain",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/lemuria-level-150-gear-guide/",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/community/updatenotes/selenopolis",
+            "https://www.reddit.com/r/Wizard101/comments/1r32evx/lemuria_level_150_merciless_gear_farming_locations/"
+          ]
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -19323,7 +19575,19 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Lemuria",
+          "detail": "Hall of Heroes, Telos; Standard Mode offers gear; Challenge Mode also available",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/lemuria-level-150-gear-guide/",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/community/updatenotes/selenopolis",
+            "https://www.reddit.com/r/Wizard101/comments/1r32evx/lemuria_level_150_merciless_gear_farming_locations/"
+          ]
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -19438,7 +19702,19 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Lemuria",
+          "detail": "Scion of the Old One, Telos; Hall of Heroes alternative item-specific drops uncertain",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/lemuria-level-150-gear-guide/",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/community/updatenotes/selenopolis",
+            "https://www.reddit.com/r/Wizard101/comments/1r32evx/lemuria_level_150_merciless_gear_farming_locations/"
+          ]
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -19539,7 +19815,19 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Lemuria",
+          "detail": "Hall of Heroes, Telos; Standard Mode offers gear; Challenge Mode also available",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/lemuria-level-150-gear-guide/",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/community/updatenotes/selenopolis",
+            "https://www.reddit.com/r/Wizard101/comments/1r32evx/lemuria_level_150_merciless_gear_farming_locations/"
+          ]
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -19741,7 +20029,19 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Lemuria",
+          "detail": "Hall of Heroes, Telos; Standard Mode offers gear; Challenge Mode also available",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/lemuria-level-150-gear-guide/",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/community/updatenotes/selenopolis",
+            "https://www.reddit.com/r/Wizard101/comments/1r32evx/lemuria_level_150_merciless_gear_farming_locations/"
+          ]
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -19849,7 +20149,19 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Lemuria",
+          "detail": "Power Draconian, Heap; Hall of Heroes alternative item-specific drops uncertain",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/lemuria-level-150-gear-guide/",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/community/updatenotes/selenopolis",
+            "https://www.reddit.com/r/Wizard101/comments/1r32evx/lemuria_level_150_merciless_gear_farming_locations/"
+          ]
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -19950,7 +20262,19 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Lemuria",
+          "detail": "Scion of the Old One, Telos; Hall of Heroes alternative item-specific drops uncertain",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/lemuria-level-150-gear-guide/",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/community/updatenotes/selenopolis",
+            "https://www.reddit.com/r/Wizard101/comments/1r32evx/lemuria_level_150_merciless_gear_farming_locations/"
+          ]
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -20331,7 +20655,16 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Pack / dungeon drop",
+          "location": "Crown Shop / Grand Tourney Gauntlet",
+          "detail": "Hoard of the Hydra Pack or highest-tier gauntlet for level 100; pack availability may vary",
+          "source": "https://wizard101folio.com/max-energy-gear-guide/",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": []
+        }
+      ],
       "artwork": [
         {
           "path": "../assets/reference/energy/9be14ee59081234c6561c15970f83bda.png",
@@ -20380,7 +20713,16 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Pack / dungeon drop",
+          "location": "Crown Shop / Grand Tourney Gauntlet",
+          "detail": "Hoard of the Hydra Pack or highest-tier gauntlet for level 100; pack availability may vary",
+          "source": "https://wizard101folio.com/max-energy-gear-guide/",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": []
+        }
+      ],
       "artwork": [
         {
           "path": "../assets/reference/energy/9be14ee59081234c6561c15970f83bda.png",
@@ -20429,7 +20771,16 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Pack / dungeon drop",
+          "location": "Crown Shop / Grand Tourney Gauntlet",
+          "detail": "Hoard of the Hydra Pack or highest-tier gauntlet for level 100; pack availability may vary",
+          "source": "https://wizard101folio.com/max-energy-gear-guide/",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": []
+        }
+      ],
       "artwork": [
         {
           "path": "../assets/reference/energy/9be14ee59081234c6561c15970f83bda.png",
@@ -23267,7 +23618,16 @@
       "stats": [],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Historical drop",
+          "location": "Zanadu Sewers",
+          "detail": "Corporal Tenni’syn",
+          "source": "guides/historical-equipment.html#recommended",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": []
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -25290,7 +25650,16 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Historical purchase",
+          "location": "Crown Shop",
+          "detail": "Splendid Attire; current availability not established",
+          "source": "https://www.wizard101.com/forum/ravenwood-commons/energy-robe-8ad6a4256343f59e01635c35014c3cd3/8ad6a42b6343f5a101635ee12e901ccf",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": []
+        }
+      ],
       "artwork": [
         {
           "path": "../assets/reference/energy/5548765e1eeb44963085c60e5064fadd.png",
@@ -25339,7 +25708,16 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Historical purchase",
+          "location": "Crown Shop",
+          "detail": "Splendid Attire; current availability not established",
+          "source": "https://www.wizard101.com/forum/ravenwood-commons/energy-robe-8ad6a4256343f59e01635c35014c3cd3/8ad6a42b6343f5a101635ee12e901ccf",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": []
+        }
+      ],
       "artwork": [
         {
           "path": "../assets/reference/energy/5548765e1eeb44963085c60e5064fadd.png",
@@ -25388,7 +25766,16 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Historical purchase",
+          "location": "Crown Shop",
+          "detail": "Splendid Attire; current availability not established",
+          "source": "https://www.wizard101.com/forum/ravenwood-commons/energy-robe-8ad6a4256343f59e01635c35014c3cd3/8ad6a42b6343f5a101635ee12e901ccf",
+          "status": "published route; current individual drop not independently confirmed",
+          "corroboration": []
+        }
+      ],
       "artwork": [
         {
           "path": "../assets/reference/energy/5548765e1eeb44963085c60e5064fadd.png",
