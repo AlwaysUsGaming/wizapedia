@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Management Dashboard | Wizapedia</title><script src="assets/theme.js"></script><link rel="stylesheet" href="assets/theme.css"><style>
+body{font:15px/1.4 system-ui,Arial,sans-serif}main{width:min(calc(100% - 24px),1120px);margin:auto;padding:16px 0 24px}h1{font-size:clamp(24px,3vw,32px);margin:0 0 4px}h2{font-size:17px;margin:0 0 8px;line-height:1.35}.intro{margin:0 0 12px}.dash-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}.dash-panel,.progress-panel{border:1px solid var(--line);border-radius:7px;background:var(--panel);padding:12px;min-width:0;overflow-wrap:anywhere}.progress-panel{margin-bottom:12px;display:grid;grid-template-columns:minmax(0,1fr) minmax(150px,1fr);gap:8px 20px;align-items:center}.progress-panel p{margin:0}.progress-panel progress{width:100%;height:12px;accent-color:var(--accent)}.count{font-size:13px;font-weight:500;margin-left:4px}.tasks{margin:0;padding:0;list-style:none}.tasks li{border-top:1px solid var(--line);padding:7px 0}.tasks p{font-size:13px;color:var(--muted);margin:3px 0 0}.task-heading{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:3px 12px}.task-heading a,.task-heading strong{font-weight:650;min-width:0}.status{font-size:12px;color:var(--muted);white-space:normal}.dash-panel>p{font-size:13px;margin:0 0 6px}.dash-panel details{margin:5px 0 0}.dash-panel summary{cursor:pointer;color:var(--link);font-weight:600;font-size:14px;padding:6px 0}.dash-panel summary:focus-visible{outline:3px solid var(--link)}.dash-panel.blocked{grid-column:1/-1}.blocked .tasks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}.site-footer{padding:12px 16px;font-size:13px}#load-status{font-size:12px;margin:8px 0;color:var(--muted)}@media(max-width:650px){.dash-grid,.progress-panel,.blocked .tasks{grid-template-columns:minmax(0,1fr)}.dash-panel.blocked{grid-column:auto}.dash-panel summary{min-height:40px;display:list-item;padding:10px 0}.task-heading{justify-content:flex-start}.status{font-size:12px}.dash-panel{padding:10px}.site-bar a{overflow-wrap:anywhere}}
+</style></head><body><header class="site-bar"><a href="./">← Wizapedia</a><a href="https://github.com/AlwaysUsGaming/wizapedia/blob/main/FUTURE-CONTENT.md">Research Register</a><label class="theme-control" for="site-theme">Theme <select id="site-theme" aria-label="Color theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label></header><main><h1>Management Dashboard</h1><p class="intro muted">Current assignments, inspection items and recent completions. Deferred work requires Management authorization.</p><section class="progress-panel" aria-label="Creature portrait progress"><div><strong><a href="guides/monstrology-image-checklist.html">Creature image collection checklist</a></strong><p id="portrait-text" aria-live="polite">Loading current progress…</p></div><progress id="portrait-bar" aria-label="Incorporated creature portraits"></progress></section><p id="load-status" role="status">Loading current assignments…</p><div class="dash-grid" id="dashboard"></div><noscript>JavaScript is required to display the current assignment index. Use the Research Register above.</noscript></main><footer class="site-footer">Recover → Organize → Verify → Expand · Accuracy before completeness.</footer><script>function parseRegister(md){
+ const part=md.split("<!-- MANAGEMENT-DASHBOARD:BEGIN -->")[1]?.split("<!-- MANAGEMENT-DASHBOARD:END -->")[0];if(!part)throw Error("Missing assignment index");
+ const rows=part.split(/\r?\n/).filter(l=>l.trim().startsWith("|")).slice(2).map(l=>l.trim().slice(1,-1).split("|").map(s=>s.trim()));
+ const groups=["management","jr","website","completed","blocked"];
+ if(!rows.length||rows.some(r=>r.length!==5||!groups.includes(r[0])||!r[1]||!r[2]||(r[3]&&!/^[a-zA-Z0-9_/-]+\.html(?:#[a-zA-Z0-9_-]+)?$/.test(r[3]))))throw Error("Invalid assignment index");
+ return rows;
+}
+function countPortraits(d){if(!Array.isArray(d.creatures)||!d.creatures.length||d.creatures.some(c=>!Array.isArray(c)||c.length<6))throw Error("Missing creature data");const total=d.creatures.length,done=d.creatures.filter(c=>c[4]).length;return {total,done,left:total-done}}
+(function start(){
+ const $=id=>document.getElementById(id),el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n};
+ const labels={management:"🟣 Management assignments",jr:"🔵 Jr’s research assignments",website:"🟡 Website improvements",completed:"🟢 Recently completed",blocked:"⚪ Blocked / needs attention"};
+ function addList(parent,rows){
+  const ul=el("ul",undefined,"tasks");
+  for(const [,status,title,path,note] of rows){
+   const li=el("li"),top=el("div",undefined,"task-heading"),name=el(path?"a":"strong",title);
+   if(path)name.href=path;
+   top.append(name,el("span",status,"status"));li.append(top);if(note)li.append(el("p",note));ul.append(li);
+  }parent.append(ul);
+ }
+ function render(rows){
+  const root=$("dashboard");root.replaceChildren();
+  for(const [key,label] of Object.entries(labels)){
+   const items=rows.filter(r=>r[0]===key),card=el("section",undefined,"dash-panel "+key);
+   const h=el("h2",label+" ");h.append(el("span",String(items.length),"count"));card.append(h);
+   const deferred=items.filter(r=>r[1].startsWith("Deferred")),visible=items.filter(r=>!r[1].startsWith("Deferred"));
+   if(key==="jr"&&!visible.some(r=>r[1]==="Active"))card.append(el("p","No independent research currently authorized.","muted"));
+   if(key==="completed"&&visible.length>3){
+    addList(card,visible.slice(0,3));const more=el("details");more.append(el("summary","More completed work ("+(visible.length-3)+")"));addList(more,visible.slice(3));card.append(more);
+   }else addList(card,visible);
+   if(deferred.length){const more=el("details");more.append(el("summary",(key==="management"?"Optional / on hold":"Awaiting authorization")+" ("+deferred.length+")"));addList(more,deferred);card.append(more);}
+   root.append(card);
+  }
+  $("load-status").textContent="Current assignment index loaded from the Research Register.";
+ }
+ async function getRegister(){
+  for(const path of ["FUTURE-CONTENT.md","https://raw.githubusercontent.com/AlwaysUsGaming/wizapedia/main/FUTURE-CONTENT.md"]){
+   try{const r=await fetch(path,{cache:"no-cache"});if(r.ok)return parseRegister(await r.text());}catch(e){}
+  }throw Error("Register unavailable");
+ }
+ getRegister().then(render).catch(()=>{$("load-status").textContent="Current assignments could not be loaded. Refresh or open the Research Register; no stale task list is displayed."});
+ fetch("guides/monstrology.html",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("Portrait data unavailable");return r.text()}).then(html=>{
+  const n=new DOMParser().parseFromString(html,"text/html").getElementById("creature-data"),p=countPortraits(JSON.parse(n.textContent));
+  $("portrait-text").textContent=p.done.toLocaleString()+" incorporated · "+p.left.toLocaleString()+" outstanding / "+p.total.toLocaleString();
+  $("portrait-bar").max=p.total;$("portrait-bar").value=p.done;
+ }).catch(()=>{$("portrait-text").textContent="Current portrait progress unavailable.";});
+})();</script></body></html>
