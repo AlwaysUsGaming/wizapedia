@@ -7924,10 +7924,21 @@
           "raw": "Dragoon's Fiery Broadsword",
           "status": "historical",
           "expandedFromShorthand": true
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489463",
+          "raw": "Older Broadsword name and published Sword occupy same school/slot; recipe name Claymore is distinct. Treat as probable historical alias, not additional verified item.",
+          "status": "published cross-reference"
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Historical identity cross-reference; retained evidence",
+        "identity": "Older Broadsword name and published Sword occupy same school/slot; recipe name Claymore is distinct. Treat as probable historical alias, not additional verified item.",
+        "canonicalRecordId": "gear-dragoon's%20fiery%20sword%7CFire%7CWand%7C130%7C%3F%7C",
+        "itemSource": "https://www.wizard404.com/gear/1489463"
+      }
     },
     {
       "id": "gear-dragoon's%20fiery%20charm%7CFire%7CAmulet%7C130%7C%3F%7C",
@@ -7938,8 +7949,46 @@
       "set": "Dragoon",
       "tier": null,
       "variant": null,
-      "stats": [],
-      "sockets": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489431",
+          "status": "complete published numerical summary",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 526,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Universal Block Rating",
+              "value": 82,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Universal Resist",
+              "value": 3,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [
+        {
+          "shape": "Tear",
+          "kind": "jewel",
+          "locked": false,
+          "source": "https://www.wizard404.com/gear/1489431"
+        },
+        {
+          "shape": "Square",
+          "kind": "jewel",
+          "locked": true,
+          "source": "https://www.wizard404.com/gear/1489431"
+        }
+      ],
       "cards": [],
       "acquisition": [
         {
@@ -7955,6 +8004,13 @@
           "detail": "Named boss drop listing; mode restrictions pending.",
           "source": "https://www.wizard404.com/mob/1502509",
           "status": "published named boss drop list"
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn",
+          "source": "https://www.wizard404.com/gear/1489431",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -7969,10 +8025,105 @@
           "page": "https://www.wizard404.com/mob/1502509",
           "raw": "Dragoon's Fiery Charm",
           "status": "published named boss drop list"
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489431",
+          "raw": "Dragoon's Fiery Charm",
+          "status": "individual published item reference"
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; historical values corroborated",
+        "itemSource": "https://www.wizard404.com/gear/1489431",
+        "sources": [
+          "https://www.wizard404.com/gear/1489431"
+        ],
+        "baseStats": [
+          "Max Health +526",
+          "Universal Block Rating +82",
+          "Universal Resist +3%"
+        ],
+        "statCoverage": {
+          "shown": 3,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "2 granted cards; identities unresolved. No May Cast. Locked square socket unlock: Grandmaster Socket Wrench or 150 crowns.",
+        "setBonus": {
+          "name": "Dragoon's Fiery Set",
+          "source": "https://www.wizard404.com/gear/1489431",
+          "thresholds": [
+            {
+              "pieces": 2,
+              "stats": [
+                {
+                  "label": "Fire Accuracy",
+                  "value": 6,
+                  "unit": "percent",
+                  "raw": ""
+                }
+              ]
+            },
+            {
+              "pieces": 3,
+              "stats": [
+                {
+                  "label": "Fire Damage",
+                  "value": 7,
+                  "unit": "percent",
+                  "raw": ""
+                },
+                {
+                  "label": "Fire Pip Conversion",
+                  "value": 140,
+                  "unit": "rating",
+                  "raw": ""
+                }
+              ]
+            },
+            {
+              "pieces": 5,
+              "stats": [
+                {
+                  "label": "Power Pip Chance",
+                  "value": 10,
+                  "unit": "percent",
+                  "raw": ""
+                }
+              ]
+            },
+            {
+              "pieces": 7,
+              "stats": [
+                {
+                  "label": "Universal Block Rating",
+                  "value": 103,
+                  "unit": "rating",
+                  "raw": ""
+                },
+                {
+                  "label": "Fire Damage",
+                  "value": 9,
+                  "unit": "percent",
+                  "raw": ""
+                },
+                {
+                  "label": "Stun Resistance",
+                  "value": 25,
+                  "unit": "percent",
+                  "raw": ""
+                }
+              ]
+            }
+          ],
+          "note": "Published thresholds; stacking not independently tested."
+        },
+        "identity": "Historical mislabeled Sword amulet statistics exactly match this Charm."
+      },
+      "auctionable": false
     },
     {
       "id": "gear-dragoon's%20fiery%20dagger%7CFire%7CAthame%7C130%7C%3F%7C",
@@ -8421,13 +8572,20 @@
           "raw": "Dragoon's Fiery Sword | 526 |  | 82 | 3 |  |  |  |  |  | ",
           "status": "historical",
           "possibleSlotConflict": true
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489431",
+          "raw": "Historical Sword amulet label conflicts with published Charm; all three numerical values match.",
+          "status": "published cross-reference"
         }
       ],
       "aliases": [],
       "availability": null,
       "verification": {
-        "status": "Unresolved historical identity",
-        "identity": "Sword name appears in conflicting wand and amulet records; do not assign an unverified recipe."
+        "status": "Historical identity cross-reference; retained evidence",
+        "identity": "Historical Sword amulet label conflicts with published Charm; all three numerical values match.",
+        "canonicalRecordId": "gear-dragoon's%20fiery%20charm%7CFire%7CAmulet%7C130%7C%3F%7C",
+        "itemSource": "https://www.wizard404.com/gear/1489431"
       }
     },
     {
@@ -8504,11 +8662,63 @@
               "raw": ""
             }
           ]
+        },
+        {
+          "source": "https://www.wizard404.com/gear/1489463",
+          "status": "complete published numerical summary",
+          "values": [
+            {
+              "label": "Fire Damage",
+              "value": 22,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Fire Critical",
+              "value": 81,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Fire Pip Conversion",
+              "value": 265,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            }
+          ]
         }
       ],
-      "sockets": [],
+      "sockets": [
+        {
+          "shape": "Square",
+          "kind": "jewel",
+          "locked": true,
+          "source": "https://www.wizard404.com/gear/1489463"
+        }
+      ],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn",
+          "source": "https://www.wizard404.com/gear/1489463",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Zasha EmberForge; Fiery Claymore recipe, Visionary Crafter badge to purchase, 50,000 gold, Equipment Crafting Station; 1 Vanguard's Fiery Sword, 300 Alchemical Extract, 50 Alchemical Salts, 5 Alchemical Crystals. Published named ingredient; substitution not verified here.",
+          "source": "https://www.wizard404.com/recipe/4611686020533011231",
+          "status": "published individual recipe"
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -8516,14 +8726,108 @@
           "raw": "Dragoon's Fiery Sword |  |  |  |  |  |  |  | 81 | 22 | ",
           "status": "historical",
           "possibleSlotConflict": false
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489463",
+          "raw": "Dragoon's Fiery Sword",
+          "status": "individual published item reference"
         }
       ],
-      "aliases": [],
+      "aliases": [
+        "Dragoon's Fiery Broadsword"
+      ],
       "availability": null,
       "verification": {
-        "status": "Unresolved historical identity",
-        "identity": "Sword name appears in conflicting wand and amulet records; do not assign an unverified recipe."
-      }
+        "status": "Complete published base-stat profile; historical values corroborated",
+        "identity": "Historical wand statistics corroborated; older Broadsword name retained as alias; Claymore is recipe name.",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489463",
+        "sources": [
+          "https://www.wizard404.com/gear/1489463"
+        ],
+        "baseStats": [
+          "Fire Damage +22%",
+          "Fire Critical +81",
+          "Fire Pip Conversion +265",
+          "Starting Power Pip +1"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "6 granted cards; identities unresolved. No May Cast. Locked square socket unlock: Grandmaster Socket Wrench or 150 crowns.",
+        "setBonus": {
+          "name": "Dragoon's Fiery Set",
+          "source": "https://www.wizard404.com/gear/1489463",
+          "thresholds": [
+            {
+              "pieces": 2,
+              "stats": [
+                {
+                  "label": "Fire Accuracy",
+                  "value": 6,
+                  "unit": "percent",
+                  "raw": ""
+                }
+              ]
+            },
+            {
+              "pieces": 3,
+              "stats": [
+                {
+                  "label": "Fire Damage",
+                  "value": 7,
+                  "unit": "percent",
+                  "raw": ""
+                },
+                {
+                  "label": "Fire Pip Conversion",
+                  "value": 140,
+                  "unit": "rating",
+                  "raw": ""
+                }
+              ]
+            },
+            {
+              "pieces": 5,
+              "stats": [
+                {
+                  "label": "Power Pip Chance",
+                  "value": 10,
+                  "unit": "percent",
+                  "raw": ""
+                }
+              ]
+            },
+            {
+              "pieces": 7,
+              "stats": [
+                {
+                  "label": "Universal Block Rating",
+                  "value": 103,
+                  "unit": "rating",
+                  "raw": ""
+                },
+                {
+                  "label": "Fire Damage",
+                  "value": 9,
+                  "unit": "percent",
+                  "raw": ""
+                },
+                {
+                  "label": "Stun Resistance",
+                  "value": 25,
+                  "unit": "percent",
+                  "raw": ""
+                }
+              ]
+            }
+          ],
+          "note": "Published thresholds; stacking not independently tested."
+        }
+      },
+      "auctionable": false
     },
     {
       "id": "gear-dragoon's%20icy%20armor%7CIce%7CRobe%7C130%7C%3F%7C",
@@ -9449,10 +9753,21 @@
           "raw": "Dragoon's Shocking Broadsword",
           "status": "historical",
           "expandedFromShorthand": true
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489465",
+          "raw": "Older Broadsword name and published Sword occupy same school/slot; recipe name Claymore is distinct. Treat as probable historical alias, not additional verified item.",
+          "status": "published cross-reference"
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Historical identity cross-reference; retained evidence",
+        "identity": "Older Broadsword name and published Sword occupy same school/slot; recipe name Claymore is distinct. Treat as probable historical alias, not additional verified item.",
+        "canonicalRecordId": "gear-dragoon's%20shocking%20sword%7CStorm%7CWand%7C130%7C%3F%7C",
+        "itemSource": "https://www.wizard404.com/gear/1489465"
+      }
     },
     {
       "id": "gear-dragoon's%20shocking%20charm%7CStorm%7CAmulet%7C130%7C%3F%7C",
@@ -9463,8 +9778,46 @@
       "set": "Dragoon",
       "tier": null,
       "variant": null,
-      "stats": [],
-      "sockets": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489433",
+          "status": "complete published numerical summary",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 508,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Universal Block Rating",
+              "value": 81,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Universal Resist",
+              "value": 4,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [
+        {
+          "shape": "Tear",
+          "kind": "jewel",
+          "locked": false,
+          "source": "https://www.wizard404.com/gear/1489433"
+        },
+        {
+          "shape": "Square",
+          "kind": "jewel",
+          "locked": true,
+          "source": "https://www.wizard404.com/gear/1489433"
+        }
+      ],
       "cards": [
         {
           "name": "Squall Wyvern"
@@ -9484,6 +9837,13 @@
           "detail": "Named boss drop listing; mode restrictions pending.",
           "source": "https://www.wizard404.com/mob/1502509",
           "status": "published named boss drop list"
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn",
+          "source": "https://www.wizard404.com/gear/1489433",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -9498,10 +9858,105 @@
           "page": "https://www.wizard404.com/mob/1502509",
           "raw": "Dragoon's Shocking Charm",
           "status": "published named boss drop list"
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489433",
+          "raw": "Dragoon's Shocking Charm",
+          "status": "individual published item reference"
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; historical values corroborated",
+        "itemSource": "https://www.wizard404.com/gear/1489433",
+        "sources": [
+          "https://www.wizard404.com/gear/1489433"
+        ],
+        "baseStats": [
+          "Max Health +508",
+          "Universal Block Rating +81",
+          "Universal Resist +4%"
+        ],
+        "statCoverage": {
+          "shown": 3,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "2 granted cards; identities unresolved. No May Cast. Locked square socket unlock: Grandmaster Socket Wrench or 150 crowns.",
+        "setBonus": {
+          "name": "Dragoon's Shocking Set",
+          "source": "https://www.wizard404.com/gear/1489433",
+          "thresholds": [
+            {
+              "pieces": 2,
+              "stats": [
+                {
+                  "label": "Storm Accuracy",
+                  "value": 7,
+                  "unit": "percent",
+                  "raw": ""
+                }
+              ]
+            },
+            {
+              "pieces": 3,
+              "stats": [
+                {
+                  "label": "Storm Damage",
+                  "value": 5,
+                  "unit": "percent",
+                  "raw": ""
+                },
+                {
+                  "label": "Storm Pip Conversion",
+                  "value": 140,
+                  "unit": "rating",
+                  "raw": ""
+                }
+              ]
+            },
+            {
+              "pieces": 5,
+              "stats": [
+                {
+                  "label": "Power Pip Chance",
+                  "value": 10,
+                  "unit": "percent",
+                  "raw": ""
+                }
+              ]
+            },
+            {
+              "pieces": 7,
+              "stats": [
+                {
+                  "label": "Universal Block Rating",
+                  "value": 101,
+                  "unit": "rating",
+                  "raw": ""
+                },
+                {
+                  "label": "Storm Damage",
+                  "value": 7,
+                  "unit": "percent",
+                  "raw": ""
+                },
+                {
+                  "label": "Stun Resistance",
+                  "value": 25,
+                  "unit": "percent",
+                  "raw": ""
+                }
+              ]
+            }
+          ],
+          "note": "Published thresholds; stacking not independently tested."
+        },
+        "identity": "Historical mislabeled Sword amulet statistics exactly match this Charm."
+      },
+      "auctionable": false
     },
     {
       "id": "gear-dragoon's%20shocking%20dagger%7CStorm%7CAthame%7C130%7C%3F%7C",
@@ -9957,13 +10412,20 @@
           "raw": "Dragoon's Shocking Sword | 508 |  | 81 | 4 |  |  |  |  |  | ",
           "status": "historical",
           "possibleSlotConflict": true
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489433",
+          "raw": "Historical Sword amulet label conflicts with published Charm; all three numerical values match.",
+          "status": "published cross-reference"
         }
       ],
       "aliases": [],
       "availability": null,
       "verification": {
-        "status": "Unresolved historical identity",
-        "identity": "Sword name appears in conflicting wand and amulet records; do not assign an unverified recipe."
+        "status": "Historical identity cross-reference; retained evidence",
+        "identity": "Historical Sword amulet label conflicts with published Charm; all three numerical values match.",
+        "canonicalRecordId": "gear-dragoon's%20shocking%20charm%7CStorm%7CAmulet%7C130%7C%3F%7C",
+        "itemSource": "https://www.wizard404.com/gear/1489433"
       }
     },
     {
@@ -10040,11 +10502,63 @@
               "raw": ""
             }
           ]
+        },
+        {
+          "source": "https://www.wizard404.com/gear/1489465",
+          "status": "complete published numerical summary",
+          "values": [
+            {
+              "label": "Storm Damage",
+              "value": 20,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Storm Critical",
+              "value": 88,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Storm Pip Conversion",
+              "value": 265,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            }
+          ]
         }
       ],
-      "sockets": [],
+      "sockets": [
+        {
+          "shape": "Square",
+          "kind": "jewel",
+          "locked": true,
+          "source": "https://www.wizard404.com/gear/1489465"
+        }
+      ],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn",
+          "source": "https://www.wizard404.com/gear/1489465",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Zasha EmberForge; Shocking Claymore recipe, Visionary Crafter badge to purchase, 50,000 gold, Equipment Crafting Station; 1 Vanguard's Shocking Sword, 300 Alchemical Extract, 50 Alchemical Salts, 5 Alchemical Crystals. Published named ingredient; substitution not verified here.",
+          "source": "https://www.wizard404.com/recipe/4611686019325399869",
+          "status": "published individual recipe"
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -10052,14 +10566,108 @@
           "raw": "Dragoon's Shocking Sword |  |  |  |  |  |  |  | 88 | 20 | ",
           "status": "historical",
           "possibleSlotConflict": false
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489465",
+          "raw": "Dragoon's Shocking Sword",
+          "status": "individual published item reference"
         }
       ],
-      "aliases": [],
+      "aliases": [
+        "Dragoon's Shocking Broadsword"
+      ],
       "availability": null,
       "verification": {
-        "status": "Unresolved historical identity",
-        "identity": "Sword name appears in conflicting wand and amulet records; do not assign an unverified recipe."
-      }
+        "status": "Complete published base-stat profile; historical values corroborated",
+        "identity": "Historical wand statistics corroborated; older Broadsword name retained as alias; Claymore is recipe name.",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489465",
+        "sources": [
+          "https://www.wizard404.com/gear/1489465"
+        ],
+        "baseStats": [
+          "Storm Damage +20%",
+          "Storm Critical +88",
+          "Storm Pip Conversion +265",
+          "Starting Power Pip +1"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "6 granted cards; identities unresolved. No May Cast. Locked square socket unlock: Grandmaster Socket Wrench or 150 crowns.",
+        "setBonus": {
+          "name": "Dragoon's Shocking Set",
+          "source": "https://www.wizard404.com/gear/1489465",
+          "thresholds": [
+            {
+              "pieces": 2,
+              "stats": [
+                {
+                  "label": "Storm Accuracy",
+                  "value": 7,
+                  "unit": "percent",
+                  "raw": ""
+                }
+              ]
+            },
+            {
+              "pieces": 3,
+              "stats": [
+                {
+                  "label": "Storm Damage",
+                  "value": 5,
+                  "unit": "percent",
+                  "raw": ""
+                },
+                {
+                  "label": "Storm Pip Conversion",
+                  "value": 140,
+                  "unit": "rating",
+                  "raw": ""
+                }
+              ]
+            },
+            {
+              "pieces": 5,
+              "stats": [
+                {
+                  "label": "Power Pip Chance",
+                  "value": 10,
+                  "unit": "percent",
+                  "raw": ""
+                }
+              ]
+            },
+            {
+              "pieces": 7,
+              "stats": [
+                {
+                  "label": "Universal Block Rating",
+                  "value": 101,
+                  "unit": "rating",
+                  "raw": ""
+                },
+                {
+                  "label": "Storm Damage",
+                  "value": 7,
+                  "unit": "percent",
+                  "raw": ""
+                },
+                {
+                  "label": "Stun Resistance",
+                  "value": 25,
+                  "unit": "percent",
+                  "raw": ""
+                }
+              ]
+            }
+          ],
+          "note": "Published thresholds; stacking not independently tested."
+        }
+      },
+      "auctionable": false
     },
     {
       "id": "gear-dragoon's%20vibrant%20armor%7CLife%7CRobe%7C130%7C%3F%7C",
