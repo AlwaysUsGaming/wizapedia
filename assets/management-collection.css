@@ -1,0 +1,7 @@
+/* Shared presentation for locally checked collection items. */
+.collection-toggle{display:inline-flex;align-items:center;gap:7px;min-height:40px;cursor:pointer;font-size:13px;font-weight:600;color:var(--ink);margin:0 0 3px}
+.collection-toggle input{width:20px;height:20px;flex:none;accent-color:var(--accent);margin:0}
+.collection-toggle input:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.management-collected{background:var(--panel);box-shadow:inset 3px 0 var(--accent);padding-left:8px!important}
+.management-collected .collection-toggle{color:var(--accent)}
+.collection-local-status{font-size:14px;font-weight:600;margin:8px 0}
