@@ -1,0 +1,1078 @@
+{
+  "schema": 1,
+  "asOf": "2026-12-04",
+  "records": [
+    {
+      "id": "aero-village",
+      "name": "Aero Village",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+      ],
+      "daily": null,
+      "rewards": null,
+      "fishing": null
+    },
+    {
+      "id": "arcanum-apartment",
+      "name": "Arcanum Apartment",
+      "category": "Dormitories and apartments",
+      "acquisition": "Arcanum apartment; exact acquisition quest requires confirmation.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://eu.wizard101.com/game/community/update-notes/november2020",
+        "https://www.swordroll.com/2016/12/the-community-weighs-in-mirage-update.html"
+      ]
+    },
+    {
+      "id": "avalon-castle-plot",
+      "name": "Avalon Castle Plot",
+      "category": "Crown Shop properties",
+      "acquisition": "Exact purchase route and current stock not confirmed.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://www.reddit.com/r/Wizard101/comments/11eppus",
+        "https://www.reddit.com/r/Wizard101/comments/1o4jky7"
+      ],
+      "features": null,
+      "gold": null,
+      "priceNote": null
+    },
+    {
+      "id": "balance-house",
+      "name": "Balance House",
+      "category": "School houses",
+      "acquisition": "Crown Shop, Housing tab.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/myth-castle-17072/120528",
+        "https://www.wizard101.com/w101playersguide/housing2",
+        "https://wizard404.com/fishing"
+      ],
+      "gold": 100000,
+      "crowns": 10000,
+      "indoor": 250,
+      "outdoor": 250,
+      "priceNote": "Published historical list price; check current shop.",
+      "fishing": "Fishing and chest drops documented."
+    },
+    {
+      "id": "battlemage-keep-castle",
+      "name": "Battlemage Keep Castle",
+      "category": "Bundle properties",
+      "acquisition": "Battlemage Keep Bundle; check current gift-card or Crown Shop rotation.",
+      "availability": "Bundle availability may rotate; current stock not checked",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+      ],
+      "daily": null,
+      "rewards": null,
+      "fishing": null
+    },
+    {
+      "id": "blacksmith-s-fjord",
+      "name": "Blacksmith's Fjord",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://finalbastion.com/wizard101-guides/w101-housing-gardening-guides/wizard101-daily-rewards/"
+      ],
+      "daily": "Forge",
+      "rewards": "Amber possible",
+      "fishing": null
+    },
+    {
+      "id": "botanical-gardens",
+      "name": "Botanical Gardens",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+      ],
+      "daily": null,
+      "rewards": null,
+      "fishing": null
+    },
+    {
+      "id": "briny-deep-retreat",
+      "name": "Briny Deep Retreat",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+      ],
+      "daily": null,
+      "rewards": null,
+      "fishing": null
+    },
+    {
+      "id": "candied-isles",
+      "name": "Candied Isles",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+      ],
+      "daily": null,
+      "rewards": null,
+      "fishing": null
+    },
+    {
+      "id": "castle-tours-apartment",
+      "name": "Castle Tours Apartment",
+      "category": "Dormitories and apartments",
+      "acquisition": "Castle Tours, Wizard City Commons; exact badge requirement not confirmed.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://eu.wizard101.com/game/community/update-notes/november2020",
+        "https://wizard404.com/zone/1488082"
+      ]
+    },
+    {
+      "id": "catmandu-sanctuary",
+      "name": "Catmandu Sanctuary",
+      "category": "Bundle properties",
+      "acquisition": "Catmandu Sanctuary Bundle; check current gift-card or Crown Shop rotation.",
+      "availability": "Bundle availability may rotate; current stock not checked",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://wizard404.com/fishing",
+        "https://finalbastion.com/wizard101-guides/w101-bundles-packs-guides/catmandu-sanctuary-bundle/"
+      ],
+      "daily": null,
+      "rewards": null,
+      "fishing": "Cat Monk Doodlefish"
+    },
+    {
+      "id": "celestial-observatory",
+      "name": "Celestial Observatory",
+      "category": "Crafted houses",
+      "acquisition": "Craft using recipe from Buxley Turtleton, Celestia Base Camp.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://finalbastion.com/wizard101-guides/w101-crafting-guides/guide-crafting-celestial-observatory/"
+      ],
+      "recipeGold": 75000,
+      "crafting": "Furniture components and reagents; full recipe in linked guide.",
+      "recipeLink": "https://finalbastion.com/wizard101-guides/w101-crafting-guides/guide-crafting-celestial-observatory/",
+      "priceNote": "Recipe price, not finished property price."
+    },
+    {
+      "id": "clockwork-cloud-castle",
+      "name": "Clockwork Cloud Castle",
+      "category": "Bundle properties",
+      "acquisition": "Clockwork Cloud Castle Bundle; check current gift-card or Crown Shop rotation.",
+      "availability": "Bundle availability may rotate; current stock not checked",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://www.wizard101.com/giftcert/SelectGift/8ad6a4041b4fd6c1011b5160b0670010?context=gcbuy"
+      ],
+      "daily": null,
+      "rewards": null,
+      "fishing": null
+    },
+    {
+      "id": "darkmoor-manor",
+      "name": "Darkmoor Manor",
+      "category": "Bundle properties",
+      "acquisition": "Witch Hunter's Bundle; check current gift-card or Crown Shop rotation.",
+      "availability": "Bundle availability may rotate; current stock not checked",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+      ],
+      "daily": null,
+      "rewards": null,
+      "fishing": null
+    },
+    {
+      "id": "death-house",
+      "name": "Death House",
+      "category": "School houses",
+      "acquisition": "Crown Shop, Housing tab.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/myth-castle-17072/120528",
+        "https://www.wizard101.com/w101playersguide/housing2",
+        "https://wizard404.com/fishing"
+      ],
+      "gold": 100000,
+      "crowns": 10000,
+      "indoor": 250,
+      "outdoor": 250,
+      "priceNote": "Published historical list price; check current shop.",
+      "fishing": null
+    },
+    {
+      "id": "desert-villa",
+      "name": "Desert Villa",
+      "category": "World houses",
+      "acquisition": "Krokotopia housing vendor",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://wizard101.fandom.com/wiki/Housing",
+        "https://www.wizard101.com/w101playersguide/housing",
+        "https://www.wizard101.com/w101playersguide/housing2"
+      ],
+      "world": "Krokotopia",
+      "gold": null,
+      "indoor": 150,
+      "outdoor": 50,
+      "capacityNote": "Standard world-house class limits; individual exceptions not checked.",
+      "priceNote": null
+    },
+    {
+      "id": "dorm-room",
+      "name": "Dorm Room",
+      "category": "Dormitories and apartments",
+      "acquisition": "Automatically granted at character creation; Wizard City, Ravenwood.",
+      "availability": "Starter property",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/w101playersguide/housing",
+        "https://www.wizard101.com/w101playersguide/housing2",
+        "https://eu.wizard101.com/w101playersguide/housing"
+      ],
+      "gold": 0
+    },
+    {
+      "id": "dragon-s-fjord",
+      "name": "Dragon's Fjord",
+      "category": "Crown Shop properties",
+      "acquisition": "Published Crown Shop purchase route; check Gold tab and current stock.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://www.reddit.com/r/Wizard101/comments/11eppus",
+        "https://www.reddit.com/r/Wizard101/comments/1o4jky7"
+      ],
+      "features": null,
+      "gold": null,
+      "priceNote": null
+    },
+    {
+      "id": "drake-s-den",
+      "name": "Drake's Den",
+      "category": "World houses",
+      "acquisition": "Dragonspyre housing vendor",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://wizard101.fandom.com/wiki/Housing",
+        "https://www.wizard101.com/w101playersguide/housing",
+        "https://www.wizard101.com/w101playersguide/housing2"
+      ],
+      "world": "Dragonspyre",
+      "gold": null,
+      "indoor": 150,
+      "outdoor": 50,
+      "capacityNote": "Standard world-house class limits; individual exceptions not checked.",
+      "priceNote": null
+    },
+    {
+      "id": "dromel-dwelling",
+      "name": "Dromel Dwelling",
+      "category": "Faction housing",
+      "acquisition": "Guillermel, Caravan; faction badges and gold required.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://finalbastion.com/wizard101-guides/w101-housing-gardening-guides/mirage-faction-vendors/",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+      ],
+      "features": "Apartment-style housing; exact badge and price not confirmed."
+    },
+    {
+      "id": "empyrean-airship",
+      "name": "Empyrean Airship",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+      ],
+      "daily": null,
+      "rewards": null,
+      "fishing": null
+    },
+    {
+      "id": "everafter-village",
+      "name": "Everafter Village",
+      "category": "Bundle properties",
+      "acquisition": "Fantastic Fairytale Bundle; check current gift-card or Crown Shop rotation.",
+      "availability": "Bundle availability may rotate; current stock not checked",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://finalbastion.com/wizard101-guides/w101-housing-gardening-guides/wizard101-daily-rewards/",
+        "https://www.play.wizard101.com/news/fantastic-fairytale-bundle"
+      ],
+      "daily": "Wishing Well",
+      "rewards": "Assorted rewards",
+      "fishing": null
+    },
+    {
+      "id": "fantastic-fish-bowl",
+      "name": "Fantastic Fish Bowl",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://finalbastion.com/wizard101-guides/w101-housing-gardening-guides/wizard101-daily-rewards/"
+      ],
+      "daily": "Treasure Chest",
+      "rewards": null,
+      "fishing": null
+    },
+    {
+      "id": "fire-house",
+      "name": "Fire House",
+      "category": "School houses",
+      "acquisition": "Crown Shop, Housing tab.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/myth-castle-17072/120528",
+        "https://www.wizard101.com/w101playersguide/housing2",
+        "https://wizard404.com/fishing"
+      ],
+      "gold": 100000,
+      "crowns": 10000,
+      "indoor": 250,
+      "outdoor": 250,
+      "priceNote": "Published historical list price; check current shop.",
+      "fishing": null
+    },
+    {
+      "id": "grand-fortress",
+      "name": "Grand Fortress",
+      "category": "World houses",
+      "acquisition": "Dragonspyre housing vendor",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://wizard101.fandom.com/wiki/Housing",
+        "https://www.wizard101.com/w101playersguide/housing",
+        "https://www.wizard101.com/w101playersguide/housing2"
+      ],
+      "world": "Dragonspyre",
+      "gold": null,
+      "indoor": 250,
+      "outdoor": 150,
+      "capacityNote": "Standard world-house class limits; individual exceptions not checked.",
+      "priceNote": null
+    },
+    {
+      "id": "great-citadel",
+      "name": "Great Citadel",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+      ],
+      "daily": null,
+      "rewards": null,
+      "fishing": null
+    },
+    {
+      "id": "hoods-hideout",
+      "name": "Hoods Hideout",
+      "category": "Faction housing",
+      "acquisition": "Mirage faction vendor; faction badges and gold required.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://finalbastion.com/wizard101-guides/w101-housing-gardening-guides/mirage-faction-vendors/",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+      ],
+      "features": "Apartment-style housing; exact badge and price not confirmed."
+    },
+    {
+      "id": "house-calixco-apartment",
+      "name": "House Calixco Apartment",
+      "category": "Faction housing",
+      "acquisition": "Advisor Francy Fries, Calixco Manor, Rubal Wastes; faction badges and gold required.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://finalbastion.com/wizard101-guides/w101-housing-gardening-guides/mirage-faction-vendors/",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+      ],
+      "features": "Apartment-style housing; exact badge and price not confirmed."
+    },
+    {
+      "id": "house-sayameez-apartment",
+      "name": "House Sayameez Apartment",
+      "category": "Faction housing",
+      "acquisition": "Mirage faction vendor; faction badges and gold required.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://finalbastion.com/wizard101-guides/w101-housing-gardening-guides/mirage-faction-vendors/",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+      ],
+      "features": "Apartment-style housing; exact badge and price not confirmed."
+    },
+    {
+      "id": "house-tabbi-apartment",
+      "name": "House Tabbi Apartment",
+      "category": "Faction housing",
+      "acquisition": "Captain Kettay, Caterwaul Canyons; faction badges and gold required.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://finalbastion.com/wizard101-guides/w101-housing-gardening-guides/mirage-faction-vendors/",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+      ],
+      "features": "Apartment-style housing; exact badge and price not confirmed."
+    },
+    {
+      "id": "ice-house",
+      "name": "Ice House",
+      "category": "School houses",
+      "acquisition": "Crown Shop, Housing tab.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/myth-castle-17072/120528",
+        "https://www.wizard101.com/w101playersguide/housing2",
+        "https://wizard404.com/fishing"
+      ],
+      "gold": 100000,
+      "crowns": 10000,
+      "indoor": 250,
+      "outdoor": 250,
+      "priceNote": "Published historical list price; check current shop.",
+      "fishing": null
+    },
+    {
+      "id": "imperial-palace",
+      "name": "Imperial Palace",
+      "category": "World houses",
+      "acquisition": "MooShu housing vendor",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://wizard101.fandom.com/wiki/Housing",
+        "https://www.wizard101.com/w101playersguide/housing",
+        "https://www.wizard101.com/w101playersguide/housing2"
+      ],
+      "world": "MooShu",
+      "gold": null,
+      "indoor": 250,
+      "outdoor": 150,
+      "capacityNote": "Standard world-house class limits; individual exceptions not checked.",
+      "priceNote": null
+    },
+    {
+      "id": "island-getaway",
+      "name": "Island Getaway",
+      "category": "Crown Shop properties",
+      "acquisition": "Published Crown Shop purchase route; check Gold tab and current stock.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://www.reddit.com/r/Wizard101/comments/11eppus",
+        "https://www.reddit.com/r/Wizard101/comments/1o4jky7"
+      ],
+      "features": null,
+      "gold": null,
+      "priceNote": null
+    },
+    {
+      "id": "jungle-house-boat",
+      "name": "Jungle House Boat",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+      ],
+      "daily": null,
+      "rewards": null,
+      "fishing": null
+    },
+    {
+      "id": "krokotopia-apartment",
+      "name": "Krokotopia Apartment",
+      "category": "Event properties",
+      "acquisition": "2026 Fantastic Fight Fest community reward; Manfred Mander, Oasis.",
+      "availability": "Historical 2026 event; return unconfirmed",
+      "image": null,
+      "sources": [
+        "https://eu.wizard101.com/game/updatenotes/ahmarra",
+        "https://wizard404.com/event/4611686019781765357",
+        "https://www.wizard404.com/npc/1675412",
+        "https://akamaieu.wizard101.com/game/fantastic-fight-fest-2026"
+      ]
+    },
+    {
+      "id": "krokotopian-palace",
+      "name": "Krokotopian Palace",
+      "category": "World houses",
+      "acquisition": "Krokotopia housing vendor",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://wizard101.fandom.com/wiki/Housing",
+        "https://www.wizard101.com/w101playersguide/housing",
+        "https://www.wizard101.com/w101playersguide/housing2"
+      ],
+      "world": "Krokotopia",
+      "gold": null,
+      "indoor": 250,
+      "outdoor": 150,
+      "capacityNote": "Standard world-house class limits; individual exceptions not checked.",
+      "priceNote": null
+    },
+    {
+      "id": "life-house",
+      "name": "Life House",
+      "category": "School houses",
+      "acquisition": "Crown Shop, Housing tab.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/myth-castle-17072/120528",
+        "https://www.wizard101.com/w101playersguide/housing2",
+        "https://wizard404.com/fishing"
+      ],
+      "gold": 100000,
+      "crowns": 10000,
+      "indoor": 250,
+      "outdoor": 250,
+      "priceNote": "Published historical list price; check current shop.",
+      "fishing": "Fishing and chest drops documented."
+    },
+    {
+      "id": "lightkeeper-s-estate",
+      "name": "Lightkeeper's Estate",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+      ],
+      "daily": null,
+      "rewards": null,
+      "fishing": null
+    },
+    {
+      "id": "massive-fantasy-palace",
+      "name": "Massive Fantasy Palace",
+      "category": "Bundle properties",
+      "acquisition": "Epic Bundle; check current gift-card or Crown Shop rotation.",
+      "availability": "Bundle availability may rotate; current stock not checked",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+      ],
+      "daily": null,
+      "rewards": null,
+      "fishing": null
+    },
+    {
+      "id": "meadows-at-dusk",
+      "name": "Meadows at Dusk",
+      "category": "Crown Shop properties",
+      "acquisition": "Exact purchase route and current stock not confirmed.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://www.reddit.com/r/Wizard101/comments/11eppus",
+        "https://www.reddit.com/r/Wizard101/comments/1o4jky7"
+      ],
+      "features": null,
+      "gold": null,
+      "priceNote": null
+    },
+    {
+      "id": "metropolitan-manor",
+      "name": "Metropolitan Manor",
+      "category": "World houses",
+      "acquisition": "Marleybone housing vendor",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://wizard101.fandom.com/wiki/Housing",
+        "https://www.wizard101.com/w101playersguide/housing",
+        "https://www.wizard101.com/w101playersguide/housing2"
+      ],
+      "world": "Marleybone",
+      "gold": null,
+      "indoor": 150,
+      "outdoor": 50,
+      "capacityNote": "Standard world-house class limits; individual exceptions not checked.",
+      "priceNote": null
+    },
+    {
+      "id": "midday-estate",
+      "name": "Midday Estate",
+      "category": "Crown Shop properties",
+      "acquisition": "Exact purchase route and current stock not confirmed.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://www.reddit.com/r/Wizard101/comments/11eppus",
+        "https://www.reddit.com/r/Wizard101/comments/1o4jky7"
+      ],
+      "features": null,
+      "gold": null,
+      "priceNote": null
+    },
+    {
+      "id": "myth-house",
+      "name": "Myth House",
+      "category": "School houses",
+      "acquisition": "Crown Shop, Housing tab.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/myth-castle-17072/120528",
+        "https://www.wizard101.com/w101playersguide/housing2",
+        "https://wizard404.com/fishing"
+      ],
+      "gold": 100000,
+      "crowns": 10000,
+      "indoor": 250,
+      "outdoor": 250,
+      "priceNote": "Published historical list price; check current shop.",
+      "fishing": null
+    },
+    {
+      "id": "night-garden",
+      "name": "Night Garden",
+      "category": "Crown Shop properties",
+      "acquisition": "Exact purchase route and current stock not confirmed.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://www.reddit.com/r/Wizard101/comments/11eppus",
+        "https://www.reddit.com/r/Wizard101/comments/1o4jky7"
+      ],
+      "features": null,
+      "gold": null,
+      "priceNote": null
+    },
+    {
+      "id": "oasis-camp",
+      "name": "Oasis Camp",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+      ],
+      "daily": null,
+      "rewards": null,
+      "fishing": null
+    },
+    {
+      "id": "peppergrass-glen",
+      "name": "Peppergrass Glen",
+      "category": "Bundle properties",
+      "acquisition": "Peppergrass Glen Bundle; check current gift-card or Crown Shop rotation.",
+      "availability": "Bundle availability may rotate; current stock not checked",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://finalbastion.com/wizard101-guides/w101-housing-gardening-guides/wizard101-daily-rewards/",
+        "https://wizard404.com/fishing",
+        "https://finalbastion.com/wizard101-guides/w101-bundles-packs-guides/peppergrass-glen-bundle/"
+      ],
+      "daily": "Cliff dive",
+      "rewards": null,
+      "fishing": "Dyvim WhiteHart Doodlefish"
+    },
+    {
+      "id": "private-fishing-retreat",
+      "name": "Private Fishing Retreat",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://wizard404.com/fishing",
+        "https://wizard404.com/zone/1201464"
+      ],
+      "daily": null,
+      "rewards": null,
+      "fishing": "Rainbow Trout"
+    },
+    {
+      "id": "pyramid-of-the-lost-horizon",
+      "name": "Pyramid of the Lost Horizon",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+      ],
+      "daily": null,
+      "rewards": null,
+      "fishing": null
+    },
+    {
+      "id": "red-barn-farm",
+      "name": "Red Barn Farm",
+      "category": "Crown Shop properties",
+      "acquisition": "Published Crown Shop purchase route; check Gold tab and current stock.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://www.reddit.com/r/Wizard101/comments/11eppus",
+        "https://www.reddit.com/r/Wizard101/comments/1o4jky7"
+      ],
+      "features": "Gardening-oriented property; plant affinity",
+      "gold": 100000,
+      "priceNote": "Community-reported historical price."
+    },
+    {
+      "id": "royal-estate",
+      "name": "Royal Estate",
+      "category": "World houses",
+      "acquisition": "Marleybone housing vendor",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://wizard101.fandom.com/wiki/Housing",
+        "https://www.wizard101.com/w101playersguide/housing",
+        "https://www.wizard101.com/w101playersguide/housing2"
+      ],
+      "world": "Marleybone",
+      "gold": null,
+      "indoor": 250,
+      "outdoor": 150,
+      "capacityNote": "Standard world-house class limits; individual exceptions not checked.",
+      "priceNote": null
+    },
+    {
+      "id": "royal-playhouse",
+      "name": "Royal Playhouse",
+      "category": "World houses",
+      "acquisition": "Wizard City housing vendor, Buxley Turtleton, Shopping District",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://wizard101.fandom.com/wiki/Housing",
+        "https://www.wizard101.com/w101playersguide/housing",
+        "https://www.wizard101.com/w101playersguide/housing2",
+        "https://wizard101.fandom.com/wiki/Royal_Playhouse"
+      ],
+      "world": "Wizard City",
+      "gold": 15000,
+      "indoor": 250,
+      "outdoor": 150,
+      "capacityNote": "Standard world-house class limits; individual exceptions not checked.",
+      "priceNote": "Published historical price; check vendor."
+    },
+    {
+      "id": "sea-village",
+      "name": "Sea Village",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+      ],
+      "daily": null,
+      "rewards": null,
+      "fishing": null
+    },
+    {
+      "id": "serpentine-empire-den",
+      "name": "Serpentine Empire Den",
+      "category": "Faction housing",
+      "acquisition": "Mirage faction vendor; faction badges and gold required.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://finalbastion.com/wizard101-guides/w101-housing-gardening-guides/mirage-faction-vendors/",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+      ],
+      "features": "Apartment-style housing; exact badge and price not confirmed."
+    },
+    {
+      "id": "serpentine-escape",
+      "name": "Serpentine Escape",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+      ],
+      "daily": null,
+      "rewards": null,
+      "fishing": null
+    },
+    {
+      "id": "storm-house",
+      "name": "Storm House",
+      "category": "School houses",
+      "acquisition": "Crown Shop, Housing tab.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/myth-castle-17072/120528",
+        "https://www.wizard101.com/w101playersguide/housing2",
+        "https://wizard404.com/fishing"
+      ],
+      "gold": 100000,
+      "crowns": 10000,
+      "indoor": 250,
+      "outdoor": 250,
+      "priceNote": "Published historical list price; check current shop.",
+      "fishing": "Fishing and chest drops documented."
+    },
+    {
+      "id": "sultan-s-palace",
+      "name": "Sultan's Palace",
+      "category": "Bundle properties",
+      "acquisition": "Mega Bundle; check current gift-card or Crown Shop rotation.",
+      "availability": "Bundle availability may rotate; current stock not checked",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://finalbastion.com/wizard101-guides/w101-housing-gardening-guides/wizard101-daily-rewards/"
+      ],
+      "daily": "Magic Lamp",
+      "rewards": "Gold and assorted items",
+      "fishing": null
+    },
+    {
+      "id": "sun-palace",
+      "name": "Sun Palace",
+      "category": "Bundle properties",
+      "acquisition": "Super Bundle; check current gift-card or Crown Shop rotation.",
+      "availability": "Bundle availability may rotate; current stock not checked",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+      ],
+      "daily": null,
+      "rewards": null,
+      "fishing": null
+    },
+    {
+      "id": "sunken-palace",
+      "name": "Sunken Palace",
+      "category": "Crown Shop properties",
+      "acquisition": "Exact purchase route and current stock not confirmed.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://www.reddit.com/r/Wizard101/comments/11eppus",
+        "https://www.reddit.com/r/Wizard101/comments/1o4jky7"
+      ],
+      "features": null,
+      "gold": null,
+      "priceNote": null
+    },
+    {
+      "id": "tranquil-cottage",
+      "name": "Tranquil Cottage",
+      "category": "World houses",
+      "acquisition": "MooShu housing vendor",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://wizard101.fandom.com/wiki/Housing",
+        "https://www.wizard101.com/w101playersguide/housing",
+        "https://www.wizard101.com/w101playersguide/housing2"
+      ],
+      "world": "MooShu",
+      "gold": null,
+      "indoor": 150,
+      "outdoor": 50,
+      "capacityNote": "Standard world-house class limits; individual exceptions not checked.",
+      "priceNote": null
+    },
+    {
+      "id": "treetop-getaway",
+      "name": "Treetop Getaway",
+      "category": "Crafted houses",
+      "acquisition": "Craft using recipe from Saltmeadow Swamp, Azteca; recipe vendor.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/crafting/are-there-only-four-craftable-houses-8ad6a4266b6ecb0c016b7732324e0b10/8ad6a4276b6ecb0f016b7bb3c6fb4e58"
+      ],
+      "recipeGold": null,
+      "crafting": "Full recipe and crafting rank not confirmed.",
+      "recipeLink": "https://www.wizard101.com/forum/crafting/are-there-only-four-craftable-houses-8ad6a4266b6ecb0c016b7732324e0b10/8ad6a4276b6ecb0f016b7bb3c6fb4e58",
+      "priceNote": "Recipe price, not finished property price."
+    },
+    {
+      "id": "watchtower-hall",
+      "name": "Watchtower Hall",
+      "category": "Crafted houses",
+      "acquisition": "Craft using recipe from Torald Wayfinder, Northguard, Grizzleheim.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://finalbastion.com/wizard101-guides/w101-crafting-guides/guide-crafting-watchtower-hall/"
+      ],
+      "recipeGold": 60000,
+      "crafting": "30 Stacks of Wood Planks plus other crafted furnishings; full recipe in linked guide.",
+      "recipeLink": "https://finalbastion.com/wizard101-guides/w101-crafting-guides/guide-crafting-watchtower-hall/",
+      "priceNote": "Recipe price, not finished property price."
+    },
+    {
+      "id": "winter-wind-tower",
+      "name": "Winter Wind Tower",
+      "category": "Other documented properties",
+      "acquisition": "Exact acquisition route requires confirmation.",
+      "availability": "Availability not confirmed",
+      "image": null,
+      "sources": [
+        "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+      ],
+      "daily": null,
+      "rewards": null,
+      "fishing": null
+    },
+    {
+      "id": "wizard-s-watchtower",
+      "name": "Wizard's Watchtower",
+      "category": "Crown Shop properties",
+      "acquisition": "Published Crown Shop purchase route; check Gold tab and current stock.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://www.reddit.com/r/Wizard101/comments/11eppus",
+        "https://www.reddit.com/r/Wizard101/comments/1o4jky7"
+      ],
+      "features": null,
+      "gold": null,
+      "priceNote": null
+    },
+    {
+      "id": "wooded-cottage",
+      "name": "Wooded Cottage",
+      "category": "World houses",
+      "acquisition": "Wizard City housing vendor, Buxley Turtleton, Shopping District",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://wizard101.fandom.com/wiki/Housing",
+        "https://www.wizard101.com/w101playersguide/housing",
+        "https://www.wizard101.com/w101playersguide/housing2"
+      ],
+      "world": "Wizard City",
+      "gold": 8000,
+      "indoor": 150,
+      "outdoor": 50,
+      "capacityNote": "Standard world-house class limits; individual exceptions not checked.",
+      "priceNote": "Published historical price; check vendor."
+    },
+    {
+      "id": "wyrd-house",
+      "name": "Wyrd House",
+      "category": "Crafted houses",
+      "acquisition": "Craft using recipe from Padraig, Abbey Road, Avalon.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://finalbastion.com/wizard101-guides/w101-crafting-guides/guide-crafting-wyrd-house/"
+      ],
+      "recipeGold": 60000,
+      "crafting": "Recipe includes 2 Precision treasure cards and 4 Glass Vials; additional ingredients required.",
+      "recipeLink": "https://finalbastion.com/wizard101-guides/w101-crafting-guides/guide-crafting-wyrd-house/",
+      "priceNote": "Recipe price, not finished property price."
+    },
+    {
+      "id": "wysteria-villa",
+      "name": "Wysteria Villa",
+      "category": "Crown Shop properties",
+      "acquisition": "Published Crown Shop purchase route; check Gold tab and current stock.",
+      "availability": "Current availability not independently checked",
+      "image": null,
+      "sources": [
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://www.reddit.com/r/Wizard101/comments/11eppus",
+        "https://www.reddit.com/r/Wizard101/comments/1o4jky7"
+      ],
+      "features": null,
+      "gold": null,
+      "priceNote": null
+    }
+  ],
+  "historicalExclusions": [],
+  "stats": {
+    "total": 66,
+    "acquisition": 43,
+    "price": 14,
+    "capacity": 17,
+    "daily": 5,
+    "fishing": 6,
+    "art": 0
+  }
+}
