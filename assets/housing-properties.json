@@ -63,9 +63,10 @@
       "sources": [
         "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
         "https://www.reddit.com/r/Wizard101/comments/11eppus",
-        "https://www.reddit.com/r/Wizard101/comments/1o4jky7"
+        "https://www.reddit.com/r/Wizard101/comments/1o4jky7",
+        "https://www.wizard101.com/forum/halstons-laboratory/avalon-castle-plot-8ad6a41c4f695696014f7d5f54e64eb0"
       ],
-      "features": null,
+      "features": "Separate bonus allowance of 250 castle blocks indoors and 250 outdoors (not ordinary decorating capacity).",
       "gold": null,
       "priceNote": null
     },
@@ -254,7 +255,9 @@
         "https://ravenwoodacademy.com/castle-crafting/",
         "https://www.wizard404.com/npc/342163",
         "https://starsofthespiral.pbworks.com/w/page/35645648/Celestial%20Observatory",
-        "https://www.wizard101.com/forum/celestia/tips-on-crafting-this-house-8ad6a424576fd8d9015787e7895d1181"
+        "https://www.wizard101.com/forum/celestia/tips-on-crafting-this-house-8ad6a424576fd8d9015787e7895d1181",
+        "https://finalbastion.com/wizard101-guides/w101-crafting-guides/guide-crafting-celestial-observatory/",
+        "https://starsofthespiral.pbworks.com/w/page/35645648/Celestial%20Observatory"
       ],
       "recipeGold": 75000,
       "crafting": "Master Artisan; Grizzleheim Crafting Station. 5 Unstoppable TC; 5 Perfect Onyx; 3 Pristine Vial; 7 Crystal Street Lamp; 2 Celestian Shield; 4 Celestian Sconce; 8 Star Chalice; 3 Celestian Tree Sprig.",
@@ -291,7 +294,102 @@
           "ingredients": "1 Gargantuan TC; 1 Perfect Amethyst; 1 Shadow Oil; 5 Golden Pearl; 3 Fish Fin; 5 Sandstone; 7 Diamond"
         }
       ],
-      "componentNote": "Component recipes sold by Gearwise in Celestia Base Camp (historical guides differ on Star Chalice vendor). Ingredients listed per one component; multiply by quantity needed. Shields may drop from Curuin Charmtooth or Carson Spritethief. Historical guide reports 24-hour crafting cooldown, halved for members; current timing not tested."
+      "componentNote": "Component recipes sold by Gearwise in Celestia Base Camp (historical guides differ on Star Chalice vendor). Ingredients listed per one component; multiply by quantity needed. Shields may drop from Curuin Charmtooth or Carson Spritethief. Historical guide reports 24-hour crafting cooldown, halved for members; current timing not tested.",
+      "rawTotals": [
+        {
+          "name": "Acorn",
+          "quantity": 80
+        },
+        {
+          "name": "Aether",
+          "quantity": 24
+        },
+        {
+          "name": "Black Pearl",
+          "quantity": 28
+        },
+        {
+          "name": "Celestian Shield",
+          "quantity": 2
+        },
+        {
+          "name": "Crystal Vial",
+          "quantity": 4
+        },
+        {
+          "name": "Diamond",
+          "quantity": 21
+        },
+        {
+          "name": "Fire Blossom",
+          "quantity": 80
+        },
+        {
+          "name": "Fish Fin",
+          "quantity": 103
+        },
+        {
+          "name": "Gargantuan TC",
+          "quantity": 7
+        },
+        {
+          "name": "Glass Vial",
+          "quantity": 14
+        },
+        {
+          "name": "Golden Pearl",
+          "quantity": 23
+        },
+        {
+          "name": "Monstrous TC",
+          "quantity": 8
+        },
+        {
+          "name": "Pearl",
+          "quantity": 118
+        },
+        {
+          "name": "Perfect Amethyst",
+          "quantity": 3
+        },
+        {
+          "name": "Perfect Onyx",
+          "quantity": 5
+        },
+        {
+          "name": "Perfect Peridot",
+          "quantity": 14
+        },
+        {
+          "name": "Perfect Sapphire",
+          "quantity": 4
+        },
+        {
+          "name": "Polymorph Ninja TC",
+          "quantity": 14
+        },
+        {
+          "name": "Pristine Vial",
+          "quantity": 11
+        },
+        {
+          "name": "Sandstone",
+          "quantity": 15
+        },
+        {
+          "name": "Shadow Oil",
+          "quantity": 11
+        },
+        {
+          "name": "Sunstone",
+          "quantity": 52
+        },
+        {
+          "name": "Unstoppable TC",
+          "quantity": 5
+        }
+      ],
+      "rawTotalsNote": "Totals assume crafting all four furniture components once per required quantity; two Celestian Shields are acquired separately. Does not expand optional reagent transmutes. Recipe purchases excluded from ingredient totals; historical recipe figures require current-game confirmation."
     },
     {
       "id": "clockwork-cloud-castle",
@@ -313,14 +411,20 @@
     {
       "id": "country-cottage",
       "name": "Country Cottage",
-      "category": "Other documented properties",
-      "acquisition": "Exact acquisition route requires confirmation.",
-      "availability": "Availability not confirmed",
+      "category": "Bundle properties",
+      "acquisition": "Country Cottage Home listed in official digital gift certificate catalog; specific offer title and stock require checking.",
+      "availability": "Official catalog listing; current purchase availability not tested.",
       "image": null,
       "sources": [
-        "https://wizard404.com/fishing"
+        "https://wizard404.com/fishing",
+        "https://www.wizard101.com/giftcert/SelectGift/8ad6a4041b4fd6c1011b5160b0670010?context=gcbuy",
+        "https://www.wizard404.com/scene-object/1687005"
       ],
-      "fishing": "Fishing pools and fishing chest drops documented."
+      "fishing": "Fishing pools and fishing chest drops documented.",
+      "daily": "Collection Bin — exact location unknown.",
+      "rewards": "24–46 gold in indexed scene-object record; full pool unknown.",
+      "tourAccess": "unknown",
+      "collection": "Reset and visitor eligibility unknown."
     },
     {
       "id": "darkmoor-manor",
@@ -403,23 +507,25 @@
       "id": "dragon-s-fjord",
       "name": "Dragon's Fjord",
       "category": "Crown Shop properties",
-      "acquisition": "Published Crown Shop purchase route; check Gold tab and current stock. Also craftable; exact recipe vendor unknown.",
+      "acquisition": "Historical Crown Shop purchase route; current stock not verified. Crafting recipe exists; recipe source unknown.",
       "availability": "Current availability not independently checked",
       "image": null,
       "sources": [
         "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
         "https://www.reddit.com/r/Wizard101/comments/11eppus",
         "https://www.reddit.com/r/Wizard101/comments/1o4jky7",
-        "https://www.wizard404.com/recipe/4611686019420246546"
+        "https://www.wizard404.com/recipe/4611686019420246546",
+        "https://www.wizard101.com/forum/grizzleheim-wintertusk/grizzlehiem-houses-30904"
       ],
       "features": null,
-      "gold": null,
-      "priceNote": "Recipe price separate from finished house purchase.",
+      "gold": 100000,
+      "priceNote": "Historical player-reported price; verify live shop.",
       "recipeGold": 65000,
       "crafting": "Novice Crafter; Housing Crafting Station. 3 Braided Vine; 5 Fire Pit and Kettle; 40 Mist Wood; 10 Clawed Runestone; 4 Bear-prowed Rowboat; 4 Winter Bed; 5 Small Wheelbarrow; 2 Amber.",
       "recipeLink": "https://www.wizard404.com/recipe/4611686019420246546",
       "recipeComplete": true,
-      "acquisitionPartial": true
+      "acquisitionPartial": false,
+      "crowns": 10000
     },
     {
       "id": "drake-s-den",
@@ -559,17 +665,25 @@
     {
       "id": "great-citadel",
       "name": "Great Citadel",
-      "category": "Other documented properties",
-      "acquisition": "Exact acquisition route requires confirmation.",
+      "category": "World houses",
+      "acquisition": "Historical Dragonspyre housing vendor; current stock unverified.",
       "availability": "Availability not confirmed",
       "image": null,
       "sources": [
         "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
-        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://chasingdings.com/2009/06/04/catching-up-with-wizard-101/",
+        "https://wizard101.fandom.com/wiki/Housing",
+        "https://www.wizard101.com/w101playersguide/housing2"
       ],
       "daily": null,
       "rewards": null,
-      "fishing": null
+      "fishing": null,
+      "gold": 20000,
+      "priceNote": "2009 historical price.",
+      "indoor": 150,
+      "outdoor": 50,
+      "capacityNote": "Standard modest world house class; individual limit not independently tested."
     },
     {
       "id": "guild-house",
@@ -721,17 +835,22 @@
     {
       "id": "jungle-house-boat",
       "name": "Jungle House Boat",
-      "category": "Other documented properties",
-      "acquisition": "Exact acquisition route requires confirmation.",
+      "category": "Crown Shop properties",
+      "acquisition": "Historical Crown Shop purchase route; current stock not verified.",
       "availability": "Availability not confirmed",
       "image": null,
       "sources": [
         "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
-        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://www.wizard101.com/forum/ravenwood-commons/housing-purchase-8ad6a424638c0e2d0163abefab37726e"
       ],
       "daily": null,
       "rewards": null,
-      "fishing": null
+      "fishing": null,
+      "acquisitionPartial": false,
+      "gold": 50000,
+      "crowns": null,
+      "priceNote": "Historical player-reported price; verify live shop."
     },
     {
       "id": "krokotopia-apartment",
@@ -943,17 +1062,25 @@
     {
       "id": "oasis-camp",
       "name": "Oasis Camp",
-      "category": "Other documented properties",
-      "acquisition": "Exact acquisition route requires confirmation.",
+      "category": "World houses",
+      "acquisition": "Historical Krokotopia housing vendor; current stock unverified.",
       "availability": "Availability not confirmed",
       "image": null,
       "sources": [
         "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
-        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://chasingdings.com/2009/06/04/catching-up-with-wizard-101/",
+        "https://wizard101.fandom.com/wiki/Housing",
+        "https://www.wizard101.com/w101playersguide/housing2"
       ],
       "daily": null,
       "rewards": null,
-      "fishing": null
+      "fishing": null,
+      "gold": 10000,
+      "priceNote": "2009 historical price.",
+      "indoor": 150,
+      "outdoor": 50,
+      "capacityNote": "Standard modest world house class; individual limit not independently tested."
     },
     {
       "id": "outback-ranch",
@@ -1028,19 +1155,25 @@
     {
       "id": "private-fishing-retreat",
       "name": "Private Fishing Retreat",
-      "category": "Other documented properties",
-      "acquisition": "Exact acquisition route requires confirmation.",
-      "availability": "Availability not confirmed",
+      "category": "Housing add-ons",
+      "acquisition": "Mystic Fishing Bundle housing add-on; not a standalone house.",
+      "availability": "Historical bundle; current stock unknown.",
       "image": null,
       "sources": [
         "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
         "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
         "https://wizard404.com/fishing",
-        "https://wizard404.com/zone/1201464"
+        "https://wizard404.com/zone/1201464",
+        "https://www.wizard101.com/forum/halstons-laboratory/bundle-bug-8ad6a418518b2e420151a185fc986882",
+        "https://finalbastion.com/wizard101-guides/w101-bundles-packs-guides/wizard101-mystic-fishing-bundle/"
       ],
       "daily": null,
       "rewards": null,
-      "fishing": "Rainbow Trout"
+      "fishing": "Rainbow Trout",
+      "notApplicable": [
+        "Standalone property decorating capacity"
+      ],
+      "features": "Secluded fishing lake accessible with friends."
     },
     {
       "id": "pyramid-of-the-lost-horizon",
@@ -1134,17 +1267,20 @@
       "id": "sea-village",
       "name": "Sea Village",
       "category": "Other documented properties",
-      "acquisition": "Exact acquisition route requires confirmation.",
-      "availability": "Availability not confirmed",
+      "acquisition": "Sea Village Bundle announced; release and purchase availability not confirmed.",
+      "availability": "Release status unresolved; not confirmed obtainable.",
       "image": null,
       "sources": [
         "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
         "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
-        "https://wizard404.com/fishing"
+        "https://wizard404.com/fishing",
+        "https://www.wizard404.com/articles"
       ],
       "daily": null,
       "rewards": null,
-      "fishing": "Fishing pools and fishing chest drops documented."
+      "fishing": "Fishing pools and fishing chest drops documented.",
+      "acquisitionPartial": true,
+      "features": "Ahmarra-themed housing."
     },
     {
       "id": "serpentine-empire-den",
@@ -1162,18 +1298,21 @@
     {
       "id": "serpentine-escape",
       "name": "Serpentine Escape",
-      "category": "Other documented properties",
-      "acquisition": "Exact acquisition route requires confirmation.",
-      "availability": "Availability not confirmed",
+      "category": "Bundle properties",
+      "acquisition": "Aztecan Builder's Bundle; historically retired, possible rotating return.",
+      "availability": "Historical bundle; current stock unknown.",
       "image": null,
       "sources": [
         "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
         "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
-        "https://wizard404.com/fishing"
+        "https://wizard404.com/fishing",
+        "https://finalbastion.com/wizard101-guides/w101-bundles-packs-guides/wizard101-aztecan-builders-bundle/",
+        "https://www.wizard101.com/forum/ravenwood-commons/night-gardenserpentine-escape-8ad6a4245c15845f015c403f0a927ef9/8ad6a42b5c15846c015c41cbe6320b1c"
       ],
       "daily": null,
       "rewards": null,
-      "fishing": "Fishing pools and fishing chest drops documented."
+      "fishing": "Fishing pools and fishing chest drops documented.",
+      "features": "Buildable castle plot and modular pieces."
     },
     {
       "id": "sky-city-estates",
@@ -1256,17 +1395,20 @@
       "id": "sunken-palace",
       "name": "Sunken Palace",
       "category": "Crown Shop properties",
-      "acquisition": "Exact purchase route and current stock not confirmed.",
+      "acquisition": "Historical Crown Shop purchase route; current stock not verified.",
       "availability": "Current availability not independently checked",
       "image": null,
       "sources": [
         "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
         "https://www.reddit.com/r/Wizard101/comments/11eppus",
-        "https://www.reddit.com/r/Wizard101/comments/1o4jky7"
+        "https://www.reddit.com/r/Wizard101/comments/1o4jky7",
+        "https://www.wizard101.com/forum/ravenwood-commons/wizards-watchtower-cheaper-40682"
       ],
       "features": null,
-      "gold": null,
-      "priceNote": null
+      "gold": 100000,
+      "priceNote": "Historical player-reported price; verify live shop.",
+      "acquisitionPartial": false,
+      "crowns": 10000
     },
     {
       "id": "the-acropolis",
@@ -1358,51 +1500,61 @@
       "availability": "Availability not confirmed",
       "image": null,
       "sources": [
-        "https://wizard404.com/fishing"
+        "https://wizard404.com/fishing",
+        "https://akamaieu.wizard101.com/game/community/updatenotes/selenopolis",
+        "https://www.wizard404.com/zone/1594329"
       ],
-      "fishing": "Fishing pools and fishing chest drops documented."
+      "fishing": "Fishing pools and fishing chest drops documented.",
+      "features": "Property name and housing sign support confirmed; acquisition remains unresolved."
     },
     {
       "id": "winter-wind-tower",
       "name": "Winter Wind Tower",
-      "category": "Other documented properties",
-      "acquisition": "Exact acquisition route requires confirmation.",
-      "availability": "Availability not confirmed",
+      "category": "Bundle properties",
+      "acquisition": "Majestic Bundle; historical rotating bundle route.",
+      "availability": "Current stock unknown; not confirmed permanently unavailable.",
       "image": null,
       "sources": [
         "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
         "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
         "https://wizard404.com/fishing",
         "https://finalbastion.com/wizard101-guides/w101-housing-gardening-guides/wizard101-daily-rewards/",
-        "https://www.wizard101.com/forum/ravenwood-commons/community-secrets-things-you-might-not-know-8ad6a4194be412ab014bea77f3212645"
+        "https://www.wizard101.com/forum/ravenwood-commons/community-secrets-things-you-might-not-know-8ad6a4194be412ab014bea77f3212645",
+        "https://www.wizard101.com/forum/ravenwood-commons/winter-wind-tower-8ad6a4255d831c5c015dd7e96a4b4a95",
+        "https://www.wizard101.com/forum/fishing/can-you-catch-a-permanent-mount-8ad6a42568e642ef01691cb2fd571bbd/8ad6a424693aa2e5016951f2763e05fd",
+        "https://finalbastion.com/wizard101-guides/w101-housing-gardening-guides/tour-of-the-house-arenas-battle-circles/"
       ],
-      "daily": "Cornucopia — Exact route not confirmed.",
+      "daily": "Horn of Plenty — Exact route not confirmed.",
       "rewards": "Full pool not confirmed",
       "fishing": "Fishing pools and fishing chest drops documented.",
       "collection": "Generally daily; exact reset time and repeat-property restrictions unknown. Tour listing and visitor eligibility may vary.",
-      "tourAccess": "tour"
+      "tourAccess": "tour",
+      "features": "Duel arena; fishing chests may contain Malorian Dragon mount."
     },
     {
       "id": "wizard-s-watchtower",
       "name": "Wizard's Watchtower",
       "category": "Crown Shop properties",
-      "acquisition": "Published Crown Shop purchase route; check Gold tab and current stock. Also craftable; exact recipe vendor unknown.",
+      "acquisition": "Historical Crown Shop purchase route; current stock not verified. Fall 2020 Scroll of Fortune also offered crafting recipe.",
       "availability": "Current availability not independently checked",
       "image": null,
       "sources": [
         "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
         "https://www.reddit.com/r/Wizard101/comments/11eppus",
         "https://www.reddit.com/r/Wizard101/comments/1o4jky7",
-        "https://www.wizard404.com/recipe/4611686019662813803"
+        "https://www.wizard404.com/recipe/4611686019662813803",
+        "https://www.wizard101.com/forum/ravenwood-commons/wizards-watchtower-cheaper-40682",
+        "https://www.wizard101.com/forum/halstons-laboratory/is-wizards-watchtower-craftable-8ad6a4277471ed63017472873dbc41a5"
       ],
       "features": null,
-      "gold": null,
-      "priceNote": "Recipe price separate from finished house purchase.",
+      "gold": 75000,
+      "priceNote": "Historical player-reported price; verify live shop.",
       "recipeGold": 65000,
       "crafting": "Novice Crafter; Housing Crafting Station. 3 Braided Vine; 8 Crystal Ball; 44 Stone Block; 10 Scorched Tree; 2 Dragon Pedestal; 4 Singed Dragon Handbook; 3 Fire Bush; 2 Amber.",
       "recipeLink": "https://www.wizard404.com/recipe/4611686019662813803",
       "recipeComplete": true,
-      "acquisitionPartial": true
+      "acquisitionPartial": false,
+      "crowns": 7500
     },
     {
       "id": "wooded-cottage",
@@ -1492,10 +1644,10 @@
   ],
   "stats": {
     "total": 80,
-    "acquisition": 65,
-    "price": 17,
-    "capacity": 21,
-    "daily": 24,
+    "acquisition": 75,
+    "price": 21,
+    "capacity": 23,
+    "daily": 25,
     "fishing": 43,
     "art": 0,
     "completeRecipes": 7
