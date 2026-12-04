@@ -1064,3 +1064,8 @@ Canonical commit [1bad966](https://github.com/AlwaysUsGaming/wizapedia/commit/1b
 ### GEAR-04 — remaining five Vanguard swords (December 4, 2026)
 
 Canonical commit [784d930](https://github.com/AlwaysUsGaming/wizapedia/commit/784d93039bb21be90c5542cb1d5c83114ee2458d) exact readback verified: Ice, Life, Myth, Storm and Universal sword profiles updated in place. Stable records 1,385; complete published profiles 108 to 113; declared numerical fields 802 to 822; socket-bearing records 93 to 98; acquisition-covered 1,326 unchanged. Eight known Vanguard swords now have complete published numerical summaries. Sources https://www.wizard404.com/gear/1489456, https://www.wizard404.com/gear/1489459, https://www.wizard404.com/gear/1489458, https://www.wizard404.com/gear/1489457, https://www.wizard404.com/gear/1489462. Card identities, vendor identity, recipe quantities and live verification pending. GEAR-04 active; next Vanguard helms. No private resources changed.
+
+
+### GEAR-04 — Vanguard helm reconciliation (December 4, 2026)
+
+Canonical commit f46152cdf5550728aa09f34318e0e3e6cd3f556d; exact readback verified. Balance already had five published fields at retrieval; preserved without double counting. Death and Fire added five each, declared fields 822 to 832, complete profiles 113 unchanged, 1385 stable records. Individual sources https://www.wizard404.com/gear/1489334, https://www.wizard404.com/gear/1489333, https://www.wizard404.com/gear/1489328. Two omitted fields per helm unresolved. Homepage tab, dashboard, deployment and browser testing outstanding. GEAR-04 active.
