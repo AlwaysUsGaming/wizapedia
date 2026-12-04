@@ -20,7 +20,7 @@ Updated December 3, 2026. This is the single working register for remaining reco
 - **Jason** — Requires firsthand gameplay or personal knowledge.
 - **Both** — Collaborative effort.
 
-**Research hold:** Monstrology and Pets research are provisionally accepted and not to be reopened. Phase 9 Raids current-reference research is authorized. Spell Conditions firsthand confirmation remains assigned to management. All unrelated new gameplay research remains on hold. The newly assigned Housing Catalog Expansion, Badge Encyclopedia and Individual Wizard Badge Tracking projects remain on hold until separately authorized. Existing materials are not automatically current-game verified. Original sources and personal tracking documents remain unchanged. Reuse one canonical guide rather than duplicating it. Do not mark an item complete without evidence and a resulting page or a documented resolution.
+**Research hold:** Phase 9 independent research is closed pending management visual inspection and final approval. Monstrology, Pets and Raids are provisionally accepted; do not reopen them. Spell Conditions firsthand confirmation remains assigned to management. No new development or personal tracker changes are authorized. All unrelated new gameplay research remains on hold. The newly assigned Housing Catalog Expansion, Badge Encyclopedia and Individual Wizard Badge Tracking projects remain on hold until separately authorized. Existing materials are not automatically current-game verified. Original sources and personal tracking documents remain unchanged. Reuse one canonical guide rather than duplicating it. Do not mark an item complete without evidence and a resulting page or a documented resolution.
 
 ## Phase 9 — authorized knowledge verification (December 3, 2026)
 
@@ -387,3 +387,41 @@ Final Monstrology revision 0be0701: push workflow lookup returned no runs; deplo
 - Remaining: official confirmation of reported eight-person Voracious Void change, Cabal roster, all current gate minima, newer key recipes/purchase badges, full encounter-by-encounter cheats and puzzle sequences, exact current timers outside designer-confirmed Blighted Veil, role-specific numerical caps/gear/decks, console-PC patch parity, live rendering and deployment of later Raid revisions. No private tracker changes or reopened Pets/Monstrology research.
 
 - Final individual encounter pass [77d1398](https://github.com/AlwaysUsGaming/wizapedia/commit/77d1398bfcb77cb88bfe5513e5a11313870db656): six Blighted Veil Oni schools and health values, one Woe-Xing Root variant, Hacked Automaton health, and Personal Daemon cloaked-effect rounds and Background Process documented with direct Wizard404 creature links. Personal Daemon source flags clarification needs; all six Oni records are incomplete stubs, Woe-Xing Root and Hacked Automaton lack full cheat documentation, Divine Cabalist and Mr. Ghastly individual links failed to open. Exact solutions remain unresolved rather than inferred. Static navigation audit and all ten original embeds verified; live rendering and deployment of these later revisions remain unconfirmed.
+
+
+## Phase 9 consolidated closure — December 3, 2026
+
+**Current disposition:** Independent research closed; management visual inspection and final approval pending. This closure supersedes older active-assignment and research-hold statements in dated checkpoint history without erasing the original evidence. Phases 1–4 remain approved; Phase 8 register restructuring approved; Phases 5–7 await final management review. No further research or development is authorized by this closure.
+
+### Deployment evidence
+
+| Revision | Workflow | Result |
+|---|---|---|
+| 45847d4 (earlier Monstrology checkpoint) | [47227066015](https://github.com/AlwaysUsGaming/wizapedia/actions/runs/47227066015) | Earlier success recorded; final 0be0701-specific run not established, cancelled #204 retained as historical evidence. Subsequent supervisor-confirmed site revisions incorporate the later Monstrology material. |
+| 6f439a9 | [47233606336](https://github.com/AlwaysUsGaming/wizapedia/actions/runs/47233606336) | Supervisor-confirmed revision; build, report and deploy jobs independently read as successful. |
+| 7160179 | [47234328876](https://github.com/AlwaysUsGaming/wizapedia/actions/runs/47234328876) | Supervisor-confirmed Pets revision; all three jobs independently read as successful. |
+| [a13ba9c](https://github.com/AlwaysUsGaming/wizapedia/commit/a13ba9cb021f809efa86435a5dca137069d55602) | [47235716832](https://github.com/AlwaysUsGaming/wizapedia/actions/runs/47235716832) | Supervisor-confirmed final Phase 9 content revision; independently retrieved build 144714189518, report 144714467329 and deploy 144714467611, all completed successfully, including Deploy to GitHub Pages step. This closure is a subsequent register-only update, not a new content release. |
+
+### Assignment disposition and remaining evidence
+
+| Assignment | Completed reference work | Open evidence / responsibility |
+|---|---|---|
+| SPELL-01 — published research closed, firsthand checks pending | [Spell Conditions](categories/spell-conditions.html): current eligibility flags, Spell Inspect, Shadow Pacts, OT gambits, action terminology, aura and Fusion updates; six original illustrations preserved. | Management: current card-source and hover/overhead color mapping, icon inventory and disputed individual conditions. Integration only when authorized. |
+| MON-01 — provisionally accepted | [Monstrology](guides/monstrology.html): 1,340 chart rows (1,102 progression + 238 special; includes two unverified Ahmarra candidates), 28 searchable groups, 19 extraction types compared, 18 ordinary spell references; Anima Chambers workbook 26 tabs/1,606 usable rows compared, credits preserved. | 16 individually linked Ahmarra extraction records vs 18 indexed; two candidate minion identities not extraction-confirmed. Avian Immateria permanent acquisition, Gobbler/Colossus prices, trainer subareas/rank gates, variants/Tome eligibility, gauntlet tiers and artwork permission remain unresolved. No redistribution permission obtained. Representative browser fixture passed four viewports; full live inspection pending. |
+| PET-02 / PET-04 — provisionally accepted | [Pets](categories/pets.html), [Talent Encyclopedia](guides/pet-talents.html#talent-index): 426 distinct display-name records, up from 93; 137 May Cast, 109 wizard stat, 54 Will Cast, 46 attribute boost, 34 adventure/utility, 3 item card, 43 unclassified. Search/filter, evidence labels, formulas and historical active requirements implemented. Correct personal spreadsheet confirmed by management, unchanged. | 43 unclassified; complete inventory, card values, individual triggers/probabilities, exact cooldowns, rare tokens, conflicting stun/Archmastery formulas, artwork and live visual checks incomplete. Classification is not individual current verification. |
+| RAID-02 — provisionally accepted | [Raids](guides/raids.html): five dedicated references; scaled levels 150/160/170/170/180; entry, key badges, visitor access, encounter records, designer-authored Blighted Veil structure and selected patch mechanics. Ten original embeds and two historical gear tables retained; no missing local section anchors or duplicate IDs in static audit. | Current entry minima, roster changes, newer keys, exact timers, complete cheats/puzzles, role-specific caps and current gear/decks, console-PC parity and live visual/embedded media checks. No speculative optimal builds. |
+
+### Future assignments — deferred until separately authorized
+
+- HOUSE-R01: Housing Catalog Expansion, verified acquisition and crafting information with appropriate artwork rights and attribution.
+- BADGE-01: Badge Encyclopedia, world progression order and non-world categories, verified earning requirements.
+- BADGE-02: Individual Wizard Badge Tracking, separate per-wizard checklists from the master encyclopedia; management design input and master completion required.
+- PET-CALC-01: Interactive Pet Talent Calculator using verified trained-attribute formulas, fixed-effect distinctions and explicit rounding uncertainty. Not implemented.
+- PET-04 personal tracker redesign: separate management-led design assignment; existing spreadsheet contents, layout and permissions remain protected.
+- Existing unrelated research holds, source-comparison limitations (AUDIT-01/WORLD-01), firsthand cantrip/encounter observations and other deferred assignments remain intact. No permission requests, new databases or development initiated.
+
+### Management inspection and closure controls
+
+QA-01/LINK-01 remain open: inspect deployed desktop/mobile Light/Dark presentation, theme persistence, responsive navigation, chart filtering and overflow, image readability, external source links and original embeds. Deployment success is not visual certification. Record concrete defects for authorized correction, not a restart of completed research. Original materials, historical strategies, personal trackers and unrelated reference pages are protected. The only change in this closure is the Research Register. Await management visual inspection and final approval.
+
+Recover → Organize → Verify → Expand. Accuracy before completeness.
