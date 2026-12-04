@@ -2671,14 +2671,29 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published set acquisition corroborated",
+        "status": "Individual identity and five base statistics corroborated; full statistics pending",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
-        ]
+        ],
+        "identity": "Life-only; level 60+; Boots",
+        "itemSource": "https://www.wizard404.com/gear/455372",
+        "baseStats": [
+          "Health +129",
+          "Life damage +15%",
+          "Power pip chance +8%",
+          "Universal block +27",
+          "Universal resist +6%"
+        ],
+        "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 1,
+          "complete": false
+        }
       }
     },
     {
@@ -2768,14 +2783,29 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published set acquisition corroborated",
+        "status": "Individual identity and five base statistics corroborated; full statistics pending",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
-        ]
+        ],
+        "identity": "Balance-only; level 60+; Boots",
+        "itemSource": "https://www.wizard404.com/gear/455368",
+        "baseStats": [
+          "Health +131",
+          "Balance damage +14%",
+          "Power pip chance +8%",
+          "Universal block +27",
+          "Universal resist +7%"
+        ],
+        "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 1,
+          "complete": false
+        }
       }
     },
     {
@@ -3124,14 +3154,29 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published set acquisition corroborated",
+        "status": "Individual identity and five base statistics corroborated; full statistics pending",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
-        ]
+        ],
+        "identity": "Life-only; level 60+; Robe",
+        "itemSource": "https://www.wizard404.com/gear/455365",
+        "baseStats": [
+          "Health +359",
+          "Life damage +21%",
+          "Power pip chance +8%",
+          "Life critical +31",
+          "Universal block +13"
+        ],
+        "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 2,
+          "complete": false
+        }
       }
     },
     {
@@ -3227,14 +3272,29 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published set acquisition corroborated",
+        "status": "Individual identity and five base statistics corroborated; full statistics pending",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
-        ]
+        ],
+        "identity": "Balance-only; level 60+; Robe",
+        "itemSource": "https://www.wizard404.com/gear/455361",
+        "baseStats": [
+          "Health +363",
+          "Balance damage +21%",
+          "Power pip chance +8%",
+          "Balance critical +30",
+          "Universal block +13"
+        ],
+        "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 2,
+          "complete": false
+        }
       }
     },
     {
@@ -11157,14 +11217,29 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published set acquisition corroborated",
+        "status": "Individual identity and five base statistics corroborated; full statistics pending",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
-        ]
+        ],
+        "identity": "Fire-only; level 60+; Boots",
+        "itemSource": "https://www.wizard404.com/gear/455370",
+        "baseStats": [
+          "Health +120",
+          "Fire damage +14%",
+          "Universal accuracy +5%",
+          "Universal block +27",
+          "Universal resist +8%"
+        ],
+        "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 1,
+          "complete": false
+        }
       }
     },
     {
@@ -11260,14 +11335,29 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published set acquisition corroborated",
+        "status": "Individual identity and five base statistics corroborated; full statistics pending",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
-        ]
+        ],
+        "identity": "Fire-only; level 60+; Robe",
+        "itemSource": "https://www.wizard404.com/gear/455363",
+        "baseStats": [
+          "Health +340",
+          "Fire damage +18%",
+          "Universal accuracy +8%",
+          "Fire critical +37",
+          "Universal block +13"
+        ],
+        "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 2,
+          "complete": false
+        }
       }
     },
     {
@@ -11357,7 +11447,7 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published set acquisition corroborated",
+        "status": "Individual identity and five base statistics corroborated; full statistics pending",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Luska Charmbeak (direct); Waterworks Chest (second chance)",
@@ -11365,16 +11455,21 @@
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
         ],
-        "identity": "Fire-only; level 60+",
+        "identity": "Fire-only; level 60+; Hat",
         "itemSource": "https://www.wizard404.com/gear/455356",
         "baseStats": [
           "Health +240",
           "Fire damage +16%",
-          "Fire critical +77",
           "Universal accuracy +6%",
+          "Fire critical +77",
           "Universal resist +9%"
         ],
-        "properties": "No pins or item cards listed; remaining stat not exposed in summary"
+        "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 1,
+          "complete": false
+        }
       }
     },
     {
@@ -13239,14 +13334,29 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published set acquisition corroborated",
+        "status": "Individual identity and five base statistics corroborated; full statistics pending",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
-        ]
+        ],
+        "identity": "Ice-only; level 60+; Boots",
+        "itemSource": "https://www.wizard404.com/gear/455371",
+        "baseStats": [
+          "Health +166",
+          "Ice damage +8%",
+          "Universal accuracy +3%",
+          "Universal block +27",
+          "Universal resist +10%"
+        ],
+        "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 1,
+          "complete": false
+        }
       }
     },
     {
@@ -13342,14 +13452,29 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published set acquisition corroborated",
+        "status": "Individual identity and five base statistics corroborated; full statistics pending",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
-        ]
+        ],
+        "identity": "Ice-only; level 60+; Robe",
+        "itemSource": "https://www.wizard404.com/gear/455364",
+        "baseStats": [
+          "Health +520",
+          "Ice damage +14%",
+          "Universal accuracy +3%",
+          "Ice critical +27",
+          "Universal block +18"
+        ],
+        "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 2,
+          "complete": false
+        }
       }
     },
     {
@@ -13439,14 +13564,29 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published set acquisition corroborated",
+        "status": "Individual identity and five base statistics corroborated; full statistics pending",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Luska Charmbeak (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
-        ]
+        ],
+        "identity": "Ice-only; level 60+; Hat",
+        "itemSource": "https://www.wizard404.com/gear/455357",
+        "baseStats": [
+          "Health +354",
+          "Ice damage +12%",
+          "Universal accuracy +3%",
+          "Ice critical +53",
+          "Universal resist +12%"
+        ],
+        "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 1,
+          "complete": false
+        }
       }
     },
     {
@@ -13662,14 +13802,29 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published set acquisition corroborated",
+        "status": "Individual identity and five base statistics corroborated; full statistics pending",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
-        ]
+        ],
+        "identity": "Death-only; level 60+; Boots",
+        "itemSource": "https://www.wizard404.com/gear/455369",
+        "baseStats": [
+          "Health +123",
+          "Death damage +15%",
+          "Power pip chance +6%",
+          "Universal block +25",
+          "Universal resist +7%"
+        ],
+        "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 1,
+          "complete": false
+        }
       }
     },
     {
@@ -13765,14 +13920,29 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published set acquisition corroborated",
+        "status": "Individual identity and five base statistics corroborated; full statistics pending",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
-        ]
+        ],
+        "identity": "Death-only; level 60+; Robe",
+        "itemSource": "https://www.wizard404.com/gear/455362",
+        "baseStats": [
+          "Health +346",
+          "Death damage +23%",
+          "Power pip chance +8%",
+          "Death critical +30",
+          "Universal block +13"
+        ],
+        "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 2,
+          "complete": false
+        }
       }
     },
     {
@@ -13862,14 +14032,29 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published set acquisition corroborated",
+        "status": "Individual identity and five base statistics corroborated; full statistics pending",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Luska Charmbeak (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
-        ]
+        ],
+        "identity": "Death-only; level 60+; Hat",
+        "itemSource": "https://www.wizard404.com/gear/455355",
+        "baseStats": [
+          "Health +264",
+          "Death damage +18%",
+          "Power pip chance +8%",
+          "Death critical +66",
+          "Universal resist +9%"
+        ],
+        "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 1,
+          "complete": false
+        }
       }
     },
     {
@@ -14312,14 +14497,29 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published set acquisition corroborated",
+        "status": "Individual identity and five base statistics corroborated; full statistics pending",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Luska Charmbeak (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
-        ]
+        ],
+        "identity": "Life-only; level 60+; Hat",
+        "itemSource": "https://www.wizard404.com/gear/455358",
+        "baseStats": [
+          "Health +288",
+          "Life damage +17%",
+          "Power pip chance +9%",
+          "Life critical +59",
+          "Universal resist +9%"
+        ],
+        "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 1,
+          "complete": false
+        }
       }
     },
     {
@@ -14409,14 +14609,29 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published set acquisition corroborated",
+        "status": "Individual identity and five base statistics corroborated; full statistics pending",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Luska Charmbeak (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
-        ]
+        ],
+        "identity": "Balance-only; level 60+; Hat",
+        "itemSource": "https://www.wizard404.com/gear/455354",
+        "baseStats": [
+          "Health +287",
+          "Balance damage +18%",
+          "Power pip chance +8%",
+          "Balance critical +58",
+          "Universal resist +9%"
+        ],
+        "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 1,
+          "complete": false
+        }
       }
     },
     {
@@ -22536,14 +22751,29 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published set acquisition corroborated",
+        "status": "Individual identity and five base statistics corroborated; full statistics pending",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
-        ]
+        ],
+        "identity": "Storm-only; level 60+; Boots",
+        "itemSource": "https://www.wizard404.com/gear/455374",
+        "baseStats": [
+          "Health +90",
+          "Storm damage +20%",
+          "Universal accuracy +6%",
+          "Universal block +17",
+          "Universal resist +6%"
+        ],
+        "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 1,
+          "complete": false
+        }
       }
     },
     {
@@ -22639,14 +22869,29 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published set acquisition corroborated",
+        "status": "Individual identity and five base statistics corroborated; full statistics pending",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
-        ]
+        ],
+        "identity": "Storm-only; level 60+; Robe",
+        "itemSource": "https://www.wizard404.com/gear/455367",
+        "baseStats": [
+          "Health +216",
+          "Storm damage +26%",
+          "Universal accuracy +8%",
+          "Storm critical +41",
+          "Universal block +10"
+        ],
+        "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 2,
+          "complete": false
+        }
       }
     },
     {
@@ -22736,14 +22981,29 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published set acquisition corroborated",
+        "status": "Individual identity and five base statistics corroborated; full statistics pending",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Luska Charmbeak (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
-        ]
+        ],
+        "identity": "Storm-only; level 60+; Hat",
+        "itemSource": "https://www.wizard404.com/gear/455360",
+        "baseStats": [
+          "Health +192",
+          "Storm damage +21%",
+          "Universal accuracy +8%",
+          "Storm critical +80",
+          "Universal resist +8%"
+        ],
+        "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 1,
+          "complete": false
+        }
       }
     },
     {
@@ -23950,14 +24210,29 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published set acquisition corroborated",
+        "status": "Individual identity and five base statistics corroborated; full statistics pending",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
-        ]
+        ],
+        "identity": "Myth-only; level 60+; Boots",
+        "itemSource": "https://www.wizard404.com/gear/455373",
+        "baseStats": [
+          "Health +120",
+          "Myth damage +14%",
+          "Universal accuracy +5%",
+          "Universal block +27",
+          "Universal resist +8%"
+        ],
+        "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 1,
+          "complete": false
+        }
       }
     },
     {
@@ -24053,14 +24328,29 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published set acquisition corroborated",
+        "status": "Individual identity and five base statistics corroborated; full statistics pending",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
-        ]
+        ],
+        "identity": "Myth-only; level 60+; Robe",
+        "itemSource": "https://www.wizard404.com/gear/455366",
+        "baseStats": [
+          "Health +352",
+          "Myth damage +18%",
+          "Universal accuracy +8%",
+          "Myth critical +34",
+          "Universal block +13"
+        ],
+        "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 2,
+          "complete": false
+        }
       }
     },
     {
@@ -24150,14 +24440,29 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published set acquisition corroborated",
+        "status": "Individual identity and five base statistics corroborated; full statistics pending",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Luska Charmbeak (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
-        ]
+        ],
+        "identity": "Myth-only; level 60+; Hat",
+        "itemSource": "https://www.wizard404.com/gear/455359",
+        "baseStats": [
+          "Health +227",
+          "Myth damage +15%",
+          "Universal accuracy +6%",
+          "Myth critical +65",
+          "Universal resist +11%"
+        ],
+        "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 1,
+          "complete": false
+        }
       }
     },
     {
@@ -28328,8 +28633,9 @@
       },
       "policy": "Historical fields retained; published reference checks are not live-game certification.",
       "setRouteRecords": 62,
-      "individualReferenceRecords": 2,
-      "partialNumericRecords": 2
+      "individualReferenceRecords": 22,
+      "partialNumericRecords": 22,
+      "waterworksIndividualRecords": 21
     }
   },
   "relatedMounts": [
