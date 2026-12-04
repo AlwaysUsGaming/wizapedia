@@ -6675,14 +6675,45 @@
     },
     {
       "id": "gear-dragonspyre%20dragoon's%20broadsword%7CUniversal%7CWand%7C130%7C%3F%7C",
-      "name": "Dragonspyre Dragoon's Broadsword",
+      "name": "Dragonspyre Dragoon Sword",
       "school": "Universal",
       "level": 130,
       "slot": "Wand",
       "set": "Dragoon",
       "tier": null,
       "variant": null,
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489470",
+          "status": "complete published numerical summary",
+          "values": [
+            {
+              "label": "Universal Damage",
+              "value": 9,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Critical",
+              "value": 80,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Universal Pip Conversion",
+              "value": 132,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [],
       "acquisition": [
@@ -6695,6 +6726,20 @@
           "corroboration": [
             "https://www.wizard404.com/reagent/1479460"
           ]
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn",
+          "source": "https://www.wizard404.com/gear/1489470",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Dragonspyre Claymore recipe; individual quantities pending",
+          "source": "https://www.wizard404.com/gear/1489470",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -6709,12 +6754,39 @@
           "page": "guides/dragoon.html#names",
           "raw": "Original Dragoon Gear document spells wand Dragonspyre Dragoon Broadsword (no apostrophe-s).",
           "status": "historical"
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489470",
+          "raw": "Dragonspyre Dragoon Sword",
+          "status": "individual published item reference; historical Broadsword label retained as probable alias"
         }
       ],
       "aliases": [
-        "Dragonspyre Dragoon Broadsword"
+        "Dragonspyre Dragoon Broadsword",
+        "Dragonspyre Dragoon's Broadsword"
       ],
-      "availability": null
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "status": "Complete published base-stat profile; historical name cross-referenced",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489470",
+        "sources": [
+          "https://www.wizard404.com/gear/1489470"
+        ],
+        "baseStats": [
+          "Universal Damage +9%",
+          "Universal Critical +80",
+          "Universal Pip Conversion +132",
+          "Starting Power Pip +1"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No May Cast. Individual card identities and recipe quantities pending."
+      }
     },
     {
       "id": "gear-dragonspyre%20dragoon's%20charm%7CUniversal%7CAmulet%7C130%7C%3F%7C",
@@ -6964,15 +7036,53 @@
     },
     {
       "id": "gear-dragoon's%20balanced%20broadsword%7CBalance%7CWand%7C130%7C%3F%7C",
-      "name": "Dragoon's Balanced Broadsword",
+      "name": "Dragoon's Balanced Sword",
       "school": "Balance",
       "level": 130,
       "slot": "Wand",
       "set": "Dragoon",
       "tier": null,
       "variant": null,
-      "stats": [],
-      "sockets": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489469",
+          "status": "complete published numerical summary",
+          "values": [
+            {
+              "label": "Balance Damage",
+              "value": 19,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Balance Critical",
+              "value": 77,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Balance Pip Conversion",
+              "value": 265,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [
+        {
+          "shape": "Square",
+          "kind": "jewel",
+          "locked": true,
+          "source": "https://www.wizard404.com/gear/1489469"
+        }
+      ],
       "cards": [],
       "acquisition": [
         {
@@ -6981,6 +7091,20 @@
           "detail": "Zasha Emberforge: matching-slot Vanguard item (any school), 300 Alchemical Extract, 50 Alchemical Salts, 5 Alchemical Crystals",
           "source": "https://ravenwoodacademy.com/catacombs-farming-guide/",
           "status": "published set/slot route; individual live drop not confirmed"
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn",
+          "source": "https://www.wizard404.com/gear/1489469",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Balanced Claymore recipe; individual quantities pending",
+          "source": "https://www.wizard404.com/gear/1489469",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -6990,10 +7114,107 @@
           "raw": "Dragoon's Balanced Broadsword",
           "status": "historical",
           "expandedFromShorthand": true
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489469",
+          "raw": "Dragoon's Balanced Sword",
+          "status": "individual published item reference; historical Broadsword label retained as probable alias"
         }
       ],
-      "aliases": [],
-      "availability": null
+      "aliases": [
+        "Dragoon's Balanced Broadsword"
+      ],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "status": "Complete published base-stat profile; historical name cross-referenced",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489469",
+        "sources": [
+          "https://www.wizard404.com/gear/1489469"
+        ],
+        "baseStats": [
+          "Balance Damage +19%",
+          "Balance Critical +77",
+          "Balance Pip Conversion +265",
+          "Starting Power Pip +1"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "6 granted cards; identities unresolved. No May Cast. Locked square socket unlock: Grandmaster Socket Wrench or 150 crowns.",
+        "setBonus": {
+          "name": "Dragoon's Balanced Set",
+          "source": "https://www.wizard404.com/gear/1489469",
+          "thresholds": [
+            {
+              "pieces": 2,
+              "stats": [
+                {
+                  "label": "Balance Accuracy",
+                  "value": 5,
+                  "unit": "percent",
+                  "raw": ""
+                }
+              ]
+            },
+            {
+              "pieces": 3,
+              "stats": [
+                {
+                  "label": "Balance Damage",
+                  "value": 4,
+                  "unit": "percent",
+                  "raw": ""
+                },
+                {
+                  "label": "Balance Pip Conversion",
+                  "value": 140,
+                  "unit": "rating",
+                  "raw": ""
+                }
+              ]
+            },
+            {
+              "pieces": 5,
+              "stats": [
+                {
+                  "label": "Power Pip Chance",
+                  "value": 12,
+                  "unit": "percent",
+                  "raw": ""
+                }
+              ]
+            },
+            {
+              "pieces": 7,
+              "stats": [
+                {
+                  "label": "Universal Block Rating",
+                  "value": 108,
+                  "unit": "rating",
+                  "raw": ""
+                },
+                {
+                  "label": "Balance Damage",
+                  "value": 6,
+                  "unit": "percent",
+                  "raw": ""
+                },
+                {
+                  "label": "Stun Resistance",
+                  "value": 25,
+                  "unit": "percent",
+                  "raw": ""
+                }
+              ]
+            }
+          ],
+          "note": "Published thresholds; stacking not independently tested."
+        }
+      }
     },
     {
       "id": "gear-dragoon's%20balanced%20charm%7CBalance%7CAmulet%7C130%7C%3F%7C",
@@ -7429,15 +7650,53 @@
     },
     {
       "id": "gear-dragoon's%20deadly%20broadsword%7CDeath%7CWand%7C130%7C%3F%7C",
-      "name": "Dragoon's Deadly Broadsword",
+      "name": "Dragoon's Deadly Sword",
       "school": "Death",
       "level": 130,
       "slot": "Wand",
       "set": "Dragoon",
       "tier": null,
       "variant": null,
-      "stats": [],
-      "sockets": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489468",
+          "status": "complete published numerical summary",
+          "values": [
+            {
+              "label": "Death Damage",
+              "value": 19,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Death Critical",
+              "value": 77,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Death Pip Conversion",
+              "value": 265,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [
+        {
+          "shape": "Square",
+          "kind": "jewel",
+          "locked": true,
+          "source": "https://www.wizard404.com/gear/1489468"
+        }
+      ],
       "cards": [],
       "acquisition": [
         {
@@ -7446,6 +7705,20 @@
           "detail": "Zasha Emberforge: matching-slot Vanguard item (any school), 300 Alchemical Extract, 50 Alchemical Salts, 5 Alchemical Crystals",
           "source": "https://ravenwoodacademy.com/catacombs-farming-guide/",
           "status": "published set/slot route; individual live drop not confirmed"
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn",
+          "source": "https://www.wizard404.com/gear/1489468",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Deadly Claymore recipe; individual quantities pending",
+          "source": "https://www.wizard404.com/gear/1489468",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -7455,10 +7728,107 @@
           "raw": "Dragoon's Deadly Broadsword",
           "status": "historical",
           "expandedFromShorthand": true
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489468",
+          "raw": "Dragoon's Deadly Sword",
+          "status": "individual published item reference; historical Broadsword label retained as probable alias"
         }
       ],
-      "aliases": [],
-      "availability": null
+      "aliases": [
+        "Dragoon's Deadly Broadsword"
+      ],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "status": "Complete published base-stat profile; historical name cross-referenced",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489468",
+        "sources": [
+          "https://www.wizard404.com/gear/1489468"
+        ],
+        "baseStats": [
+          "Death Damage +19%",
+          "Death Critical +77",
+          "Death Pip Conversion +265",
+          "Starting Power Pip +1"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "6 granted cards; identities unresolved. No May Cast. Locked square socket unlock: Grandmaster Socket Wrench or 150 crowns.",
+        "setBonus": {
+          "name": "Dragoon's Deadly Set",
+          "source": "https://www.wizard404.com/gear/1489468",
+          "thresholds": [
+            {
+              "pieces": 2,
+              "stats": [
+                {
+                  "label": "Death Accuracy",
+                  "value": 5,
+                  "unit": "percent",
+                  "raw": ""
+                }
+              ]
+            },
+            {
+              "pieces": 3,
+              "stats": [
+                {
+                  "label": "Death Damage",
+                  "value": 4,
+                  "unit": "percent",
+                  "raw": ""
+                },
+                {
+                  "label": "Death Pip Conversion",
+                  "value": 140,
+                  "unit": "rating",
+                  "raw": ""
+                }
+              ]
+            },
+            {
+              "pieces": 5,
+              "stats": [
+                {
+                  "label": "Power Pip Chance",
+                  "value": 12,
+                  "unit": "percent",
+                  "raw": ""
+                }
+              ]
+            },
+            {
+              "pieces": 7,
+              "stats": [
+                {
+                  "label": "Universal Block Rating",
+                  "value": 108,
+                  "unit": "rating",
+                  "raw": ""
+                },
+                {
+                  "label": "Death Damage",
+                  "value": 6,
+                  "unit": "percent",
+                  "raw": ""
+                },
+                {
+                  "label": "Stun Resistance",
+                  "value": 25,
+                  "unit": "percent",
+                  "raw": ""
+                }
+              ]
+            }
+          ],
+          "note": "Published thresholds; stacking not independently tested."
+        }
+      }
     },
     {
       "id": "gear-dragoon's%20deadly%20charm%7CDeath%7CAmulet%7C130%7C%3F%7C",
@@ -8933,14 +9303,45 @@
     },
     {
       "id": "gear-dragoon's%20icy%20broadsword%7CIce%7CWand%7C130%7C%3F%7C",
-      "name": "Dragoon's Icy Broadsword",
+      "name": "Dragoon's Icy Sword",
       "school": "Ice",
       "level": 130,
       "slot": "Wand",
       "set": "Dragoon",
       "tier": null,
       "variant": null,
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489464",
+          "status": "complete published numerical summary",
+          "values": [
+            {
+              "label": "Ice Damage",
+              "value": 18,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Ice Critical",
+              "value": 76,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Ice Pip Conversion",
+              "value": 265,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [],
       "acquisition": [
@@ -8950,6 +9351,20 @@
           "detail": "Zasha Emberforge: matching-slot Vanguard item (any school), 300 Alchemical Extract, 50 Alchemical Salts, 5 Alchemical Crystals",
           "source": "https://ravenwoodacademy.com/catacombs-farming-guide/",
           "status": "published set/slot route; individual live drop not confirmed"
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn",
+          "source": "https://www.wizard404.com/gear/1489464",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Icy Claymore recipe; individual quantities pending",
+          "source": "https://www.wizard404.com/gear/1489464",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -8959,10 +9374,38 @@
           "raw": "Dragoon's Icy Broadsword",
           "status": "historical",
           "expandedFromShorthand": true
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489464",
+          "raw": "Dragoon's Icy Sword",
+          "status": "individual published item reference; historical Broadsword label retained as probable alias"
         }
       ],
-      "aliases": [],
-      "availability": null
+      "aliases": [
+        "Dragoon's Icy Broadsword"
+      ],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "status": "Complete published base-stat profile; historical name cross-referenced",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489464",
+        "sources": [
+          "https://www.wizard404.com/gear/1489464"
+        ],
+        "baseStats": [
+          "Ice Damage +18%",
+          "Ice Critical +76",
+          "Ice Pip Conversion +265",
+          "Starting Power Pip +1"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No May Cast. Individual card identities and recipe quantities pending."
+      }
     },
     {
       "id": "gear-dragoon's%20icy%20charm%7CIce%7CAmulet%7C130%7C%3F%7C",
@@ -9258,14 +9701,45 @@
     },
     {
       "id": "gear-dragoon's%20mythic%20broadsword%7CMyth%7CWand%7C130%7C%3F%7C",
-      "name": "Dragoon's Mythic Broadsword",
+      "name": "Dragoon's Mythic Sword",
       "school": "Myth",
       "level": 130,
       "slot": "Wand",
       "set": "Dragoon",
       "tier": null,
       "variant": null,
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489466",
+          "status": "complete published numerical summary",
+          "values": [
+            {
+              "label": "Myth Damage",
+              "value": 20,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Myth Critical",
+              "value": 79,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Myth Pip Conversion",
+              "value": 265,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [],
       "acquisition": [
@@ -9275,6 +9749,20 @@
           "detail": "Zasha Emberforge: matching-slot Vanguard item (any school), 300 Alchemical Extract, 50 Alchemical Salts, 5 Alchemical Crystals",
           "source": "https://ravenwoodacademy.com/catacombs-farming-guide/",
           "status": "published set/slot route; individual live drop not confirmed"
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn",
+          "source": "https://www.wizard404.com/gear/1489466",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Mythic Claymore recipe; individual quantities pending",
+          "source": "https://www.wizard404.com/gear/1489466",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -9284,10 +9772,38 @@
           "raw": "Dragoon's Mythic Broadsword",
           "status": "historical",
           "expandedFromShorthand": true
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489466",
+          "raw": "Dragoon's Mythic Sword",
+          "status": "individual published item reference; historical Broadsword label retained as probable alias"
         }
       ],
-      "aliases": [],
-      "availability": null
+      "aliases": [
+        "Dragoon's Mythic Broadsword"
+      ],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "status": "Complete published base-stat profile; historical name cross-referenced",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489466",
+        "sources": [
+          "https://www.wizard404.com/gear/1489466"
+        ],
+        "baseStats": [
+          "Myth Damage +20%",
+          "Myth Critical +79",
+          "Myth Pip Conversion +265",
+          "Starting Power Pip +1"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No May Cast. Individual card identities and recipe quantities pending."
+      }
     },
     {
       "id": "gear-dragoon's%20mythic%20charm%7CMyth%7CAmulet%7C130%7C%3F%7C",
@@ -10799,14 +11315,45 @@
     },
     {
       "id": "gear-dragoon's%20vibrant%20broadsword%7CLife%7CWand%7C130%7C%3F%7C",
-      "name": "Dragoon's Vibrant Broadsword",
+      "name": "Dragoon's Vibrant Sword",
       "school": "Life",
       "level": 130,
       "slot": "Wand",
       "set": "Dragoon",
       "tier": null,
       "variant": null,
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489467",
+          "status": "complete published numerical summary",
+          "values": [
+            {
+              "label": "Life Damage",
+              "value": 18,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Life Critical",
+              "value": 76,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Life Pip Conversion",
+              "value": 265,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [],
       "acquisition": [
@@ -10816,6 +11363,20 @@
           "detail": "Zasha Emberforge: matching-slot Vanguard item (any school), 300 Alchemical Extract, 50 Alchemical Salts, 5 Alchemical Crystals",
           "source": "https://ravenwoodacademy.com/catacombs-farming-guide/",
           "status": "published set/slot route; individual live drop not confirmed"
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn",
+          "source": "https://www.wizard404.com/gear/1489467",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Vibrant Claymore recipe; individual quantities pending",
+          "source": "https://www.wizard404.com/gear/1489467",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -10825,10 +11386,38 @@
           "raw": "Dragoon's Vibrant Broadsword",
           "status": "historical",
           "expandedFromShorthand": true
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489467",
+          "raw": "Dragoon's Vibrant Sword",
+          "status": "individual published item reference; historical Broadsword label retained as probable alias"
         }
       ],
-      "aliases": [],
-      "availability": null
+      "aliases": [
+        "Dragoon's Vibrant Broadsword"
+      ],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "status": "Complete published base-stat profile; historical name cross-referenced",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489467",
+        "sources": [
+          "https://www.wizard404.com/gear/1489467"
+        ],
+        "baseStats": [
+          "Life Damage +18%",
+          "Life Critical +76",
+          "Life Pip Conversion +265",
+          "Starting Power Pip +1"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No May Cast. Individual card identities and recipe quantities pending."
+      }
     },
     {
       "id": "gear-dragoon's%20vibrant%20charm%7CLife%7CAmulet%7C130%7C%3F%7C",
