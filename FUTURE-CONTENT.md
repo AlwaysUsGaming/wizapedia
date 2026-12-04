@@ -55,7 +55,7 @@ This compact index is part of the authoritative Research Register, not a separat
 | completed | Research closed | Phase 9 reference research | guides/raids.html | Spell Conditions, Monstrology, Pets and Raids; residual evidence remains documented. |
 | blocked | Needs evidence | Missing original exclusive-pet footnote | guides/pet-reference.html | Original wording unavailable; retain uncertainty. |
 | blocked | Needs original artwork | Trial of the Spheres illustrations |  | Inspected original source contains no images. |
-| blocked | Needs verification | Live deployment confirmation |  | Latest checklist and register revisions have no returned workflow records; do not claim live success. |
+| blocked | Needs verification | Live deployment confirmation |  | Latest website updates still need live confirmation. |
 | blocked | Needs current evidence | Unresolved spell and creature variants | categories/spell-conditions.html | Exact current icons and distinct portrait variants need firsthand evidence. |
 <!-- MANAGEMENT-DASHBOARD:END -->
 
@@ -534,3 +534,9 @@ Artwork rights investigation: [KingsIsle terms](https://www.kingsisle.com/wp/ter
 - 🔵 PET-CATALOG-01 — deferred. Management's new catalog expansion assignment is recorded in the future assignments above. No research begun, no catalog rows added, no further private workbook edits authorized.
 
 Recover → Organize → Verify → Expand. Accuracy before completeness.
+
+## Management Dashboard — implementation and inspection (December 3, 2026)
+
+- 🟡 DASH-01 — implemented, awaiting Management visual approval. [Management Dashboard](management.html) is linked from the homepage header; original homepage navigation and artwork are otherwise unchanged. It reads the current assignment index within this register, with no separate task database. Current portrait totals come from the canonical Monstrology creature data. Grouped assignment counts are overview counts, not a complete tally of every detailed historical item. Update the index when assignment status or authorization changes.
+- Repository readback matched all three changes (`e68df8c`, `6616530`, `5263013`); all 13 referenced guide/category destinations verified in repository. Local Chromium fixture using dashboard rendering logic, relevant site styles and the 28 current assignment rows passed at 1440×900, 768×1024, 390×844 and 320×640 in Light/Dark modes: five groups, accurate portrait counter, expandable deferred/completed items, no horizontal overflow or script errors. Desktop dark and mobile light screenshots visually inspected. Fixture is not a live-site test; existing theme script retained, and browser navigation to external/localhost URLs was blocked in the test environment.
+- ⚪ Deployment verification remains pending: push workflow query for homepage revision `5263013` returned no runs; no live deployment or live browser navigation claimed. No deferred research begun and no personal tracker accessed or modified.
