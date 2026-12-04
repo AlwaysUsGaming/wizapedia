@@ -57,18 +57,21 @@
       "id": "avalon-castle-plot",
       "name": "Avalon Castle Plot",
       "category": "Crown Shop properties",
-      "acquisition": "Exact purchase route and current stock not confirmed.",
+      "acquisition": "Historical Crown Shop purchase; current stock not independently verified.",
       "availability": "Current availability not independently checked",
       "image": null,
       "sources": [
         "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
         "https://www.reddit.com/r/Wizard101/comments/11eppus",
         "https://www.reddit.com/r/Wizard101/comments/1o4jky7",
-        "https://www.wizard101.com/forum/halstons-laboratory/avalon-castle-plot-8ad6a41c4f695696014f7d5f54e64eb0"
+        "https://www.wizard101.com/forum/halstons-laboratory/avalon-castle-plot-8ad6a41c4f695696014f7d5f54e64eb0",
+        "https://www.wizard101.com/forum/headmasters-announcements/new-empyrean-airship-house-8ad6a42477f2493f01781d82c9137c81/8ad6a42477f2493f01781d82c9177c82",
+        "https://starsofthespiral.wordpress.com/category/wizard101/page/7/"
       ],
       "features": "Separate bonus allowance of 250 castle blocks indoors and 250 outdoors (not ordinary decorating capacity).",
       "gold": null,
-      "priceNote": null
+      "priceNote": "Historical player-reported Crown price; Gold option not reported.",
+      "crowns": 3500
     },
     {
       "id": "balance-house",
@@ -562,17 +565,22 @@
     {
       "id": "empyrean-airship",
       "name": "Empyrean Airship",
-      "category": "Other documented properties",
-      "acquisition": "Exact acquisition route requires confirmation.",
+      "category": "Crown Shop properties",
+      "acquisition": "Historical Crown Shop release; current stock unknown.",
       "availability": "Availability not confirmed",
       "image": null,
       "sources": [
         "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
-        "https://www.reddit.com/r/Wizard101/comments/sdhrbt"
+        "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
+        "https://www.wizard101.com/forum/headmasters-announcements/new-empyrean-airship-house-8ad6a42477f2493f01781d82c9137c81/8ad6a42477f2493f01781d82c9177c82",
+        "https://akamaieu.wizard101.com/game/news/september-2022"
       ],
       "daily": null,
       "rewards": null,
-      "fishing": null
+      "fishing": null,
+      "crowns": 12500,
+      "priceNote": "2021 player-reported price; no Gold option at that time.",
+      "features": "Airship deck and two interior rooms reported."
     },
     {
       "id": "everafter-village",
@@ -842,14 +850,15 @@
       "sources": [
         "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
         "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
-        "https://www.wizard101.com/forum/ravenwood-commons/housing-purchase-8ad6a424638c0e2d0163abefab37726e"
+        "https://www.wizard101.com/forum/ravenwood-commons/housing-purchase-8ad6a424638c0e2d0163abefab37726e",
+        "https://www.wizard101.com/forum/headmasters-announcements/new-empyrean-airship-house-8ad6a42477f2493f01781d82c9137c81/8ad6a42477f2493f01781d82c9177c82"
       ],
       "daily": null,
       "rewards": null,
       "fishing": null,
       "acquisitionPartial": false,
       "gold": 50000,
-      "crowns": null,
+      "crowns": 5000,
       "priceNote": "Historical player-reported price; verify live shop."
     },
     {
@@ -1480,17 +1489,19 @@
       "sources": [
         "https://finalbastion.com/wizard101-guides/w101-crafting-guides/guide-crafting-watchtower-hall/",
         "https://walkthroughwizard.com/all-posts/mmorpgs/wizard101/wizard101-side-activities/wizard101-how-to-craft-the-watchtower-hall/",
-        "https://ravenwoodacademy.com/castle-crafting/"
+        "https://ravenwoodacademy.com/castle-crafting/",
+        "https://finalbastion.com/wizard101-guides/w101-crafting-guides/guide-crafting-watchtower-hall/"
       ],
       "recipeGold": 60000,
       "crafting": "Master Artisan; Northguard, Hall of the Ice Forge. 10 Blizzard TC; 20 Ghost Fire; 4 Wooden Water Tower; 2 Water Fountain; 8 Grassy Mound; 4 Carved Stone Tower; 15 Ornamental Stepstone; 30 Stack of Wood Planks.",
-      "recipeLink": "https://walkthroughwizard.com/all-posts/mmorpgs/wizard101/wizard101-side-activities/wizard101-how-to-craft-the-watchtower-hall/",
+      "recipeLink": "https://finalbastion.com/wizard101-guides/w101-crafting-guides/guide-crafting-watchtower-hall/",
       "priceNote": "Recipe price separate from finished house purchase.",
       "previousCrafting": "30 Stacks of Wood Planks plus other crafted furnishings; full recipe in linked guide.",
       "recipeComplete": true,
       "indoor": 250,
       "outdoor": 250,
-      "capacityNote": "Published property-specific base capacities; upgrades not included."
+      "capacityNote": "Published property-specific base capacities; upgrades not included.",
+      "componentNote": "Published aggregate reagent estimates (partial, not a complete shopping list): Scrap Iron 144; Frost Flower 100; Mist Wood 380; Stone Block 168; Diamond 80; Ore 370; Nightshade 90; Ectoplasm 300; Water Lily 268; Bronze Gear 544. Guide explicitly qualifies its arithmetic. Use linked component guide for remaining ingredients and verify in game."
     },
     {
       "id": "water-mole-tropical-resort",
@@ -1601,7 +1612,7 @@
       "id": "wysteria-villa",
       "name": "Wysteria Villa",
       "category": "Crown Shop properties",
-      "acquisition": "Published Crown Shop purchase route; check Gold tab and current stock. Also craftable; exact recipe vendor unknown.",
+      "acquisition": "Historical Crown Shop purchase; Summer 2020 Scroll of Fortune awarded crafting recipe. Current availability unknown.",
       "availability": "Current availability not independently checked",
       "image": null,
       "sources": [
@@ -1609,7 +1620,8 @@
         "https://www.reddit.com/r/Wizard101/comments/11eppus",
         "https://www.reddit.com/r/Wizard101/comments/1o4jky7",
         "https://www.wizard404.com/recipe/4611686019677984315",
-        "https://www.wizard101.com/forum/wysteria/is-there-a-wysteria-house-8ad6a4163e833b71013e86c888cd15f2"
+        "https://www.wizard101.com/forum/wysteria/is-there-a-wysteria-house-8ad6a4163e833b71013e86c888cd15f2",
+        "https://www.wizard101.com/forum/halstons-laboratory/scroll-of-fortune-points-loss-and-compensation-8ad6a42771ee3ca50172187048071847/8ad6a42771ee3ca5017219fe4f3c5564"
       ],
       "features": null,
       "gold": 100000,
@@ -1619,7 +1631,7 @@
       "recipeLink": "https://www.wizard404.com/recipe/4611686019677984315",
       "recipeComplete": true,
       "crowns": 10000,
-      "acquisitionPartial": true
+      "acquisitionPartial": false
     }
   ],
   "historicalExclusions": [
@@ -1644,8 +1656,8 @@
   ],
   "stats": {
     "total": 80,
-    "acquisition": 75,
-    "price": 21,
+    "acquisition": 78,
+    "price": 23,
     "capacity": 23,
     "daily": 25,
     "fishing": 43,
