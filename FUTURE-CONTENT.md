@@ -174,6 +174,13 @@ December 3, 2026. **Active assignment: Monstrology only (P1).** Spell Conditions
 
 **Final guide audit:** 1102 progression rows + 238 special-group rows = 1340 creature chart rows, 28 searchable groups in original order, five net chart rows since `45847d4`: three individual extraction records and two unverified Ahmarra identity leads. The 1,340 row total includes those two leads, not 1,340 verified or unique creatures. All prior row names and their multiplicities retained; original image tags identical; 64 internal links resolve, no duplicate IDs; 30 balanced table pairs and 1408 balanced row pairs. Code/data commits `a7e9e6e`, `9fbe663`, `db9694e`, `1f709bb`, `9f2049a`, `c9e4e7e`, `23f19b3` read back exactly. Only Monstrology page and this Research Register changed.
 
+### Management presentation corrections — December 3, 2026
+
+| Priority / status | Work | Next step |
+| --- | --- | --- |
+| P1 🟡 Active — MON-UI-01 | Restructure Monstrology by extraction category, alphabetical creatures, grouped variants, compact images, world filter in progression order, collapsed abbreviations, and expandable evidence. | Preserve every existing source record; no renewed roster research. Management approval required before Pets/Raids research resumes. |
+| P1 🟡 Open — PET-UI-01 | Management reports the Personal Pet Tracking button is not selectable. | After MON-UI-01, restore functional access to the previously confirmed Wiz Pets native spreadsheet; preserve its existing privacy permissions and contents/formatting. Verify button action and authenticated destination, without copying ownership data. |
+
 ## 1. Remaining original content recovery
 
 | Priority / status | What is missing and why it matters | Next step / responsibility |
