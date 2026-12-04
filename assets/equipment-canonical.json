@@ -2432,7 +2432,12 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Published slot-specific crafting badge requirement",
+        "route": "Engineer Montgomery — 10 victories; craft at Bingo",
+        "source": "https://wizard101folio.com/wallaru-badges/"
+      }
     },
     {
       "id": "gear-bold%20dream%20reaver%20hood%7CUnknown%7CHat%7C170%7C%3F%7C",
@@ -2666,13 +2671,13 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "set-level source corroboration; current item stats unverified",
+        "status": "Published set acquisition corroborated",
         "level": 60,
         "dropRestriction": "wizard school",
-        "route": "Sylster Glowstorm",
+        "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://www.swordroll.com/2019/03/waterworks-gear-guide-drops-wizard101-level-60.html"
+          "https://wizard404.com/scene-object/1451879",
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
         ]
       }
     },
@@ -2763,13 +2768,13 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "set-level source corroboration; current item stats unverified",
+        "status": "Published set acquisition corroborated",
         "level": 60,
         "dropRestriction": "wizard school",
-        "route": "Sylster Glowstorm",
+        "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://www.swordroll.com/2019/03/waterworks-gear-guide-drops-wizard101-level-60.html"
+          "https://wizard404.com/scene-object/1451879",
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
         ]
       }
     },
@@ -3119,13 +3124,13 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "set-level source corroboration; current item stats unverified",
+        "status": "Published set acquisition corroborated",
         "level": 60,
         "dropRestriction": "wizard school",
-        "route": "Sylster Glowstorm",
+        "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://www.swordroll.com/2019/03/waterworks-gear-guide-drops-wizard101-level-60.html"
+          "https://wizard404.com/scene-object/1451879",
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
         ]
       }
     },
@@ -3222,13 +3227,13 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "set-level source corroboration; current item stats unverified",
+        "status": "Published set acquisition corroborated",
         "level": 60,
         "dropRestriction": "wizard school",
-        "route": "Sylster Glowstorm",
+        "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://www.swordroll.com/2019/03/waterworks-gear-guide-drops-wizard101-level-60.html"
+          "https://wizard404.com/scene-object/1451879",
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
         ]
       }
     },
@@ -9846,7 +9851,12 @@
           ]
         }
       ],
-      "itemCardIconCount": 2
+      "itemCardIconCount": 2,
+      "verification": {
+        "status": "Published slot-specific crafting badge requirement",
+        "route": "Crash the Bandit Coot — 20 victories; craft at Bingo",
+        "source": "https://wizard101folio.com/wallaru-badges/"
+      }
     },
     {
       "id": "gear-fabled%20dream%20reaver%20boomerang%7CMyth%7CWand%7C170%7C%3F%7C",
@@ -10330,7 +10340,12 @@
           ]
         }
       ],
-      "itemCardIconCount": 0
+      "itemCardIconCount": 0,
+      "verification": {
+        "status": "Published slot-specific crafting badge requirement",
+        "route": "Invading Fleet — 15 victories; craft at Bingo",
+        "source": "https://wizard101folio.com/wallaru-badges/"
+      }
     },
     {
       "id": "gear-fabled%20dream%20reaver%20ring%7CMyth%7CRing%7C170%7C%3F%7C",
@@ -10442,7 +10457,12 @@
           ]
         }
       ],
-      "itemCardIconCount": 0
+      "itemCardIconCount": 0,
+      "verification": {
+        "status": "Published slot-specific crafting badge requirement",
+        "route": "Freddy Kroaker — 10 victories; craft at Bingo",
+        "source": "https://wizard101folio.com/wallaru-badges/"
+      }
     },
     {
       "id": "gear-fierce%20dream%20reaver%20boomerang%7CStorm%7CWand%7C170%7C%3F%7C",
@@ -10802,7 +10822,12 @@
           ]
         }
       ],
-      "itemCardIconCount": 1
+      "itemCardIconCount": 1,
+      "verification": {
+        "status": "Published slot-specific crafting badge requirement",
+        "route": "Engineer Montgomery — 10 victories; craft at Bingo",
+        "source": "https://wizard101folio.com/wallaru-badges/"
+      }
     },
     {
       "id": "gear-fierce%20dream%20reaver%20hood%7CStorm%7CHat%7C170%7C%3F%7C",
@@ -11038,7 +11063,12 @@
           ]
         }
       ],
-      "itemCardIconCount": 0
+      "itemCardIconCount": 0,
+      "verification": {
+        "status": "Published slot-specific crafting badge requirement",
+        "route": "Freddy Kroaker — 10 victories; craft at Bingo",
+        "source": "https://wizard101folio.com/wallaru-badges/"
+      }
     },
     {
       "id": "gear-firestarter's%20boots%7CFire%7CBoots%7C60%7C%3F%7C",
@@ -11127,13 +11157,13 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "set-level source corroboration; current item stats unverified",
+        "status": "Published set acquisition corroborated",
         "level": 60,
         "dropRestriction": "wizard school",
-        "route": "Sylster Glowstorm",
+        "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://www.swordroll.com/2019/03/waterworks-gear-guide-drops-wizard101-level-60.html"
+          "https://wizard404.com/scene-object/1451879",
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
         ]
       }
     },
@@ -11230,13 +11260,13 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "set-level source corroboration; current item stats unverified",
+        "status": "Published set acquisition corroborated",
         "level": 60,
         "dropRestriction": "wizard school",
-        "route": "Sylster Glowstorm",
+        "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://www.swordroll.com/2019/03/waterworks-gear-guide-drops-wizard101-level-60.html"
+          "https://wizard404.com/scene-object/1451879",
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
         ]
       }
     },
@@ -11327,14 +11357,24 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "set-level source corroboration; current item stats unverified",
+        "status": "Published set acquisition corroborated",
         "level": 60,
         "dropRestriction": "wizard school",
-        "route": "Luska Charmbeak; Sylster hat/chest exception unresolved",
+        "route": "Luska Charmbeak (direct); Waterworks Chest (second chance)",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://www.swordroll.com/2019/03/waterworks-gear-guide-drops-wizard101-level-60.html"
-        ]
+          "https://wizard404.com/scene-object/1451879",
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
+        ],
+        "identity": "Fire-only; level 60+",
+        "itemSource": "https://www.wizard404.com/gear/455356",
+        "baseStats": [
+          "Health +240",
+          "Fire damage +16%",
+          "Fire critical +77",
+          "Universal accuracy +6%",
+          "Universal resist +9%"
+        ],
+        "properties": "No pins or item cards listed; remaining stat not exposed in summary"
       }
     },
     {
@@ -11487,9 +11527,9 @@
       "availability": null,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "published revised set-slot route; live confirmation pending",
-        "route": "Maxine Rockhoppiere",
-        "source": "https://wizard101folio.com/aeon-gear/"
+        "status": "Published set-slot route; individual eligibility pending",
+        "route": "Maxine Rockhoppierre; Masterpiece crafting alternative; off-school drops reported",
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/"
       }
     },
     {
@@ -11592,9 +11632,9 @@
       "availability": null,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "published revised set-slot route; live confirmation pending",
-        "route": "Rententen",
-        "source": "https://wizard101folio.com/aeon-gear/"
+        "status": "Published set-slot route; individual eligibility pending",
+        "route": "Rententen; Masterpiece crafting alternative; off-school drops reported",
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/"
       }
     },
     {
@@ -11693,7 +11733,12 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Published set-slot route; individual eligibility pending",
+        "route": "Don Manzana; Masterpiece crafting alternative; off-school drops reported",
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/"
+      }
     },
     {
       "id": "gear-fractal%20aeon%20helm%7CStorm%7CHat%7C160%7C%3F%7C",
@@ -11799,7 +11844,22 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Published set-slot route; individual eligibility pending",
+        "route": "Aeon of Atavus; Masterpiece crafting alternative; off-school drops reported",
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/",
+        "identity": "Storm-only; level 160+ hat",
+        "itemSource": "https://www.wizard404.com/gear/1588118",
+        "baseStats": [
+          "Health +749",
+          "Power pip chance +9%",
+          "Storm damage +35%",
+          "Storm pierce +6%",
+          "Storm critical +188"
+        ],
+        "properties": "One shield pin, two sword pins; no item cards listed; three remaining stats not exposed in summary"
+      }
     },
     {
       "id": "gear-fractal%20aeon%20helm%7CStorm%7CRobe%7C160%7C%3F%7C",
@@ -11890,7 +11950,13 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Historical identity/slot conflict; route is for robes generally, not this named item",
+        "route": "Aeon of Atavus; Masterpiece crafting alternative; off-school drops reported",
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/",
+        "identityConflict": true
+      }
     },
     {
       "id": "gear-fractal%20aeon%20ring%7CStorm%7CRing%7C160%7C%3F%7C",
@@ -11989,7 +12055,12 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Published set-slot route; individual eligibility pending",
+        "route": "Dasein's Duelist; Masterpiece crafting alternative; off-school drops reported",
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/"
+      }
     },
     {
       "id": "gear-fractal%20aeon%20sword%7CStorm%7CWand%7C160%7C%3F%7C",
@@ -12095,7 +12166,12 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Published set-slot route; individual eligibility pending",
+        "route": "Aeon of Atavus; Masterpiece crafting alternative; off-school drops reported",
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/"
+      }
     },
     {
       "id": "gear-fraught%20archival%20ampul%7CStorm%7CAmulet%7C%3F%7C%3F%7C",
@@ -13163,13 +13239,13 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "set-level source corroboration; current item stats unverified",
+        "status": "Published set acquisition corroborated",
         "level": 60,
         "dropRestriction": "wizard school",
-        "route": "Sylster Glowstorm",
+        "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://www.swordroll.com/2019/03/waterworks-gear-guide-drops-wizard101-level-60.html"
+          "https://wizard404.com/scene-object/1451879",
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
         ]
       }
     },
@@ -13266,13 +13342,13 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "set-level source corroboration; current item stats unverified",
+        "status": "Published set acquisition corroborated",
         "level": 60,
         "dropRestriction": "wizard school",
-        "route": "Sylster Glowstorm",
+        "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://www.swordroll.com/2019/03/waterworks-gear-guide-drops-wizard101-level-60.html"
+          "https://wizard404.com/scene-object/1451879",
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
         ]
       }
     },
@@ -13363,13 +13439,13 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "set-level source corroboration; current item stats unverified",
+        "status": "Published set acquisition corroborated",
         "level": 60,
         "dropRestriction": "wizard school",
-        "route": "Luska Charmbeak; Sylster hat/chest exception unresolved",
+        "route": "Luska Charmbeak (direct); Waterworks Chest (second chance)",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://www.swordroll.com/2019/03/waterworks-gear-guide-drops-wizard101-level-60.html"
+          "https://wizard404.com/scene-object/1451879",
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
         ]
       }
     },
@@ -13586,13 +13662,13 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "set-level source corroboration; current item stats unverified",
+        "status": "Published set acquisition corroborated",
         "level": 60,
         "dropRestriction": "wizard school",
-        "route": "Sylster Glowstorm",
+        "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://www.swordroll.com/2019/03/waterworks-gear-guide-drops-wizard101-level-60.html"
+          "https://wizard404.com/scene-object/1451879",
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
         ]
       }
     },
@@ -13689,13 +13765,13 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "set-level source corroboration; current item stats unverified",
+        "status": "Published set acquisition corroborated",
         "level": 60,
         "dropRestriction": "wizard school",
-        "route": "Sylster Glowstorm",
+        "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://www.swordroll.com/2019/03/waterworks-gear-guide-drops-wizard101-level-60.html"
+          "https://wizard404.com/scene-object/1451879",
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
         ]
       }
     },
@@ -13786,13 +13862,13 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "set-level source corroboration; current item stats unverified",
+        "status": "Published set acquisition corroborated",
         "level": 60,
         "dropRestriction": "wizard school",
-        "route": "Luska Charmbeak; Sylster hat/chest exception unresolved",
+        "route": "Luska Charmbeak (direct); Waterworks Chest (second chance)",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://www.swordroll.com/2019/03/waterworks-gear-guide-drops-wizard101-level-60.html"
+          "https://wizard404.com/scene-object/1451879",
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
         ]
       }
     },
@@ -14236,13 +14312,13 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "set-level source corroboration; current item stats unverified",
+        "status": "Published set acquisition corroborated",
         "level": 60,
         "dropRestriction": "wizard school",
-        "route": "Luska Charmbeak; Sylster hat/chest exception unresolved",
+        "route": "Luska Charmbeak (direct); Waterworks Chest (second chance)",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://www.swordroll.com/2019/03/waterworks-gear-guide-drops-wizard101-level-60.html"
+          "https://wizard404.com/scene-object/1451879",
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
         ]
       }
     },
@@ -14333,13 +14409,13 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "set-level source corroboration; current item stats unverified",
+        "status": "Published set acquisition corroborated",
         "level": 60,
         "dropRestriction": "wizard school",
-        "route": "Luska Charmbeak; Sylster hat/chest exception unresolved",
+        "route": "Luska Charmbeak (direct); Waterworks Chest (second chance)",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://www.swordroll.com/2019/03/waterworks-gear-guide-drops-wizard101-level-60.html"
+          "https://wizard404.com/scene-object/1451879",
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
         ]
       }
     },
@@ -15261,7 +15337,12 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Published set-slot route; individual eligibility pending",
+        "route": "Aeon of Atavus; Masterpiece crafting alternative; off-school drops reported",
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/"
+      }
     },
     {
       "id": "gear-interstellar%20medic's%20band%7CUnknown%7CRing%7C%3F%7C%3F%7C",
@@ -16447,7 +16528,15 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Historical set guide; mode-specific item drops unresolved",
+        "route": "Hall of Heroes Challenge Mode for applicable drops; exact direct boss and chest routes require verification",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-dungeons-boss-guides/wizard101-challenge-mode/",
+          "https://akamaieu.wizard101.com/game/community/updatenotes/september2024"
+        ]
+      }
     },
     {
       "id": "gear-merciless%20balance%20wand%7CUnknown%7CWand%7C%3F%7C%3F%7C",
@@ -16473,7 +16562,15 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Historical set guide; mode-specific item drops unresolved",
+        "route": "Hall of Heroes Challenge Mode for applicable drops; exact direct boss and chest routes require verification",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-dungeons-boss-guides/wizard101-challenge-mode/",
+          "https://akamaieu.wizard101.com/game/community/updatenotes/september2024"
+        ]
+      }
     },
     {
       "id": "gear-merciless%20fire%20athame%7CFire%7CAthame%7C150%7C%3F%7C",
@@ -16564,7 +16661,15 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Historical set guide; mode-specific item drops unresolved",
+        "route": "Hall of Heroes Challenge Mode for applicable drops; exact direct boss and chest routes require verification",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-dungeons-boss-guides/wizard101-challenge-mode/",
+          "https://akamaieu.wizard101.com/game/community/updatenotes/september2024"
+        ]
+      }
     },
     {
       "id": "gear-merciless%20fire%20boots%7CFire%7CBoots%7C150%7C%3F%7C",
@@ -16655,7 +16760,15 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Historical set guide; mode-specific item drops unresolved",
+        "route": "Hall of Heroes Challenge Mode for applicable drops; exact direct boss and chest routes require verification",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-dungeons-boss-guides/wizard101-challenge-mode/",
+          "https://akamaieu.wizard101.com/game/community/updatenotes/september2024"
+        ]
+      }
     },
     {
       "id": "gear-merciless%20fire%20cap%7CFire%7CHat%7C150%7C%3F%7C",
@@ -16746,7 +16859,15 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Historical set guide; mode-specific item drops unresolved",
+        "route": "Hall of Heroes Challenge Mode for applicable drops; exact direct boss and chest routes require verification",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-dungeons-boss-guides/wizard101-challenge-mode/",
+          "https://akamaieu.wizard101.com/game/community/updatenotes/september2024"
+        ]
+      }
     },
     {
       "id": "gear-merciless%20fire%20clock%7CFire%7CRobe%7C150%7C%3F%7C",
@@ -16837,7 +16958,15 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Historical set guide; mode-specific item drops unresolved",
+        "route": "Hall of Heroes Challenge Mode for applicable drops; exact direct boss and chest routes require verification",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-dungeons-boss-guides/wizard101-challenge-mode/",
+          "https://akamaieu.wizard101.com/game/community/updatenotes/september2024"
+        ]
+      }
     },
     {
       "id": "gear-merciless%20fire%20deck%7CFire%7CDeck%7C150%7C%3F%7C",
@@ -16928,7 +17057,15 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Historical set guide; mode-specific item drops unresolved",
+        "route": "Hall of Heroes Challenge Mode for applicable drops; exact direct boss and chest routes require verification",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-dungeons-boss-guides/wizard101-challenge-mode/",
+          "https://akamaieu.wizard101.com/game/community/updatenotes/september2024"
+        ]
+      }
     },
     {
       "id": "gear-merciless%20fire%20ring%7CFire%7CRing%7C150%7C%3F%7C",
@@ -17026,7 +17163,15 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Historical set guide; mode-specific item drops unresolved",
+        "route": "Hall of Heroes Challenge Mode for applicable drops; exact direct boss and chest routes require verification",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-dungeons-boss-guides/wizard101-challenge-mode/",
+          "https://akamaieu.wizard101.com/game/community/updatenotes/september2024"
+        ]
+      }
     },
     {
       "id": "gear-merciless%20fire%20talisman%7CFire%7CAmulet%7C150%7C%3F%7C",
@@ -17117,7 +17262,15 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Historical set guide; mode-specific item drops unresolved",
+        "route": "Hall of Heroes Challenge Mode for applicable drops; exact direct boss and chest routes require verification",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-dungeons-boss-guides/wizard101-challenge-mode/",
+          "https://akamaieu.wizard101.com/game/community/updatenotes/september2024"
+        ]
+      }
     },
     {
       "id": "gear-merciless%20fire%20wand%7CFire%7CWand%7C150%7C%3F%7C",
@@ -17208,7 +17361,15 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Historical set guide; mode-specific item drops unresolved",
+        "route": "Hall of Heroes Challenge Mode for applicable drops; exact direct boss and chest routes require verification",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-dungeons-boss-guides/wizard101-challenge-mode/",
+          "https://akamaieu.wizard101.com/game/community/updatenotes/september2024"
+        ]
+      }
     },
     {
       "id": "gear-merciless%20life%20cloak%7CUnknown%7CRobe%7C%3F%7C%3F%7C",
@@ -17234,7 +17395,15 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Historical set guide; mode-specific item drops unresolved",
+        "route": "Hall of Heroes Challenge Mode for applicable drops; exact direct boss and chest routes require verification",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-dungeons-boss-guides/wizard101-challenge-mode/",
+          "https://akamaieu.wizard101.com/game/community/updatenotes/september2024"
+        ]
+      }
     },
     {
       "id": "gear-merciless%20storm%20athame%7CStorm%7CAthame%7C150%7C%3F%7C",
@@ -17332,7 +17501,15 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Historical set guide; mode-specific item drops unresolved",
+        "route": "Hall of Heroes Challenge Mode for applicable drops; exact direct boss and chest routes require verification",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-dungeons-boss-guides/wizard101-challenge-mode/",
+          "https://akamaieu.wizard101.com/game/community/updatenotes/september2024"
+        ]
+      }
     },
     {
       "id": "gear-merciless%20storm%20boots%7CStorm%7CBoots%7C150%7C%3F%7C",
@@ -17437,7 +17614,15 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Historical set guide; mode-specific item drops unresolved",
+        "route": "Hall of Heroes Challenge Mode for applicable drops; exact direct boss and chest routes require verification",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-dungeons-boss-guides/wizard101-challenge-mode/",
+          "https://akamaieu.wizard101.com/game/community/updatenotes/september2024"
+        ]
+      }
     },
     {
       "id": "gear-merciless%20storm%20cap%7CStorm%7CHat%7C150%7C%3F%7C",
@@ -17528,7 +17713,15 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Historical set guide; mode-specific item drops unresolved",
+        "route": "Hall of Heroes Challenge Mode for applicable drops; exact direct boss and chest routes require verification",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-dungeons-boss-guides/wizard101-challenge-mode/",
+          "https://akamaieu.wizard101.com/game/community/updatenotes/september2024"
+        ]
+      }
     },
     {
       "id": "gear-merciless%20storm%20clock%7CStorm%7CRobe%7C150%7C%3F%7C",
@@ -17619,7 +17812,15 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Historical set guide; mode-specific item drops unresolved",
+        "route": "Hall of Heroes Challenge Mode for applicable drops; exact direct boss and chest routes require verification",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-dungeons-boss-guides/wizard101-challenge-mode/",
+          "https://akamaieu.wizard101.com/game/community/updatenotes/september2024"
+        ]
+      }
     },
     {
       "id": "gear-merciless%20storm%20deck%7CStorm%7CDeck%7C150%7C%3F%7C",
@@ -17710,7 +17911,15 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Historical set guide; mode-specific item drops unresolved",
+        "route": "Hall of Heroes Challenge Mode for applicable drops; exact direct boss and chest routes require verification",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-dungeons-boss-guides/wizard101-challenge-mode/",
+          "https://akamaieu.wizard101.com/game/community/updatenotes/september2024"
+        ]
+      }
     },
     {
       "id": "gear-merciless%20storm%20ring%7CStorm%7CRing%7C150%7C%3F%7C",
@@ -17808,7 +18017,15 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Historical set guide; mode-specific item drops unresolved",
+        "route": "Hall of Heroes Challenge Mode for applicable drops; exact direct boss and chest routes require verification",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-dungeons-boss-guides/wizard101-challenge-mode/",
+          "https://akamaieu.wizard101.com/game/community/updatenotes/september2024"
+        ]
+      }
     },
     {
       "id": "gear-merciless%20storm%20talisman%7CStorm%7CAmulet%7C150%7C%3F%7C",
@@ -17899,7 +18116,15 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Historical set guide; mode-specific item drops unresolved",
+        "route": "Hall of Heroes Challenge Mode for applicable drops; exact direct boss and chest routes require verification",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-dungeons-boss-guides/wizard101-challenge-mode/",
+          "https://akamaieu.wizard101.com/game/community/updatenotes/september2024"
+        ]
+      }
     },
     {
       "id": "gear-merciless%20storm%20wand%7CStorm%7CWand%7C150%7C%3F%7C",
@@ -17997,7 +18222,15 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Historical set guide; mode-specific item drops unresolved",
+        "route": "Hall of Heroes Challenge Mode for applicable drops; exact direct boss and chest routes require verification",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-dungeons-boss-guides/wizard101-challenge-mode/",
+          "https://akamaieu.wizard101.com/game/community/updatenotes/september2024"
+        ]
+      }
     },
     {
       "id": "gear-milistaire's%20cloak%20of%20flux%7CUnknown%7CRobe%7C%3F%7C%3F%7C",
@@ -20376,9 +20609,9 @@
       "availability": null,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "published revised set-slot route; live confirmation pending",
-        "route": "Maxine Rockhoppiere",
-        "source": "https://wizard101folio.com/aeon-gear/"
+        "status": "Published set-slot route; individual eligibility pending",
+        "route": "Maxine Rockhoppierre; Masterpiece crafting alternative; off-school drops reported",
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/"
       }
     },
     {
@@ -20488,9 +20721,9 @@
       "availability": null,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "published revised set-slot route; live confirmation pending",
-        "route": "Rententen",
-        "source": "https://wizard101folio.com/aeon-gear/"
+        "status": "Published set-slot route; individual eligibility pending",
+        "route": "Rententen; Masterpiece crafting alternative; off-school drops reported",
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/"
       }
     },
     {
@@ -20590,7 +20823,12 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Published set-slot route; individual eligibility pending",
+        "route": "Dasein's Duelist; Masterpiece crafting alternative; off-school drops reported",
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/"
+      }
     },
     {
       "id": "gear-primordial%20aeon%20deck%7CFire%7CDeck%7C160%7C%3F%7C",
@@ -20681,7 +20919,12 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Published set-slot route; individual eligibility pending",
+        "route": "Don Manzana; Masterpiece crafting alternative; off-school drops reported",
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/"
+      }
     },
     {
       "id": "gear-primordial%20aeon%20helm%7CFire%7CHat%7C160%7C%3F%7C",
@@ -20780,7 +21023,12 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Published set-slot route; individual eligibility pending",
+        "route": "Aeon of Atavus; Masterpiece crafting alternative; off-school drops reported",
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/"
+      }
     },
     {
       "id": "gear-primordial%20aeon%20helm%7CFire%7CRobe%7C160%7C%3F%7C",
@@ -20871,7 +21119,13 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Historical identity/slot conflict; route is for robes generally, not this named item",
+        "route": "Aeon of Atavus; Masterpiece crafting alternative; off-school drops reported",
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/",
+        "identityConflict": true
+      }
     },
     {
       "id": "gear-primordial%20aeon%20ring%7CFire%7CRing%7C160%7C%3F%7C",
@@ -20970,7 +21224,12 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Published set-slot route; individual eligibility pending",
+        "route": "Dasein's Duelist; Masterpiece crafting alternative; off-school drops reported",
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/"
+      }
     },
     {
       "id": "gear-primordial%20aeon%20sword%7CFire%7CWand%7C160%7C%3F%7C",
@@ -21069,7 +21328,12 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Published set-slot route; individual eligibility pending",
+        "route": "Aeon of Atavus; Masterpiece crafting alternative; off-school drops reported",
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/"
+      }
     },
     {
       "id": "gear-quarterstaff%20of%20the%20cold%20fury%7CIce%7CWand%7C100%7C1%7C",
@@ -22272,13 +22536,13 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "set-level source corroboration; current item stats unverified",
+        "status": "Published set acquisition corroborated",
         "level": 60,
         "dropRestriction": "wizard school",
-        "route": "Sylster Glowstorm",
+        "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://www.swordroll.com/2019/03/waterworks-gear-guide-drops-wizard101-level-60.html"
+          "https://wizard404.com/scene-object/1451879",
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
         ]
       }
     },
@@ -22375,13 +22639,13 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "set-level source corroboration; current item stats unverified",
+        "status": "Published set acquisition corroborated",
         "level": 60,
         "dropRestriction": "wizard school",
-        "route": "Sylster Glowstorm",
+        "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://www.swordroll.com/2019/03/waterworks-gear-guide-drops-wizard101-level-60.html"
+          "https://wizard404.com/scene-object/1451879",
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
         ]
       }
     },
@@ -22472,13 +22736,13 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "set-level source corroboration; current item stats unverified",
+        "status": "Published set acquisition corroborated",
         "level": 60,
         "dropRestriction": "wizard school",
-        "route": "Luska Charmbeak; Sylster hat/chest exception unresolved",
+        "route": "Luska Charmbeak (direct); Waterworks Chest (second chance)",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://www.swordroll.com/2019/03/waterworks-gear-guide-drops-wizard101-level-60.html"
+          "https://wizard404.com/scene-object/1451879",
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
         ]
       }
     },
@@ -23686,13 +23950,13 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "set-level source corroboration; current item stats unverified",
+        "status": "Published set acquisition corroborated",
         "level": 60,
         "dropRestriction": "wizard school",
-        "route": "Sylster Glowstorm",
+        "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://www.swordroll.com/2019/03/waterworks-gear-guide-drops-wizard101-level-60.html"
+          "https://wizard404.com/scene-object/1451879",
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
         ]
       }
     },
@@ -23789,13 +24053,13 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "set-level source corroboration; current item stats unverified",
+        "status": "Published set acquisition corroborated",
         "level": 60,
         "dropRestriction": "wizard school",
-        "route": "Sylster Glowstorm",
+        "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://www.swordroll.com/2019/03/waterworks-gear-guide-drops-wizard101-level-60.html"
+          "https://wizard404.com/scene-object/1451879",
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
         ]
       }
     },
@@ -23886,13 +24150,13 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "set-level source corroboration; current item stats unverified",
+        "status": "Published set acquisition corroborated",
         "level": 60,
         "dropRestriction": "wizard school",
-        "route": "Luska Charmbeak; Sylster hat/chest exception unresolved",
+        "route": "Luska Charmbeak (direct); Waterworks Chest (second chance)",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://www.swordroll.com/2019/03/waterworks-gear-guide-drops-wizard101-level-60.html"
+          "https://wizard404.com/scene-object/1451879",
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
         ]
       }
     },
@@ -28062,7 +28326,10 @@
         "aeon": 4,
         "vanguard": 2
       },
-      "policy": "Historical fields retained. Verification entries are scoped reference corroboration, not current live-game certification."
+      "policy": "Historical fields retained; published reference checks are not live-game certification.",
+      "setRouteRecords": 62,
+      "individualReferenceRecords": 2,
+      "partialNumericRecords": 2
     }
   },
   "relatedMounts": [
