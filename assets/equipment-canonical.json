@@ -2284,7 +2284,18 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Avalon — Lost Maiden, Lamia, Red Cap",
+          "detail": null,
+          "source": "https://www.wizard404.com/mob/808315",
+          "status": "published route; individual current availability not confirmed",
+          "corroboration": [
+            "https://www.wizard404.com/mob/808309"
+          ]
+        }
+      ],
       "artwork": [
         {
           "path": "../assets/reference/energy/c30f49f92de82d12e9b85fb6add24872.png",
@@ -4837,7 +4848,18 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Avalon — Lost Maiden, Lamia, Red Cap",
+          "detail": null,
+          "source": "https://www.wizard404.com/mob/808315",
+          "status": "published route; individual current availability not confirmed",
+          "corroboration": [
+            "https://www.wizard404.com/mob/808309"
+          ]
+        }
+      ],
       "artwork": [
         {
           "path": "../assets/reference/energy/c30f49f92de82d12e9b85fb6add24872.png",
@@ -5827,7 +5849,18 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Bundle / drop",
+          "location": "Baconator Costume bundle; Waterworks — Sylster Glowstorm and second chance chest",
+          "detail": null,
+          "source": "https://wizard404.com/gear/346495",
+          "status": "published route; individual current availability not confirmed",
+          "corroboration": [
+            "https://www.wizard404.com/mob/439075"
+          ]
+        }
+      ],
       "artwork": [
         {
           "path": "../assets/reference/energy/bb74ca3928215728a8d425ac39d8ca8e.png",
@@ -10870,7 +10903,18 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Crafting",
+          "location": "Conatus, Novus — Luís Gurriel-Altuves",
+          "detail": null,
+          "source": "https://www.swordroll.com/2022/12/best-level-160-gear-novus-drops-crafting-wizard101.html",
+          "status": "published route; individual current availability not confirmed",
+          "corroboration": [
+            "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/"
+          ]
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -10895,7 +10939,18 @@
       "stats": [],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Crafting",
+          "location": "Conatus, Novus — Luís Gurriel-Altuves",
+          "detail": null,
+          "source": "https://www.swordroll.com/2022/12/best-level-160-gear-novus-drops-crafting-wizard101.html",
+          "status": "published route; individual current availability not confirmed",
+          "corroboration": [
+            "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/"
+          ]
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -17072,7 +17127,18 @@
       "stats": [],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Pack",
+          "location": "Keeper's Lore / Spellemental Pack; availability varies",
+          "detail": null,
+          "source": "https://www.wizard101.com/forum/ravenwood-commons/jade-gear-8ad6a4164a7b9808014ab24fe6034b3b",
+          "status": "published route; individual current availability not confirmed",
+          "corroboration": [
+            "https://finalbastion.com/wizard101-guides/w101-bundles-packs-guides/keepers-lore-pack-guide/"
+          ]
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -17372,7 +17438,18 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Avalon — Lost Maiden, Lamia, Red Cap",
+          "detail": null,
+          "source": "https://www.wizard404.com/mob/808315",
+          "status": "published route; individual current availability not confirmed",
+          "corroboration": [
+            "https://www.wizard404.com/mob/808309"
+          ]
+        }
+      ],
       "artwork": [
         {
           "path": "../assets/reference/energy/c30f49f92de82d12e9b85fb6add24872.png",
@@ -18960,7 +19037,16 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Telos, Lemuria — historical Hall of Heroes route; current direct drop and mode eligibility uncertain",
+          "detail": null,
+          "source": "https://www.swordroll.com/2021/12/wizard101-lemuria-level-150-best-gear-drop-guide.html",
+          "status": "published route; individual current availability not confirmed",
+          "corroboration": []
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -19928,7 +20014,16 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Telos, Lemuria — historical Hall of Heroes route; current direct drop and mode eligibility uncertain",
+          "detail": null,
+          "source": "https://www.swordroll.com/2021/12/wizard101-lemuria-level-150-best-gear-drop-guide.html",
+          "status": "published route; individual current availability not confirmed",
+          "corroboration": []
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -20483,7 +20578,18 @@
       "stats": [],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Pack",
+          "location": "Keeper's Lore / Spellemental Pack; availability varies",
+          "detail": null,
+          "source": "https://www.wizard101.com/forum/ravenwood-commons/jade-gear-8ad6a4164a7b9808014ab24fe6034b3b",
+          "status": "published route; individual current availability not confirmed",
+          "corroboration": [
+            "https://finalbastion.com/wizard101-guides/w101-bundles-packs-guides/keepers-lore-pack-guide/"
+          ]
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -24330,7 +24436,18 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Bundle / drop",
+          "location": "Baconator Costume bundle; Waterworks — Sylster Glowstorm and second chance chest",
+          "detail": null,
+          "source": "https://wizard404.com/gear/346493",
+          "status": "published route; individual current availability not confirmed",
+          "corroboration": [
+            "https://www.wizard404.com/mob/439075"
+          ]
+        }
+      ],
       "artwork": [
         {
           "path": "../assets/reference/energy/bb74ca3928215728a8d425ac39d8ca8e.png",
@@ -25816,7 +25933,16 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Bundle",
+          "location": "Spooky Carnival Bundle; availability varies",
+          "detail": null,
+          "source": "https://akamaieu.wizard101.com/game/spooky-carnival-bundle",
+          "status": "published route; individual current availability not confirmed",
+          "corroboration": []
+        }
+      ],
       "artwork": [],
       "sources": [
         {
@@ -26309,7 +26435,18 @@
       ],
       "sockets": [],
       "cards": [],
-      "acquisition": [],
+      "acquisition": [
+        {
+          "method": "Bundle / drop",
+          "location": "Baconator Costume bundle; Waterworks — Sylster Glowstorm and second chance chest",
+          "detail": null,
+          "source": "https://wizard404.com/gear/346494",
+          "status": "published route; individual current availability not confirmed",
+          "corroboration": [
+            "https://www.wizard404.com/mob/439075"
+          ]
+        }
+      ],
       "artwork": [
         {
           "path": "../assets/reference/energy/bb74ca3928215728a8d425ac39d8ca8e.png",
