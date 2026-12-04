@@ -1,6 +1,6 @@
 # Wizapedia — Future Content and Research
 
-Updated December 3, 2026. This is the single working register for remaining recovery, verification, research and website maintenance.
+Updated December 4, 2026. This is the single working register for remaining recovery, verification, research and website maintenance.
 
 ## Color legend
 
@@ -64,6 +64,7 @@ This compact index is part of the authoritative Research Register, not a separat
 | blocked | Needs evidence | Missing original exclusive-pet footnote | guides/pet-reference.html | If the original footnote is found in an older pet document, preserve its exact wording and send it to Jr; do not invent the missing explanation. |
 | completed | Approved and deployed | Image Collection Checklist | guides/image-collection-checklist.html | Management approved the checklist and related tracker corrections. Pages dynamic workflow run 47270175084 succeeded for revision 8c5fb81; direct live browsing was unavailable in this verification session. |
 | blocked | Needs current evidence | Unresolved spell and creature variants | categories/spell-conditions.html | Supply labeled current spell cards/hover effects or screenshots distinguishing creature variants when encountered; exact visual matches cannot be assumed. |
+| jr | Active | HOUSE-03 acquisition research | guides/housing-items.html | 622/766 location fields populated, including 148 provisional Monstrology encounter matches; 144 blank. Continue item-specific recipe, tapestry, decoration and game verification. |
 <!-- MANAGEMENT-DASHBOARD:END -->
 
 ## Phase 9 — authorized knowledge verification (December 3, 2026)
@@ -696,3 +697,25 @@ Player-facing cards now show only name, item type, acquisition locations and exi
 
 ### HOUSE-02 — supervisory rendering correction
 Management reported stale administrative cards on mobile. Prior correction workflow 47301127348 succeeded, but that does not prove the mobile browser received the corrected page. Updated actual shared renderer: no visible identifiers, no research panels or evidence labels, explicit Location field, singular item types where applicable, compact non-stretched cards with 64px desktop/60px mobile artwork, versioned catalog navigation and uncached versioned JSON request. Acampi Reedfist: Azteca, Cenote, Monstrology, corroborated by [creature record with guest recipe](https://wizard404.com/mob/684241), [historical player guest report](https://www.wizard101.com/forum/monstrology/what-is-your-most-prized-house-guest-8ad6a425663900b501664bf6e9471b9d) and official Monstrology guide. 289 records now have locations, 477 pending; no firsthand availability certification. Historical records and artwork retained. Live Pages URL inaccessible from web retrieval and local network DNS; no claim of actual live desktop/mobile rendering. Deployment independently checked separately. No private tracking changes.
+
+
+## HOUSE-03 — December 4 continuation audit
+
+Recovered revision 6a4edfe: 472/766 populated (61.6%), versus historical HOUSE-02 baseline 289/766. All existing locations retained. Revision bd6aac4 adds 148 exact-name house guest encounter cross-references, explicitly labeled recipe unconfirmed, plus official starter dorm and Babbage Basset recipe locations. 622/766 populated (81.2%); 144 blank; 148 of populated records are provisional encounter leads, not confirmed acquisition recipes. Original source placements and artwork retained. Existing canonical source fields had no further unused acquisition/location text among blank entries. Official Monstrology guide confirms general animus method, not every individual recipe. Final Bastion tapestry guide identified but full page unavailable in this research session. Original external documents not freshly inspected. No seasonal/retirement inference. Remaining research is not exhausted; HOUSE-03 remains active. Dashboard reads this register directly. Deployment and browser inspection require separate verification.
+
+| Category | Initial populated / total | Current populated / total |
+| --- | --- | --- |
+| Wall coverings / flooring (unclassified) | 54/55 (98.2%) | 54/55 (98.2%) |
+| Flooring | 9/11 (81.8%) | 9/11 (81.8%) |
+| Wallpaper | 9/10 (90.0%) | 9/10 (90.0%) |
+| House guests | 1/167 (0.6%) | 150/167 (89.8%) |
+| Decorations | 70/135 (51.9%) | 70/135 (51.9%) |
+| Plants | 32/32 (100.0%) | 32/32 (100.0%) |
+| Furniture | 193/193 (100.0%) | 193/193 (100.0%) |
+| Outdoor | 84/84 (100.0%) | 84/84 (100.0%) |
+| Storage and utilities | 6/6 (100.0%) | 6/6 (100.0%) |
+| Tapestries | 3/54 (5.6%) | 3/54 (5.6%) |
+| Games | 10/17 (58.8%) | 10/17 (58.8%) |
+| Dormitories | 0/1 (0.0%) | 1/1 (100.0%) |
+| Houses | 0/1 (0.0%) | 0/1 (0.0%) |
+| Music | 1/1 (100.0%) | 1/1 (100.0%) |
