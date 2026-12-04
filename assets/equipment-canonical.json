@@ -49335,8 +49335,46 @@
       "set": "Vanguard",
       "tier": null,
       "variant": null,
-      "stats": [],
-      "sockets": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489461",
+          "status": "complete published numerical summary",
+          "values": [
+            {
+              "label": "Balance Damage",
+              "value": 18,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Balance Critical",
+              "value": 75,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Balance Pip Conversion",
+              "value": 260,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [
+        {
+          "shape": "Square",
+          "kind": "jewel",
+          "locked": true,
+          "source": "https://www.wizard404.com/gear/1489461"
+        }
+      ],
       "cards": [],
       "acquisition": [
         {
@@ -49345,6 +49383,27 @@
           "detail": "Named boss drop listing; individual conditions pending.",
           "source": "https://www.wizard404.com/mob/1502509",
           "status": "published named boss drop list"
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn; The Devourer",
+          "source": "https://www.wizard404.com/gear/1489461",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Individual recipe listed; quantities pending",
+          "source": "https://www.wizard404.com/gear/1489461",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Second chance chest",
+          "location": "Catacombs",
+          "detail": "Devourer's Chest",
+          "source": "https://www.wizard404.com/gear/1489461",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -49353,10 +49412,36 @@
           "page": "https://www.wizard404.com/mob/1502509",
           "raw": "Vanguard's Balanced Sword",
           "status": "published named boss drop list"
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489461",
+          "raw": "Vanguard's Balanced Sword",
+          "status": "individual published item reference"
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "status": "Complete published base-stat profile",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489461",
+        "sources": [
+          "https://www.wizard404.com/gear/1489461"
+        ],
+        "baseStats": [
+          "Balance Damage +18%",
+          "Balance Critical +75",
+          "Balance Pip Conversion +260",
+          "Starting Power Pip +1"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "Five granted cards; identities unresolved. No May Cast or item set bonus. Locked square socket: Grandmaster Socket Wrench or 150 crowns."
+      }
     },
     {
       "id": "gear-vanguard's%20balanced%20dagger%7CBalance%7CAthame%7C130%7C%3F%7C",
@@ -49559,8 +49644,46 @@
       "set": "Vanguard",
       "tier": null,
       "variant": null,
-      "stats": [],
-      "sockets": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489460",
+          "status": "complete published numerical summary",
+          "values": [
+            {
+              "label": "Death Damage",
+              "value": 18,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Death Critical",
+              "value": 75,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Death Pip Conversion",
+              "value": 260,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [
+        {
+          "shape": "Square",
+          "kind": "jewel",
+          "locked": true,
+          "source": "https://www.wizard404.com/gear/1489460"
+        }
+      ],
       "cards": [],
       "acquisition": [
         {
@@ -49569,6 +49692,27 @@
           "detail": "Named boss drop listing; individual conditions pending.",
           "source": "https://www.wizard404.com/mob/1502509",
           "status": "published named boss drop list"
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn; The Devourer",
+          "source": "https://www.wizard404.com/gear/1489460",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Individual recipe listed; quantities pending",
+          "source": "https://www.wizard404.com/gear/1489460",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Second chance chest",
+          "location": "Catacombs",
+          "detail": "Devourer's Chest",
+          "source": "https://www.wizard404.com/gear/1489460",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -49577,10 +49721,36 @@
           "page": "https://www.wizard404.com/mob/1502509",
           "raw": "Vanguard's Deadly Sword",
           "status": "published named boss drop list"
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489460",
+          "raw": "Vanguard's Deadly Sword",
+          "status": "individual published item reference"
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "status": "Complete published base-stat profile",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489460",
+        "sources": [
+          "https://www.wizard404.com/gear/1489460"
+        ],
+        "baseStats": [
+          "Death Damage +18%",
+          "Death Critical +75",
+          "Death Pip Conversion +260",
+          "Starting Power Pip +1"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "Five granted cards; identities unresolved. No May Cast or item set bonus. Locked square socket: Grandmaster Socket Wrench or 150 crowns."
+      }
     },
     {
       "id": "gear-vanguard's%20deadly%20dagger%7CDeath%7CAthame%7C130%7C%3F%7C",
@@ -49751,8 +49921,46 @@
       "set": "Vanguard",
       "tier": null,
       "variant": null,
-      "stats": [],
-      "sockets": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489455",
+          "status": "complete published numerical summary",
+          "values": [
+            {
+              "label": "Fire Damage",
+              "value": 21,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Fire Critical",
+              "value": 79,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Fire Pip Conversion",
+              "value": 260,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [
+        {
+          "shape": "Square",
+          "kind": "jewel",
+          "locked": true,
+          "source": "https://www.wizard404.com/gear/1489455"
+        }
+      ],
       "cards": [],
       "acquisition": [
         {
@@ -49761,6 +49969,27 @@
           "detail": "Named boss drop listing; individual conditions pending.",
           "source": "https://www.wizard404.com/mob/1502509",
           "status": "published named boss drop list"
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn; The Devourer",
+          "source": "https://www.wizard404.com/gear/1489455",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Individual recipe listed; quantities pending",
+          "source": "https://www.wizard404.com/gear/1489455",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Second chance chest",
+          "location": "Catacombs",
+          "detail": "Devourer's Chest",
+          "source": "https://www.wizard404.com/gear/1489455",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -49769,10 +49998,36 @@
           "page": "https://www.wizard404.com/mob/1502509",
           "raw": "Vanguard's Fiery Sword",
           "status": "published named boss drop list"
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489455",
+          "raw": "Vanguard's Fiery Sword",
+          "status": "individual published item reference"
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "status": "Complete published base-stat profile",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489455",
+        "sources": [
+          "https://www.wizard404.com/gear/1489455"
+        ],
+        "baseStats": [
+          "Fire Damage +21%",
+          "Fire Critical +79",
+          "Fire Pip Conversion +260",
+          "Starting Power Pip +1"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "Five granted cards; identities unresolved. No May Cast or item set bonus. Locked square socket: Grandmaster Socket Wrench or 150 crowns."
+      }
     },
     {
       "id": "gear-vanguard's%20fiery%20dagger%7CFire%7CAthame%7C130%7C%3F%7C",
