@@ -67827,8 +67827,46 @@
       "set": "Vanguard",
       "tier": null,
       "variant": null,
-      "stats": [],
-      "sockets": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489458",
+          "status": "complete published numerical summary",
+          "values": [
+            {
+              "label": "Myth Damage",
+              "value": 19,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Myth Critical",
+              "value": 77,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Myth Pip Conversion",
+              "value": 260,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [
+        {
+          "shape": "Square",
+          "kind": "jewel",
+          "locked": true,
+          "source": "https://www.wizard404.com/gear/1489458"
+        }
+      ],
       "cards": [],
       "acquisition": [
         {
@@ -67844,6 +67882,27 @@
           "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
           "source": "https://www.wizard404.com/reagent/1479460",
           "status": "published recipe usage listing"
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn; The Devourer",
+          "source": "https://www.wizard404.com/gear/1489458",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Individual recipe listed; quantities pending",
+          "source": "https://www.wizard404.com/gear/1489458",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Second chance chest",
+          "location": "Catacombs",
+          "detail": "Devourer's Chest",
+          "source": "https://www.wizard404.com/gear/1489458",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -67857,10 +67916,36 @@
           "page": "https://www.wizard404.com/reagent/1479460",
           "raw": "Vanguard's Mythic Sword",
           "status": "published recipe usage listing"
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489458",
+          "raw": "Vanguard's Mythic Sword",
+          "status": "individual published item reference"
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "status": "Complete published base-stat profile",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489458",
+        "sources": [
+          "https://www.wizard404.com/gear/1489458"
+        ],
+        "baseStats": [
+          "Myth Damage +19%",
+          "Myth Critical +77",
+          "Myth Pip Conversion +260",
+          "Starting Power Pip +1"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "Five granted cards; identities unresolved. No May Cast or item set bonus. Locked square socket: Grandmaster Socket Wrench or 150 crowns. Vendor identity and recipe quantities pending."
+      }
     },
     {
       "id": "gear-vanguard's%20mythic%20dagger%7CMyth%7CAthame%7C130%7C%3F%7C",
@@ -68091,8 +68176,46 @@
       "set": "Vanguard",
       "tier": null,
       "variant": null,
-      "stats": [],
-      "sockets": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489456",
+          "status": "complete published numerical summary",
+          "values": [
+            {
+              "label": "Ice Damage",
+              "value": 17,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Ice Critical",
+              "value": 74,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Ice Pip Conversion",
+              "value": 260,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [
+        {
+          "shape": "Square",
+          "kind": "jewel",
+          "locked": true,
+          "source": "https://www.wizard404.com/gear/1489456"
+        }
+      ],
       "cards": [],
       "acquisition": [
         {
@@ -68108,6 +68231,27 @@
           "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
           "source": "https://www.wizard404.com/reagent/1479460",
           "status": "published recipe usage listing"
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn; The Devourer",
+          "source": "https://www.wizard404.com/gear/1489456",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Individual recipe listed; quantities pending",
+          "source": "https://www.wizard404.com/gear/1489456",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Second chance chest",
+          "location": "Catacombs",
+          "detail": "Devourer's Chest",
+          "source": "https://www.wizard404.com/gear/1489456",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -68121,10 +68265,36 @@
           "page": "https://www.wizard404.com/reagent/1479460",
           "raw": "Vanguard's Icy Sword",
           "status": "published recipe usage listing"
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489456",
+          "raw": "Vanguard's Icy Sword",
+          "status": "individual published item reference"
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "status": "Complete published base-stat profile",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489456",
+        "sources": [
+          "https://www.wizard404.com/gear/1489456"
+        ],
+        "baseStats": [
+          "Ice Damage +17%",
+          "Ice Critical +74",
+          "Ice Pip Conversion +260",
+          "Starting Power Pip +1"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "Five granted cards; identities unresolved. No May Cast or item set bonus. Locked square socket: Grandmaster Socket Wrench or 150 crowns. Vendor identity and recipe quantities pending."
+      }
     },
     {
       "id": "gear-vanguard's%20icy%20dagger%7CIce%7CAthame%7C130%7C%3F%7C",
@@ -68399,8 +68569,46 @@
       "set": "Vanguard",
       "tier": null,
       "variant": null,
-      "stats": [],
-      "sockets": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489459",
+          "status": "complete published numerical summary",
+          "values": [
+            {
+              "label": "Life Damage",
+              "value": 17,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Life Critical",
+              "value": 74,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Life Pip Conversion",
+              "value": 260,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [
+        {
+          "shape": "Square",
+          "kind": "jewel",
+          "locked": true,
+          "source": "https://www.wizard404.com/gear/1489459"
+        }
+      ],
       "cards": [],
       "acquisition": [
         {
@@ -68416,6 +68624,27 @@
           "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
           "source": "https://www.wizard404.com/reagent/1479460",
           "status": "published recipe usage listing"
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn; The Devourer",
+          "source": "https://www.wizard404.com/gear/1489459",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Individual recipe listed; quantities pending",
+          "source": "https://www.wizard404.com/gear/1489459",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Second chance chest",
+          "location": "Catacombs",
+          "detail": "Devourer's Chest",
+          "source": "https://www.wizard404.com/gear/1489459",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -68429,10 +68658,36 @@
           "page": "https://www.wizard404.com/reagent/1479460",
           "raw": "Vanguard's Vibrant Sword",
           "status": "published recipe usage listing"
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489459",
+          "raw": "Vanguard's Vibrant Sword",
+          "status": "individual published item reference"
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "status": "Complete published base-stat profile",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489459",
+        "sources": [
+          "https://www.wizard404.com/gear/1489459"
+        ],
+        "baseStats": [
+          "Life Damage +17%",
+          "Life Critical +74",
+          "Life Pip Conversion +260",
+          "Starting Power Pip +1"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "Five granted cards; identities unresolved. No May Cast or item set bonus. Locked square socket: Grandmaster Socket Wrench or 150 crowns. Vendor identity and recipe quantities pending."
+      }
     },
     {
       "id": "gear-vanguard's%20vibrant%20dagger%7CLife%7CAthame%7C130%7C%3F%7C",
@@ -68707,8 +68962,46 @@
       "set": "Vanguard",
       "tier": null,
       "variant": null,
-      "stats": [],
-      "sockets": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489457",
+          "status": "complete published numerical summary",
+          "values": [
+            {
+              "label": "Storm Damage",
+              "value": 19,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Storm Critical",
+              "value": 86,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Storm Pip Conversion",
+              "value": 260,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [
+        {
+          "shape": "Square",
+          "kind": "jewel",
+          "locked": true,
+          "source": "https://www.wizard404.com/gear/1489457"
+        }
+      ],
       "cards": [],
       "acquisition": [
         {
@@ -68724,6 +69017,27 @@
           "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
           "source": "https://www.wizard404.com/reagent/1479460",
           "status": "published recipe usage listing"
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn; The Devourer",
+          "source": "https://www.wizard404.com/gear/1489457",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Individual recipe listed; quantities pending",
+          "source": "https://www.wizard404.com/gear/1489457",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Second chance chest",
+          "location": "Catacombs",
+          "detail": "Devourer's Chest",
+          "source": "https://www.wizard404.com/gear/1489457",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -68737,10 +69051,36 @@
           "page": "https://www.wizard404.com/reagent/1479460",
           "raw": "Vanguard's Shocking Sword",
           "status": "published recipe usage listing"
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489457",
+          "raw": "Vanguard's Shocking Sword",
+          "status": "individual published item reference"
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "status": "Complete published base-stat profile",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489457",
+        "sources": [
+          "https://www.wizard404.com/gear/1489457"
+        ],
+        "baseStats": [
+          "Storm Damage +19%",
+          "Storm Critical +86",
+          "Storm Pip Conversion +260",
+          "Starting Power Pip +1"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "Five granted cards; identities unresolved. No May Cast or item set bonus. Locked square socket: Grandmaster Socket Wrench or 150 crowns. Vendor identity and recipe quantities pending."
+      }
     },
     {
       "id": "gear-vanguard's%20shocking%20dagger%7CStorm%7CAthame%7C130%7C%3F%7C",
@@ -69015,8 +69355,46 @@
       "set": "Vanguard",
       "tier": null,
       "variant": null,
-      "stats": [],
-      "sockets": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489462",
+          "status": "complete published numerical summary",
+          "values": [
+            {
+              "label": "Universal Damage",
+              "value": 8,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Critical",
+              "value": 78,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Universal Pip Conversion",
+              "value": 130,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [
+        {
+          "shape": "Square",
+          "kind": "jewel",
+          "locked": true,
+          "source": "https://www.wizard404.com/gear/1489462"
+        }
+      ],
       "cards": [],
       "acquisition": [
         {
@@ -69032,6 +69410,27 @@
           "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
           "source": "https://www.wizard404.com/reagent/1479460",
           "status": "published recipe usage listing"
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn; The Devourer",
+          "source": "https://www.wizard404.com/gear/1489462",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Individual recipe listed; quantities pending",
+          "source": "https://www.wizard404.com/gear/1489462",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Second chance chest",
+          "location": "Catacombs",
+          "detail": "Devourer's Chest",
+          "source": "https://www.wizard404.com/gear/1489462",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -69045,10 +69444,36 @@
           "page": "https://www.wizard404.com/reagent/1479460",
           "raw": "Dragonspyre Vanguard Sword",
           "status": "published recipe usage listing"
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489462",
+          "raw": "Dragonspyre Vanguard Sword",
+          "status": "individual published item reference"
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "status": "Complete published base-stat profile",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489462",
+        "sources": [
+          "https://www.wizard404.com/gear/1489462"
+        ],
+        "baseStats": [
+          "Universal Damage +8%",
+          "Universal Critical +78",
+          "Universal Pip Conversion +130",
+          "Starting Power Pip +1"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "Five granted cards; identities unresolved. No May Cast or item set bonus. Locked square socket: Grandmaster Socket Wrench or 150 crowns. Vendor identity and recipe quantities pending."
+      }
     },
     {
       "id": "gear-dragonspyre%20vanguard's%20dagger%7CUniversal%7CAthame%7C130%7C%3F%7C",
