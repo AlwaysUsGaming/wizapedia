@@ -37,7 +37,7 @@ This compact index is part of the authoritative Research Register, not a separat
 <!-- MANAGEMENT-DASHBOARD:BEGIN -->
 | Group | Status | Assignment | Reference | Next step |
 | --- | --- | --- | --- | --- |
-| management | Active | Collect reference images | guides/image-collection-checklist.html | Use the unified checklist for creature portraits, current Spell Conditions, optional Cantrip maps and documented World Guide illustration gaps. Check collected images locally and submit them through the existing inbox. |
+| management | Active | Collect reference images |  | Use the Image Collection Checklist above for creature portraits, current Spell Conditions, optional Cantrip maps and documented World Guide illustration gaps. Check collected images locally and submit them through the existing inbox. |
 | management | Awaiting inspection | Inspect remaining reference pages | guides/raids.html | Open Raids and Spell Conditions from the homepage; check readability, artwork and working reference links, then approve or report exact defects. Inspect the new collection checklists and dashboard as well. |
 | management | Deferred / optional | Record encounter observations | worlds/ahmarra.html | During gameplay, record boss name, round, cheat trigger and puzzle answer in Ahmarra or disputed encounters (Dasein, Grave Goliath, Maycast triggers and Dreamstone spawns) so Jr can distinguish observed mechanics from historical notes. |
 | jr | Waiting for supplied images | Integrate reference images |  | Match supplied screenshots to canonical creature, map, spell condition or world-guide requirement; preserve originals and provenance, and mark verified incorporation in the relevant source. Do not search third-party artwork. |
