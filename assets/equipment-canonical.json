@@ -2822,6 +2822,13 @@
           "detail": "Malistaire the Undying, Shane von Shane",
           "source": "https://www.swordroll.com/2019/06/darkmoor-gear-drop-guide-wizard101.html",
           "status": "published set/slot route; individual live drop not confirmed"
+        },
+        {
+          "method": "Drop",
+          "location": "Castle Darkmoor",
+          "detail": "Shane von Shane",
+          "source": "https://www.wizard404.com/gear/1338057",
+          "status": "published individual route; other historical routes not independently confirmed"
         }
       ],
       "artwork": [
@@ -2846,7 +2853,31 @@
       "availability": null,
       "levelEvidence": "original artwork",
       "auctionable": false,
-      "itemCardIconCount": 1
+      "itemCardIconCount": 1,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; historical shadow pip chance preserved separately",
+        "identity": "Death-only; level 100+; Robe",
+        "itemSource": "https://www.wizard404.com/gear/1338057",
+        "sources": [
+          "https://www.wizard404.com/gear/1338057"
+        ],
+        "baseStats": [
+          "Health +693",
+          "Power pip chance +7%",
+          "Shadow pip rating +10",
+          "Death damage +16%",
+          "Death critical +90",
+          "Death accuracy +12%",
+          "Universal resist +11%"
+        ],
+        "statCoverage": {
+          "shown": 7,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "Granted card section present; identity unresolved; no pins or may cast listed. Socket status unresolved."
+      }
     },
     {
       "id": "gear-boots%20of%20carpathesian%20fury%7CFire%7CBoots%7C100%7C2%7C",
@@ -2967,14 +2998,15 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Individual identity and five base statistics corroborated; full statistics pending",
+        "status": "Complete published base-stat profile; socket status unresolved",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://wizard101folio.com/waterworks-wizard101/"
+          "https://wizard101folio.com/waterworks-wizard101/",
+          "https://www.wizard404.com/gear/455372"
         ],
         "identity": "Life-only; level 60+; Boots",
         "itemSource": "https://www.wizard404.com/gear/455372",
@@ -2983,15 +3015,17 @@
           "Life damage +15%",
           "Power pip chance +8%",
           "Universal block +27",
-          "Universal resist +6%"
+          "Universal resist +6%",
+          "Incoming Healing +5%"
         ],
         "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
         "statCoverage": {
-          "shown": 5,
-          "omitted": 1,
-          "complete": false
+          "shown": 6,
+          "omitted": 0,
+          "complete": true
         },
-        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification.",
+        "statRetrieval": "Indexed item-page text exposes omitted fields; values match original historical item artwork. No live game inspection."
       }
     },
     {
@@ -3081,13 +3115,14 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Individual identity and five base statistics corroborated; full statistics pending",
+        "status": "Complete published base-stat profile; socket status unresolved",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
+          "https://www.wizard404.com/gear/455368"
         ],
         "identity": "Balance-only; level 60+; Boots",
         "itemSource": "https://www.wizard404.com/gear/455368",
@@ -3096,14 +3131,16 @@
           "Balance damage +14%",
           "Power pip chance +8%",
           "Universal block +27",
-          "Universal resist +7%"
+          "Universal resist +7%",
+          "Incoming Healing +4%"
         ],
         "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
         "statCoverage": {
-          "shown": 5,
-          "omitted": 1,
-          "complete": false
-        }
+          "shown": 6,
+          "omitted": 0,
+          "complete": true
+        },
+        "statRetrieval": "Indexed item-page text exposes omitted fields; values match original historical item artwork. No live game inspection."
       }
     },
     {
@@ -3507,14 +3544,15 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Individual identity and five base statistics corroborated; full statistics pending",
+        "status": "Complete published base-stat profile; socket status unresolved",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://wizard101folio.com/waterworks-wizard101/"
+          "https://wizard101folio.com/waterworks-wizard101/",
+          "https://www.wizard404.com/gear/455365"
         ],
         "identity": "Life-only; level 60+; Robe",
         "itemSource": "https://www.wizard404.com/gear/455365",
@@ -3523,15 +3561,18 @@
           "Life damage +21%",
           "Power pip chance +8%",
           "Life critical +31",
-          "Universal block +13"
+          "Universal block +13",
+          "Universal Resistance +12%",
+          "Incoming Healing +3%"
         ],
         "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
         "statCoverage": {
-          "shown": 5,
-          "omitted": 2,
-          "complete": false
+          "shown": 7,
+          "omitted": 0,
+          "complete": true
         },
-        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification.",
+        "statRetrieval": "Indexed item-page text exposes omitted fields; values match original historical item artwork. No live game inspection."
       }
     },
     {
@@ -3627,13 +3668,14 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Individual identity and five base statistics corroborated; full statistics pending",
+        "status": "Complete published base-stat profile; socket status unresolved",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
+          "https://www.wizard404.com/gear/455361"
         ],
         "identity": "Balance-only; level 60+; Robe",
         "itemSource": "https://www.wizard404.com/gear/455361",
@@ -3642,14 +3684,17 @@
           "Balance damage +21%",
           "Power pip chance +8%",
           "Balance critical +30",
-          "Universal block +13"
+          "Universal block +13",
+          "Universal Resistance +12%",
+          "Incoming Healing +3%"
         ],
         "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
         "statCoverage": {
-          "shown": 5,
-          "omitted": 2,
-          "complete": false
-        }
+          "shown": 7,
+          "omitted": 0,
+          "complete": true
+        },
+        "statRetrieval": "Indexed item-page text exposes omitted fields; values match original historical item artwork. No live game inspection."
       }
     },
     {
@@ -5643,6 +5688,13 @@
           "detail": "Malistaire the Undying, Shane von Shane (Graveyard); Spirit of Darkmoor (Upper Halls)",
           "source": "https://www.swordroll.com/2019/06/darkmoor-gear-drop-guide-wizard101.html",
           "status": "published set/slot route; individual live drop not confirmed"
+        },
+        {
+          "method": "Drop",
+          "location": "Castle Darkmoor",
+          "detail": "Spirit of Darkmoor",
+          "source": "https://www.wizard404.com/gear/1330973",
+          "status": "published individual route; other historical routes not independently confirmed"
         }
       ],
       "artwork": [
@@ -5667,7 +5719,32 @@
       "availability": null,
       "levelEvidence": "original artwork",
       "auctionable": false,
-      "itemCardIconCount": null
+      "itemCardIconCount": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; historical shadow pip chance preserved separately",
+        "identity": "Death-only; level 100+; Hat",
+        "itemSource": "https://www.wizard404.com/gear/1330973",
+        "sources": [
+          "https://www.wizard404.com/gear/1330973"
+        ],
+        "baseStats": [
+          "Health +440",
+          "Power pip chance +10%",
+          "Shadow pip rating +10",
+          "Death damage +13%",
+          "Shadow damage +3%",
+          "Universal pierce +3%",
+          "Death critical +141",
+          "Universal resist +9%"
+        ],
+        "statCoverage": {
+          "shown": 8,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, item cards or may cast listed; socket status unresolved."
+      }
     },
     {
       "id": "gear-death%20seeker's%20talisman%7CDeath%7CAmulet%7C100%7C2%7C",
@@ -12495,14 +12572,15 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Individual identity and five base statistics corroborated; full statistics pending",
+        "status": "Complete published base-stat profile; socket status unresolved",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://wizard101folio.com/waterworks-wizard101/"
+          "https://wizard101folio.com/waterworks-wizard101/",
+          "https://www.wizard404.com/gear/455370"
         ],
         "identity": "Fire-only; level 60+; Boots",
         "itemSource": "https://www.wizard404.com/gear/455370",
@@ -12511,15 +12589,17 @@
           "Fire damage +14%",
           "Universal accuracy +5%",
           "Universal block +27",
-          "Universal resist +8%"
+          "Universal resist +8%",
+          "Incoming Healing +5%"
         ],
         "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
         "statCoverage": {
-          "shown": 5,
-          "omitted": 1,
-          "complete": false
+          "shown": 6,
+          "omitted": 0,
+          "complete": true
         },
-        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification.",
+        "statRetrieval": "Indexed item-page text exposes omitted fields; values match original historical item artwork. No live game inspection."
       }
     },
     {
@@ -12615,14 +12695,15 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Individual identity and five base statistics corroborated; full statistics pending",
+        "status": "Complete published base-stat profile; socket status unresolved",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://wizard101folio.com/waterworks-wizard101/"
+          "https://wizard101folio.com/waterworks-wizard101/",
+          "https://www.wizard404.com/gear/455363"
         ],
         "identity": "Fire-only; level 60+; Robe",
         "itemSource": "https://www.wizard404.com/gear/455363",
@@ -12631,15 +12712,18 @@
           "Fire damage +18%",
           "Universal accuracy +8%",
           "Fire critical +37",
-          "Universal block +13"
+          "Universal block +13",
+          "Universal Resistance +12%",
+          "Incoming Healing +5%"
         ],
         "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
         "statCoverage": {
-          "shown": 5,
-          "omitted": 2,
-          "complete": false
+          "shown": 7,
+          "omitted": 0,
+          "complete": true
         },
-        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification.",
+        "statRetrieval": "Indexed item-page text exposes omitted fields; values match original historical item artwork. No live game inspection."
       }
     },
     {
@@ -12729,14 +12813,15 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Individual identity and five base statistics corroborated; full statistics pending",
+        "status": "Complete published base-stat profile; socket status unresolved",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Luska Charmbeak (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://wizard101folio.com/waterworks-wizard101/"
+          "https://wizard101folio.com/waterworks-wizard101/",
+          "https://www.wizard404.com/gear/455356"
         ],
         "identity": "Fire-only; level 60+; Hat",
         "itemSource": "https://www.wizard404.com/gear/455356",
@@ -12745,15 +12830,17 @@
           "Fire damage +16%",
           "Universal accuracy +6%",
           "Fire critical +77",
-          "Universal resist +9%"
+          "Universal resist +9%",
+          "Incoming Healing +5%"
         ],
         "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
         "statCoverage": {
-          "shown": 5,
-          "omitted": 1,
-          "complete": false
+          "shown": 6,
+          "omitted": 0,
+          "complete": true
         },
-        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification.",
+        "statRetrieval": "Indexed item-page text exposes omitted fields; values match original historical item artwork. No live game inspection."
       }
     },
     {
@@ -14723,14 +14810,15 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Individual identity and five base statistics corroborated; full statistics pending",
+        "status": "Complete published base-stat profile; socket status unresolved",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://wizard101folio.com/waterworks-wizard101/"
+          "https://wizard101folio.com/waterworks-wizard101/",
+          "https://www.wizard404.com/gear/455371"
         ],
         "identity": "Ice-only; level 60+; Boots",
         "itemSource": "https://www.wizard404.com/gear/455371",
@@ -14739,15 +14827,17 @@
           "Ice damage +8%",
           "Universal accuracy +3%",
           "Universal block +27",
-          "Universal resist +10%"
+          "Universal resist +10%",
+          "Incoming Healing +5%"
         ],
         "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
         "statCoverage": {
-          "shown": 5,
-          "omitted": 1,
-          "complete": false
+          "shown": 6,
+          "omitted": 0,
+          "complete": true
         },
-        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification.",
+        "statRetrieval": "Indexed item-page text exposes omitted fields; values match original historical item artwork. No live game inspection."
       }
     },
     {
@@ -14843,14 +14933,15 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Individual identity and five base statistics corroborated; full statistics pending",
+        "status": "Complete published base-stat profile; socket status unresolved",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://wizard101folio.com/waterworks-wizard101/"
+          "https://wizard101folio.com/waterworks-wizard101/",
+          "https://www.wizard404.com/gear/455364"
         ],
         "identity": "Ice-only; level 60+; Robe",
         "itemSource": "https://www.wizard404.com/gear/455364",
@@ -14859,15 +14950,18 @@
           "Ice damage +14%",
           "Universal accuracy +3%",
           "Ice critical +27",
-          "Universal block +18"
+          "Universal block +18",
+          "Universal Resistance +12%",
+          "Incoming Healing +5%"
         ],
         "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
         "statCoverage": {
-          "shown": 5,
-          "omitted": 2,
-          "complete": false
+          "shown": 7,
+          "omitted": 0,
+          "complete": true
         },
-        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification.",
+        "statRetrieval": "Indexed item-page text exposes omitted fields; values match original historical item artwork. No live game inspection."
       }
     },
     {
@@ -14957,14 +15051,15 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Individual identity and five base statistics corroborated; full statistics pending",
+        "status": "Complete published base-stat profile; socket status unresolved",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Luska Charmbeak (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://wizard101folio.com/waterworks-wizard101/"
+          "https://wizard101folio.com/waterworks-wizard101/",
+          "https://www.wizard404.com/gear/455357"
         ],
         "identity": "Ice-only; level 60+; Hat",
         "itemSource": "https://www.wizard404.com/gear/455357",
@@ -14973,15 +15068,17 @@
           "Ice damage +12%",
           "Universal accuracy +3%",
           "Ice critical +53",
-          "Universal resist +12%"
+          "Universal resist +12%",
+          "Incoming Healing +5%"
         ],
         "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
         "statCoverage": {
-          "shown": 5,
-          "omitted": 1,
-          "complete": false
+          "shown": 6,
+          "omitted": 0,
+          "complete": true
         },
-        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification.",
+        "statRetrieval": "Indexed item-page text exposes omitted fields; values match original historical item artwork. No live game inspection."
       }
     },
     {
@@ -15205,14 +15302,15 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Individual identity and five base statistics corroborated; full statistics pending",
+        "status": "Complete published base-stat profile; socket status unresolved",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://wizard101folio.com/waterworks-wizard101/"
+          "https://wizard101folio.com/waterworks-wizard101/",
+          "https://www.wizard404.com/gear/455369"
         ],
         "identity": "Death-only; level 60+; Boots",
         "itemSource": "https://www.wizard404.com/gear/455369",
@@ -15221,15 +15319,17 @@
           "Death damage +15%",
           "Power pip chance +6%",
           "Universal block +25",
-          "Universal resist +7%"
+          "Universal resist +7%",
+          "Incoming Healing +5%"
         ],
         "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
         "statCoverage": {
-          "shown": 5,
-          "omitted": 1,
-          "complete": false
+          "shown": 6,
+          "omitted": 0,
+          "complete": true
         },
-        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification.",
+        "statRetrieval": "Indexed item-page text exposes omitted fields; values match original historical item artwork. No live game inspection."
       }
     },
     {
@@ -15325,14 +15425,15 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Individual identity and five base statistics corroborated; full statistics pending",
+        "status": "Complete published base-stat profile; socket status unresolved",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://wizard101folio.com/waterworks-wizard101/"
+          "https://wizard101folio.com/waterworks-wizard101/",
+          "https://www.wizard404.com/gear/455362"
         ],
         "identity": "Death-only; level 60+; Robe",
         "itemSource": "https://www.wizard404.com/gear/455362",
@@ -15341,15 +15442,18 @@
           "Death damage +23%",
           "Power pip chance +8%",
           "Death critical +30",
-          "Universal block +13"
+          "Universal block +13",
+          "Universal Resistance +12%",
+          "Incoming Healing +2%"
         ],
         "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
         "statCoverage": {
-          "shown": 5,
-          "omitted": 2,
-          "complete": false
+          "shown": 7,
+          "omitted": 0,
+          "complete": true
         },
-        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification.",
+        "statRetrieval": "Indexed item-page text exposes omitted fields; values match original historical item artwork. No live game inspection."
       }
     },
     {
@@ -15439,14 +15543,15 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Individual identity and five base statistics corroborated; full statistics pending",
+        "status": "Complete published base-stat profile; socket status unresolved",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Luska Charmbeak (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://wizard101folio.com/waterworks-wizard101/"
+          "https://wizard101folio.com/waterworks-wizard101/",
+          "https://www.wizard404.com/gear/455355"
         ],
         "identity": "Death-only; level 60+; Hat",
         "itemSource": "https://www.wizard404.com/gear/455355",
@@ -15455,15 +15560,17 @@
           "Death damage +18%",
           "Power pip chance +8%",
           "Death critical +66",
-          "Universal resist +9%"
+          "Universal resist +9%",
+          "Incoming Healing +4%"
         ],
         "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
         "statCoverage": {
-          "shown": 5,
-          "omitted": 1,
-          "complete": false
+          "shown": 6,
+          "omitted": 0,
+          "complete": true
         },
-        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification.",
+        "statRetrieval": "Indexed item-page text exposes omitted fields; values match original historical item artwork. No live game inspection."
       }
     },
     {
@@ -15663,6 +15770,16 @@
           "location": "Atlantea, Aquila",
           "detail": null,
           "status": "historical"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Vendor lists this level 70 set item; individual recipes sampled require 20 Poseidon defeats in Atlantea. Confirm item-specific cost.",
+          "source": "https://www.wizard404.com/npc/1206001",
+          "status": "published recipe or vendor listing; PC live availability not independently tested",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+          ]
         }
       ],
       "artwork": [
@@ -15962,14 +16079,15 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Individual identity and five base statistics corroborated; full statistics pending",
+        "status": "Complete published base-stat profile; socket status unresolved",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Luska Charmbeak (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://wizard101folio.com/waterworks-wizard101/"
+          "https://wizard101folio.com/waterworks-wizard101/",
+          "https://www.wizard404.com/gear/455358"
         ],
         "identity": "Life-only; level 60+; Hat",
         "itemSource": "https://www.wizard404.com/gear/455358",
@@ -15978,15 +16096,17 @@
           "Life damage +17%",
           "Power pip chance +9%",
           "Life critical +59",
-          "Universal resist +9%"
+          "Universal resist +9%",
+          "Incoming Healing +5%"
         ],
         "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
         "statCoverage": {
-          "shown": 5,
-          "omitted": 1,
-          "complete": false
+          "shown": 6,
+          "omitted": 0,
+          "complete": true
         },
-        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification.",
+        "statRetrieval": "Indexed item-page text exposes omitted fields; values match original historical item artwork. No live game inspection."
       }
     },
     {
@@ -16076,13 +16196,14 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Individual identity and five base statistics corroborated; full statistics pending",
+        "status": "Complete published base-stat profile; socket status unresolved",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Luska Charmbeak (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
+          "https://www.wizard404.com/gear/455354"
         ],
         "identity": "Balance-only; level 60+; Hat",
         "itemSource": "https://www.wizard404.com/gear/455354",
@@ -16091,14 +16212,16 @@
           "Balance damage +18%",
           "Power pip chance +8%",
           "Balance critical +58",
-          "Universal resist +9%"
+          "Universal resist +9%",
+          "Incoming Healing +5%"
         ],
         "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
         "statCoverage": {
-          "shown": 5,
-          "omitted": 1,
-          "complete": false
-        }
+          "shown": 6,
+          "omitted": 0,
+          "complete": true
+        },
+        "statRetrieval": "Indexed item-page text exposes omitted fields; values match original historical item artwork. No live game inspection."
       }
     },
     {
@@ -21040,6 +21163,16 @@
           "location": "Atlantea, Aquila",
           "detail": null,
           "status": "historical"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Vendor lists this level 70 set item; individual recipes sampled require 20 Poseidon defeats in Atlantea. Confirm item-specific cost.",
+          "source": "https://www.wizard404.com/npc/1206001",
+          "status": "published recipe or vendor listing; PC live availability not independently tested",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+          ]
         }
       ],
       "artwork": [
@@ -21134,6 +21267,16 @@
           "location": "Atlantea, Aquila",
           "detail": null,
           "status": "historical"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Vendor lists this level 70 set item; individual recipes sampled require 20 Poseidon defeats in Atlantea. Confirm item-specific cost.",
+          "source": "https://www.wizard404.com/npc/1206001",
+          "status": "published recipe or vendor listing; PC live availability not independently tested",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+          ]
         }
       ],
       "artwork": [
@@ -21228,6 +21371,16 @@
           "location": "Atlantea, Aquila",
           "detail": null,
           "status": "historical"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Vendor lists this level 70 set item; individual recipes sampled require 20 Poseidon defeats in Atlantea. Confirm item-specific cost.",
+          "source": "https://www.wizard404.com/npc/1206001",
+          "status": "published recipe or vendor listing; PC live availability not independently tested",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+          ]
         }
       ],
       "artwork": [
@@ -21322,6 +21475,16 @@
           "location": "Atlantea, Aquila",
           "detail": null,
           "status": "historical"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Vendor lists this level 70 set item; individual recipes sampled require 20 Poseidon defeats in Atlantea. Confirm item-specific cost.",
+          "source": "https://www.wizard404.com/npc/1206001",
+          "status": "published recipe or vendor listing; PC live availability not independently tested",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+          ]
         }
       ],
       "artwork": [
@@ -21416,6 +21579,16 @@
           "location": "Atlantea, Aquila",
           "detail": null,
           "status": "historical"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Vendor lists this level 70 set item; individual recipes sampled require 20 Poseidon defeats in Atlantea. Confirm item-specific cost.",
+          "source": "https://www.wizard404.com/npc/1206001",
+          "status": "published recipe or vendor listing; PC live availability not independently tested",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+          ]
         }
       ],
       "artwork": [
@@ -21510,6 +21683,16 @@
           "location": "Atlantea, Aquila",
           "detail": null,
           "status": "historical"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Vendor lists this level 70 set item; individual recipes sampled require 20 Poseidon defeats in Atlantea. Confirm item-specific cost.",
+          "source": "https://www.wizard404.com/npc/1206001",
+          "status": "published recipe or vendor listing; PC live availability not independently tested",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+          ]
         }
       ],
       "artwork": [
@@ -21604,6 +21787,26 @@
           "location": "Atlantea, Aquila",
           "detail": null,
           "status": "historical"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Vendor lists this level 70 set item; individual recipes sampled require 20 Poseidon defeats in Atlantea. Confirm item-specific cost.",
+          "source": "https://www.wizard404.com/npc/1206001",
+          "status": "published recipe or vendor listing; PC live availability not independently tested",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+          ]
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Level 70+; 20 Poseidon defeats in Atlantea; cost not checked.",
+          "source": "https://www.wizard404.com/recipe/4611686020432852525",
+          "status": "published recipe or vendor listing; PC live availability not independently tested",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+          ]
         }
       ],
       "artwork": [
@@ -21623,7 +21826,33 @@
       "aliases": [],
       "availability": null,
       "levelEvidence": "original artwork",
-      "auctionable": false
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile",
+        "identity": "Ice-only; level 70+; Hat",
+        "itemSource": "https://www.wizard404.com/gear/819524",
+        "sources": [
+          "https://www.wizard404.com/gear/819524",
+          "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+        ],
+        "baseStats": [
+          "Max Health +400",
+          "Power Pip Chance +6%",
+          "Pierce +1%",
+          "Universal Resistance +7%",
+          "Ice Accuracy +3%",
+          "Ice Critical +98",
+          "Ice Damage +5%",
+          "Incoming Healing +5%"
+        ],
+        "statCoverage": {
+          "shown": 8,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, granted cards or may cast listed; socket status unresolved."
+      }
     },
     {
       "id": "gear-poseidon's%20icy%20seas%20armor%7CIce%7CRobe%7C70%7C%3F%7C",
@@ -21698,6 +21927,16 @@
           "location": "Atlantea, Aquila",
           "detail": null,
           "status": "historical"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Vendor lists this level 70 set item; individual recipes sampled require 20 Poseidon defeats in Atlantea. Confirm item-specific cost.",
+          "source": "https://www.wizard404.com/npc/1206001",
+          "status": "published recipe or vendor listing; PC live availability not independently tested",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+          ]
         }
       ],
       "artwork": [
@@ -21792,6 +22031,16 @@
           "location": "Atlantea, Aquila",
           "detail": null,
           "status": "historical"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Vendor lists this level 70 set item; individual recipes sampled require 20 Poseidon defeats in Atlantea. Confirm item-specific cost.",
+          "source": "https://www.wizard404.com/npc/1206001",
+          "status": "published recipe or vendor listing; PC live availability not independently tested",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+          ]
         }
       ],
       "artwork": [
@@ -21886,6 +22135,16 @@
           "location": "Atlantea, Aquila",
           "detail": null,
           "status": "historical"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Vendor lists this level 70 set item; individual recipes sampled require 20 Poseidon defeats in Atlantea. Confirm item-specific cost.",
+          "source": "https://www.wizard404.com/npc/1206001",
+          "status": "published recipe or vendor listing; PC live availability not independently tested",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+          ]
         }
       ],
       "artwork": [
@@ -21909,7 +22168,7 @@
     },
     {
       "id": "gear-poseidon's%20sizz%20ling%20garb%7CFire%7CRobe%7C70%7C%3F%7C",
-      "name": "Poseidon's Sizz ling Garb",
+      "name": "Poseidon's Sizzling Garb",
       "school": "Fire",
       "level": 70,
       "slot": "Robe",
@@ -21980,6 +22239,26 @@
           "location": "Atlantea, Aquila",
           "detail": null,
           "status": "historical"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Vendor lists this level 70 set item; individual recipes sampled require 20 Poseidon defeats in Atlantea. Confirm item-specific cost.",
+          "source": "https://www.wizard404.com/npc/1206001",
+          "status": "published recipe or vendor listing; PC live availability not independently tested",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+          ]
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Level 70+; 20 Poseidon defeats in Atlantea; 160 Olympian Dust.",
+          "source": "https://www.wizard404.com/recipe/4611686019015419944",
+          "status": "published recipe or vendor listing; PC live availability not independently tested",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+          ]
         }
       ],
       "artwork": [
@@ -21996,10 +22275,38 @@
           "itemUrl": "https://www.wizard101central.com/wiki/Item:Poseidon%27s_Sizzling_Garb"
         }
       ],
-      "aliases": [],
+      "aliases": [
+        "Poseidon's Sizz ling Garb"
+      ],
       "availability": null,
       "levelEvidence": "original artwork",
-      "auctionable": false
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile",
+        "identity": "Fire-only; level 70+; Robe",
+        "itemSource": "https://www.wizard404.com/gear/819530",
+        "sources": [
+          "https://www.wizard404.com/gear/819530",
+          "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+        ],
+        "baseStats": [
+          "Max Health +435",
+          "Power Pip Chance +7%",
+          "Pierce +3%",
+          "Universal Resistance +5%",
+          "Fire Accuracy +6%",
+          "Fire Critical +66",
+          "Fire Damage +16%",
+          "Incoming Healing +5%"
+        ],
+        "statCoverage": {
+          "shown": 8,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, granted cards or may cast listed; socket status unresolved."
+      }
     },
     {
       "id": "gear-poseidon's%20steamwalkers%7CFire%7CBoots%7C70%7C%3F%7C",
@@ -22074,6 +22381,16 @@
           "location": "Atlantea, Aquila",
           "detail": null,
           "status": "historical"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Vendor lists this level 70 set item; individual recipes sampled require 20 Poseidon defeats in Atlantea. Confirm item-specific cost.",
+          "source": "https://www.wizard404.com/npc/1206001",
+          "status": "published recipe or vendor listing; PC live availability not independently tested",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+          ]
         }
       ],
       "artwork": [
@@ -22168,6 +22485,16 @@
           "location": "Atlantea, Aquila",
           "detail": null,
           "status": "historical"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Vendor lists this level 70 set item; individual recipes sampled require 20 Poseidon defeats in Atlantea. Confirm item-specific cost.",
+          "source": "https://www.wizard404.com/npc/1206001",
+          "status": "published recipe or vendor listing; PC live availability not independently tested",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+          ]
         }
       ],
       "artwork": [
@@ -22262,6 +22589,16 @@
           "location": "Atlantea, Aquila",
           "detail": null,
           "status": "historical"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Vendor lists this level 70 set item; individual recipes sampled require 20 Poseidon defeats in Atlantea. Confirm item-specific cost.",
+          "source": "https://www.wizard404.com/npc/1206001",
+          "status": "published recipe or vendor listing; PC live availability not independently tested",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+          ]
         }
       ],
       "artwork": [
@@ -22356,6 +22693,16 @@
           "location": "Atlantea, Aquila",
           "detail": null,
           "status": "historical"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Vendor lists this level 70 set item; individual recipes sampled require 20 Poseidon defeats in Atlantea. Confirm item-specific cost.",
+          "source": "https://www.wizard404.com/npc/1206001",
+          "status": "published recipe or vendor listing; PC live availability not independently tested",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+          ]
         }
       ],
       "artwork": [
@@ -22450,6 +22797,16 @@
           "location": "Atlantea, Aquila",
           "detail": null,
           "status": "historical"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Vendor lists this level 70 set item; individual recipes sampled require 20 Poseidon defeats in Atlantea. Confirm item-specific cost.",
+          "source": "https://www.wizard404.com/npc/1206001",
+          "status": "published recipe or vendor listing; PC live availability not independently tested",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+          ]
         }
       ],
       "artwork": [
@@ -22544,6 +22901,16 @@
           "location": "Atlantea, Aquila",
           "detail": null,
           "status": "historical"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Vendor lists this level 70 set item; individual recipes sampled require 20 Poseidon defeats in Atlantea. Confirm item-specific cost.",
+          "source": "https://www.wizard404.com/npc/1206001",
+          "status": "published recipe or vendor listing; PC live availability not independently tested",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+          ]
         }
       ],
       "artwork": [
@@ -22638,6 +23005,16 @@
           "location": "Atlantea, Aquila",
           "detail": null,
           "status": "historical"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Vendor lists this level 70 set item; individual recipes sampled require 20 Poseidon defeats in Atlantea. Confirm item-specific cost.",
+          "source": "https://www.wizard404.com/npc/1206001",
+          "status": "published recipe or vendor listing; PC live availability not independently tested",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+          ]
         }
       ],
       "artwork": [
@@ -22732,6 +23109,16 @@
           "location": "Atlantea, Aquila",
           "detail": null,
           "status": "historical"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Vendor lists this level 70 set item; individual recipes sampled require 20 Poseidon defeats in Atlantea. Confirm item-specific cost.",
+          "source": "https://www.wizard404.com/npc/1206001",
+          "status": "published recipe or vendor listing; PC live availability not independently tested",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+          ]
         }
       ],
       "artwork": [
@@ -25090,14 +25477,15 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Individual identity and five base statistics corroborated; full statistics pending",
+        "status": "Complete published base-stat profile; socket status unresolved",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://wizard101folio.com/waterworks-wizard101/"
+          "https://wizard101folio.com/waterworks-wizard101/",
+          "https://www.wizard404.com/gear/455374"
         ],
         "identity": "Storm-only; level 60+; Boots",
         "itemSource": "https://www.wizard404.com/gear/455374",
@@ -25106,15 +25494,17 @@
           "Storm damage +20%",
           "Universal accuracy +6%",
           "Universal block +17",
-          "Universal resist +6%"
+          "Universal resist +6%",
+          "Incoming Healing +5%"
         ],
         "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
         "statCoverage": {
-          "shown": 5,
-          "omitted": 1,
-          "complete": false
+          "shown": 6,
+          "omitted": 0,
+          "complete": true
         },
-        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification.",
+        "statRetrieval": "Indexed item-page text exposes omitted fields; values match original historical item artwork. No live game inspection."
       }
     },
     {
@@ -25210,14 +25600,15 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Individual identity and five base statistics corroborated; full statistics pending",
+        "status": "Complete published base-stat profile; socket status unresolved",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://wizard101folio.com/waterworks-wizard101/"
+          "https://wizard101folio.com/waterworks-wizard101/",
+          "https://www.wizard404.com/gear/455367"
         ],
         "identity": "Storm-only; level 60+; Robe",
         "itemSource": "https://www.wizard404.com/gear/455367",
@@ -25226,15 +25617,18 @@
           "Storm damage +26%",
           "Universal accuracy +8%",
           "Storm critical +41",
-          "Universal block +10"
+          "Universal block +10",
+          "Universal Resistance +12%",
+          "Incoming Healing +3%"
         ],
         "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
         "statCoverage": {
-          "shown": 5,
-          "omitted": 2,
-          "complete": false
+          "shown": 7,
+          "omitted": 0,
+          "complete": true
         },
-        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification.",
+        "statRetrieval": "Indexed item-page text exposes omitted fields; values match original historical item artwork. No live game inspection."
       }
     },
     {
@@ -25324,14 +25718,15 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Individual identity and five base statistics corroborated; full statistics pending",
+        "status": "Complete published base-stat profile; socket status unresolved",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Luska Charmbeak (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://wizard101folio.com/waterworks-wizard101/"
+          "https://wizard101folio.com/waterworks-wizard101/",
+          "https://www.wizard404.com/gear/455360"
         ],
         "identity": "Storm-only; level 60+; Hat",
         "itemSource": "https://www.wizard404.com/gear/455360",
@@ -25340,15 +25735,17 @@
           "Storm damage +21%",
           "Universal accuracy +8%",
           "Storm critical +80",
-          "Universal resist +8%"
+          "Universal resist +8%",
+          "Incoming Healing +4%"
         ],
         "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
         "statCoverage": {
-          "shown": 5,
-          "omitted": 1,
-          "complete": false
+          "shown": 6,
+          "omitted": 0,
+          "complete": true
         },
-        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification.",
+        "statRetrieval": "Indexed item-page text exposes omitted fields; values match original historical item artwork. No live game inspection."
       }
     },
     {
@@ -26753,14 +27150,15 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Individual identity and five base statistics corroborated; full statistics pending",
+        "status": "Complete published base-stat profile; socket status unresolved",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://wizard101folio.com/waterworks-wizard101/"
+          "https://wizard101folio.com/waterworks-wizard101/",
+          "https://www.wizard404.com/gear/455373"
         ],
         "identity": "Myth-only; level 60+; Boots",
         "itemSource": "https://www.wizard404.com/gear/455373",
@@ -26769,15 +27167,17 @@
           "Myth damage +14%",
           "Universal accuracy +5%",
           "Universal block +27",
-          "Universal resist +8%"
+          "Universal resist +8%",
+          "Incoming Healing +5%"
         ],
         "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
         "statCoverage": {
-          "shown": 5,
-          "omitted": 1,
-          "complete": false
+          "shown": 6,
+          "omitted": 0,
+          "complete": true
         },
-        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification.",
+        "statRetrieval": "Indexed item-page text exposes omitted fields; values match original historical item artwork. No live game inspection."
       }
     },
     {
@@ -26873,14 +27273,15 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Individual identity and five base statistics corroborated; full statistics pending",
+        "status": "Complete published base-stat profile; socket status unresolved",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://wizard101folio.com/waterworks-wizard101/"
+          "https://wizard101folio.com/waterworks-wizard101/",
+          "https://www.wizard404.com/gear/455366"
         ],
         "identity": "Myth-only; level 60+; Robe",
         "itemSource": "https://www.wizard404.com/gear/455366",
@@ -26889,15 +27290,18 @@
           "Myth damage +18%",
           "Universal accuracy +8%",
           "Myth critical +34",
-          "Universal block +13"
+          "Universal block +13",
+          "Universal Resistance +12%",
+          "Incoming Healing +5%"
         ],
         "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
         "statCoverage": {
-          "shown": 5,
-          "omitted": 2,
-          "complete": false
+          "shown": 7,
+          "omitted": 0,
+          "complete": true
         },
-        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification.",
+        "statRetrieval": "Indexed item-page text exposes omitted fields; values match original historical item artwork. No live game inspection."
       }
     },
     {
@@ -26987,14 +27391,15 @@
       "auctionable": false,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Individual identity and five base statistics corroborated; full statistics pending",
+        "status": "Complete published base-stat profile; socket status unresolved",
         "level": 60,
         "dropRestriction": "wizard school",
         "route": "Luska Charmbeak (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
-          "https://wizard101folio.com/waterworks-wizard101/"
+          "https://wizard101folio.com/waterworks-wizard101/",
+          "https://www.wizard404.com/gear/455359"
         ],
         "identity": "Myth-only; level 60+; Hat",
         "itemSource": "https://www.wizard404.com/gear/455359",
@@ -27003,15 +27408,17 @@
           "Myth damage +15%",
           "Universal accuracy +6%",
           "Myth critical +65",
-          "Universal resist +11%"
+          "Universal resist +11%",
+          "Incoming Healing +6%"
         ],
         "properties": "Reference lists no pins, item cards or may cast; socket status not independently established.",
         "statCoverage": {
-          "shown": 5,
-          "omitted": 1,
-          "complete": false
+          "shown": 6,
+          "omitted": 0,
+          "complete": true
         },
-        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification.",
+        "statRetrieval": "Indexed item-page text exposes omitted fields; values match original historical item artwork. No live game inspection."
       }
     },
     {
@@ -27087,6 +27494,16 @@
           "location": "Atlantea, Aquila",
           "detail": null,
           "status": "historical"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Vendor lists this level 70 set item; individual recipes sampled require 20 Poseidon defeats in Atlantea. Confirm item-specific cost.",
+          "source": "https://www.wizard404.com/npc/1206001",
+          "status": "published recipe or vendor listing; PC live availability not independently tested",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+          ]
         }
       ],
       "artwork": [
@@ -28517,6 +28934,463 @@
       ],
       "aliases": [],
       "availability": null
+    },
+    {
+      "id": "gear-poseidon's%20waterbane%7CFire%7CWand%7C70%7C%3F%7C",
+      "name": "Poseidon's Waterbane",
+      "school": "Fire",
+      "level": 70,
+      "slot": "Wand",
+      "set": "Poseidon / Atlantea",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://wizard404.com/gear/819708",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Universal Critical",
+              "value": 52,
+              "unit": "rating",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Atlantea, Aquila",
+          "detail": "Poseidon Earth Shaker (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/819708",
+          "status": "published item-specific route"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Level 70+; 20 Poseidon defeats in Atlantea; 140 Olympian Dust.",
+          "source": "https://www.wizard404.com/recipe/4611686018612768170",
+          "status": "published recipe or vendor listing; PC live availability not independently tested",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+          ]
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://wizard404.com/gear/819708",
+          "raw": "Poseidon's Waterbane",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; card identity pending",
+        "identity": "Fire-only; level 70+; Wand",
+        "itemSource": "https://wizard404.com/gear/819708",
+        "sources": [
+          "https://wizard404.com/gear/819708",
+          "https://www.wizard404.com/recipe/4611686018612768170",
+          "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+        ],
+        "baseStats": [
+          "Starting Power Pip +1",
+          "Universal Critical +52"
+        ],
+        "statCoverage": {
+          "shown": 2,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "Five granted item cards indicated; spell identity unavailable. No jewel sockets or may cast listed; pin status unresolved."
+      }
+    },
+    {
+      "id": "gear-poseidon's%20polar%20trident%7CIce%7CWand%7C70%7C%3F%7C",
+      "name": "Poseidon's Polar Trident",
+      "school": "Ice",
+      "level": 70,
+      "slot": "Wand",
+      "set": "Poseidon / Atlantea",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://wizard404.com/gear/819709",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Universal Critical",
+              "value": 22,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Universal Block",
+              "value": 60,
+              "unit": "rating",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Atlantea, Aquila",
+          "detail": "Poseidon Earth Shaker (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/819709",
+          "status": "published item-specific route"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Level 70+; 20 Poseidon defeats in Atlantea; 140 Olympian Dust.",
+          "source": "https://www.wizard404.com/recipe/4611686018612751786",
+          "status": "published recipe or vendor listing; PC live availability not independently tested",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+          ]
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://wizard404.com/gear/819709",
+          "raw": "Poseidon's Polar Trident",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; card identity pending",
+        "identity": "Ice-only; level 70+; Wand",
+        "itemSource": "https://wizard404.com/gear/819709",
+        "sources": [
+          "https://wizard404.com/gear/819709",
+          "https://www.wizard404.com/recipe/4611686018612751786",
+          "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+        ],
+        "baseStats": [
+          "Starting Power Pip +1",
+          "Universal Critical +22",
+          "Universal Block +60"
+        ],
+        "statCoverage": {
+          "shown": 3,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "Five granted item cards indicated; spell identity unavailable. No jewel sockets or may cast listed; pin status unresolved."
+      }
+    },
+    {
+      "id": "gear-poseidon's%20squalls%20trident%7CStorm%7CWand%7C70%7C%3F%7C",
+      "name": "Poseidon's Squalls Trident",
+      "school": "Storm",
+      "level": 70,
+      "slot": "Wand",
+      "set": "Poseidon / Atlantea",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://wizard404.com/gear/819710",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Universal Critical",
+              "value": 54,
+              "unit": "rating",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Atlantea, Aquila",
+          "detail": "Poseidon Earth Shaker (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/819710",
+          "status": "published item-specific route"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Level 70+; 20 Poseidon defeats in Atlantea; 140 Olympian Dust.",
+          "source": "https://www.wizard404.com/recipe/4611686018612735402",
+          "status": "published recipe or vendor listing; PC live availability not independently tested",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+          ]
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://wizard404.com/gear/819710",
+          "raw": "Poseidon's Squalls Trident",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; card identity pending",
+        "identity": "Storm-only; level 70+; Wand",
+        "itemSource": "https://wizard404.com/gear/819710",
+        "sources": [
+          "https://wizard404.com/gear/819710",
+          "https://www.wizard404.com/recipe/4611686018612735402",
+          "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+        ],
+        "baseStats": [
+          "Starting Power Pip +1",
+          "Universal Critical +54"
+        ],
+        "statCoverage": {
+          "shown": 2,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "Five granted item cards indicated; spell identity unavailable. No jewel sockets or may cast listed; pin status unresolved."
+      }
+    },
+    {
+      "id": "gear-poseidon's%20trident%20of%20lore%7CMyth%7CWand%7C70%7C%3F%7C",
+      "name": "Poseidon's Trident of Lore",
+      "school": "Myth",
+      "level": 70,
+      "slot": "Wand",
+      "set": "Poseidon / Atlantea",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://wizard404.com/gear/819711",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Universal Critical",
+              "value": 42,
+              "unit": "rating",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Atlantea, Aquila",
+          "detail": "Poseidon Earth Shaker (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/819711",
+          "status": "published item-specific route"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Level 70+; 20 Poseidon defeats in Atlantea; 140 Olympian Dust.",
+          "source": "https://www.wizard404.com/recipe/4611686018612850090",
+          "status": "published recipe or vendor listing; PC live availability not independently tested",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+          ]
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://wizard404.com/gear/819711",
+          "raw": "Poseidon's Trident of Lore",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; card identity pending",
+        "identity": "Myth-only; level 70+; Wand",
+        "itemSource": "https://wizard404.com/gear/819711",
+        "sources": [
+          "https://wizard404.com/gear/819711",
+          "https://www.wizard404.com/recipe/4611686018612850090",
+          "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+        ],
+        "baseStats": [
+          "Starting Power Pip +1",
+          "Universal Critical +42"
+        ],
+        "statCoverage": {
+          "shown": 2,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "Five granted item cards indicated; spell identity unavailable. No jewel sockets or may cast listed; pin status unresolved."
+      }
+    },
+    {
+      "id": "gear-hades'%20armor%20of%20mortality%7CDeath%7CRobe%7C90%7C%3F%7C",
+      "name": "Hades' Armor of Mortality",
+      "school": "Death",
+      "level": 90,
+      "slot": "Robe",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://wizard404.com/gear/819563",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 480,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 9,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Death Damage",
+              "value": 21,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Pierce",
+              "value": 5,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Death Critical",
+              "value": 84,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Death Accuracy",
+              "value": 3,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Outgoing Healing",
+              "value": 9,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Tartarus, Aquila",
+          "detail": "Hades the Unseen (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/819563",
+          "status": "published item-specific route"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Level 90+; 20 Hades defeats in Tartarus; 160 Olympian Dust.",
+          "source": "https://www.wizard404.com/recipe/4611686019480935145",
+          "status": "published recipe or vendor listing; PC live availability not independently tested",
+          "corroboration": [
+            "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+          ]
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://wizard404.com/gear/819563",
+          "raw": "Hades' Armor of Mortality",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; card identity pending",
+        "identity": "Death-only; level 90+; Robe",
+        "itemSource": "https://wizard404.com/gear/819563",
+        "sources": [
+          "https://wizard404.com/gear/819563",
+          "https://www.wizard404.com/recipe/4611686019480935145",
+          "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+        ],
+        "baseStats": [
+          "Max Health +480",
+          "Power Pip Chance +9%",
+          "Death Damage +21%",
+          "Universal Pierce +5%",
+          "Death Critical +84",
+          "Death Accuracy +3%",
+          "Outgoing Healing +9%"
+        ],
+        "statCoverage": {
+          "shown": 7,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "Granted card section present; identity/count unresolved. No pins or may cast listed; socket status unresolved."
+      }
     }
   ],
   "setLeads": [
