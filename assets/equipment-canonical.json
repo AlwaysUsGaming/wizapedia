@@ -65873,6 +65873,366 @@
       ],
       "aliases": [],
       "availability": null
+    },
+    {
+      "id": "gear-crystalline%20masterpiece%20helm%7CIce%7CHat%7C160%7C%3F%7C",
+      "name": "Crystalline Masterpiece Helm",
+      "school": "Ice",
+      "level": 160,
+      "slot": "Hat",
+      "set": "Masterpiece",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1577867",
+          "status": "published partial numerical profile",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 922,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Shadow Pip Rating",
+              "value": 15,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Ice Damage",
+              "value": 28,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Death Damage",
+              "value": 18,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Ice Pierce",
+              "value": 4,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Novus",
+          "detail": "Atavus Monquistan",
+          "source": "https://www.wizard404.com/gear/1577867",
+          "status": "published individual reference"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/1577867",
+          "raw": "Crystalline Masterpiece Helm",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Partial published base-stat profile",
+        "itemSource": "https://www.wizard404.com/gear/1577867",
+        "sources": [
+          "https://www.wizard404.com/gear/1577867"
+        ],
+        "baseStats": [
+          "Max Health +922",
+          "Shadow Pip Rating +15",
+          "Ice Damage +28%",
+          "Death Damage +18%",
+          "Ice Pierce +4%"
+        ],
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 4,
+          "complete": false
+        },
+        "properties": "No pins, May Cast or set bonus; item card identity unresolved."
+      }
+    },
+    {
+      "id": "gear-fractal%20masterpiece%20helm%7CStorm%7CHat%7C160%7C%3F%7C",
+      "name": "Fractal Masterpiece Helm",
+      "school": "Storm",
+      "level": 160,
+      "slot": "Hat",
+      "set": "Masterpiece",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1577870",
+          "status": "published partial numerical profile",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 666,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Shadow Pip Rating",
+              "value": 15,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Storm Damage",
+              "value": 32,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Life Damage",
+              "value": 16,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Storm Pierce",
+              "value": 5,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Novus",
+          "detail": "Atavus Monquistan",
+          "source": "https://www.wizard404.com/gear/1577870",
+          "status": "published individual reference"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/1577870",
+          "raw": "Fractal Masterpiece Helm",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Partial published base-stat profile",
+        "itemSource": "https://www.wizard404.com/gear/1577870",
+        "sources": [
+          "https://www.wizard404.com/gear/1577870"
+        ],
+        "baseStats": [
+          "Max Health +666",
+          "Shadow Pip Rating +15",
+          "Storm Damage +32%",
+          "Life Damage +16%",
+          "Storm Pierce +5%"
+        ],
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 4,
+          "complete": false
+        },
+        "properties": "No pins, May Cast or set bonus; item card identity unresolved."
+      }
+    },
+    {
+      "id": "gear-macabre%20masterpiece%20sword%7CDeath%7CWand%7C160%7C%3F%7C",
+      "name": "Macabre Masterpiece Sword",
+      "school": "Death",
+      "level": 160,
+      "slot": "Wand",
+      "set": "Masterpiece",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1577914",
+          "status": "published partial numerical profile",
+          "values": [
+            {
+              "label": "Death Damage",
+              "value": 24,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Storm Damage",
+              "value": 15,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Death Pierce",
+              "value": 6,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Death Critical",
+              "value": 105,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Storm Critical",
+              "value": 118,
+              "unit": "rating",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Novus",
+          "detail": "Atavus Monquistan",
+          "source": "https://www.wizard404.com/gear/1577914",
+          "status": "published individual reference"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/1577914",
+          "raw": "Macabre Masterpiece Sword",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Partial published base-stat profile",
+        "itemSource": "https://www.wizard404.com/gear/1577914",
+        "sources": [
+          "https://www.wizard404.com/gear/1577914"
+        ],
+        "baseStats": [
+          "Death Damage +24%",
+          "Storm Damage +15%",
+          "Death Pierce +6%",
+          "Death Critical +105",
+          "Storm Critical +118"
+        ],
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 3,
+          "complete": false
+        },
+        "properties": "No jewel sockets, May Cast or set bonus; four copies of an unidentified item card shown."
+      }
+    },
+    {
+      "id": "gear-dreamscape%20masterpiece%20sword%7CMyth%7CWand%7C160%7C%3F%7C",
+      "name": "Dreamscape Masterpiece Sword",
+      "school": "Myth",
+      "level": 160,
+      "slot": "Wand",
+      "set": "Masterpiece",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1577918",
+          "status": "published partial numerical profile",
+          "values": [
+            {
+              "label": "Myth Damage",
+              "value": 23,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Ice Damage",
+              "value": 13,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Myth Pierce",
+              "value": 7,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Myth Critical",
+              "value": 122,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Ice Critical",
+              "value": 104,
+              "unit": "rating",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Novus",
+          "detail": "Atavus Monquistan",
+          "source": "https://www.wizard404.com/gear/1577918",
+          "status": "published individual reference"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/1577918",
+          "raw": "Dreamscape Masterpiece Sword",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Partial published base-stat profile",
+        "itemSource": "https://www.wizard404.com/gear/1577918",
+        "sources": [
+          "https://www.wizard404.com/gear/1577918"
+        ],
+        "baseStats": [
+          "Myth Damage +23%",
+          "Ice Damage +13%",
+          "Myth Pierce +7%",
+          "Myth Critical +122",
+          "Ice Critical +104"
+        ],
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 3,
+          "complete": false
+        },
+        "properties": "No jewel sockets, May Cast or set bonus; four copies of an unidentified item card shown."
+      }
     }
   ],
   "setLeads": [
