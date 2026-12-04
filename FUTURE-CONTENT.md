@@ -22,6 +22,43 @@ Updated December 3, 2026. This is the single working register for remaining reco
 
 **Research hold:** Phase 9 independent research is closed. Management has approved Monstrology presentation and organization, the Pet Talent Encyclopedia, Personal Pet Tracking functionality and presentation, and the Research Register. Raids and Spell Conditions retain their existing inspection status; do not reopen completed research. Spell Conditions firsthand confirmation remains assigned to management. Management authorized only the acquisition-tracking removal and creature image collection checklist; future supplied-image integration is permitted, but independent third-party creature artwork searches must stop. No other development or personal tracker changes are authorized. All unrelated new gameplay research remains on hold. The newly assigned Housing Catalog Expansion, Badge Encyclopedia and Individual Wizard Badge Tracking projects remain on hold until separately authorized. Existing materials are not automatically current-game verified. Original sources and personal tracking documents remain unchanged. Reuse one canonical guide rather than duplicating it. Do not mark an item complete without evidence and a resulting page or a documented resolution.
 
+## Management Dashboard — current assignment index
+
+This compact index is part of the authoritative Research Register, not a separate task database. It supersedes historical status summaries for day-to-day management. Update the applicable row here whenever a detailed assignment changes; keep the detailed evidence below. The [Management Dashboard](management.html) reads this table directly, and derives portrait progress from the canonical Monstrology creature data. No deferred work is authorized by this index. Do not enter private tracking records here.
+
+<!-- MANAGEMENT-DASHBOARD:BEGIN -->
+| Group | Status | Assignment | Reference | Next step |
+| --- | --- | --- | --- | --- |
+| management | Active | Collect creature portraits | guides/monstrology-image-checklist.html | Use the missing-image checklist during gameplay. |
+| management | Active | Capture current spell condition examples | categories/spell-conditions.html | Card colors, hover icons and disputed mechanics. |
+| management | Awaiting inspection | Review remaining references | guides/raids.html | Raids and Spell Conditions still need visual approval; inspect the new checklist and dashboard. |
+| management | Deferred / optional | Record cantrip chest locations | guides/cantrips.html | Celestia, Zafaria, Mirage and other unmarked maps; only when convenient. |
+| management | Deferred / optional | Record encounter observations | worlds/ahmarra.html | Ahmarra, disputed mechanics and optional footage; no required gameplay. |
+| jr | Waiting for supplied images | Integrate creature portraits | guides/monstrology-image-checklist.html | Identify, organize and incorporate verified Management screenshots; no third-party searching. |
+| jr | Deferred | Expand Wiz Pets catalog | categories/pets.html | Verify missing pets; leave new ownership fields unmarked. No acquisition tracking. |
+| jr | Deferred | Expand Housing catalog | categories/housing.html | Verify missing decorations, crafting and acquisition details. |
+| jr | Deferred | Build Badge Encyclopedia | guides/badges.html | Verify badge names and earning requirements. |
+| jr | Deferred | Complete spellement drop pools | guides/spellements.html | Avalon, Azteca and Retriever rules. |
+| jr | Deferred | Verify gear and farming references | categories/farming.html | Merciless, Aeon and unresolved drop or encounter details. |
+| jr | Deferred | Review remaining historical gameplay gaps |  | Other documented world, crafting, gardening, fishing, pet, raid and activity evidence; do not reopen without approval. |
+| jr | Deferred | Finish original-source comparisons |  | Only unresolved source coverage; preserve prior verification. |
+| website | Awaiting inspection | Management Dashboard | management.html | Review desktop/mobile layout and functionality. |
+| website | Awaiting inspection | Site layout and links |  | Check Light/Dark layouts, long tables, external embeds and video playback. |
+| website | Ongoing | Maintain reference and register |  | Keep source credits, canonical pages and dashboard status current. |
+| website | Deferred | Pet Talent Calculator | guides/pet-talents.html | Use verified formulas only after authorization. |
+| website | Deferred | Individual wizard badge checklists | guides/badges.html | After master encyclopedia is complete and Management approves. |
+| completed | Verified | Phases 1–8 migration and register |  | Management-approved recovery and organization. |
+| completed | Approved | Monstrology presentation | guides/monstrology.html | Existing research and creature organization approved. |
+| completed | Approved | Pet Talent Encyclopedia | guides/pet-talents.html | Management-approved presentation. |
+| completed | Verified | Personal Pet Tracking correction | categories/pets.html | Acquisition tracking removed; privacy and ownership preserved. |
+| completed | Verified in repository | Creature image collection checklist | guides/monstrology-image-checklist.html | Deduplicated, automatically synchronized; live visual check pending. |
+| completed | Research closed | Phase 9 reference research | guides/raids.html | Spell Conditions, Monstrology, Pets and Raids; residual evidence remains documented. |
+| blocked | Needs evidence | Missing original exclusive-pet footnote | guides/pet-reference.html | Original wording unavailable; retain uncertainty. |
+| blocked | Needs original artwork | Trial of the Spheres illustrations |  | Inspected original source contains no images. |
+| blocked | Needs verification | Live deployment confirmation |  | Latest checklist and register revisions have no returned workflow records; do not claim live success. |
+| blocked | Needs current evidence | Unresolved spell and creature variants | categories/spell-conditions.html | Exact current icons and distinct portrait variants need firsthand evidence. |
+<!-- MANAGEMENT-DASHBOARD:END -->
+
 ## Phase 9 — authorized knowledge verification (December 3, 2026)
 
 Management authorized targeted research only for Spell Conditions, Monstrology, Pets and Raids, in that priority order. Initial passes committed and repository readback verified. Green below indicates the specific published evidence was checked, not that an entire topic is complete.
