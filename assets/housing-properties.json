@@ -19,7 +19,8 @@
       "daily": "Wind Turbine — From arrival, ascend the left hill. Behind the tower, enter the hidden rock opening; take the next left-hand opening and climb.",
       "rewards": "Aethyr Ore, Stone Block, Ultra Snap Dragon, Moon Flower, pets",
       "fishing": "Fishing pools and fishing chest drops documented.",
-      "collection": "Daily collection reported; exact reset timer and repeat-property restrictions not verified. Castle Tours access depends on listing and game rules."
+      "collection": "Generally daily; exact reset time and repeat-property restrictions unknown. Tour listing and visitor eligibility may vary.",
+      "tourAccess": "tour"
     },
     {
       "id": "amber-estate",
@@ -36,18 +37,20 @@
       "fishing": "Fishing pools and fishing chest drops documented.",
       "daily": "Dragonfly Ride — Take the right path beneath the elevated crossing.",
       "rewards": "Acorn, Fossil, Nightshade, Water Lily, gardening treasure cards",
-      "collection": "Daily collection reported; exact reset timer and repeat-property restrictions not verified. Castle Tours access depends on listing and game rules."
+      "collection": "Generally daily; exact reset time and repeat-property restrictions unknown. Tour listing and visitor eligibility may vary.",
+      "tourAccess": "tour"
     },
     {
       "id": "arcanum-apartment",
       "name": "Arcanum Apartment",
       "category": "Dormitories and apartments",
-      "acquisition": "Arcanum apartment; exact acquisition quest requires confirmation.",
-      "availability": "Current availability not independently checked",
+      "acquisition": "Story progression in the Arcanum; completion of the encounter and subsequent dialogue awarding Arcanum Understudy.",
+      "availability": "Quest reward reported; current exact quest title unknown.",
       "image": null,
       "sources": [
         "https://eu.wizard101.com/game/community/update-notes/november2020",
-        "https://www.swordroll.com/2016/12/the-community-weighs-in-mirage-update.html"
+        "https://www.swordroll.com/2016/12/the-community-weighs-in-mirage-update.html",
+        "https://www.wizard101.com/forum/the-dorms/arcanum-dorm-rooms-8ad6a42b5968bf85015970874cba236d"
       ]
     },
     {
@@ -102,7 +105,8 @@
       "daily": "Cauldron — Inside castle, middle right arch; descend right-hand stairs. Facing the rear wall, walk through the second panel from the right.",
       "rewards": "Kelp, Scrap Iron, Ultra Snap Dragon, pets",
       "fishing": "Fishing pools and fishing chest drops documented.",
-      "collection": "Daily collection reported; exact reset timer and repeat-property restrictions not verified. Castle Tours access depends on listing and game rules."
+      "collection": "Generally daily; exact reset time and repeat-property restrictions unknown. Tour listing and visitor eligibility may vary.",
+      "tourAccess": "tour"
     },
     {
       "id": "blacksmith-s-fjord",
@@ -121,7 +125,8 @@
       "daily": "Forge — Inside the main building, take right arch and turn right.",
       "rewards": "Amber (up to five reported), Star Iron, gold",
       "fishing": "Fishing pools and fishing chest drops documented.",
-      "collection": "Daily collection reported; exact reset timer and repeat-property restrictions not verified. Castle Tours access depends on listing and game rules."
+      "collection": "Generally daily; exact reset time and repeat-property restrictions unknown. Tour listing and visitor eligibility may vary.",
+      "tourAccess": "tour"
     },
     {
       "id": "botanical-gardens",
@@ -140,7 +145,8 @@
       "daily": "Aberrant Carnivorous Plant — Just inside the building; choose pollination, rain or sunlight.",
       "rewards": "Water Lily, Nightshade, Grendelweed, gardening cards, plant pots and seeds",
       "fishing": "Fishing pools and fishing chest drops documented.",
-      "collection": "Daily collection reported; exact reset timer and repeat-property restrictions not verified. Castle Tours access depends on listing and game rules."
+      "collection": "Generally daily; exact reset time and repeat-property restrictions unknown. Tour listing and visitor eligibility may vary.",
+      "tourAccess": "tour"
     },
     {
       "id": "briny-deep-retreat",
@@ -159,7 +165,8 @@
       "daily": "Pearl Clam — Near arrival point, slightly right.",
       "rewards": "Aethyr Ore, Antiques, Moon Flower, Ultra Snap Dragon, pets",
       "fishing": "Fishing pools and fishing chest drops documented.",
-      "collection": "Daily collection reported; exact reset timer and repeat-property restrictions not verified. Castle Tours access depends on listing and game rules."
+      "collection": "Generally daily; exact reset time and repeat-property restrictions unknown. Tour listing and visitor eligibility may vary.",
+      "tourAccess": "tour"
     },
     {
       "id": "candied-isles",
@@ -178,7 +185,8 @@
       "daily": "Chocolate Fountain — Central courtyard near arrival.",
       "rewards": "Stone Block, Cat Tail, Fire Salamander, Pink Jellyfish, Stone Colossus",
       "fishing": "Fishing pools and fishing chest drops documented.",
-      "collection": "Daily collection reported; exact reset timer and repeat-property restrictions not verified. Castle Tours access depends on listing and game rules."
+      "collection": "Generally daily; exact reset time and repeat-property restrictions unknown. Tour listing and visitor eligibility may vary.",
+      "tourAccess": "tour"
     },
     {
       "id": "castaway-s-bungalow",
@@ -195,19 +203,23 @@
       "fishing": "Fishing pools and fishing chest drops documented.",
       "daily": "Lost & Found — Inside bungalow behind bar and Lautrec.",
       "rewards": "Amber, Fossil, Sunstone, Sunion, Sugar Khrystal, pets",
-      "collection": "Daily collection reported; exact reset timer and repeat-property restrictions not verified. Castle Tours access depends on listing and game rules."
+      "collection": "Generally daily; exact reset time and repeat-property restrictions unknown. Tour listing and visitor eligibility may vary.",
+      "tourAccess": "tour"
     },
     {
       "id": "castle-tours-apartment",
       "name": "Castle Tours Apartment",
       "category": "Dormitories and apartments",
-      "acquisition": "Castle Tours, Wizard City Commons; exact badge requirement not confirmed.",
-      "availability": "Current availability not independently checked",
+      "acquisition": "Craft recipe from Castle Tours headquarters vendor, Wizard City Commons; Castle Assessor badge (1,000 house ratings) reported.",
+      "availability": "Crafting route documented; conflicting historical badge wording requires in-game check.",
       "image": null,
       "sources": [
         "https://eu.wizard101.com/game/community/update-notes/november2020",
-        "https://wizard404.com/zone/1488082"
-      ]
+        "https://wizard404.com/zone/1488082",
+        "https://www.wizard404.com/recipe/4611686018803563888",
+        "https://www.wizard101.com/forum/the-dorms/feedback-housing-badges-8ad6a4257592807b017599505e7851f7"
+      ],
+      "crafting": "Recipe quantities not yet verified; badge requirement recorded."
     },
     {
       "id": "catmandu-sanctuary",
@@ -227,7 +239,8 @@
       "daily": "Sacred Yarn Acolyte — Ascend left hillside and enter mountainside arch to reach temple.",
       "rewards": "Gold, snacks, reagents, autumn furnishings",
       "fishing": "Cat Monk Doodlefish",
-      "collection": "Daily collection reported; exact reset timer and repeat-property restrictions not verified. Castle Tours access depends on listing and game rules."
+      "collection": "Generally daily; exact reset time and repeat-property restrictions unknown. Tour listing and visitor eligibility may vary.",
+      "tourAccess": "tour"
     },
     {
       "id": "celestial-observatory",
@@ -237,12 +250,48 @@
       "availability": "Current availability not independently checked",
       "image": null,
       "sources": [
-        "https://finalbastion.com/wizard101-guides/w101-crafting-guides/guide-crafting-celestial-observatory/"
+        "https://finalbastion.com/wizard101-guides/w101-crafting-guides/guide-crafting-celestial-observatory/",
+        "https://ravenwoodacademy.com/castle-crafting/",
+        "https://www.wizard404.com/npc/342163",
+        "https://starsofthespiral.pbworks.com/w/page/35645648/Celestial%20Observatory",
+        "https://www.wizard101.com/forum/celestia/tips-on-crafting-this-house-8ad6a424576fd8d9015787e7895d1181"
       ],
       "recipeGold": 75000,
-      "crafting": "Furniture components and reagents; full recipe in linked guide.",
+      "crafting": "Master Artisan; Grizzleheim Crafting Station. 5 Unstoppable TC; 5 Perfect Onyx; 3 Pristine Vial; 7 Crystal Street Lamp; 2 Celestian Shield; 4 Celestian Sconce; 8 Star Chalice; 3 Celestian Tree Sprig.",
       "recipeLink": "https://finalbastion.com/wizard101-guides/w101-crafting-guides/guide-crafting-celestial-observatory/",
-      "priceNote": "Recipe price, not finished property price."
+      "priceNote": "Recipe price, not finished property price.",
+      "indoor": 250,
+      "outdoor": 250,
+      "capacityNote": "Published property-specific base capacities; upgrades not included.",
+      "recipeComplete": true,
+      "features": "Duel arena; tradeable between your wizards, not auctionable.",
+      "components": [
+        {
+          "name": "Crystal Street Lamp",
+          "quantity": 7,
+          "recipeGold": 16950,
+          "ingredients": "2 Polymorph Ninja TC; 2 Perfect Peridot; 2 Glass Vial; 4 Sunstone; 6 Fish Fin; 10 Pearl; 4 Black Pearl"
+        },
+        {
+          "name": "Celestian Sconce",
+          "quantity": 4,
+          "recipeGold": 13005,
+          "ingredients": "1 Gargantuan TC; 1 Perfect Sapphire; 1 Crystal Vial; 2 Golden Pearl; 6 Aether; 20 Acorn; 5 Fish Fin"
+        },
+        {
+          "name": "Star Chalice",
+          "quantity": 8,
+          "recipeGold": 14430,
+          "ingredients": "1 Monstrous TC; 1 Shadow Oil; 1 Pristine Vial; 3 Sunstone; 4 Fish Fin; 6 Pearl; 10 Fire Blossom"
+        },
+        {
+          "name": "Celestian Tree Sprig",
+          "quantity": 3,
+          "recipeGold": 9690,
+          "ingredients": "1 Gargantuan TC; 1 Perfect Amethyst; 1 Shadow Oil; 5 Golden Pearl; 3 Fish Fin; 5 Sandstone; 7 Diamond"
+        }
+      ],
+      "componentNote": "Component recipes sold by Gearwise in Celestia Base Camp (historical guides differ on Star Chalice vendor). Ingredients listed per one component; multiply by quantity needed. Shields may drop from Curuin Charmtooth or Carson Spritethief. Historical guide reports 24-hour crafting cooldown, halved for members; current timing not tested."
     },
     {
       "id": "clockwork-cloud-castle",
@@ -290,7 +339,8 @@
       "daily": "Sarcophagus — Cross bridge, first left through gates; beside duel arena.",
       "rewards": "Rotating NPC determines snack, gear, furnishing or seed; Dead Beets and Sword Fern reported",
       "fishing": "Fishing pools and fishing chest drops documented.",
-      "collection": "Daily collection reported; exact reset timer and repeat-property restrictions not verified. Castle Tours access depends on listing and game rules."
+      "collection": "Generally daily; exact reset time and repeat-property restrictions unknown. Tour listing and visitor eligibility may vary.",
+      "tourAccess": "tour"
     },
     {
       "id": "death-house",
@@ -353,7 +403,7 @@
       "id": "dragon-s-fjord",
       "name": "Dragon's Fjord",
       "category": "Crown Shop properties",
-      "acquisition": "Published Crown Shop purchase route; check Gold tab and current stock. Alternate crafting recipe documented; recipe acquisition location not confirmed.",
+      "acquisition": "Published Crown Shop purchase route; check Gold tab and current stock. Also craftable; exact recipe vendor unknown.",
       "availability": "Current availability not independently checked",
       "image": null,
       "sources": [
@@ -368,7 +418,8 @@
       "recipeGold": 65000,
       "crafting": "Novice Crafter; Housing Crafting Station. 3 Braided Vine; 5 Fire Pit and Kettle; 40 Mist Wood; 10 Clawed Runestone; 4 Bear-prowed Rowboat; 4 Winter Bed; 5 Small Wheelbarrow; 2 Amber.",
       "recipeLink": "https://www.wizard404.com/recipe/4611686019420246546",
-      "recipeComplete": true
+      "recipeComplete": true,
+      "acquisitionPartial": true
     },
     {
       "id": "drake-s-den",
@@ -435,7 +486,8 @@
       "daily": "Wishing Well — Cross bridges and pass between buildings, then ascend hill.",
       "rewards": "Amber, Potboiler cards, Sunion, Sword Fern, pets",
       "fishing": "Fishing pools and fishing chest drops documented.",
-      "collection": "Daily collection reported; exact reset timer and repeat-property restrictions not verified. Castle Tours access depends on listing and game rules."
+      "collection": "Generally daily; exact reset time and repeat-property restrictions unknown. Tour listing and visitor eligibility may vary.",
+      "tourAccess": "tour"
     },
     {
       "id": "fire-house",
@@ -464,11 +516,13 @@
       "availability": "Historical bundle route; current stock not verified",
       "image": null,
       "sources": [
-        "https://finalbastion.com/wizard101-guides/rdy-floating-lands-resort-bundle/"
+        "https://finalbastion.com/wizard101-guides/rdy-floating-lands-resort-bundle/",
+        "https://finalbastion.com/wizard101-guides/w101-housing-gardening-guides/wizard101-daily-rewards/"
       ],
       "daily": "Izik — near refreshments left of island dock.",
       "collection": "Daily reward reported; reset and guest access unverified.",
-      "rewards": "Pool unknown"
+      "rewards": "Pool unknown",
+      "tourAccess": "unknown"
     },
     {
       "id": "grand-fortress",
@@ -492,12 +546,13 @@
     {
       "id": "graveholm-inn",
       "name": "Graveholm Inn",
-      "category": "Other documented properties",
-      "acquisition": "Exact acquisition route requires confirmation.",
-      "availability": "Availability not confirmed",
+      "category": "Bundle properties",
+      "acquisition": "Graveholm Inn Bundle; check current platform/store stock.",
+      "availability": "Published bundle route; current PC availability not established.",
       "image": null,
       "sources": [
-        "https://wizard404.com/fishing"
+        "https://wizard404.com/fishing",
+        "https://www.gamestop.com/pc-gaming/pc-games/products/kingsisle-wizard101-graveholm-inn-bundle---pc-steam/20028955.html"
       ],
       "fishing": "Fishing pools and fishing chest drops documented."
     },
@@ -534,7 +589,8 @@
       "notApplicable": [
         "Individual property purchase",
         "Personal decorating capacity"
-      ]
+      ],
+      "tourAccess": "guild"
     },
     {
       "id": "heavenly-palace",
@@ -553,7 +609,8 @@
       "daily": "Sky Castle Shrine — Cross main building and cloud bridge toward arena.",
       "rewards": "Aethyr Ore, Antiques, Ivy League, Ultra Snap Dragon, pets",
       "features": "Duel circle.",
-      "collection": "Daily collection reported; exact reset timer and repeat-property restrictions not verified. Castle Tours access depends on listing and game rules."
+      "collection": "Generally daily; exact reset time and repeat-property restrictions unknown. Tour listing and visitor eligibility may vary.",
+      "tourAccess": "tour"
     },
     {
       "id": "hoods-hideout",
@@ -745,7 +802,8 @@
       "daily": "Treasure Chest — Take right path from arrival through cave to wreck; enter underwater wreck and turn right.",
       "rewards": "Fossil, Scrap Iron, Arctic Serpent, gold and snacks",
       "fishing": "Fishing pools and fishing chest drops documented.",
-      "collection": "Daily collection reported; exact reset timer and repeat-property restrictions not verified. Castle Tours access depends on listing and game rules."
+      "collection": "Generally daily; exact reset time and repeat-property restrictions unknown. Tour listing and visitor eligibility may vary.",
+      "tourAccess": "tour"
     },
     {
       "id": "massive-fantasy-palace",
@@ -767,17 +825,19 @@
       "id": "meadows-at-dusk",
       "name": "Meadows at Dusk",
       "category": "Bundle properties",
-      "acquisition": "Fantastic Voyage-style rotating house bundle (exact title not confirmed); check gift card or shop rotation.",
-      "availability": "Historical bundle route; current stock not verified",
+      "acquisition": "Arcane Builder's Bundle; second distinct house awarded on sequential redemptions.",
+      "availability": "Bundle listed on console storefront; PC stock not verified.",
       "image": null,
       "sources": [
         "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
         "https://www.reddit.com/r/Wizard101/comments/11eppus",
         "https://www.reddit.com/r/Wizard101/comments/1o4jky7",
         "https://wizard404.com/fishing",
-        "https://finalbastion.com/wizard101-guides/wizard101-bundles-and-gauntlets/"
+        "https://finalbastion.com/wizard101-guides/wizard101-bundles-and-gauntlets/",
+        "https://store.playstation.com/en-us/product/EP2025-CUSA49075_00-BNDLXDBLXARCANEB",
+        "https://www.wizard101.com/forum/ravenwood-commons/arcane-house-bundle-8ad6a419461de46a01463a961fa303c7"
       ],
-      "features": null,
+      "features": "Modular castle-block building.",
       "gold": null,
       "priceNote": null,
       "fishing": "Fishing pools and fishing chest drops documented."
@@ -805,17 +865,19 @@
       "id": "midday-estate",
       "name": "Midday Estate",
       "category": "Bundle properties",
-      "acquisition": "Fantastic Voyage-style rotating house bundle (exact title not confirmed); check gift card or shop rotation.",
-      "availability": "Historical bundle route; current stock not verified",
+      "acquisition": "Arcane Builder's Bundle; first distinct house awarded on sequential redemptions.",
+      "availability": "Bundle listed on console storefront; PC stock not verified.",
       "image": null,
       "sources": [
         "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
         "https://www.reddit.com/r/Wizard101/comments/11eppus",
         "https://www.reddit.com/r/Wizard101/comments/1o4jky7",
         "https://wizard404.com/fishing",
-        "https://finalbastion.com/wizard101-guides/wizard101-bundles-and-gauntlets/"
+        "https://finalbastion.com/wizard101-guides/wizard101-bundles-and-gauntlets/",
+        "https://store.playstation.com/en-us/product/EP2025-CUSA49075_00-BNDLXDBLXARCANEB",
+        "https://www.wizard101.com/forum/ravenwood-commons/arcane-house-bundle-8ad6a419461de46a01463a961fa303c7"
       ],
-      "features": null,
+      "features": "Modular castle-block building.",
       "gold": null,
       "priceNote": null,
       "fishing": "Fishing pools and fishing chest drops documented."
@@ -843,17 +905,19 @@
       "id": "night-garden",
       "name": "Night Garden",
       "category": "Bundle properties",
-      "acquisition": "Fantastic Voyage-style rotating house bundle (exact title not confirmed); check gift card or shop rotation.",
-      "availability": "Historical bundle route; current stock not verified",
+      "acquisition": "Arcane Builder's Bundle; third distinct house awarded on sequential redemptions.",
+      "availability": "Bundle listed on console storefront; PC stock not verified.",
       "image": null,
       "sources": [
         "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
         "https://www.reddit.com/r/Wizard101/comments/11eppus",
         "https://www.reddit.com/r/Wizard101/comments/1o4jky7",
         "https://wizard404.com/fishing",
-        "https://finalbastion.com/wizard101-guides/wizard101-bundles-and-gauntlets/"
+        "https://finalbastion.com/wizard101-guides/wizard101-bundles-and-gauntlets/",
+        "https://store.playstation.com/en-us/product/EP2025-CUSA49075_00-BNDLXDBLXARCANEB",
+        "https://www.wizard101.com/forum/ravenwood-commons/arcane-house-bundle-8ad6a419461de46a01463a961fa303c7"
       ],
-      "features": null,
+      "features": "Modular castle-block building.",
       "gold": null,
       "priceNote": null,
       "fishing": "Fishing pools and fishing chest drops documented."
@@ -873,7 +937,8 @@
       "fishing": "Fishing pools and fishing chest drops documented.",
       "daily": "Dromel Merchant — Immediately right of arrival.",
       "rewards": "Amber, Ninja Fig, Ultra Snap Dragon, pets and furnishings",
-      "collection": "Daily collection reported; exact reset timer and repeat-property restrictions not verified. Castle Tours access depends on listing and game rules."
+      "collection": "Generally daily; exact reset time and repeat-property restrictions unknown. Tour listing and visitor eligibility may vary.",
+      "tourAccess": "tour"
     },
     {
       "id": "oasis-camp",
@@ -893,12 +958,13 @@
     {
       "id": "outback-ranch",
       "name": "Outback Ranch",
-      "category": "Other documented properties",
-      "acquisition": "Exact acquisition route requires confirmation.",
-      "availability": "Availability not confirmed",
+      "category": "Bundle properties",
+      "acquisition": "Outback Adventurer's Bundle; check current platform/store stock.",
+      "availability": "Published bundle route; current PC availability not established.",
       "image": null,
       "sources": [
-        "https://wizard404.com/fishing"
+        "https://wizard404.com/fishing",
+        "https://akamaieu.wizard101.com/game/outback-adventurers-bundle"
       ],
       "fishing": "Fishing pools and fishing chest drops documented."
     },
@@ -917,7 +983,8 @@
       "fishing": "Fishing pools and fishing chest drops documented.",
       "daily": "Pioneer Dragon — Climb inside tree, cross walkway, enter room and use red dragon floor teleporter.",
       "rewards": "Fossil, Nightshade, Water Lily, Evil Snow Peas, Venus Fly Trap",
-      "collection": "Daily collection reported; exact reset timer and repeat-property restrictions not verified. Castle Tours access depends on listing and game rules."
+      "collection": "Generally daily; exact reset time and repeat-property restrictions unknown. Tour listing and visitor eligibility may vary.",
+      "tourAccess": "tour"
     },
     {
       "id": "peppergrass-glen",
@@ -937,7 +1004,8 @@
       "daily": "Cliff Dive — Pass behind waterfall through rock opening and jump from top.",
       "rewards": "Pip jewels, Deep Mushroom, Stone Block, Pink Dandelion, Key Limes, music scrolls",
       "fishing": "Dyvim WhiteHart Doodlefish",
-      "collection": "Daily collection reported; exact reset timer and repeat-property restrictions not verified. Castle Tours access depends on listing and game rules."
+      "collection": "Generally daily; exact reset time and repeat-property restrictions unknown. Tour listing and visitor eligibility may vary.",
+      "tourAccess": "tour"
     },
     {
       "id": "polarian-shipwreck",
@@ -954,7 +1022,8 @@
       "fishing": "Fishing pools and fishing chest drops documented.",
       "daily": "Cargo Crate — Before entering wreck turn left down into ice, then right to Captain Shakleton.",
       "rewards": "Gold, snacks, Marleybone furnishings",
-      "collection": "Daily collection reported; exact reset timer and repeat-property restrictions not verified. Castle Tours access depends on listing and game rules."
+      "collection": "Generally daily; exact reset time and repeat-property restrictions unknown. Tour listing and visitor eligibility may vary.",
+      "tourAccess": "tour"
     },
     {
       "id": "private-fishing-retreat",
@@ -976,18 +1045,20 @@
     {
       "id": "pyramid-of-the-lost-horizon",
       "name": "Pyramid of the Lost Horizon",
-      "category": "Other documented properties",
-      "acquisition": "Exact acquisition route requires confirmation.",
-      "availability": "Availability not confirmed",
+      "category": "Bundle properties",
+      "acquisition": "Dino Bundle; check current platform/store stock.",
+      "availability": "Published bundle route; current PC availability not established.",
       "image": null,
       "sources": [
         "https://www.wizard101.com/forum/the-dorms/bundles-8ad6a41c3c1e9a2c013c2d8d57d4395d/8ad6a41a3cf708fb013d2753f53a1572",
         "https://www.reddit.com/r/Wizard101/comments/sdhrbt",
-        "https://wizard404.com/fishing"
+        "https://wizard404.com/fishing",
+        "https://akamaieu.wizard101.com/game/dino-bundle-return"
       ],
       "daily": null,
       "rewards": null,
-      "fishing": "Fishing pools and fishing chest drops documented."
+      "fishing": "Fishing pools and fishing chest drops documented.",
+      "features": "Hidden catacombs."
     },
     {
       "id": "red-barn-farm",
@@ -1009,12 +1080,14 @@
     {
       "id": "river-palace",
       "name": "River Palace",
-      "category": "Other documented properties",
-      "acquisition": "Exact acquisition route requires confirmation.",
-      "availability": "Availability not confirmed",
+      "category": "Bundle properties",
+      "acquisition": "Krokotopia River Palace Bundle; check current platform/store stock.",
+      "availability": "Online cart availability announced February 2026; current stock not checked.",
       "image": null,
       "sources": [
-        "https://wizard404.com/fishing"
+        "https://wizard404.com/fishing",
+        "https://eu.wizard101.com/game/Krokotopia-River-Palace-Bundle",
+        "https://eu.wizard101.com/game/february-2026"
       ],
       "fishing": "Fishing pools and fishing chest drops documented."
     },
@@ -1117,7 +1190,8 @@
       "fishing": "Fishing pools and fishing chest drops documented.",
       "daily": "Strange Interface — Stairs immediately left of arrival, or trapdoor inside first house, lead to underground lab.",
       "rewards": "Nightshade, Sunstone, Forest Lord and Efreet cards, Crabling, Ice Colossus",
-      "collection": "Daily collection reported; exact reset timer and repeat-property restrictions not verified. Castle Tours access depends on listing and game rules."
+      "collection": "Generally daily; exact reset time and repeat-property restrictions unknown. Tour listing and visitor eligibility may vary.",
+      "tourAccess": "tour"
     },
     {
       "id": "storm-house",
@@ -1155,7 +1229,8 @@
       "daily": "Magic Lamp — Beyond arena, beneath waterfall; alternate entrance inside palace.",
       "rewards": "Gold and assorted items; detailed pool not confirmed",
       "fishing": "Fishing pools and fishing chest drops documented.",
-      "collection": "Daily collection reported; exact reset timer and repeat-property restrictions not verified. Castle Tours access depends on listing and game rules."
+      "collection": "Generally daily; exact reset time and repeat-property restrictions unknown. Tour listing and visitor eligibility may vary.",
+      "tourAccess": "tour"
     },
     {
       "id": "sun-palace",
@@ -1174,7 +1249,8 @@
       "daily": "Giant Gorilla — Exact route not confirmed.",
       "rewards": "Gold; full pool not confirmed",
       "fishing": "Fishing pools and fishing chest drops documented.",
-      "collection": "Daily collection reported; exact reset timer and repeat-property restrictions not verified. Castle Tours access depends on listing and game rules."
+      "collection": "Generally daily; exact reset time and repeat-property restrictions unknown. Tour listing and visitor eligibility may vary.",
+      "tourAccess": "tour"
     },
     {
       "id": "sunken-palace",
@@ -1207,7 +1283,8 @@
       "fishing": "Fishing pools and fishing chest drops documented.",
       "daily": "Minotaur — Complete the indoor maze.",
       "rewards": "Detailed pool not confirmed",
-      "collection": "Daily collection reported; exact reset timer and repeat-property restrictions not verified. Castle Tours access depends on listing and game rules."
+      "collection": "Generally daily; exact reset time and repeat-property restrictions unknown. Tour listing and visitor eligibility may vary.",
+      "tourAccess": "tour"
     },
     {
       "id": "tranquil-cottage",
@@ -1238,14 +1315,18 @@
       "sources": [
         "https://www.wizard101.com/forum/crafting/are-there-only-four-craftable-houses-8ad6a4266b6ecb0c016b7732324e0b10/8ad6a4276b6ecb0f016b7bb3c6fb4e58",
         "https://www.wizard404.com/recipe/4611686020105298793",
-        "https://www.wizard404.com/npc/701129"
+        "https://www.wizard404.com/npc/701129",
+        "https://ravenwoodacademy.com/castle-crafting/"
       ],
       "recipeGold": 65000,
       "crafting": "Transcendent Crafter; Crafting Anvil. 1 Braided Vine; 3 Sparse Frond; 40 Mist Wood; 6 Azteca Scaffolding; 8 Azteca Archway; 4 Azteca Kiln; 10 Dino Pillar; 2 Amber.",
       "recipeLink": "https://www.wizard404.com/recipe/4611686020105298793",
       "priceNote": "Recipe price separate from finished house purchase.",
       "previousCrafting": "Full recipe and crafting rank not confirmed.",
-      "recipeComplete": true
+      "recipeComplete": true,
+      "indoor": 250,
+      "outdoor": 250,
+      "capacityNote": "Published property-specific base capacities; upgrades not included."
     },
     {
       "id": "watchtower-hall",
@@ -1256,14 +1337,18 @@
       "image": null,
       "sources": [
         "https://finalbastion.com/wizard101-guides/w101-crafting-guides/guide-crafting-watchtower-hall/",
-        "https://walkthroughwizard.com/all-posts/mmorpgs/wizard101/wizard101-side-activities/wizard101-how-to-craft-the-watchtower-hall/"
+        "https://walkthroughwizard.com/all-posts/mmorpgs/wizard101/wizard101-side-activities/wizard101-how-to-craft-the-watchtower-hall/",
+        "https://ravenwoodacademy.com/castle-crafting/"
       ],
       "recipeGold": 60000,
       "crafting": "Master Artisan; Northguard, Hall of the Ice Forge. 10 Blizzard TC; 20 Ghost Fire; 4 Wooden Water Tower; 2 Water Fountain; 8 Grassy Mound; 4 Carved Stone Tower; 15 Ornamental Stepstone; 30 Stack of Wood Planks.",
       "recipeLink": "https://walkthroughwizard.com/all-posts/mmorpgs/wizard101/wizard101-side-activities/wizard101-how-to-craft-the-watchtower-hall/",
       "priceNote": "Recipe price separate from finished house purchase.",
       "previousCrafting": "30 Stacks of Wood Planks plus other crafted furnishings; full recipe in linked guide.",
-      "recipeComplete": true
+      "recipeComplete": true,
+      "indoor": 250,
+      "outdoor": 250,
+      "capacityNote": "Published property-specific base capacities; upgrades not included."
     },
     {
       "id": "water-mole-tropical-resort",
@@ -1294,13 +1379,14 @@
       "daily": "Cornucopia — Exact route not confirmed.",
       "rewards": "Full pool not confirmed",
       "fishing": "Fishing pools and fishing chest drops documented.",
-      "collection": "Daily collection reported; exact reset timer and repeat-property restrictions not verified. Castle Tours access depends on listing and game rules."
+      "collection": "Generally daily; exact reset time and repeat-property restrictions unknown. Tour listing and visitor eligibility may vary.",
+      "tourAccess": "tour"
     },
     {
       "id": "wizard-s-watchtower",
       "name": "Wizard's Watchtower",
       "category": "Crown Shop properties",
-      "acquisition": "Published Crown Shop purchase route; check Gold tab and current stock. Alternate crafting recipe documented; recipe acquisition location not confirmed.",
+      "acquisition": "Published Crown Shop purchase route; check Gold tab and current stock. Also craftable; exact recipe vendor unknown.",
       "availability": "Current availability not independently checked",
       "image": null,
       "sources": [
@@ -1315,7 +1401,8 @@
       "recipeGold": 65000,
       "crafting": "Novice Crafter; Housing Crafting Station. 3 Braided Vine; 8 Crystal Ball; 44 Stone Block; 10 Scorched Tree; 2 Dragon Pedestal; 4 Singed Dragon Handbook; 3 Fire Bush; 2 Amber.",
       "recipeLink": "https://www.wizard404.com/recipe/4611686019662813803",
-      "recipeComplete": true
+      "recipeComplete": true,
+      "acquisitionPartial": true
     },
     {
       "id": "wooded-cottage",
@@ -1345,20 +1432,24 @@
       "image": null,
       "sources": [
         "https://finalbastion.com/wizard101-guides/w101-crafting-guides/guide-crafting-wyrd-house/",
-        "https://www.wizard404.com/recipe/4611686019945828867"
+        "https://www.wizard404.com/recipe/4611686019945828867",
+        "https://ravenwoodacademy.com/castle-crafting/"
       ],
       "recipeGold": 60000,
       "crafting": "Master Artisan; Crafting Anvil. 6 Forest Lord TC; 4 Poison TC; 10 Grendelweed; 40 Mist Wood; 1 Vine; 2 Brick-walled Pond; 2 Cephalopod Obelisk; 2 Jar of Mushrooms.",
       "recipeLink": "https://www.wizard404.com/recipe/4611686019945828867",
       "priceNote": "Recipe price separate from finished house purchase.",
       "previousCrafting": "Recipe includes 2 Precision treasure cards and 4 Glass Vials; additional ingredients required.",
-      "recipeComplete": true
+      "recipeComplete": true,
+      "indoor": 250,
+      "outdoor": 250,
+      "capacityNote": "Published property-specific base capacities; upgrades not included."
     },
     {
       "id": "wysteria-villa",
       "name": "Wysteria Villa",
       "category": "Crown Shop properties",
-      "acquisition": "Published Crown Shop purchase route; check Gold tab and current stock. Alternate crafting recipe documented; recipe acquisition location not confirmed.",
+      "acquisition": "Published Crown Shop purchase route; check Gold tab and current stock. Also craftable; exact recipe vendor unknown.",
       "availability": "Current availability not independently checked",
       "image": null,
       "sources": [
@@ -1375,7 +1466,8 @@
       "crafting": "Novice Crafter; Housing Crafting Station. 3 Braided Vine; 5 Wheelbarrow; 40 Stone Block; 10 Short Wysterian Potted Fern; 4 Stone Bridge; 4 Tree Fountain; 5 Small Fern; 2 Amber.",
       "recipeLink": "https://www.wizard404.com/recipe/4611686019677984315",
       "recipeComplete": true,
-      "crowns": 10000
+      "crowns": 10000,
+      "acquisitionPartial": true
     }
   ],
   "historicalExclusions": [
@@ -1400,12 +1492,12 @@
   ],
   "stats": {
     "total": 80,
-    "acquisition": 56,
+    "acquisition": 65,
     "price": 17,
-    "capacity": 17,
+    "capacity": 21,
     "daily": 24,
     "fishing": 43,
     "art": 0,
-    "completeRecipes": 6
+    "completeRecipes": 7
   }
 }
