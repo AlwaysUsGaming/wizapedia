@@ -5192,7 +5192,44 @@
       "set": "Castle Darkmoor",
       "tier": 3,
       "variant": null,
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1338048",
+          "status": "published partial individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 600,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 6,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Shadow Pip Rating",
+              "value": 10,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Myth Damage",
+              "value": 15,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Myth Critical",
+              "value": 84,
+              "unit": "rating",
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [],
       "acquisition": [
@@ -5210,10 +5247,36 @@
           "page": "guides/castle-darkmoor-gear.html#all-schools",
           "raw": "Robe | Kan Davasi Victor’s Gear | Law of Kan Davasi Vestment | Darkmoor Armor of Delusion",
           "status": "historical"
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1338048",
+          "raw": "Darkmoor Armor of Delusion",
+          "status": "published individual reference"
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Partial published base-stat profile",
+        "itemSource": "https://www.wizard404.com/gear/1338048",
+        "sources": [
+          "https://www.wizard404.com/gear/1338048"
+        ],
+        "baseStats": [
+          "Max Health +600",
+          "Power Pip Chance +6%",
+          "Shadow Pip Rating +10",
+          "Myth Damage +15%",
+          "Myth Critical +84"
+        ],
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 2,
+          "complete": false
+        },
+        "properties": "No item cards listed; other properties unresolved."
+      }
     },
     {
       "id": "gear-darkmoor%20armor%20of%20shivers%7CIce%7CRobe%7C100%7C3%7C",
@@ -31923,7 +31986,62 @@
       "set": "Mount Olympus",
       "tier": null,
       "variant": "Senator",
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://wizard404.com/gear/819571",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 135,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 4,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Balance Damage",
+              "value": 6,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Balance Accuracy",
+              "value": 2,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Fire Resistance",
+              "value": 5,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Ice Resistance",
+              "value": 3,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Storm Resistance",
+              "value": 5,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Incoming Healing",
+              "value": 3,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [],
       "acquisition": [
@@ -31933,6 +32051,13 @@
           "detail": "Various dungeon encounters; exact item-specific sources pending",
           "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "status": "published set/slot route"
+        },
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Apollo Bright One; Ares Savage Spear; Carthaginian Elephant Warrior; Crescent Moon Centaur; Elite Cyclops Guard; Minotaur Warrior; Ophidian Archer; Praetorian Guard; Zeus Sky Father",
+          "source": "https://wizard404.com/gear/819571",
+          "status": "published individual route"
         }
       ],
       "artwork": [],
@@ -31941,17 +32066,51 @@
           "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "raw": "Senator's Judicial Laurel",
           "status": "published named inventory"
+        },
+        {
+          "page": "https://wizard404.com/gear/819571",
+          "raw": "Senator's Judicial Laurel",
+          "status": "published individual reference"
         }
       ],
       "aliases": [],
       "availability": null,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published identity and set route; individual statistics and properties pending",
+        "status": "Complete published base-stat profile",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
-        ]
-      }
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "https://wizard404.com/gear/819571"
+        ],
+        "identity": "Balance-only; level 30+; Hat",
+        "itemSource": "https://wizard404.com/gear/819571",
+        "baseStats": [
+          "Max Health +135",
+          "Power Pip Chance +4%",
+          "Balance Damage +6%",
+          "Balance Accuracy +2%",
+          "Fire Resistance +5%",
+          "Ice Resistance +3%",
+          "Storm Resistance +5%",
+          "Incoming Healing +3%"
+        ],
+        "statCoverage": {
+          "shown": 8,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, May Cast or item set bonus listed; no item cards listed. Jewel socket status unresolved."
+      },
+      "auctionable": false,
+      "verificationHistory": [
+        {
+          "asOf": "2026-12-04",
+          "status": "Published identity and set route; individual statistics and properties pending",
+          "sources": [
+            "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+          ]
+        }
+      ]
     },
     {
       "id": "gear-senator's%20judicial%20toga%7CBalance%7CRobe%7C30%7C%3F%7C",
@@ -31962,7 +32121,62 @@
       "set": "Mount Olympus",
       "tier": null,
       "variant": "Senator",
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://wizard404.com/gear/819592",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 216,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 5,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Balance Damage",
+              "value": 8,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Balance Accuracy",
+              "value": 2,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Fire Resistance",
+              "value": 9,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Ice Resistance",
+              "value": 5,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Storm Resistance",
+              "value": 9,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Incoming Healing",
+              "value": 4,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [],
       "acquisition": [
@@ -31972,6 +32186,13 @@
           "detail": "Various dungeon encounters; exact item-specific sources pending",
           "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "status": "published set/slot route"
+        },
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Apollo Bright One; Ares Savage Spear; Carthaginian Elephant Warrior; Crescent Moon Centaur; Elite Cyclops Guard; Minotaur Warrior; Ophidian Archer; Praetorian Guard; Zeus Sky Father",
+          "source": "https://wizard404.com/gear/819592",
+          "status": "published individual route"
         }
       ],
       "artwork": [],
@@ -31980,17 +32201,51 @@
           "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "raw": "Senator's Judicial Toga",
           "status": "published named inventory"
+        },
+        {
+          "page": "https://wizard404.com/gear/819592",
+          "raw": "Senator's Judicial Toga",
+          "status": "published individual reference"
         }
       ],
       "aliases": [],
       "availability": null,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published identity and set route; individual statistics and properties pending",
+        "status": "Complete published base-stat profile",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
-        ]
-      }
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "https://wizard404.com/gear/819592"
+        ],
+        "identity": "Balance-only; level 30+; Robe",
+        "itemSource": "https://wizard404.com/gear/819592",
+        "baseStats": [
+          "Max Health +216",
+          "Power Pip Chance +5%",
+          "Balance Damage +8%",
+          "Balance Accuracy +2%",
+          "Fire Resistance +9%",
+          "Ice Resistance +5%",
+          "Storm Resistance +9%",
+          "Incoming Healing +4%"
+        ],
+        "statCoverage": {
+          "shown": 8,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, May Cast or item set bonus listed; no item cards listed. Jewel socket status unresolved."
+      },
+      "auctionable": false,
+      "verificationHistory": [
+        {
+          "asOf": "2026-12-04",
+          "status": "Published identity and set route; individual statistics and properties pending",
+          "sources": [
+            "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+          ]
+        }
+      ]
     },
     {
       "id": "gear-senator's%20judicial%20shoes%7CBalance%7CBoots%7C30%7C%3F%7C",
@@ -32157,7 +32412,32 @@
       "set": "Mount Olympus",
       "tier": null,
       "variant": "Senator",
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://wizard404.com/gear/819570",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 130,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 4,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Death Damage",
+              "value": 6,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [],
       "acquisition": [
@@ -32167,6 +32447,13 @@
           "detail": "Various dungeon encounters; exact item-specific sources pending",
           "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "status": "published set/slot route"
+        },
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Apollo Bright One; Ares Savage Spear; Carthaginian Elephant Warrior; Crescent Moon Centaur; Elite Cyclops Guard; Minotaur Warrior; Ophidian Archer; Praetorian Guard; Zeus Sky Father",
+          "source": "https://wizard404.com/gear/819570",
+          "status": "published individual route"
         }
       ],
       "artwork": [],
@@ -32175,17 +32462,46 @@
           "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "raw": "Senator's Devious Mantle",
           "status": "published named inventory"
+        },
+        {
+          "page": "https://wizard404.com/gear/819570",
+          "raw": "Senator's Devious Mantle",
+          "status": "published individual reference"
         }
       ],
       "aliases": [],
       "availability": null,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published identity and set route; individual statistics and properties pending",
+        "status": "Partial published profile; missing statistics unresolved",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
-        ]
-      }
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "https://wizard404.com/gear/819570"
+        ],
+        "identity": "Death-only; level 30+; Hat",
+        "itemSource": "https://wizard404.com/gear/819570",
+        "baseStats": [
+          "Max Health +130",
+          "Power Pip Chance +4%",
+          "Death Damage +6%"
+        ],
+        "statCoverage": {
+          "shown": 3,
+          "omitted": null,
+          "complete": false
+        },
+        "properties": "No pins, May Cast or item set bonus listed; no item cards listed. Jewel socket status unresolved."
+      },
+      "auctionable": false,
+      "verificationHistory": [
+        {
+          "asOf": "2026-12-04",
+          "status": "Published identity and set route; individual statistics and properties pending",
+          "sources": [
+            "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+          ]
+        }
+      ]
     },
     {
       "id": "gear-senator's%20devious%20toga%7CDeath%7CRobe%7C30%7C%3F%7C",
@@ -32313,7 +32629,44 @@
       "set": "Mount Olympus",
       "tier": null,
       "variant": "Zeus",
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://wizard404.com/gear/819500",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 190,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 3,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Death Damage",
+              "value": 8,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Death Accuracy",
+              "value": 3,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Resistance",
+              "value": 2,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [],
       "acquisition": [
@@ -32323,6 +32676,20 @@
           "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
           "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "status": "published set/slot route"
+        },
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/819500",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Individual recipe linked by item reference; specific cost and badge requirements pending unless separately recorded.",
+          "source": "https://wizard404.com/gear/819500",
+          "status": "published individual route"
         }
       ],
       "artwork": [],
@@ -32331,17 +32698,48 @@
           "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "raw": "Cowl of Zeus' Ire",
           "status": "published named inventory"
+        },
+        {
+          "page": "https://wizard404.com/gear/819500",
+          "raw": "Cowl of Zeus' Ire",
+          "status": "published individual reference"
         }
       ],
       "aliases": [],
       "availability": null,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published identity and set route; individual statistics and properties pending",
+        "status": "Partial published profile; missing statistics unresolved",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
-        ]
-      }
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "https://wizard404.com/gear/819500"
+        ],
+        "identity": "Death-only; level 30+; Hat",
+        "itemSource": "https://wizard404.com/gear/819500",
+        "baseStats": [
+          "Max Health +190",
+          "Power Pip Chance +3%",
+          "Death Damage +8%",
+          "Death Accuracy +3%",
+          "Universal Resistance +2%"
+        ],
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 2,
+          "complete": false
+        },
+        "properties": "No pins, May Cast or item set bonus listed; no item cards listed. Jewel socket status unresolved."
+      },
+      "auctionable": false,
+      "verificationHistory": [
+        {
+          "asOf": "2026-12-04",
+          "status": "Published identity and set route; individual statistics and properties pending",
+          "sources": [
+            "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+          ]
+        }
+      ]
     },
     {
       "id": "gear-zeus'%20cloak%20of%20fate%7CDeath%7CRobe%7C30%7C%3F%7C",
@@ -32352,7 +32750,44 @@
       "set": "Mount Olympus",
       "tier": null,
       "variant": "Zeus",
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://wizard404.com/gear/819507",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 264,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 5,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Death Damage",
+              "value": 10,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Death Accuracy",
+              "value": 4,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Myth Resistance",
+              "value": 10,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [],
       "acquisition": [
@@ -32362,6 +32797,20 @@
           "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
           "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "status": "published set/slot route"
+        },
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/819507",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Individual recipe linked by item reference; specific cost and badge requirements pending unless separately recorded.",
+          "source": "https://wizard404.com/gear/819507",
+          "status": "published individual route"
         }
       ],
       "artwork": [],
@@ -32370,17 +32819,48 @@
           "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "raw": "Zeus' Cloak of Fate",
           "status": "published named inventory"
+        },
+        {
+          "page": "https://wizard404.com/gear/819507",
+          "raw": "Zeus' Cloak of Fate",
+          "status": "published individual reference"
         }
       ],
       "aliases": [],
       "availability": null,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published identity and set route; individual statistics and properties pending",
+        "status": "Partial published profile; missing statistics unresolved",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
-        ]
-      }
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "https://wizard404.com/gear/819507"
+        ],
+        "identity": "Death-only; level 30+; Robe",
+        "itemSource": "https://wizard404.com/gear/819507",
+        "baseStats": [
+          "Max Health +264",
+          "Power Pip Chance +5%",
+          "Death Damage +10%",
+          "Death Accuracy +4%",
+          "Myth Resistance +10%"
+        ],
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 3,
+          "complete": false
+        },
+        "properties": "No pins, May Cast or item set bonus listed; no item cards listed. Jewel socket status unresolved."
+      },
+      "auctionable": false,
+      "verificationHistory": [
+        {
+          "asOf": "2026-12-04",
+          "status": "Published identity and set route; individual statistics and properties pending",
+          "sources": [
+            "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+          ]
+        }
+      ]
     },
     {
       "id": "gear-zeus'%20boots%20of%20rancor%7CDeath%7CBoots%7C30%7C%3F%7C",
@@ -32664,7 +33144,44 @@
       "set": "Mount Olympus",
       "tier": null,
       "variant": "Zeus",
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://wizard404.com/gear/819502",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 240,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 4,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Fire Damage",
+              "value": 13,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Fire Accuracy",
+              "value": 5,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Ice Resistance",
+              "value": 6,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [],
       "acquisition": [
@@ -32674,6 +33191,20 @@
           "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
           "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "status": "published set/slot route"
+        },
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/819502",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Individual recipe linked by item reference; specific cost and badge requirements pending unless separately recorded.",
+          "source": "https://wizard404.com/gear/819502",
+          "status": "published individual route"
         }
       ],
       "artwork": [],
@@ -32682,17 +33213,48 @@
           "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "raw": "Zeus' Blazing Sun Raiment",
           "status": "published named inventory"
+        },
+        {
+          "page": "https://wizard404.com/gear/819502",
+          "raw": "Zeus' Blazing Sun Raiment",
+          "status": "published individual reference"
         }
       ],
       "aliases": [],
       "availability": null,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published identity and set route; individual statistics and properties pending",
+        "status": "Partial published profile; missing statistics unresolved",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
-        ]
-      }
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "https://wizard404.com/gear/819502"
+        ],
+        "identity": "Fire-only; level 30+; Robe",
+        "itemSource": "https://wizard404.com/gear/819502",
+        "baseStats": [
+          "Max Health +240",
+          "Power Pip Chance +4%",
+          "Fire Damage +13%",
+          "Fire Accuracy +5%",
+          "Ice Resistance +6%"
+        ],
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 3,
+          "complete": false
+        },
+        "properties": "No pins, May Cast or item set bonus listed; no item cards listed. Jewel socket status unresolved."
+      },
+      "auctionable": false,
+      "verificationHistory": [
+        {
+          "asOf": "2026-12-04",
+          "status": "Published identity and set route; individual statistics and properties pending",
+          "sources": [
+            "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+          ]
+        }
+      ]
     },
     {
       "id": "gear-zeus'%20boots%20of%20skyfire%7CFire%7CBoots%7C30%7C%3F%7C",
@@ -32817,6 +33379,48 @@
               "raw": ""
             }
           ]
+        },
+        {
+          "source": "https://wizard404.com/gear/819566",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 220,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 3,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Ice Damage",
+              "value": 3,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Resistance",
+              "value": 2,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Fire Resistance",
+              "value": 8,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Storm Resistance",
+              "value": 8,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
         }
       ],
       "sockets": [],
@@ -32843,26 +33447,57 @@
           "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "raw": "Senator's Mantle of Winter",
           "status": "published named inventory"
+        },
+        {
+          "page": "https://wizard404.com/gear/819566",
+          "raw": "Senator's Mantle of Winter",
+          "status": "published individual reference"
         }
       ],
       "aliases": [],
       "availability": null,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Partial published base-stat profile",
+        "status": "Complete published base-stat profile",
         "sources": [
           "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "https://wizard404.com/gear/819566"
         ],
         "itemSource": "https://wizard404.com/gear/819566",
         "statCoverage": {
-          "shown": 5,
-          "omitted": 1,
-          "complete": false
+          "shown": 6,
+          "omitted": 0,
+          "complete": true
         },
-        "properties": "No pins, item cards, May Cast or item set bonus; socket status unresolved."
+        "properties": "No pins, May Cast or item set bonus listed; no item cards listed. Jewel socket status unresolved.",
+        "identity": "Ice-only; level 30+; Hat",
+        "baseStats": [
+          "Max Health +220",
+          "Power Pip Chance +3%",
+          "Ice Damage +3%",
+          "Universal Resistance +2%",
+          "Fire Resistance +8%",
+          "Storm Resistance +8%"
+        ]
       },
-      "auctionable": false
+      "auctionable": false,
+      "verificationHistory": [
+        {
+          "asOf": "2026-12-04",
+          "status": "Partial published base-stat profile",
+          "sources": [
+            "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+            "https://wizard404.com/gear/819566"
+          ],
+          "itemSource": "https://wizard404.com/gear/819566",
+          "statCoverage": {
+            "shown": 5,
+            "omitted": 1,
+            "complete": false
+          },
+          "properties": "No pins, item cards, May Cast or item set bonus; socket status unresolved."
+        }
+      ]
     },
     {
       "id": "gear-senator's%20wintry%20toga%7CIce%7CRobe%7C30%7C%3F%7C",
@@ -33029,7 +33664,44 @@
       "set": "Mount Olympus",
       "tier": null,
       "variant": "Zeus",
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://wizard404.com/gear/819503",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 354,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 4,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Ice Damage",
+              "value": 8,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Ice Accuracy",
+              "value": 5,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Fire Resistance",
+              "value": 10,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [],
       "acquisition": [
@@ -33039,6 +33711,20 @@
           "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
           "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "status": "published set/slot route"
+        },
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/819503",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Individual recipe linked by item reference; specific cost and badge requirements pending unless separately recorded.",
+          "source": "https://wizard404.com/gear/819503",
+          "status": "published individual route"
         }
       ],
       "artwork": [],
@@ -33047,17 +33733,48 @@
           "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "raw": "Zeus' Raiment of Flurries",
           "status": "published named inventory"
+        },
+        {
+          "page": "https://wizard404.com/gear/819503",
+          "raw": "Zeus' Raiment of Flurries",
+          "status": "published individual reference"
         }
       ],
       "aliases": [],
       "availability": null,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published identity and set route; individual statistics and properties pending",
+        "status": "Partial published profile; missing statistics unresolved",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
-        ]
-      }
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "https://wizard404.com/gear/819503"
+        ],
+        "identity": "Ice-only; level 30+; Robe",
+        "itemSource": "https://wizard404.com/gear/819503",
+        "baseStats": [
+          "Max Health +354",
+          "Power Pip Chance +4%",
+          "Ice Damage +8%",
+          "Ice Accuracy +5%",
+          "Fire Resistance +10%"
+        ],
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 3,
+          "complete": false
+        },
+        "properties": "No pins, May Cast or item set bonus listed; no item cards listed. Jewel socket status unresolved."
+      },
+      "auctionable": false,
+      "verificationHistory": [
+        {
+          "asOf": "2026-12-04",
+          "status": "Published identity and set route; individual statistics and properties pending",
+          "sources": [
+            "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+          ]
+        }
+      ]
     },
     {
       "id": "gear-zeus'%20blustering%20footwraps%7CIce%7CBoots%7C30%7C%3F%7C",
@@ -33146,7 +33863,56 @@
       "set": "Mount Olympus",
       "tier": null,
       "variant": "Senator",
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://wizard404.com/gear/819569",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 135,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 5,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Life Damage",
+              "value": 6,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Life Accuracy",
+              "value": 1,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Death Resistance",
+              "value": 7,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Myth Resistance",
+              "value": 8,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Incoming Healing",
+              "value": 3,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [],
       "acquisition": [
@@ -33156,6 +33922,13 @@
           "detail": "Various dungeon encounters; exact item-specific sources pending",
           "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "status": "published set/slot route"
+        },
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Apollo Bright One; Ares Savage Spear; Carthaginian Elephant Warrior; Crescent Moon Centaur; Elite Cyclops Guard; Minotaur Warrior; Ophidian Archer; Praetorian Guard; Zeus Sky Father",
+          "source": "https://wizard404.com/gear/819569",
+          "status": "published individual route"
         }
       ],
       "artwork": [],
@@ -33164,17 +33937,50 @@
           "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "raw": "Senator's Laurel of Truth",
           "status": "published named inventory"
+        },
+        {
+          "page": "https://wizard404.com/gear/819569",
+          "raw": "Senator's Laurel of Truth",
+          "status": "published individual reference"
         }
       ],
       "aliases": [],
       "availability": null,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published identity and set route; individual statistics and properties pending",
+        "status": "Complete published base-stat profile",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
-        ]
-      }
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "https://wizard404.com/gear/819569"
+        ],
+        "identity": "Life-only; level 30+; Hat",
+        "itemSource": "https://wizard404.com/gear/819569",
+        "baseStats": [
+          "Max Health +135",
+          "Power Pip Chance +5%",
+          "Life Damage +6%",
+          "Life Accuracy +1%",
+          "Death Resistance +7%",
+          "Myth Resistance +8%",
+          "Incoming Healing +3%"
+        ],
+        "statCoverage": {
+          "shown": 7,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, May Cast or item set bonus listed; no item cards listed. Jewel socket status unresolved."
+      },
+      "auctionable": false,
+      "verificationHistory": [
+        {
+          "asOf": "2026-12-04",
+          "status": "Published identity and set route; individual statistics and properties pending",
+          "sources": [
+            "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+          ]
+        }
+      ]
     },
     {
       "id": "gear-senator's%20stirring%20toga%7CLife%7CRobe%7C30%7C%3F%7C",
@@ -33224,7 +34030,32 @@
       "set": "Mount Olympus",
       "tier": null,
       "variant": "Senator",
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://wizard404.com/gear/819611",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 95,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 4,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Life Damage",
+              "value": 5,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [],
       "acquisition": [
@@ -33234,6 +34065,13 @@
           "detail": "Various dungeon encounters; exact item-specific sources pending",
           "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "status": "published set/slot route"
+        },
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Apollo Bright One; Ares Savage Spear; Carthaginian Elephant Warrior; Crescent Moon Centaur; Elite Cyclops Guard; Minotaur Warrior; Ophidian Archer; Praetorian Guard; Zeus Sky Father",
+          "source": "https://wizard404.com/gear/819611",
+          "status": "published individual route"
         }
       ],
       "artwork": [],
@@ -33242,17 +34080,46 @@
           "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "raw": "Senator's Guiding Sandals",
           "status": "published named inventory"
+        },
+        {
+          "page": "https://wizard404.com/gear/819611",
+          "raw": "Senator's Guiding Sandals",
+          "status": "published individual reference"
         }
       ],
       "aliases": [],
       "availability": null,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published identity and set route; individual statistics and properties pending",
+        "status": "Partial published profile; missing statistics unresolved",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
-        ]
-      }
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "https://wizard404.com/gear/819611"
+        ],
+        "identity": "Life-only; level 30+; Boots",
+        "itemSource": "https://wizard404.com/gear/819611",
+        "baseStats": [
+          "Max Health +95",
+          "Power Pip Chance +4%",
+          "Life Damage +5%"
+        ],
+        "statCoverage": {
+          "shown": 3,
+          "omitted": null,
+          "complete": false
+        },
+        "properties": "No pins, May Cast or item set bonus listed; no item cards listed. Jewel socket status unresolved."
+      },
+      "auctionable": false,
+      "verificationHistory": [
+        {
+          "asOf": "2026-12-04",
+          "status": "Published identity and set route; individual statistics and properties pending",
+          "sources": [
+            "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+          ]
+        }
+      ]
     },
     {
       "id": "gear-vestment%20of%20zeus'%20aegis%7CLife%7CRobe%7C30%7C%3F%7C",
@@ -33263,7 +34130,44 @@
       "set": "Mount Olympus",
       "tier": null,
       "variant": "Zeus",
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://wizard404.com/gear/819506",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 288,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 5,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Life Damage",
+              "value": 9,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Life Accuracy",
+              "value": 3,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Myth Resistance",
+              "value": 8,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [],
       "acquisition": [
@@ -33273,6 +34177,20 @@
           "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
           "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "status": "published set/slot route"
+        },
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/819506",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Individual recipe linked by item reference; specific cost and badge requirements pending unless separately recorded.",
+          "source": "https://wizard404.com/gear/819506",
+          "status": "published individual route"
         }
       ],
       "artwork": [],
@@ -33281,17 +34199,48 @@
           "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "raw": "Vestment of Zeus' Aegis",
           "status": "published named inventory"
+        },
+        {
+          "page": "https://wizard404.com/gear/819506",
+          "raw": "Vestment of Zeus' Aegis",
+          "status": "published individual reference"
         }
       ],
       "aliases": [],
       "availability": null,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published identity and set route; individual statistics and properties pending",
+        "status": "Partial published profile; missing statistics unresolved",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
-        ]
-      }
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "https://wizard404.com/gear/819506"
+        ],
+        "identity": "Life-only; level 30+; Robe",
+        "itemSource": "https://wizard404.com/gear/819506",
+        "baseStats": [
+          "Max Health +288",
+          "Power Pip Chance +5%",
+          "Life Damage +9%",
+          "Life Accuracy +3%",
+          "Myth Resistance +8%"
+        ],
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 3,
+          "complete": false
+        },
+        "properties": "No pins, May Cast or item set bonus listed; no item cards listed. Jewel socket status unresolved."
+      },
+      "auctionable": false,
+      "verificationHistory": [
+        {
+          "asOf": "2026-12-04",
+          "status": "Published identity and set route; individual statistics and properties pending",
+          "sources": [
+            "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+          ]
+        }
+      ]
     },
     {
       "id": "gear-boots%20of%20zeus'%20alacrity%7CLife%7CBoots%7C30%7C%3F%7C",
@@ -33536,7 +34485,44 @@
       "set": "Mount Olympus",
       "tier": null,
       "variant": "Zeus",
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://wizard404.com/gear/819498",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 175,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 3,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Myth Damage",
+              "value": 8,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Myth Accuracy",
+              "value": 4,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Resistance",
+              "value": 2,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [],
       "acquisition": [
@@ -33546,6 +34532,20 @@
           "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
           "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "status": "published set/slot route"
+        },
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/819498",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Individual recipe linked by item reference; specific cost and badge requirements pending unless separately recorded.",
+          "source": "https://wizard404.com/gear/819498",
+          "status": "published individual route"
         }
       ],
       "artwork": [],
@@ -33554,17 +34554,48 @@
           "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "raw": "Helmet of Zeus' Will",
           "status": "published named inventory"
+        },
+        {
+          "page": "https://wizard404.com/gear/819498",
+          "raw": "Helmet of Zeus' Will",
+          "status": "published individual reference"
         }
       ],
       "aliases": [],
       "availability": null,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published identity and set route; individual statistics and properties pending",
+        "status": "Partial published profile; missing statistics unresolved",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
-        ]
-      }
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "https://wizard404.com/gear/819498"
+        ],
+        "identity": "Myth-only; level 30+; Hat",
+        "itemSource": "https://wizard404.com/gear/819498",
+        "baseStats": [
+          "Max Health +175",
+          "Power Pip Chance +3%",
+          "Myth Damage +8%",
+          "Myth Accuracy +4%",
+          "Universal Resistance +2%"
+        ],
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 2,
+          "complete": false
+        },
+        "properties": "No pins, May Cast or item set bonus listed; no item cards listed. Jewel socket status unresolved."
+      },
+      "auctionable": false,
+      "verificationHistory": [
+        {
+          "asOf": "2026-12-04",
+          "status": "Published identity and set route; individual statistics and properties pending",
+          "sources": [
+            "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+          ]
+        }
+      ]
     },
     {
       "id": "gear-zeus'%20armor%20of%20supremacy%7CMyth%7CRobe%7C30%7C%3F%7C",
@@ -33575,7 +34606,44 @@
       "set": "Mount Olympus",
       "tier": null,
       "variant": "Zeus",
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://wizard404.com/gear/819505",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 240,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 4,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Myth Damage",
+              "value": 12,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Myth Accuracy",
+              "value": 4,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Life Resistance",
+              "value": 10,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [],
       "acquisition": [
@@ -33585,6 +34653,20 @@
           "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
           "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "status": "published set/slot route"
+        },
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/819505",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Individual recipe linked by item reference; specific cost and badge requirements pending unless separately recorded.",
+          "source": "https://wizard404.com/gear/819505",
+          "status": "published individual route"
         }
       ],
       "artwork": [],
@@ -33593,17 +34675,48 @@
           "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "raw": "Zeus' Armor of Supremacy",
           "status": "published named inventory"
+        },
+        {
+          "page": "https://wizard404.com/gear/819505",
+          "raw": "Zeus' Armor of Supremacy",
+          "status": "published individual reference"
         }
       ],
       "aliases": [],
       "availability": null,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published identity and set route; individual statistics and properties pending",
+        "status": "Partial published profile; missing statistics unresolved",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
-        ]
-      }
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "https://wizard404.com/gear/819505"
+        ],
+        "identity": "Myth-only; level 30+; Robe",
+        "itemSource": "https://wizard404.com/gear/819505",
+        "baseStats": [
+          "Max Health +240",
+          "Power Pip Chance +4%",
+          "Myth Damage +12%",
+          "Myth Accuracy +4%",
+          "Life Resistance +10%"
+        ],
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 3,
+          "complete": false
+        },
+        "properties": "No pins, May Cast or item set bonus listed; no item cards listed. Jewel socket status unresolved."
+      },
+      "auctionable": false,
+      "verificationHistory": [
+        {
+          "asOf": "2026-12-04",
+          "status": "Published identity and set route; individual statistics and properties pending",
+          "sources": [
+            "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+          ]
+        }
+      ]
     },
     {
       "id": "gear-boots%20of%20zeus'%20lore%7CMyth%7CBoots%7C30%7C%3F%7C",
@@ -33653,7 +34766,32 @@
       "set": "Mount Olympus",
       "tier": null,
       "variant": "Senator",
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://wizard404.com/gear/819567",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 96,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 4,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Storm Damage",
+              "value": 9,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [],
       "acquisition": [
@@ -33663,6 +34801,13 @@
           "detail": "Various dungeon encounters; exact item-specific sources pending",
           "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "status": "published set/slot route"
+        },
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Apollo Bright One; Ares Savage Spear; Carthaginian Elephant Warrior; Crescent Moon Centaur; Elite Cyclops Guard; Minotaur Warrior; Ophidian Archer; Praetorian Guard; Zeus Sky Father",
+          "source": "https://wizard404.com/gear/819567",
+          "status": "published individual route"
         }
       ],
       "artwork": [],
@@ -33671,17 +34816,46 @@
           "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "raw": "Senator's Raincloud Mantle",
           "status": "published named inventory"
+        },
+        {
+          "page": "https://wizard404.com/gear/819567",
+          "raw": "Senator's Raincloud Mantle",
+          "status": "published individual reference"
         }
       ],
       "aliases": [],
       "availability": null,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published identity and set route; individual statistics and properties pending",
+        "status": "Partial published profile; missing statistics unresolved",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
-        ]
-      }
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "https://wizard404.com/gear/819567"
+        ],
+        "identity": "Storm-only; level 30+; Hat",
+        "itemSource": "https://wizard404.com/gear/819567",
+        "baseStats": [
+          "Max Health +96",
+          "Power Pip Chance +4%",
+          "Storm Damage +9%"
+        ],
+        "statCoverage": {
+          "shown": 3,
+          "omitted": null,
+          "complete": false
+        },
+        "properties": "No pins, May Cast or item set bonus listed; no item cards listed. Jewel socket status unresolved."
+      },
+      "auctionable": false,
+      "verificationHistory": [
+        {
+          "asOf": "2026-12-04",
+          "status": "Published identity and set route; individual statistics and properties pending",
+          "sources": [
+            "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+          ]
+        }
+      ]
     },
     {
       "id": "gear-senator's%20raincloud%20toga%7CStorm%7CRobe%7C30%7C%3F%7C",
@@ -33848,7 +35022,44 @@
       "set": "Mount Olympus",
       "tier": null,
       "variant": "Zeus",
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://wizard404.com/gear/819504",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 192,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 4,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Storm Damage",
+              "value": 15,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Storm Accuracy",
+              "value": 6,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Fire Resistance",
+              "value": 10,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [],
       "acquisition": [
@@ -33858,6 +35069,20 @@
           "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
           "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "status": "published set/slot route"
+        },
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/819504",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Individual recipe linked by item reference; specific cost and badge requirements pending unless separately recorded.",
+          "source": "https://wizard404.com/gear/819504",
+          "status": "published individual route"
         }
       ],
       "artwork": [],
@@ -33866,17 +35091,48 @@
           "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
           "raw": "Zeus' Thunderclap Drape",
           "status": "published named inventory"
+        },
+        {
+          "page": "https://wizard404.com/gear/819504",
+          "raw": "Zeus' Thunderclap Drape",
+          "status": "published individual reference"
         }
       ],
       "aliases": [],
       "availability": null,
       "verification": {
         "asOf": "2026-12-04",
-        "status": "Published identity and set route; individual statistics and properties pending",
+        "status": "Partial published profile; missing statistics unresolved",
         "sources": [
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
-        ]
-      }
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "https://wizard404.com/gear/819504"
+        ],
+        "identity": "Storm-only; level 30+; Robe",
+        "itemSource": "https://wizard404.com/gear/819504",
+        "baseStats": [
+          "Max Health +192",
+          "Power Pip Chance +4%",
+          "Storm Damage +15%",
+          "Storm Accuracy +6%",
+          "Fire Resistance +10%"
+        ],
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 3,
+          "complete": false
+        },
+        "properties": "No pins, May Cast or item set bonus listed; no item cards listed. Jewel socket status unresolved."
+      },
+      "auctionable": false,
+      "verificationHistory": [
+        {
+          "asOf": "2026-12-04",
+          "status": "Published identity and set route; individual statistics and properties pending",
+          "sources": [
+            "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+          ]
+        }
+      ]
     },
     {
       "id": "gear-zeus'%20thunderstomp%20boots%7CStorm%7CBoots%7C30%7C%3F%7C",
@@ -34066,6 +35322,1606 @@
           "complete": true
         },
         "properties": "Five granted cards; no jewel sockets, May Cast or item set bonus."
+      }
+    },
+    {
+      "id": "gear-hades'%20raiment%20of%20justice%7CBalance%7CRobe%7C90%7C%3F%7C",
+      "name": "Hades' Raiment of Justice",
+      "school": "Balance",
+      "level": 90,
+      "slot": "Robe",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1203062",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 420,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 9,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Balance Damage",
+              "value": 16,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Pierce",
+              "value": 3,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Balance Critical",
+              "value": 84,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Universal Block Rating",
+              "value": 28,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Universal Resistance",
+              "value": 12,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Incoming Healing",
+              "value": 5,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Tartarus, Aquila",
+          "detail": "Hades the Unseen (standard and advanced listings)",
+          "source": "https://www.wizard404.com/gear/1203062",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Tartarus, Aquila",
+          "detail": "Individual recipe linked by item reference; specific cost and badge requirements pending unless separately recorded.",
+          "source": "https://www.wizard404.com/gear/1203062",
+          "status": "published individual route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/1203062",
+          "raw": "Hades' Raiment of Justice",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile",
+        "identity": "Balance-only; level 90+; Robe",
+        "itemSource": "https://www.wizard404.com/gear/1203062",
+        "sources": [
+          "https://www.wizard404.com/gear/1203062"
+        ],
+        "baseStats": [
+          "Max Health +420",
+          "Power Pip Chance +9%",
+          "Balance Damage +16%",
+          "Universal Pierce +3%",
+          "Balance Critical +84",
+          "Universal Block Rating +28",
+          "Universal Resistance +12%",
+          "Incoming Healing +5%"
+        ],
+        "statCoverage": {
+          "shown": 8,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, May Cast or item set bonus listed; no item cards listed. Jewel socket status unresolved."
+      }
+    },
+    {
+      "id": "gear-boots%20of%20unknown%20tartarus%7CMyth%7CBoots%7C90%7C%3F%7C",
+      "name": "Boots of Unknown Tartarus",
+      "school": "Myth",
+      "level": 90,
+      "slot": "Boots",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1203066",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 320,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 6,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Myth Damage",
+              "value": 15,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Pierce",
+              "value": 2,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Myth Accuracy",
+              "value": 3,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Tartarus, Aquila",
+          "detail": "Hades the Unseen (standard and advanced listings)",
+          "source": "https://www.wizard404.com/gear/1203066",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Tartarus, Aquila",
+          "detail": "Individual recipe linked by item reference; specific cost and badge requirements pending unless separately recorded.",
+          "source": "https://www.wizard404.com/gear/1203066",
+          "status": "published individual route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/1203066",
+          "raw": "Boots of Unknown Tartarus",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Partial published profile; missing statistics unresolved",
+        "identity": "Myth-only; level 90+; Boots",
+        "itemSource": "https://www.wizard404.com/gear/1203066",
+        "sources": [
+          "https://www.wizard404.com/gear/1203066"
+        ],
+        "baseStats": [
+          "Max Health +320",
+          "Power Pip Chance +6%",
+          "Myth Damage +15%",
+          "Universal Pierce +2%",
+          "Myth Accuracy +3%"
+        ],
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 3,
+          "complete": false
+        },
+        "properties": "No pins, May Cast or item set bonus listed; no item cards listed. Jewel socket status unresolved."
+      }
+    },
+    {
+      "id": "gear-hades'%20brimstone%20boots%7CStorm%7CBoots%7C90%7C%3F%7C",
+      "name": "Hades' Brimstone Boots",
+      "school": "Storm",
+      "level": 90,
+      "slot": "Boots",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1203030",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 150,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 7,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Storm Damage",
+              "value": 16,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Pierce",
+              "value": 12,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Storm Accuracy",
+              "value": 7,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Tartarus, Aquila",
+          "detail": "Hades the Unseen (standard and advanced listings)",
+          "source": "https://www.wizard404.com/gear/1203030",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Tartarus, Aquila",
+          "detail": "Individual recipe linked by item reference; specific cost and badge requirements pending unless separately recorded.",
+          "source": "https://www.wizard404.com/gear/1203030",
+          "status": "published individual route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/1203030",
+          "raw": "Hades' Brimstone Boots",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Partial published profile; missing statistics unresolved",
+        "identity": "Storm-only; level 90+; Boots",
+        "itemSource": "https://www.wizard404.com/gear/1203030",
+        "sources": [
+          "https://www.wizard404.com/gear/1203030"
+        ],
+        "baseStats": [
+          "Max Health +150",
+          "Power Pip Chance +7%",
+          "Storm Damage +16%",
+          "Universal Pierce +12%",
+          "Storm Accuracy +7%"
+        ],
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 3,
+          "complete": false
+        },
+        "properties": "No pins, May Cast or item set bonus listed; no item cards listed. Jewel socket status unresolved."
+      }
+    },
+    {
+      "id": "gear-hades'%20boots%20of%20justice%7CBalance%7CBoots%7C90%7C%3F%7C",
+      "name": "Hades' Boots of Justice",
+      "school": "Balance",
+      "level": 90,
+      "slot": "Boots",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1203069",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 390,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 8,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Balance Damage",
+              "value": 14,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Pierce",
+              "value": 1,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Balance Accuracy",
+              "value": 1,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Tartarus, Aquila",
+          "detail": "Hades the Unseen (standard and advanced listings)",
+          "source": "https://www.wizard404.com/gear/1203069",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Tartarus, Aquila",
+          "detail": "Individual recipe linked by item reference; specific cost and badge requirements pending unless separately recorded.",
+          "source": "https://www.wizard404.com/gear/1203069",
+          "status": "published individual route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/1203069",
+          "raw": "Hades' Boots of Justice",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Partial published profile; missing statistics unresolved",
+        "identity": "Balance-only; level 90+; Boots",
+        "itemSource": "https://www.wizard404.com/gear/1203069",
+        "sources": [
+          "https://www.wizard404.com/gear/1203069"
+        ],
+        "baseStats": [
+          "Max Health +390",
+          "Power Pip Chance +8%",
+          "Balance Damage +14%",
+          "Universal Pierce +1%",
+          "Balance Accuracy +1%"
+        ],
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 3,
+          "complete": false
+        },
+        "properties": "No pins, May Cast or item set bonus listed; no item cards listed. Jewel socket status unresolved."
+      }
+    },
+    {
+      "id": "gear-hades'%20armor%20of%20torment%7CDeath%7CRobe%7C90%7C%3F%7C",
+      "name": "Hades' Armor of Torment",
+      "school": "Death",
+      "level": 90,
+      "slot": "Robe",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Tartarus, Aquila",
+          "detail": "Hades the Unseen (standard and advanced listings)",
+          "source": "https://www.wizard404.com/gear/1203061",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Tartarus, Aquila",
+          "detail": "Individual recipe linked by item reference; specific cost and badge requirements pending unless separately recorded.",
+          "source": "https://www.wizard404.com/gear/1203061",
+          "status": "published individual route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/1203061",
+          "raw": "Hades' Armor of Torment",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Partial published profile; missing statistics unresolved",
+        "identity": "Death-only; level 90+; Robe",
+        "itemSource": "https://www.wizard404.com/gear/1203061",
+        "sources": [
+          "https://www.wizard404.com/gear/1203061"
+        ],
+        "baseStats": [],
+        "statCoverage": {
+          "shown": 0,
+          "omitted": null,
+          "complete": false
+        },
+        "properties": "No pins, May Cast or item set bonus listed; no item cards listed. Jewel socket status unresolved."
+      }
+    },
+    {
+      "id": "gear-hades'%20firestriders%7CFire%7CBoots%7C90%7C%3F%7C",
+      "name": "Hades' Firestriders",
+      "school": "Fire",
+      "level": 90,
+      "slot": "Boots",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1203028",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 195,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 7,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Fire Damage",
+              "value": 12,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Pierce",
+              "value": 10,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Fire Accuracy",
+              "value": 5,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Fire Block Rating",
+              "value": 155,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Universal Resistance",
+              "value": 6,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Outgoing Healing",
+              "value": 7,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Tartarus, Aquila",
+          "detail": "Hades the Unseen (standard and advanced listings)",
+          "source": "https://www.wizard404.com/gear/1203028",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Tartarus, Aquila",
+          "detail": "Individual recipe linked by item reference; specific cost and badge requirements pending unless separately recorded.",
+          "source": "https://www.wizard404.com/gear/1203028",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Level 90+; 20 Hades defeats in Tartarus; 160 Olympian Dust; instant NPC crafting; Aquila Chronicle enabled.",
+          "source": "https://www.wizard404.com/recipe/4611686020383839100",
+          "status": "published individual recipe"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/1203028",
+          "raw": "Hades' Firestriders",
+          "status": "published individual reference"
+        },
+        {
+          "page": "https://www.wizard404.com/recipe/4611686020383839100",
+          "raw": "Hades' Firestriders",
+          "status": "published individual recipe"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile",
+        "identity": "Fire-only; level 90+; Boots",
+        "itemSource": "https://www.wizard404.com/gear/1203028",
+        "sources": [
+          "https://www.wizard404.com/gear/1203028",
+          "https://www.wizard404.com/recipe/4611686020383839100"
+        ],
+        "baseStats": [
+          "Max Health +195",
+          "Power Pip Chance +7%",
+          "Fire Damage +12%",
+          "Universal Pierce +10%",
+          "Fire Accuracy +5%",
+          "Fire Block Rating +155",
+          "Universal Resistance +6%",
+          "Outgoing Healing +7%"
+        ],
+        "statCoverage": {
+          "shown": 8,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, May Cast or item set bonus listed; no item cards listed. Jewel socket status unresolved."
+      }
+    },
+    {
+      "id": "gear-footgear%20of%20the%20afterlife%7CLife%7CBoots%7C90%7C%3F%7C",
+      "name": "Footgear of the Afterlife",
+      "school": "Life",
+      "level": 90,
+      "slot": "Boots",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1203032",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 260,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 8,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Life Damage",
+              "value": 13,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Pierce",
+              "value": 8,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Life Accuracy",
+              "value": 2,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Life Block Rating",
+              "value": 168,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Universal Resistance",
+              "value": 6,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Outgoing Healing",
+              "value": 10,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Tartarus, Aquila",
+          "detail": "Hades the Unseen (standard and advanced listings)",
+          "source": "https://www.wizard404.com/gear/1203032",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Tartarus, Aquila",
+          "detail": "Individual recipe linked by item reference; specific cost and badge requirements pending unless separately recorded.",
+          "source": "https://www.wizard404.com/gear/1203032",
+          "status": "published individual route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/1203032",
+          "raw": "Footgear of the Afterlife",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile",
+        "identity": "Life-only; level 90+; Boots",
+        "itemSource": "https://www.wizard404.com/gear/1203032",
+        "sources": [
+          "https://www.wizard404.com/gear/1203032"
+        ],
+        "baseStats": [
+          "Max Health +260",
+          "Power Pip Chance +8%",
+          "Life Damage +13%",
+          "Universal Pierce +8%",
+          "Life Accuracy +2%",
+          "Life Block Rating +168",
+          "Universal Resistance +6%",
+          "Outgoing Healing +10%"
+        ],
+        "statCoverage": {
+          "shown": 8,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, May Cast or item set bonus listed; no item cards listed. Jewel socket status unresolved."
+      }
+    },
+    {
+      "id": "gear-hades'%20armor%20of%20the%20abyss%7CStorm%7CRobe%7C90%7C%3F%7C",
+      "name": "Hades' Armor of the Abyss",
+      "school": "Storm",
+      "level": 90,
+      "slot": "Robe",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/819560",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 270,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 7,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Storm Damage",
+              "value": 23,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Pierce",
+              "value": 8,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Storm Critical",
+              "value": 97,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Storm Accuracy",
+              "value": 5,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Outgoing Healing",
+              "value": 7,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Tartarus, Aquila",
+          "detail": "Hades the Unseen (standard and advanced listings)",
+          "source": "https://www.wizard404.com/gear/819560",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Tartarus, Aquila",
+          "detail": "Individual recipe linked by item reference; specific cost and badge requirements pending unless separately recorded.",
+          "source": "https://www.wizard404.com/gear/819560",
+          "status": "published individual route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/819560",
+          "raw": "Hades' Armor of the Abyss",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile",
+        "identity": "Storm-only; level 90+; Robe",
+        "itemSource": "https://www.wizard404.com/gear/819560",
+        "sources": [
+          "https://www.wizard404.com/gear/819560"
+        ],
+        "baseStats": [
+          "Max Health +270",
+          "Power Pip Chance +7%",
+          "Storm Damage +23%",
+          "Universal Pierce +8%",
+          "Storm Critical +97",
+          "Storm Accuracy +5%",
+          "Outgoing Healing +7%"
+        ],
+        "statCoverage": {
+          "shown": 7,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, May Cast or item set bonus listed; granted cards present, identities/count pending. Jewel socket status unresolved."
+      }
+    },
+    {
+      "id": "gear-hades'%20helm%20of%20retribution%7CLife%7CHat%7C90%7C%3F%7C",
+      "name": "Hades' Helm of Retribution",
+      "school": "Life",
+      "level": 90,
+      "slot": "Hat",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/819555",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 360,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 8,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Life Damage",
+              "value": 16,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Pierce",
+              "value": 3,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Life Critical",
+              "value": 155,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Life Accuracy",
+              "value": 2,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Outgoing Healing",
+              "value": 6,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Tartarus, Aquila",
+          "detail": "Hades the Unseen (standard and advanced listings)",
+          "source": "https://www.wizard404.com/gear/819555",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Tartarus, Aquila",
+          "detail": "Individual recipe linked by item reference; specific cost and badge requirements pending unless separately recorded.",
+          "source": "https://www.wizard404.com/gear/819555",
+          "status": "published individual route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/819555",
+          "raw": "Hades' Helm of Retribution",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile",
+        "identity": "Life-only; level 90+; Hat",
+        "itemSource": "https://www.wizard404.com/gear/819555",
+        "sources": [
+          "https://www.wizard404.com/gear/819555"
+        ],
+        "baseStats": [
+          "Max Health +360",
+          "Power Pip Chance +8%",
+          "Life Damage +16%",
+          "Universal Pierce +3%",
+          "Life Critical +155",
+          "Life Accuracy +2%",
+          "Outgoing Healing +6%"
+        ],
+        "statCoverage": {
+          "shown": 7,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, May Cast or item set bonus listed; no item cards listed. Jewel socket status unresolved."
+      }
+    },
+    {
+      "id": "gear-hades'%20helm%20of%20the%20abyss%7CLife%7CHat%7C90%7C%3F%7C",
+      "name": "Hades' Helm of the Abyss",
+      "school": "Life",
+      "level": 90,
+      "slot": "Hat",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1203053",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 155,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 9,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Life Damage",
+              "value": 12,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Pierce",
+              "value": 2,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Life Critical",
+              "value": 131,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Universal Resistance",
+              "value": 9,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Incoming Healing",
+              "value": 7,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Tartarus, Aquila",
+          "detail": "Hades the Unseen (standard and advanced listings)",
+          "source": "https://www.wizard404.com/gear/1203053",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Tartarus, Aquila",
+          "detail": "Individual recipe linked by item reference; specific cost and badge requirements pending unless separately recorded.",
+          "source": "https://www.wizard404.com/gear/1203053",
+          "status": "published individual route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/1203053",
+          "raw": "Hades' Helm of the Abyss",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile",
+        "identity": "Life-only; level 90+; Hat",
+        "itemSource": "https://www.wizard404.com/gear/1203053",
+        "sources": [
+          "https://www.wizard404.com/gear/1203053"
+        ],
+        "baseStats": [
+          "Max Health +155",
+          "Power Pip Chance +9%",
+          "Life Damage +12%",
+          "Universal Pierce +2%",
+          "Life Critical +131",
+          "Universal Resistance +9%",
+          "Incoming Healing +7%"
+        ],
+        "statCoverage": {
+          "shown": 7,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, May Cast or item set bonus listed; no item cards listed. Jewel socket status unresolved."
+      }
+    },
+    {
+      "id": "gear-blackthunder%20armor%7CStorm%7CRobe%7C90%7C%3F%7C",
+      "name": "Blackthunder Armor",
+      "school": "Storm",
+      "level": 90,
+      "slot": "Robe",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1203058",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 200,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 8,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Storm Damage",
+              "value": 25,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Pierce",
+              "value": 4,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Storm Critical",
+              "value": 97,
+              "unit": "rating",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Tartarus, Aquila",
+          "detail": "Hades the Unseen (standard and advanced listings)",
+          "source": "https://www.wizard404.com/gear/1203058",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Tartarus, Aquila",
+          "detail": "Individual recipe linked by item reference; specific cost and badge requirements pending unless separately recorded.",
+          "source": "https://www.wizard404.com/gear/1203058",
+          "status": "published individual route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/1203058",
+          "raw": "Blackthunder Armor",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Partial published profile; missing statistics unresolved",
+        "identity": "Storm-only; level 90+; Robe",
+        "itemSource": "https://www.wizard404.com/gear/1203058",
+        "sources": [
+          "https://www.wizard404.com/gear/1203058"
+        ],
+        "baseStats": [
+          "Max Health +200",
+          "Power Pip Chance +8%",
+          "Storm Damage +25%",
+          "Universal Pierce +4%",
+          "Storm Critical +97"
+        ],
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 3,
+          "complete": false
+        },
+        "properties": "No pins, May Cast or item set bonus listed; no item cards listed. Jewel socket status unresolved."
+      }
+    },
+    {
+      "id": "gear-blackthunder%20helm%7CStorm%7CHat%7C90%7C%3F%7C",
+      "name": "Blackthunder Helm",
+      "school": "Storm",
+      "level": 90,
+      "slot": "Hat",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1203051",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 85,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 7,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Storm Damage",
+              "value": 13,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Pierce",
+              "value": 3,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Storm Critical",
+              "value": 165,
+              "unit": "rating",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Tartarus, Aquila",
+          "detail": "Hades the Unseen (standard and advanced listings)",
+          "source": "https://www.wizard404.com/gear/1203051",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Tartarus, Aquila",
+          "detail": "Individual recipe linked by item reference; specific cost and badge requirements pending unless separately recorded.",
+          "source": "https://www.wizard404.com/gear/1203051",
+          "status": "published individual route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/1203051",
+          "raw": "Blackthunder Helm",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Partial published profile; missing statistics unresolved",
+        "identity": "Storm-only; level 90+; Hat",
+        "itemSource": "https://www.wizard404.com/gear/1203051",
+        "sources": [
+          "https://www.wizard404.com/gear/1203051"
+        ],
+        "baseStats": [
+          "Max Health +85",
+          "Power Pip Chance +7%",
+          "Storm Damage +13%",
+          "Universal Pierce +3%",
+          "Storm Critical +165"
+        ],
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 2,
+          "complete": false
+        },
+        "properties": "No pins, May Cast or item set bonus listed; no item cards listed. Jewel socket status unresolved."
+      }
+    },
+    {
+      "id": "gear-hades'%20armor%20of%20conscience%7CLife%7CRobe%7C90%7C%3F%7C",
+      "name": "Hades' Armor of Conscience",
+      "school": "Life",
+      "level": 90,
+      "slot": "Robe",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/819562",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 540,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 9,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Life Damage",
+              "value": 21,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Pierce",
+              "value": 4,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Life Critical",
+              "value": 77,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Life Accuracy",
+              "value": 2,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Outgoing Healing",
+              "value": 12,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Tartarus, Aquila",
+          "detail": "Hades the Unseen (standard and advanced listings)",
+          "source": "https://www.wizard404.com/gear/819562",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Tartarus, Aquila",
+          "detail": "Individual recipe linked by item reference; specific cost and badge requirements pending unless separately recorded.",
+          "source": "https://www.wizard404.com/gear/819562",
+          "status": "published individual route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/819562",
+          "raw": "Hades' Armor of Conscience",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile",
+        "identity": "Life-only; level 90+; Robe",
+        "itemSource": "https://www.wizard404.com/gear/819562",
+        "sources": [
+          "https://www.wizard404.com/gear/819562"
+        ],
+        "baseStats": [
+          "Max Health +540",
+          "Power Pip Chance +9%",
+          "Life Damage +21%",
+          "Universal Pierce +4%",
+          "Life Critical +77",
+          "Life Accuracy +2%",
+          "Outgoing Healing +12%"
+        ],
+        "statCoverage": {
+          "shown": 7,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, May Cast or item set bonus listed; granted cards present, identities/count pending. Jewel socket status unresolved."
+      }
+    },
+    {
+      "id": "gear-hades'%20inferno%20plate%7CFire%7CRobe%7C90%7C%3F%7C",
+      "name": "Hades' Inferno Plate",
+      "school": "Fire",
+      "level": 90,
+      "slot": "Robe",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Tartarus, Aquila",
+          "detail": "Hades the Unseen (standard and advanced listings)",
+          "source": "https://www.wizard404.com/gear/819558",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Tartarus, Aquila",
+          "detail": "Individual recipe linked by item reference; specific cost and badge requirements pending unless separately recorded.",
+          "source": "https://www.wizard404.com/gear/819558",
+          "status": "published individual route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/819558",
+          "raw": "Hades' Inferno Plate",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Partial published profile; missing statistics unresolved",
+        "identity": "Fire-only; level 90+; Robe",
+        "itemSource": "https://www.wizard404.com/gear/819558",
+        "sources": [
+          "https://www.wizard404.com/gear/819558"
+        ],
+        "baseStats": [],
+        "statCoverage": {
+          "shown": 0,
+          "omitted": null,
+          "complete": false
+        },
+        "properties": "No pins, May Cast or item set bonus listed; granted cards present, identities/count pending. Jewel socket status unresolved."
+      }
+    },
+    {
+      "id": "gear-hades'%20helmet%20of%20shivers%7CIce%7CHat%7C90%7C%3F%7C",
+      "name": "Hades' Helmet of Shivers",
+      "school": "Ice",
+      "level": 90,
+      "slot": "Hat",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Tartarus, Aquila",
+          "detail": "Hades the Unseen (standard and advanced listings)",
+          "source": "https://www.wizard404.com/gear/819552",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Tartarus, Aquila",
+          "detail": "Individual recipe linked by item reference; specific cost and badge requirements pending unless separately recorded.",
+          "source": "https://www.wizard404.com/gear/819552",
+          "status": "published individual route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/819552",
+          "raw": "Hades' Helmet of Shivers",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Partial published profile; missing statistics unresolved",
+        "identity": "Ice-only; level 90+; Hat",
+        "itemSource": "https://www.wizard404.com/gear/819552",
+        "sources": [
+          "https://www.wizard404.com/gear/819552"
+        ],
+        "baseStats": [],
+        "statCoverage": {
+          "shown": 0,
+          "omitted": null,
+          "complete": false
+        },
+        "properties": "No pins, May Cast or item set bonus listed; no item cards listed. Jewel socket status unresolved."
+      }
+    },
+    {
+      "id": "gear-hades'%20frozen%20over%20armor%7CIce%7CRobe%7C90%7C%3F%7C",
+      "name": "Hades' Frozen Over Armor",
+      "school": "Ice",
+      "level": 90,
+      "slot": "Robe",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Tartarus, Aquila",
+          "detail": "Hades the Unseen (standard and advanced listings)",
+          "source": "https://www.wizard404.com/gear/819559",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Tartarus, Aquila",
+          "detail": "Individual recipe linked by item reference; specific cost and badge requirements pending unless separately recorded.",
+          "source": "https://www.wizard404.com/gear/819559",
+          "status": "published individual route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/819559",
+          "raw": "Hades' Frozen Over Armor",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Partial published profile; missing statistics unresolved",
+        "identity": "Ice-only; level 90+; Robe",
+        "itemSource": "https://www.wizard404.com/gear/819559",
+        "sources": [
+          "https://www.wizard404.com/gear/819559"
+        ],
+        "baseStats": [],
+        "statCoverage": {
+          "shown": 0,
+          "omitted": null,
+          "complete": false
+        },
+        "properties": "No pins, May Cast or item set bonus listed; granted cards present, identities/count pending. Jewel socket status unresolved."
+      }
+    },
+    {
+      "id": "gear-hades'%20frost-bound%20boots%7CIce%7CBoots%7C90%7C%3F%7C",
+      "name": "Hades' Frost-Bound Boots",
+      "school": "Ice",
+      "level": 90,
+      "slot": "Boots",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Tartarus, Aquila",
+          "detail": "Hades the Unseen (standard and advanced listings)",
+          "source": "https://www.wizard404.com/gear/1203029",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Tartarus, Aquila",
+          "detail": "Individual recipe linked by item reference; specific cost and badge requirements pending unless separately recorded.",
+          "source": "https://www.wizard404.com/gear/1203029",
+          "status": "published individual route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/1203029",
+          "raw": "Hades' Frost-Bound Boots",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Partial published profile; missing statistics unresolved",
+        "identity": "Ice-only; level 90+; Boots",
+        "itemSource": "https://www.wizard404.com/gear/1203029",
+        "sources": [
+          "https://www.wizard404.com/gear/1203029"
+        ],
+        "baseStats": [],
+        "statCoverage": {
+          "shown": 0,
+          "omitted": null,
+          "complete": false
+        },
+        "properties": "No pins, May Cast or item set bonus listed; no item cards listed. Jewel socket status unresolved."
       }
     }
   ],
@@ -36824,6 +39680,125 @@
         "school": null,
         "slot": "Wand",
         "level": null
+      },
+      {
+        "id": "gear-hades'%20raiment%20of%20justice%7CBalance%7CRobe%7C90%7C%3F%7C",
+        "name": "Hades' Raiment of Justice",
+        "school": "Balance",
+        "slot": "Robe",
+        "level": 90
+      },
+      {
+        "id": "gear-boots%20of%20unknown%20tartarus%7CMyth%7CBoots%7C90%7C%3F%7C",
+        "name": "Boots of Unknown Tartarus",
+        "school": "Myth",
+        "slot": "Boots",
+        "level": 90
+      },
+      {
+        "id": "gear-hades'%20brimstone%20boots%7CStorm%7CBoots%7C90%7C%3F%7C",
+        "name": "Hades' Brimstone Boots",
+        "school": "Storm",
+        "slot": "Boots",
+        "level": 90
+      },
+      {
+        "id": "gear-hades'%20boots%20of%20justice%7CBalance%7CBoots%7C90%7C%3F%7C",
+        "name": "Hades' Boots of Justice",
+        "school": "Balance",
+        "slot": "Boots",
+        "level": 90
+      },
+      {
+        "id": "gear-hades'%20armor%20of%20torment%7CDeath%7CRobe%7C90%7C%3F%7C",
+        "name": "Hades' Armor of Torment",
+        "school": "Death",
+        "slot": "Robe",
+        "level": 90
+      },
+      {
+        "id": "gear-hades'%20firestriders%7CFire%7CBoots%7C90%7C%3F%7C",
+        "name": "Hades' Firestriders",
+        "school": "Fire",
+        "slot": "Boots",
+        "level": 90
+      },
+      {
+        "id": "gear-footgear%20of%20the%20afterlife%7CLife%7CBoots%7C90%7C%3F%7C",
+        "name": "Footgear of the Afterlife",
+        "school": "Life",
+        "slot": "Boots",
+        "level": 90
+      },
+      {
+        "id": "gear-hades'%20armor%20of%20the%20abyss%7CStorm%7CRobe%7C90%7C%3F%7C",
+        "name": "Hades' Armor of the Abyss",
+        "school": "Storm",
+        "slot": "Robe",
+        "level": 90
+      },
+      {
+        "id": "gear-hades'%20helm%20of%20retribution%7CLife%7CHat%7C90%7C%3F%7C",
+        "name": "Hades' Helm of Retribution",
+        "school": "Life",
+        "slot": "Hat",
+        "level": 90
+      },
+      {
+        "id": "gear-hades'%20helm%20of%20the%20abyss%7CLife%7CHat%7C90%7C%3F%7C",
+        "name": "Hades' Helm of the Abyss",
+        "school": "Life",
+        "slot": "Hat",
+        "level": 90
+      },
+      {
+        "id": "gear-blackthunder%20armor%7CStorm%7CRobe%7C90%7C%3F%7C",
+        "name": "Blackthunder Armor",
+        "school": "Storm",
+        "slot": "Robe",
+        "level": 90
+      },
+      {
+        "id": "gear-blackthunder%20helm%7CStorm%7CHat%7C90%7C%3F%7C",
+        "name": "Blackthunder Helm",
+        "school": "Storm",
+        "slot": "Hat",
+        "level": 90
+      },
+      {
+        "id": "gear-hades'%20armor%20of%20conscience%7CLife%7CRobe%7C90%7C%3F%7C",
+        "name": "Hades' Armor of Conscience",
+        "school": "Life",
+        "slot": "Robe",
+        "level": 90
+      },
+      {
+        "id": "gear-hades'%20inferno%20plate%7CFire%7CRobe%7C90%7C%3F%7C",
+        "name": "Hades' Inferno Plate",
+        "school": "Fire",
+        "slot": "Robe",
+        "level": 90
+      },
+      {
+        "id": "gear-hades'%20helmet%20of%20shivers%7CIce%7CHat%7C90%7C%3F%7C",
+        "name": "Hades' Helmet of Shivers",
+        "school": "Ice",
+        "slot": "Hat",
+        "level": 90
+      },
+      {
+        "id": "gear-hades'%20frozen%20over%20armor%7CIce%7CRobe%7C90%7C%3F%7C",
+        "name": "Hades' Frozen Over Armor",
+        "school": "Ice",
+        "slot": "Robe",
+        "level": 90
+      },
+      {
+        "id": "gear-hades'%20frost-bound%20boots%7CIce%7CBoots%7C90%7C%3F%7C",
+        "name": "Hades' Frost-Bound Boots",
+        "school": "Ice",
+        "slot": "Boots",
+        "level": 90
       }
     ],
     "verification": {
