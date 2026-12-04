@@ -1054,3 +1054,8 @@ Canonical commit [f5f562e](https://github.com/AlwaysUsGaming/wizapedia/commit/f5
 ### Management inspection — December 4, 2026 (breakroom)
 
 Management accepted the Houses and Dormitories presentation, with property images still outstanding under the existing collection assignment. Equipment presentation accepted; Management requests a dedicated primary homepage tab and confirms the long-term interactive comparison and Wizard Build Planner direction. GEAR-04 remains active; this does not authorize a separate planner implementation. Management accepted the dashboard presentation and reconfirmed completed private badge tracker testing and closure. No private records or permissions changed.
+
+
+### GEAR-04 — Vanguard sword numerical batch (December 4, 2026)
+
+Canonical commit [1bad966](https://github.com/AlwaysUsGaming/wizapedia/commit/1bad9663aaf6143c5ab1d4c7bd9f2b33e5008e7c) exact readback verified. Three existing Balance, Death and Fire Vanguard swords updated in place; 1,385 unique stable records unchanged, complete published numerical profiles 105 to 108, declared numerical fields 790 to 802, socket-bearing records 90 to 93, acquisition-covered 1,326 unchanged. Individual sources https://www.wizard404.com/gear/1489461, https://www.wizard404.com/gear/1489460, https://www.wizard404.com/gear/1489455. Level 130+, locked square sockets, five unnamed cards each, no May Cast or set bonus, individual boss/crafting/chest routes recorded. Card identities, recipe quantities, live verification and full browser regression pending. GEAR-04 ACTIVE; no private resources changed or separate planner initiated.
