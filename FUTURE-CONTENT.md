@@ -443,3 +443,20 @@ Final Monstrology revision 0be0701: push workflow lookup returned no runs; deplo
 QA-01/LINK-01 remain open: inspect deployed desktop/mobile Light/Dark presentation, theme persistence, responsive navigation, chart filtering and overflow, image readability, external source links and original embeds. Deployment success is not visual certification. Record concrete defects for authorized correction, not a restart of completed research. Original materials, historical strategies, personal trackers and unrelated reference pages are protected. The only change in this closure is the Research Register. Await management visual inspection and final approval.
 
 Recover → Organize → Verify → Expand. Accuracy before completeness.
+
+
+## Phase 9 — Management visual inspection corrections (December 3, 2026)
+
+Management confirms Phases 1–8 approved. Phase 9 research remains closed; visual corrections below are individually authorized. This disposition supersedes earlier provisional status and research-hold wording where inconsistent. Do not reopen approved research.
+
+| Status | Assignment | Scope and next action |
+|---|---|---|
+| 🟢 Approved | Pet Talent Encyclopedia | Management visual approval; protect existing content and presentation. |
+| 🟢 Approved | Research Register | Management approves presentation and structure; retain historical evidence. |
+| 🟢 Approved | Personal Pet Tracking button | Management confirms correct private spreadsheet opens. No permission or destination changes. |
+| 🟡 P1 — SPELL-ART-01 | Spell Conditions visual correction | Pair each documented condition with a verified original screenshot or authorized image, consistent compact sizing, readable explanation and source. Six original illustrations retained. Missing individual imagery: helpful/harmful charms and wards, Conditional/Gambit, Ramp, Afterlife, Shadow Pact/Contract, Push, Detonate, Taunt, Pacify, Aura, selected-target/Fusion indicators; historical card/hover color evidence remains separately unverified. Final Bastion icon guide is an identification lead, not reuse permission. |
+| 🟡 P1 — MON-ART-01 | Creature portraits | Management approves improvement in chart presentation, not portrait completeness. Retain creature-first groups, filters, variant distinctions and existing responsive portrait slots. Use exact identity evidence and original screenshots or authorized assets only. No AI-generated or unrelated art. Wizard404, Anima Chambers and Final Bastion are identification leads, not blanket redistribution licenses. |
+| 🟣 MON-ART-02 | Management screenshot contribution | Proposed existing-materials folder Creature Portraits, world subfolders; filename Creature Name - World - Location - School, rank/difficulty where relevant. Preserve original screenshot and map portrait to exact creature variant; no folder created or sharing changed. |
+| 🟡 PET-TRACK-01 — proposal only | Private tracker redesign | Read-only inspection of linked workbook: one tab, 1,149 pet-name records, 116 populated ownership labels, 1,033 unrecorded; no populated individual wizard or talent fields located. Proposed master catalog, individual owned-pet records, wizard summary and preserved original records; explicit management approval required before any original workbook modification. No private row-level details or owner identifiers copied into public register. |
+
+Artwork rights investigation: [KingsIsle terms](https://www.kingsisle.com/wp/terms-of-use/), [official screenshot guidance](https://akamaieu.wizard101.com/game/community/pictures), [Final Bastion icon guide](https://finalbastion.com/wizard101-guides/wizard101-spell-icons/), [Wizard404 terms](https://wizard404.com/terms), [Anima Chambers](https://www.animachambers.org/). No additional image redistribution authorization established; no new portraits or icons acquired in this inspection pass. Preserve existing artwork and explicitly label missing images. No new gameplay research, approved encyclopedia edits, private spreadsheet edits or permission changes. Raids retain provisional acceptance pending management inspection.
