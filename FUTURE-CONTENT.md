@@ -64,7 +64,7 @@ This compact index is part of the authoritative Research Register, not a separat
 | blocked | Needs evidence | Missing original exclusive-pet footnote | guides/pet-reference.html | If the original footnote is found in an older pet document, preserve its exact wording and send it to Jr; do not invent the missing explanation. |
 | completed | Approved and deployed | Image Collection Checklist | guides/image-collection-checklist.html | Management approved the checklist and related tracker corrections. Pages dynamic workflow run 47270175084 succeeded for revision 8c5fb81; direct live browsing was unavailable in this verification session. |
 | blocked | Needs current evidence | Unresolved spell and creature variants | categories/spell-conditions.html | Supply labeled current spell cards/hover effects or screenshots distinguishing creature variants when encountered; exact visual matches cannot be assumed. |
-| jr | Active | HOUSE-03 acquisition research | guides/housing-items.html | 622/766 location fields populated, including 148 provisional Monstrology encounter matches; 144 blank. Continue item-specific recipe, tapestry, decoration and game verification. |
+| jr | Active | HOUSE-03 acquisition research | guides/housing-items.html | 694/766 populated: 550 recorded acquisition sources, 144 provisional encounter leads, 72 blank. Tapestries 54/54; remaining decorations and guest recipes need research. |
 <!-- MANAGEMENT-DASHBOARD:END -->
 
 ## Phase 9 — authorized knowledge verification (December 3, 2026)
@@ -719,3 +719,8 @@ Recovered revision 6a4edfe: 472/766 populated (61.6%), versus historical HOUSE-0
 | Dormitories | 0/1 (0.0%) | 1/1 (100.0%) |
 | Houses | 0/1 (0.0%) | 0/1 (0.0%) |
 | Music | 1/1 (100.0%) | 1/1 (100.0%) |
+
+
+## HOUSE-03 — targeted acquisition follow-up
+
+December 4: revisions 8d0486c, 7ba2723, 314a3a9 and e96700a populate 72 additional previously blank records and corroborate four provisional Monstrology recipes. Total 694/766 (90.6%) populated; 550/766 (71.8%) recorded acquisition sources (including historical sources, not all current-game tested), 144/766 (18.8%) provisional encounter leads, 72/766 (9.4%) blank. Tapestries 54/54, decorations 83/135, games 16/17, house guests 8 recorded + 144 provisional /167, 15 blank. Other categories unchanged. Sources: [tapestry guide](https://finalbastion.com/wizard101-guides/w101-housing-gardening-guides/wizard101-teleport-tapestry-guide/), [Mirage faction vendors](https://finalbastion.com/wizard101-guides/w101-housing-gardening-guides/mirage-tapestries/), [bobbleheads](https://finalbastion.com/wizard101-guides/w101-housing-gardening-guides/wizard101-complete-bobblehead-guide/), individual Wizard404 vendor/recipe/mob records and official update notes, linked in canonical item sources. Direct Final Bastion page access failed but indexed excerpts provided item-specific evidence. Fishing spots and historical pack availability remain unconfirmed where noted. Remaining decoration, game, house and guest research not exhausted; no inventory expansion or presentation changes. Deployment requires independent verification.
