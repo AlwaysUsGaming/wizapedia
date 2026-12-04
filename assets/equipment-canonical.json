@@ -31913,6 +31913,2032 @@
         },
         "properties": "No item cards. No pins, May Cast or set bonus listed; socket status unresolved."
       }
+    },
+    {
+      "id": "gear-senator's%20judicial%20laurel%7CBalance%7CHat%7C30%7C%3F%7C",
+      "name": "Senator's Judicial Laurel",
+      "school": "Balance",
+      "level": 30,
+      "slot": "Hat",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Senator",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Various dungeon encounters; exact item-specific sources pending",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Senator's Judicial Laurel",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-senator's%20judicial%20toga%7CBalance%7CRobe%7C30%7C%3F%7C",
+      "name": "Senator's Judicial Toga",
+      "school": "Balance",
+      "level": 30,
+      "slot": "Robe",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Senator",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Various dungeon encounters; exact item-specific sources pending",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Senator's Judicial Toga",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-senator's%20judicial%20shoes%7CBalance%7CBoots%7C30%7C%3F%7C",
+      "name": "Senator's Judicial Shoes",
+      "school": "Balance",
+      "level": 30,
+      "slot": "Boots",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Senator",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Various dungeon encounters; exact item-specific sources pending",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Senator's Judicial Shoes",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-ares%20spear%20of%20destiny%7CBalance%7CWand%7C30%7C%3F%7C",
+      "name": "Ares Spear of Destiny",
+      "school": "Balance",
+      "level": 30,
+      "slot": "Wand",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Ares",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Mount Olympus; exact encounter pending individual verification",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Ares Spear of Destiny",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-zeus'%20robes%20of%20judgment%7CBalance%7CRobe%7C30%7C%3F%7C",
+      "name": "Zeus' Robes of Judgment",
+      "school": "Balance",
+      "level": 30,
+      "slot": "Robe",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Zeus",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Zeus' Robes of Judgment",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-zeus'%20cloudstriders%7CBalance%7CBoots%7C30%7C%3F%7C",
+      "name": "Zeus' Cloudstriders",
+      "school": "Balance",
+      "level": 30,
+      "slot": "Boots",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Zeus",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Zeus' Cloudstriders",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-senator's%20devious%20mantle%7CDeath%7CHat%7C30%7C%3F%7C",
+      "name": "Senator's Devious Mantle",
+      "school": "Death",
+      "level": 30,
+      "slot": "Hat",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Senator",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Various dungeon encounters; exact item-specific sources pending",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Senator's Devious Mantle",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-senator's%20devious%20toga%7CDeath%7CRobe%7C30%7C%3F%7C",
+      "name": "Senator's Devious Toga",
+      "school": "Death",
+      "level": 30,
+      "slot": "Robe",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Senator",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Various dungeon encounters; exact item-specific sources pending",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Senator's Devious Toga",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-senator's%20devious%20sandals%7CDeath%7CBoots%7C30%7C%3F%7C",
+      "name": "Senator's Devious Sandals",
+      "school": "Death",
+      "level": 30,
+      "slot": "Boots",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Senator",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Various dungeon encounters; exact item-specific sources pending",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Senator's Devious Sandals",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-ares%20spear%20of%20havoc%7CDeath%7CWand%7C30%7C%3F%7C",
+      "name": "Ares Spear of Havoc",
+      "school": "Death",
+      "level": 30,
+      "slot": "Wand",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Ares",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Mount Olympus; exact encounter pending individual verification",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Ares Spear of Havoc",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-cowl%20of%20zeus'%20ire%7CDeath%7CHat%7C30%7C%3F%7C",
+      "name": "Cowl of Zeus' Ire",
+      "school": "Death",
+      "level": 30,
+      "slot": "Hat",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Zeus",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Cowl of Zeus' Ire",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-zeus'%20cloak%20of%20fate%7CDeath%7CRobe%7C30%7C%3F%7C",
+      "name": "Zeus' Cloak of Fate",
+      "school": "Death",
+      "level": 30,
+      "slot": "Robe",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Zeus",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Zeus' Cloak of Fate",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-zeus'%20boots%20of%20rancor%7CDeath%7CBoots%7C30%7C%3F%7C",
+      "name": "Zeus' Boots of Rancor",
+      "school": "Death",
+      "level": 30,
+      "slot": "Boots",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Zeus",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Zeus' Boots of Rancor",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-zeus'%20bolt%20of%20gravity%7CDeath%7CWand%7C30%7C%3F%7C",
+      "name": "Zeus' Bolt of Gravity",
+      "school": "Death",
+      "level": 30,
+      "slot": "Wand",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Zeus",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Zeus' Bolt of Gravity",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-senator's%20radiant%20laurel%7CFire%7CHat%7C30%7C%3F%7C",
+      "name": "Senator's Radiant Laurel",
+      "school": "Fire",
+      "level": 30,
+      "slot": "Hat",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Senator",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Various dungeon encounters; exact item-specific sources pending",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Senator's Radiant Laurel",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-senator's%20radiant%20toga%7CFire%7CRobe%7C30%7C%3F%7C",
+      "name": "Senator's Radiant Toga",
+      "school": "Fire",
+      "level": 30,
+      "slot": "Robe",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Senator",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Various dungeon encounters; exact item-specific sources pending",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Senator's Radiant Toga",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-senator's%20radiant%20sandals%7CFire%7CBoots%7C30%7C%3F%7C",
+      "name": "Senator's Radiant Sandals",
+      "school": "Fire",
+      "level": 30,
+      "slot": "Boots",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Senator",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Various dungeon encounters; exact item-specific sources pending",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Senator's Radiant Sandals",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-ares%20charred%20spear%7CFire%7CWand%7C30%7C%3F%7C",
+      "name": "Ares Charred Spear",
+      "school": "Fire",
+      "level": 30,
+      "slot": "Wand",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Ares",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Mount Olympus; exact encounter pending individual verification",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Ares Charred Spear",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-helm%20of%20heavenly%20gaze%7CFire%7CHat%7C30%7C%3F%7C",
+      "name": "Helm of Heavenly Gaze",
+      "school": "Fire",
+      "level": 30,
+      "slot": "Hat",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Zeus",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Helm of Heavenly Gaze",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-zeus'%20blazing%20sun%20raiment%7CFire%7CRobe%7C30%7C%3F%7C",
+      "name": "Zeus' Blazing Sun Raiment",
+      "school": "Fire",
+      "level": 30,
+      "slot": "Robe",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Zeus",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Zeus' Blazing Sun Raiment",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-zeus'%20boots%20of%20skyfire%7CFire%7CBoots%7C30%7C%3F%7C",
+      "name": "Zeus' Boots of Skyfire",
+      "school": "Fire",
+      "level": 30,
+      "slot": "Boots",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Zeus",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Zeus' Boots of Skyfire",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-zeus'%20staff%20of%20wildfires%7CFire%7CWand%7C30%7C%3F%7C",
+      "name": "Zeus' Staff of Wildfires",
+      "school": "Fire",
+      "level": 30,
+      "slot": "Wand",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Zeus",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Zeus' Staff of Wildfires",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-senator's%20mantle%20of%20winter%7CIce%7CHat%7C30%7C%3F%7C",
+      "name": "Senator's Mantle of Winter",
+      "school": "Ice",
+      "level": 30,
+      "slot": "Hat",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Senator",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Various dungeon encounters; exact item-specific sources pending",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Senator's Mantle of Winter",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-senator's%20wintry%20toga%7CIce%7CRobe%7C30%7C%3F%7C",
+      "name": "Senator's Wintry Toga",
+      "school": "Ice",
+      "level": 30,
+      "slot": "Robe",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Senator",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Various dungeon encounters; exact item-specific sources pending",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Senator's Wintry Toga",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-senator's%20wintry%20sandals%7CIce%7CBoots%7C30%7C%3F%7C",
+      "name": "Senator's Wintry Sandals",
+      "school": "Ice",
+      "level": 30,
+      "slot": "Boots",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Senator",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Various dungeon encounters; exact item-specific sources pending",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Senator's Wintry Sandals",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-ares%20spear%20of%20bitter%20cold%7CIce%7CWand%7C30%7C%3F%7C",
+      "name": "Ares Spear of Bitter Cold",
+      "school": "Ice",
+      "level": 30,
+      "slot": "Wand",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Ares",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Mount Olympus; exact encounter pending individual verification",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Ares Spear of Bitter Cold",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-zeus'%20veil%20of%20snowfall%7CIce%7CHat%7C30%7C%3F%7C",
+      "name": "Zeus' Veil of Snowfall",
+      "school": "Ice",
+      "level": 30,
+      "slot": "Hat",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Zeus",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Zeus' Veil of Snowfall",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-zeus'%20raiment%20of%20flurries%7CIce%7CRobe%7C30%7C%3F%7C",
+      "name": "Zeus' Raiment of Flurries",
+      "school": "Ice",
+      "level": 30,
+      "slot": "Robe",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Zeus",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Zeus' Raiment of Flurries",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-zeus'%20blustering%20footwraps%7CIce%7CBoots%7C30%7C%3F%7C",
+      "name": "Zeus' Blustering Footwraps",
+      "school": "Ice",
+      "level": 30,
+      "slot": "Boots",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Zeus",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Zeus' Blustering Footwraps",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-zeus'%20staff%20of%20hailstones%7CIce%7CWand%7C30%7C%3F%7C",
+      "name": "Zeus' Staff of Hailstones",
+      "school": "Ice",
+      "level": 30,
+      "slot": "Wand",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Zeus",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Zeus' Staff of Hailstones",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-senator's%20laurel%20of%20truth%7CLife%7CHat%7C30%7C%3F%7C",
+      "name": "Senator's Laurel of Truth",
+      "school": "Life",
+      "level": 30,
+      "slot": "Hat",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Senator",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Various dungeon encounters; exact item-specific sources pending",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Senator's Laurel of Truth",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-senator's%20stirring%20toga%7CLife%7CRobe%7C30%7C%3F%7C",
+      "name": "Senator's Stirring Toga",
+      "school": "Life",
+      "level": 30,
+      "slot": "Robe",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Senator",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Various dungeon encounters; exact item-specific sources pending",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Senator's Stirring Toga",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-senator's%20guiding%20sandals%7CLife%7CBoots%7C30%7C%3F%7C",
+      "name": "Senator's Guiding Sandals",
+      "school": "Life",
+      "level": 30,
+      "slot": "Boots",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Senator",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Various dungeon encounters; exact item-specific sources pending",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Senator's Guiding Sandals",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-vestment%20of%20zeus'%20aegis%7CLife%7CRobe%7C30%7C%3F%7C",
+      "name": "Vestment of Zeus' Aegis",
+      "school": "Life",
+      "level": 30,
+      "slot": "Robe",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Zeus",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Vestment of Zeus' Aegis",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-boots%20of%20zeus'%20alacrity%7CLife%7CBoots%7C30%7C%3F%7C",
+      "name": "Boots of Zeus' Alacrity",
+      "school": "Life",
+      "level": 30,
+      "slot": "Boots",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Zeus",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Boots of Zeus' Alacrity",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-staff%20of%20zeus'%20immortality%7CLife%7CWand%7C30%7C%3F%7C",
+      "name": "Staff of Zeus' Immortality",
+      "school": "Life",
+      "level": 30,
+      "slot": "Wand",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Zeus",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Staff of Zeus' Immortality",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-senator's%20poetic%20laurel%7CMyth%7CHat%7C30%7C%3F%7C",
+      "name": "Senator's Poetic Laurel",
+      "school": "Myth",
+      "level": 30,
+      "slot": "Hat",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Senator",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Various dungeon encounters; exact item-specific sources pending",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Senator's Poetic Laurel",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-senator's%20poetic%20toga%7CMyth%7CRobe%7C30%7C%3F%7C",
+      "name": "Senator's Poetic Toga",
+      "school": "Myth",
+      "level": 30,
+      "slot": "Robe",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Senator",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Various dungeon encounters; exact item-specific sources pending",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Senator's Poetic Toga",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-senator's%20poetic%20boots%7CMyth%7CBoots%7C30%7C%3F%7C",
+      "name": "Senator's Poetic Boots",
+      "school": "Myth",
+      "level": 30,
+      "slot": "Boots",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Senator",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Various dungeon encounters; exact item-specific sources pending",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Senator's Poetic Boots",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-ares%20spear%20of%20valor%7CMyth%7CWand%7C30%7C%3F%7C",
+      "name": "Ares Spear of Valor",
+      "school": "Myth",
+      "level": 30,
+      "slot": "Wand",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Ares",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Mount Olympus; exact encounter pending individual verification",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Ares Spear of Valor",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-helmet%20of%20zeus'%20will%7CMyth%7CHat%7C30%7C%3F%7C",
+      "name": "Helmet of Zeus' Will",
+      "school": "Myth",
+      "level": 30,
+      "slot": "Hat",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Zeus",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Helmet of Zeus' Will",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-zeus'%20armor%20of%20supremacy%7CMyth%7CRobe%7C30%7C%3F%7C",
+      "name": "Zeus' Armor of Supremacy",
+      "school": "Myth",
+      "level": 30,
+      "slot": "Robe",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Zeus",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Zeus' Armor of Supremacy",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-boots%20of%20zeus'%20lore%7CMyth%7CBoots%7C30%7C%3F%7C",
+      "name": "Boots of Zeus' Lore",
+      "school": "Myth",
+      "level": 30,
+      "slot": "Boots",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Zeus",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Boots of Zeus' Lore",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-senator's%20raincloud%20mantle%7CStorm%7CHat%7C30%7C%3F%7C",
+      "name": "Senator's Raincloud Mantle",
+      "school": "Storm",
+      "level": 30,
+      "slot": "Hat",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Senator",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Various dungeon encounters; exact item-specific sources pending",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Senator's Raincloud Mantle",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-senator's%20raincloud%20toga%7CStorm%7CRobe%7C30%7C%3F%7C",
+      "name": "Senator's Raincloud Toga",
+      "school": "Storm",
+      "level": 30,
+      "slot": "Robe",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Senator",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Various dungeon encounters; exact item-specific sources pending",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Senator's Raincloud Toga",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-senator's%20raincloud%20shoes%7CStorm%7CBoots%7C30%7C%3F%7C",
+      "name": "Senator's Raincloud Shoes",
+      "school": "Storm",
+      "level": 30,
+      "slot": "Boots",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Senator",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Various dungeon encounters; exact item-specific sources pending",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Senator's Raincloud Shoes",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-ares%20windstorm%20spear%7CStorm%7CWand%7C30%7C%3F%7C",
+      "name": "Ares Windstorm Spear",
+      "school": "Storm",
+      "level": 30,
+      "slot": "Wand",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Ares",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Mount Olympus; exact encounter pending individual verification",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Ares Windstorm Spear",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-zeus'%20helm%20of%20tumult%7CStorm%7CHat%7C30%7C%3F%7C",
+      "name": "Zeus' Helm of Tumult",
+      "school": "Storm",
+      "level": 30,
+      "slot": "Hat",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Zeus",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Zeus' Helm of Tumult",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-zeus'%20thunderclap%20drape%7CStorm%7CRobe%7C30%7C%3F%7C",
+      "name": "Zeus' Thunderclap Drape",
+      "school": "Storm",
+      "level": 30,
+      "slot": "Robe",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Zeus",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Zeus' Thunderclap Drape",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-zeus'%20thunderstomp%20boots%7CStorm%7CBoots%7C30%7C%3F%7C",
+      "name": "Zeus' Thunderstomp Boots",
+      "school": "Storm",
+      "level": 30,
+      "slot": "Boots",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Zeus",
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father; historical guide reports school-specific drops, later player reports conflict",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published set/slot route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Zeus' Thunderstomp Boots",
+          "status": "published named inventory"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Published identity and set route; individual statistics and properties pending",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ]
+      }
+    },
+    {
+      "id": "gear-sky%20iron%20hasta%7CAny%7CWand%7C30%7C%3F%7C",
+      "name": "Sky Iron Hasta",
+      "school": "Any",
+      "level": 30,
+      "slot": "Wand",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": "Universal",
+      "stats": [
+        {
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Universal Damage",
+              "value": 10,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [
+        {
+          "name": "Minor Fire Scorch",
+          "count": 5,
+          "detail": "85 Fire Damage",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        }
+      ],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Ares Savage Spear; guide reports guaranteed reward",
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "status": "published individual route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+          "raw": "Sky Iron Hasta",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; other properties pending",
+        "itemSource": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/",
+        "sources": [
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/"
+        ],
+        "baseStats": [
+          "Universal Damage +10%",
+          "Starting Power Pip +1"
+        ],
+        "statCoverage": {
+          "shown": 2,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "Five Minor Fire Scorch cards, 85 Fire Damage each; sockets and set bonus not established."
+      }
     }
   ],
   "setLeads": [
