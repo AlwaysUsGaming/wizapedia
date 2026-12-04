@@ -72,7 +72,7 @@ This compact index is part of the authoritative Research Register, not a separat
 | completed | Provisionally approved; deployed | GEAR-01 equipment inventory and reconciliation | categories/farming.html | Build 363 verified. Historical inventory and phased schema approved. |
 | completed | Recovery closed; deficiencies transferred | GEAR-02 equipment encyclopedia | guides/equipment-encyclopedia.html | Management provisionally accepted recovery infrastructure; 460 records; unfinished extraction, energy stats, Wallaru cards, browser and deployment checks transferred to GEAR-03. |
 | completed | Closed by Management; deficiencies transferred | GEAR-03 equipment verification | guides/equipment-encyclopedia.html | Provisionally accepted 404/460 acquisition entries (87.8%, baseline 37.2%) and compact presentation. Latest content deployment successful; unresolved verification transferred, not certified complete. |
-| jr | Active — set development | GEAR-04 equipment coverage and set completion | guides/equipment-encyclopedia.html | 484 records; 66 complete published base-stat profiles; 418 declared verified fields; Waterworks 21/21, Poseidon 27/28; Aquila expansion active. Item properties and additional sets remain open. |
+| jr | Active — set development | GEAR-04 equipment coverage and set completion | guides/equipment-encyclopedia.html | 536 records; 68 complete published base-stat profiles; 427 declared verified fields; Mount Olympus core identities 57/57; wider Aquila expansion active. Item properties and additional sets remain open. |
 | jr | Proposed / not authorized | COMBAT-01 combat and advanced systems | categories/spells.html | Canonical mechanics, Archmastery, Magic Weaving, Magic Wheel, spell restrictions and deck building; preserve SPELL-01 hold. |
 | jr | Proposed / not authorized | DAILY-01 recurring activities and events | guides/daily-housing-rewards.html | Link existing housing rewards; inventory daily assignments, events, currencies and availability. |
 | jr | Proposed / not authorized | WORLD-01 expansion and progression | categories/worlds.html | Reuse existing WORLD assignments; prioritize missing world destinations and Ahmarra. |
@@ -950,3 +950,26 @@ Canonical commit 7a1233f verified by readback: 469 records, 52 complete publishe
 ### GEAR-04 — continued set expansion (December 4, 2026)
 
 Reproducible field metric: sum each record's verification.statCoverage.shown (missing = 0); complete profile count uses verification.statCoverage.complete === true. Historical checkpoint d89b465 recalculates to 326 rather than 341; 7a1233f = 339; cd76c0e = 418. These count declared verified fields, not independent source observations or total historical stats. Added 15 unique Aquila records (10 Tartarus, 5 Mount Olympus), 14 complete published numerical profiles and one partial, 79 fields. Item-specific drop and crafting routes recorded; individual badge/cost details pending. Explicit negative properties preserved in verification notes; granted card identities unresolved. Poseidon Life robe remains partial; direct item retrieval failed. Inventory 484, 66 complete profiles, 428 acquisition records. Build 396 and later deployment not confirmed by push workflow lookup. No private tracking or renderer changes. Darkmoor, Dragoon, Vanguard and original/energy recovery remain open.
+
+
+### GEAR-04 — systematic school and slot inventory (December 4, 2026)
+
+Canonical 30c4b4d readback: 536 unique records, 68 complete published base-stat profiles, 427 declared verified fields, 480 acquisition-covered records. Added 52 Mount Olympus identities, including Sky Iron Hasta (two stats; five Minor Fire Scorch cards) and Ares' Spear of Fortitude (two stats; five cards of unknown identity), resolving the Life spear historical conflict. Senator's Mantle of Winter gained five confirmed fields, one omitted. Core Mount Olympus target 28 Zeus (7×4), 21 Senator clothing (7×3), 7 Ares weapons and 1 universal Hasta = 57 identities; all cataloged, not fully verified. Historical source https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-level-30-dropped-gear-guide-wizard101/; individual sources https://wizard404.com/gear/819733 and https://wizard404.com/gear/819566. Historical and recent school-drop claims conflict; no live certification. Hades core target 42 clothing (7×3×2 offensive/defensive) plus seven Hades weapons, excluding amulets and other Tartarus sets; Zeus and Poseidon level 90 each require separate inventory checks. Source https://www.swordroll.com/2019/03/hades-gear-drop-guide-tartarus-wizard101-level-90.html. Darkmoor working target 7×8×3 =168 school-slot-tier combinations, subject to exceptions. Dragoon and Vanguard working target 7×7=49 school-slot combinations each, plus documented variants; Catacombs source https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-catacombs-gear-level-130/. Merciless, Aeon, Eternal, Dream Reaver and Forbidden Library working audit target 7×8 each, not certified exhaustive. Count distinct school-slot-tier combinations before marking complete; additional variants and eligibility exceptions require individual evidence.
+
+School count order: Balance / Death / Fire / Ice / Life / Myth / Storm. Slot order: Hat / Robe / Boots / Wand / Athame / Amulet / Ring / Deck. These are record counts, not distinct coverage.
+
+| Set | Records | School counts | Slot counts | Complete published profiles |
+|---|---:|---|---|---:|
+| Mount Olympus | 57 | 8 / 8 / 8 / 8 / 8 / 8 / 8 | 14 / 14 / 14 / 15 / 0 / 0 / 0 / 0 | 7 |
+| Poseidon / Atlantea | 28 | 4 / 4 / 4 / 4 / 4 / 4 / 4 | 7 / 7 / 7 / 7 / 0 / 0 / 0 / 0 | 27 |
+| Tartarus | 12 | 2 / 5 / 1 / 0 / 1 / 2 / 1 | 5 / 2 / 0 / 5 / 0 / 0 / 0 / 0 | 11 |
+| Castle Darkmoor | 167 | 23 / 25 / 24 / 24 / 24 / 23 / 24 | 21 / 20 / 21 / 20 / 21 / 21 / 21 / 22 | 2 |
+| Dragoon | 60 | 7 / 7 / 9 / 7 / 7 / 7 / 9 | 8 / 8 / 8 / 10 / 8 / 10 / 8 / 0 | 0 |
+| Vanguard | 2 | 0 / 0 / 0 / 0 / 0 / 0 / 0 | 1 / 0 / 0 / 0 / 0 / 1 / 0 / 0 | 0 |
+| Merciless | 19 | 0 / 0 / 8 / 0 / 0 / 0 / 8 | 2 / 3 / 3 / 3 / 2 / 2 / 2 / 2 | 0 |
+| Aeon | 16 | 0 / 0 / 8 / 0 / 1 / 0 / 7 | 3 / 2 / 2 / 2 / 2 / 1 / 2 / 2 | 0 |
+| Eternal | 2 | 0 / 0 / 0 / 0 / 0 / 0 / 1 | 0 / 0 / 1 / 0 / 0 / 1 / 0 / 0 | 0 |
+| Dream Reaver | 14 | 0 / 0 / 0 / 0 / 1 / 6 / 5 | 3 / 0 / 3 / 2 / 1 / 1 / 2 / 2 | 0 |
+| Forbidden Library | 56 | 8 / 8 / 8 / 8 / 8 / 8 / 8 | 7 / 7 / 7 / 7 / 7 / 7 / 7 / 7 | 0 |
+
+Prior push workflow lookup returned 0 runs; live deployment not certified. No private document or renderer changes. Tartarus expansion and later statistical verification, individual recipes and energy recovery remain active.
