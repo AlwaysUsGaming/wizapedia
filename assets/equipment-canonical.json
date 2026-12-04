@@ -30400,6 +30400,1519 @@
         "properties": "Five granted cards indicated; identity unresolved. Explicitly no jewel sockets, may cast or item set bonus."
       },
       "auctionable": false
+    },
+    {
+      "id": "gear-hades'%20veil%20of%20woe%7CDeath%7CHat%7C90%7C%3F%7C",
+      "name": "Hades' Veil of Woe",
+      "school": "Death",
+      "level": 90,
+      "slot": "Hat",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/819556",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 310,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 8,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Death Damage",
+              "value": 16,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Pierce",
+              "value": 4,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Death Critical",
+              "value": 160,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Death Accuracy",
+              "value": 3,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Outgoing Healing",
+              "value": 3,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Tartarus, Aquila",
+          "detail": "Hades the Unseen (two encounter listings)",
+          "source": "https://www.wizard404.com/gear/819556",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Individual item page lists crafting; item-specific badge and reagent cost pending recipe confirmation.",
+          "source": "https://www.wizard404.com/gear/819556",
+          "status": "published individual crafting route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/819556",
+          "raw": "Hades' Veil of Woe",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; additional properties pending",
+        "identity": "Death-only; level 90+; Hat",
+        "itemSource": "https://www.wizard404.com/gear/819556",
+        "sources": [
+          "https://www.wizard404.com/gear/819556"
+        ],
+        "baseStats": [
+          "Max Health +310",
+          "Power Pip Chance +8%",
+          "Death Damage +16%",
+          "Universal Pierce +4%",
+          "Death Critical +160",
+          "Death Accuracy +3%",
+          "Outgoing Healing +3%"
+        ],
+        "statCoverage": {
+          "shown": 7,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No item cards. No pins, May Cast or set bonus listed; socket status unresolved."
+      }
+    },
+    {
+      "id": "gear-hades'%20helm%20of%20torment%7CDeath%7CHat%7C90%7C%3F%7C",
+      "name": "Hades' Helm of Torment",
+      "school": "Death",
+      "level": 90,
+      "slot": "Hat",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1203054",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 154,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 8,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Death Damage",
+              "value": 12,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Pierce",
+              "value": 2,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Death Critical",
+              "value": 143,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Universal Resistance",
+              "value": 9,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Incoming Healing",
+              "value": 5,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Tartarus, Aquila",
+          "detail": "Hades the Unseen (two encounter listings)",
+          "source": "https://www.wizard404.com/gear/1203054",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Individual item page lists crafting; item-specific badge and reagent cost pending recipe confirmation.",
+          "source": "https://www.wizard404.com/gear/1203054",
+          "status": "published individual crafting route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/1203054",
+          "raw": "Hades' Helm of Torment",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; additional properties pending",
+        "identity": "Death-only; level 90+; Hat",
+        "itemSource": "https://www.wizard404.com/gear/1203054",
+        "sources": [
+          "https://www.wizard404.com/gear/1203054"
+        ],
+        "baseStats": [
+          "Max Health +154",
+          "Power Pip Chance +8%",
+          "Death Damage +12%",
+          "Universal Pierce +2%",
+          "Death Critical +143",
+          "Universal Resistance +9%",
+          "Incoming Healing +5%"
+        ],
+        "statCoverage": {
+          "shown": 7,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No item cards. No pins, May Cast or set bonus listed; socket status unresolved."
+      }
+    },
+    {
+      "id": "gear-hades'%20helm%20of%20penance%7CBalance%7CHat%7C90%7C%3F%7C",
+      "name": "Hades' Helm of Penance",
+      "school": "Balance",
+      "level": 90,
+      "slot": "Hat",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/819557",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 310,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 8,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Balance Damage",
+              "value": 16,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Pierce",
+              "value": 4,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Balance Critical",
+              "value": 160,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Balance Accuracy",
+              "value": 3,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Outgoing Healing",
+              "value": 3,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Tartarus, Aquila",
+          "detail": "Hades the Unseen (two encounter listings)",
+          "source": "https://www.wizard404.com/gear/819557",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Individual item page lists crafting; item-specific badge and reagent cost pending recipe confirmation.",
+          "source": "https://www.wizard404.com/gear/819557",
+          "status": "published individual crafting route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/819557",
+          "raw": "Hades' Helm of Penance",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; additional properties pending",
+        "identity": "Balance-only; level 90+; Hat",
+        "itemSource": "https://www.wizard404.com/gear/819557",
+        "sources": [
+          "https://www.wizard404.com/gear/819557"
+        ],
+        "baseStats": [
+          "Max Health +310",
+          "Power Pip Chance +8%",
+          "Balance Damage +16%",
+          "Universal Pierce +4%",
+          "Balance Critical +160",
+          "Balance Accuracy +3%",
+          "Outgoing Healing +3%"
+        ],
+        "statCoverage": {
+          "shown": 7,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No item cards. No pins, May Cast or set bonus listed; socket status unresolved."
+      }
+    },
+    {
+      "id": "gear-hades'%20helm%20of%20justice%7CBalance%7CHat%7C90%7C%3F%7C",
+      "name": "Hades' Helm of Justice",
+      "school": "Balance",
+      "level": 90,
+      "slot": "Hat",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1203055",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 155,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 9,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Balance Damage",
+              "value": 12,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Pierce",
+              "value": 2,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Balance Critical",
+              "value": 143,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Universal Resistance",
+              "value": 9,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Incoming Healing",
+              "value": 5,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Tartarus, Aquila",
+          "detail": "Hades the Unseen (two encounter listings)",
+          "source": "https://www.wizard404.com/gear/1203055",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Individual item page lists crafting; item-specific badge and reagent cost pending recipe confirmation.",
+          "source": "https://www.wizard404.com/gear/1203055",
+          "status": "published individual crafting route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/1203055",
+          "raw": "Hades' Helm of Justice",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; additional properties pending",
+        "identity": "Balance-only; level 90+; Hat",
+        "itemSource": "https://www.wizard404.com/gear/1203055",
+        "sources": [
+          "https://www.wizard404.com/gear/1203055"
+        ],
+        "baseStats": [
+          "Max Health +155",
+          "Power Pip Chance +9%",
+          "Balance Damage +12%",
+          "Universal Pierce +2%",
+          "Balance Critical +143",
+          "Universal Resistance +9%",
+          "Incoming Healing +5%"
+        ],
+        "statCoverage": {
+          "shown": 7,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No item cards. No pins, May Cast or set bonus listed; socket status unresolved."
+      }
+    },
+    {
+      "id": "gear-hades'%20armor%20of%20tartarus%7CMyth%7CRobe%7C90%7C%3F%7C",
+      "name": "Hades' Armor of Tartarus",
+      "school": "Myth",
+      "level": 90,
+      "slot": "Robe",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/819561",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 450,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 7,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Myth Damage",
+              "value": 18,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Pierce",
+              "value": 7,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Myth Critical",
+              "value": 84,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Myth Accuracy",
+              "value": 5,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Outgoing Healing",
+              "value": 9,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Tartarus, Aquila",
+          "detail": "Hades the Unseen (two encounter listings)",
+          "source": "https://www.wizard404.com/gear/819561",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Individual item page lists crafting; item-specific badge and reagent cost pending recipe confirmation.",
+          "source": "https://www.wizard404.com/gear/819561",
+          "status": "published individual crafting route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/819561",
+          "raw": "Hades' Armor of Tartarus",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; additional properties pending",
+        "identity": "Myth-only; level 90+; Robe",
+        "itemSource": "https://www.wizard404.com/gear/819561",
+        "sources": [
+          "https://www.wizard404.com/gear/819561"
+        ],
+        "baseStats": [
+          "Max Health +450",
+          "Power Pip Chance +7%",
+          "Myth Damage +18%",
+          "Universal Pierce +7%",
+          "Myth Critical +84",
+          "Myth Accuracy +5%",
+          "Outgoing Healing +9%"
+        ],
+        "statCoverage": {
+          "shown": 7,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "Granted item card section present; identity unresolved. No pins, May Cast or set bonus listed; socket status unresolved."
+      }
+    },
+    {
+      "id": "gear-hades'%20flamemaker%7CFire%7CWand%7C90%7C%3F%7C",
+      "name": "Hades' Flamemaker",
+      "school": "Fire",
+      "level": 90,
+      "slot": "Wand",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/819722",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Universal Pierce",
+              "value": 5,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Fire Critical",
+              "value": 86,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Universal Critical",
+              "value": 40,
+              "unit": "rating",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Tartarus, Aquila",
+          "detail": "Cronus; Hades the Unseen (two encounter listings)",
+          "source": "https://www.wizard404.com/gear/819722",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Individual item page lists crafting; item-specific badge and reagent cost pending recipe confirmation.",
+          "source": "https://www.wizard404.com/gear/819722",
+          "status": "published individual crafting route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/819722",
+          "raw": "Hades' Flamemaker",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; additional properties pending",
+        "identity": "Fire-only; level 90+; Wand",
+        "itemSource": "https://www.wizard404.com/gear/819722",
+        "sources": [
+          "https://www.wizard404.com/gear/819722"
+        ],
+        "baseStats": [
+          "Starting Power Pip +1",
+          "Universal Pierce +5%",
+          "Fire Critical +86",
+          "Universal Critical +40"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "4 granted cards indicated; identities unresolved. No jewel sockets, May Cast or set bonus listed."
+      }
+    },
+    {
+      "id": "gear-hades'%20staff%20of%20awakening%7CLife%7CWand%7C90%7C%3F%7C",
+      "name": "Hades' Staff of Awakening",
+      "school": "Life",
+      "level": 90,
+      "slot": "Wand",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/819726",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Universal Pierce",
+              "value": 4,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Life Critical",
+              "value": 78,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Universal Critical",
+              "value": 40,
+              "unit": "rating",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Tartarus, Aquila",
+          "detail": "Cronus; Hades the Unseen (two encounter listings)",
+          "source": "https://www.wizard404.com/gear/819726",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Individual item page lists crafting; item-specific badge and reagent cost pending recipe confirmation.",
+          "source": "https://www.wizard404.com/gear/819726",
+          "status": "published individual crafting route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/819726",
+          "raw": "Hades' Staff of Awakening",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; additional properties pending",
+        "identity": "Life-only; level 90+; Wand",
+        "itemSource": "https://www.wizard404.com/gear/819726",
+        "sources": [
+          "https://www.wizard404.com/gear/819726"
+        ],
+        "baseStats": [
+          "Starting Power Pip +1",
+          "Universal Pierce +4%",
+          "Life Critical +78",
+          "Universal Critical +40"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "4 granted cards indicated; identities unresolved. No jewel sockets, May Cast or set bonus listed."
+      }
+    },
+    {
+      "id": "gear-hades'%20staff%20of%20eternity%7CMyth%7CWand%7C90%7C%3F%7C",
+      "name": "Hades' Staff of Eternity",
+      "school": "Myth",
+      "level": 90,
+      "slot": "Wand",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/819725",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Universal Pierce",
+              "value": 4,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Myth Critical",
+              "value": 84,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Universal Critical",
+              "value": 40,
+              "unit": "rating",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Tartarus, Aquila",
+          "detail": "Cronus; Hades the Unseen (two encounter listings)",
+          "source": "https://www.wizard404.com/gear/819725",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Individual item page lists crafting; item-specific badge and reagent cost pending recipe confirmation.",
+          "source": "https://www.wizard404.com/gear/819725",
+          "status": "published individual crafting route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/819725",
+          "raw": "Hades' Staff of Eternity",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; additional properties pending",
+        "identity": "Myth-only; level 90+; Wand",
+        "itemSource": "https://www.wizard404.com/gear/819725",
+        "sources": [
+          "https://www.wizard404.com/gear/819725"
+        ],
+        "baseStats": [
+          "Starting Power Pip +1",
+          "Universal Pierce +4%",
+          "Myth Critical +84",
+          "Universal Critical +40"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "4 granted cards indicated; identities unresolved. No jewel sockets, May Cast or set bonus listed."
+      }
+    },
+    {
+      "id": "gear-hades'%20soul%20scythe%7CDeath%7CWand%7C90%7C%3F%7C",
+      "name": "Hades' Soul Scythe",
+      "school": "Death",
+      "level": 90,
+      "slot": "Wand",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/819727",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Universal Pierce",
+              "value": 4,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Death Critical",
+              "value": 84,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Universal Critical",
+              "value": 40,
+              "unit": "rating",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Tartarus, Aquila",
+          "detail": "Cronus; Hades the Unseen (two encounter listings)",
+          "source": "https://www.wizard404.com/gear/819727",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Individual item page lists crafting; item-specific badge and reagent cost pending recipe confirmation.",
+          "source": "https://www.wizard404.com/gear/819727",
+          "status": "published individual crafting route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/819727",
+          "raw": "Hades' Soul Scythe",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; additional properties pending",
+        "identity": "Death-only; level 90+; Wand",
+        "itemSource": "https://www.wizard404.com/gear/819727",
+        "sources": [
+          "https://www.wizard404.com/gear/819727"
+        ],
+        "baseStats": [
+          "Starting Power Pip +1",
+          "Universal Pierce +4%",
+          "Death Critical +84",
+          "Universal Critical +40"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "4 granted cards indicated; identities unresolved. No jewel sockets, May Cast or set bonus listed."
+      }
+    },
+    {
+      "id": "gear-zeus'%20lightning%20striker%7CStorm%7CWand%7C30%7C%3F%7C",
+      "name": "Zeus' Lightning Striker",
+      "school": "Storm",
+      "level": 30,
+      "slot": "Wand",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/819696",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Starting Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Storm Damage",
+              "value": 5,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Outgoing Healing",
+              "value": 1,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father (two encounter listings)",
+          "source": "https://www.wizard404.com/gear/819696",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Individual item page lists crafting; item-specific badge and reagent cost pending recipe confirmation.",
+          "source": "https://www.wizard404.com/gear/819696",
+          "status": "published individual crafting route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/819696",
+          "raw": "Zeus' Lightning Striker",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; additional properties pending",
+        "identity": "Storm-only; level 30+; Wand",
+        "itemSource": "https://www.wizard404.com/gear/819696",
+        "sources": [
+          "https://www.wizard404.com/gear/819696"
+        ],
+        "baseStats": [
+          "Starting Pip +1",
+          "Storm Damage +5%",
+          "Outgoing Healing +1%"
+        ],
+        "statCoverage": {
+          "shown": 3,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "5 granted cards indicated; identities unresolved. No jewel sockets, May Cast or set bonus listed."
+      }
+    },
+    {
+      "id": "gear-zeus'%20bolt%20of%20arbitration%7CBalance%7CWand%7C30%7C%3F%7C",
+      "name": "Zeus' Bolt of Arbitration",
+      "school": "Balance",
+      "level": 30,
+      "slot": "Wand",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/819700",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Starting Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Balance Damage",
+              "value": 3,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Outgoing Healing",
+              "value": 2,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father (two encounter listings)",
+          "source": "https://www.wizard404.com/gear/819700",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Individual item page lists crafting; item-specific badge and reagent cost pending recipe confirmation.",
+          "source": "https://www.wizard404.com/gear/819700",
+          "status": "published individual crafting route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/819700",
+          "raw": "Zeus' Bolt of Arbitration",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; additional properties pending",
+        "identity": "Balance-only; level 30+; Wand",
+        "itemSource": "https://www.wizard404.com/gear/819700",
+        "sources": [
+          "https://www.wizard404.com/gear/819700"
+        ],
+        "baseStats": [
+          "Starting Pip +1",
+          "Balance Damage +3%",
+          "Outgoing Healing +2%"
+        ],
+        "statCoverage": {
+          "shown": 3,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "5 granted cards indicated; identities unresolved. No jewel sockets, May Cast or set bonus listed."
+      }
+    },
+    {
+      "id": "gear-zeus'%20falling%20skies%20staff%7CMyth%7CWand%7C30%7C%3F%7C",
+      "name": "Zeus' Falling Skies Staff",
+      "school": "Myth",
+      "level": 30,
+      "slot": "Wand",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/819697",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Starting Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Myth Damage",
+              "value": 3,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Outgoing Healing",
+              "value": 2,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father (two encounter listings)",
+          "source": "https://www.wizard404.com/gear/819697",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Individual item page lists crafting; item-specific badge and reagent cost pending recipe confirmation.",
+          "source": "https://www.wizard404.com/gear/819697",
+          "status": "published individual crafting route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/819697",
+          "raw": "Zeus' Falling Skies Staff",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; additional properties pending",
+        "identity": "Myth-only; level 30+; Wand",
+        "itemSource": "https://www.wizard404.com/gear/819697",
+        "sources": [
+          "https://www.wizard404.com/gear/819697"
+        ],
+        "baseStats": [
+          "Starting Pip +1",
+          "Myth Damage +3%",
+          "Outgoing Healing +2%"
+        ],
+        "statCoverage": {
+          "shown": 3,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "5 granted cards indicated; identities unresolved. No jewel sockets, May Cast or set bonus listed."
+      }
+    },
+    {
+      "id": "gear-zeus'%20galea%20of%20vitality%7CLife%7CHat%7C30%7C%3F%7C",
+      "name": "Zeus' Galea of Vitality",
+      "school": "Life",
+      "level": 30,
+      "slot": "Hat",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/819499",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 190,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 3,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Life Damage",
+              "value": 8,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Life Accuracy",
+              "value": 3,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Resistance",
+              "value": 2,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Outgoing Healing",
+              "value": 6,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Incoming Healing",
+              "value": 6,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father (two encounter listings)",
+          "source": "https://www.wizard404.com/gear/819499",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Individual item page lists crafting; item-specific badge and reagent cost pending recipe confirmation.",
+          "source": "https://www.wizard404.com/gear/819499",
+          "status": "published individual crafting route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/819499",
+          "raw": "Zeus' Galea of Vitality",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; additional properties pending",
+        "identity": "Life-only; level 30+; Hat",
+        "itemSource": "https://www.wizard404.com/gear/819499",
+        "sources": [
+          "https://www.wizard404.com/gear/819499"
+        ],
+        "baseStats": [
+          "Max Health +190",
+          "Power Pip Chance +3%",
+          "Life Damage +8%",
+          "Life Accuracy +3%",
+          "Universal Resistance +2%",
+          "Outgoing Healing +6%",
+          "Incoming Healing +6%"
+        ],
+        "statCoverage": {
+          "shown": 7,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No item cards. No pins, May Cast or set bonus listed; socket status unresolved."
+      }
+    },
+    {
+      "id": "gear-zeus'%20helm%20of%20authority%7CBalance%7CHat%7C30%7C%3F%7C",
+      "name": "Zeus' Helm of Authority",
+      "school": "Balance",
+      "level": 30,
+      "slot": "Hat",
+      "set": "Mount Olympus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/819501",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 190,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 3,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Balance Damage",
+              "value": 8,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Balance Accuracy",
+              "value": 3,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Resistance",
+              "value": 2,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Outgoing Healing",
+              "value": 6,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Incoming Healing",
+              "value": 6,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Mount Olympus, Aquila",
+          "detail": "Zeus Sky Father (two encounter listings)",
+          "source": "https://www.wizard404.com/gear/819501",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Individual item page lists crafting; item-specific badge and reagent cost pending recipe confirmation.",
+          "source": "https://www.wizard404.com/gear/819501",
+          "status": "published individual crafting route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/819501",
+          "raw": "Zeus' Helm of Authority",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; additional properties pending",
+        "identity": "Balance-only; level 30+; Hat",
+        "itemSource": "https://www.wizard404.com/gear/819501",
+        "sources": [
+          "https://www.wizard404.com/gear/819501"
+        ],
+        "baseStats": [
+          "Max Health +190",
+          "Power Pip Chance +3%",
+          "Balance Damage +8%",
+          "Balance Accuracy +3%",
+          "Universal Resistance +2%",
+          "Outgoing Healing +6%",
+          "Incoming Healing +6%"
+        ],
+        "statCoverage": {
+          "shown": 7,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No item cards. No pins, May Cast or set bonus listed; socket status unresolved."
+      }
+    },
+    {
+      "id": "gear-hades'%20blackrain%20helm%7CStorm%7CHat%7C90%7C%3F%7C",
+      "name": "Hades' Blackrain Helm",
+      "school": "Storm",
+      "level": 90,
+      "slot": "Hat",
+      "set": "Tartarus",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/819553",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 210,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 7,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Storm Damage",
+              "value": 18,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Pierce",
+              "value": 5,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Storm Critical",
+              "value": 185,
+              "unit": "rating",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Tartarus, Aquila",
+          "detail": "Hades the Unseen (two encounter listings)",
+          "source": "https://www.wizard404.com/gear/819553",
+          "status": "published individual route"
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Individual item page lists crafting; item-specific badge and reagent cost pending recipe confirmation.",
+          "source": "https://www.wizard404.com/gear/819553",
+          "status": "published individual crafting route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/gear/819553",
+          "raw": "Hades' Blackrain Helm",
+          "status": "published individual reference"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Partial published base-stat profile",
+        "identity": "Storm-only; level 90+; Hat",
+        "itemSource": "https://www.wizard404.com/gear/819553",
+        "sources": [
+          "https://www.wizard404.com/gear/819553"
+        ],
+        "baseStats": [
+          "Max Health +210",
+          "Power Pip Chance +7%",
+          "Storm Damage +18%",
+          "Universal Pierce +5%",
+          "Storm Critical +185"
+        ],
+        "statCoverage": {
+          "shown": 5,
+          "omitted": null,
+          "complete": false
+        },
+        "properties": "No item cards. No pins, May Cast or set bonus listed; socket status unresolved."
+      }
     }
   ],
   "setLeads": [
