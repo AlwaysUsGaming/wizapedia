@@ -2442,7 +2442,7 @@
     {
       "id": "gear-bold%20dream%20reaver%20hood%7CUnknown%7CHat%7C170%7C%3F%7C",
       "name": "Bold Dream Reaver Hood",
-      "school": null,
+      "school": "Life",
       "level": 170,
       "slot": "Hat",
       "set": "Dream Reaver",
@@ -2461,7 +2461,17 @@
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "levelEvidence": "published individual reference",
+      "verification": {
+        "identity": "Life-only; level 170+ hat",
+        "itemSource": "https://wizard404.com/gear/1628149",
+        "properties": "Published spell reference lists Devotion on this hat; count and exact card variant pending.",
+        "sources": [
+          "https://www.wizard404.com/spell/1466356455"
+        ],
+        "status": "Individual identity and item spell association corroborated; numerical profile pending"
+      }
     },
     {
       "id": "gear-boneplate%20of%20the%20usurped%7CDeath%7CRobe%7C100%7C2%7C",
@@ -2677,7 +2687,8 @@
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
+          "https://wizard101folio.com/waterworks-wizard101/"
         ],
         "identity": "Life-only; level 60+; Boots",
         "itemSource": "https://www.wizard404.com/gear/455372",
@@ -2693,7 +2704,8 @@
           "shown": 5,
           "omitted": 1,
           "complete": false
-        }
+        },
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
       }
     },
     {
@@ -3160,7 +3172,8 @@
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
+          "https://wizard101folio.com/waterworks-wizard101/"
         ],
         "identity": "Life-only; level 60+; Robe",
         "itemSource": "https://www.wizard404.com/gear/455365",
@@ -3176,7 +3189,8 @@
           "shown": 5,
           "omitted": 2,
           "complete": false
-        }
+        },
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
       }
     },
     {
@@ -10271,7 +10285,7 @@
       ],
       "aliases": [],
       "availability": null,
-      "levelEvidence": "original artwork",
+      "levelEvidence": "published individual reference",
       "socketSnapshots": [
         {
           "source": "../assets/reference/wallaru-gear/image1.png",
@@ -10282,7 +10296,16 @@
           ]
         }
       ],
-      "itemCardIconCount": 1
+      "itemCardIconCount": 1,
+      "verification": {
+        "identity": "Myth-only; level 170+ hat",
+        "itemSource": "https://wizard404.com/gear/1628150",
+        "properties": "Published spell reference lists Reliquary on this hat; count and exact card variant pending.",
+        "sources": [
+          "https://www.wizard404.com/spell/281681134"
+        ],
+        "status": "Individual identity and item spell association corroborated; numerical profile pending"
+      }
     },
     {
       "id": "gear-fabled%20dream%20reaver%20knife%7CMyth%7CAthame%7C170%7C%3F%7C",
@@ -11000,7 +11023,7 @@
       ],
       "aliases": [],
       "availability": null,
-      "levelEvidence": "original artwork",
+      "levelEvidence": "published individual reference",
       "socketSnapshots": [
         {
           "source": "../assets/reference/wallaru-gear/image2.png",
@@ -11011,7 +11034,16 @@
           ]
         }
       ],
-      "itemCardIconCount": 1
+      "itemCardIconCount": 1,
+      "verification": {
+        "identity": "Storm-only; level 170+ hat",
+        "itemSource": "https://wizard404.com/gear/1628151",
+        "properties": "Published spell reference lists Galvanic Field on this hat; count and exact card variant pending.",
+        "sources": [
+          "https://www.wizard404.com/spell/1000012417"
+        ],
+        "status": "Individual identity and item spell association corroborated; numerical profile pending"
+      }
     },
     {
       "id": "gear-fierce%20dream%20reaver%20ring%7CStorm%7CRing%7C170%7C%3F%7C",
@@ -11223,7 +11255,8 @@
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
+          "https://wizard101folio.com/waterworks-wizard101/"
         ],
         "identity": "Fire-only; level 60+; Boots",
         "itemSource": "https://www.wizard404.com/gear/455370",
@@ -11239,7 +11272,8 @@
           "shown": 5,
           "omitted": 1,
           "complete": false
-        }
+        },
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
       }
     },
     {
@@ -11341,7 +11375,8 @@
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
+          "https://wizard101folio.com/waterworks-wizard101/"
         ],
         "identity": "Fire-only; level 60+; Robe",
         "itemSource": "https://www.wizard404.com/gear/455363",
@@ -11357,7 +11392,8 @@
           "shown": 5,
           "omitted": 2,
           "complete": false
-        }
+        },
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
       }
     },
     {
@@ -11453,7 +11489,8 @@
         "route": "Luska Charmbeak (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
+          "https://wizard101folio.com/waterworks-wizard101/"
         ],
         "identity": "Fire-only; level 60+; Hat",
         "itemSource": "https://www.wizard404.com/gear/455356",
@@ -11469,7 +11506,8 @@
           "shown": 5,
           "omitted": 1,
           "complete": false
-        }
+        },
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
       }
     },
     {
@@ -11624,7 +11662,12 @@
         "asOf": "2026-12-04",
         "status": "Published set-slot route; individual eligibility pending",
         "route": "Maxine Rockhoppierre; Masterpiece crafting alternative; off-school drops reported",
-        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/"
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/",
+        "name": "Fractal Aeon Athame",
+        "sources": [
+          "https://www.wizard404.com/npc/1588173"
+        ],
+        "identity": "Storm school, Athame; crafting inventory confirms name and school"
       }
     },
     {
@@ -11729,7 +11772,12 @@
         "asOf": "2026-12-04",
         "status": "Published set-slot route; individual eligibility pending",
         "route": "Rententen; Masterpiece crafting alternative; off-school drops reported",
-        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/"
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/",
+        "name": "Fractal Aeon Boots",
+        "sources": [
+          "https://www.wizard404.com/npc/1588173"
+        ],
+        "identity": "Storm school, Boots; crafting inventory confirms name and school"
       }
     },
     {
@@ -11832,7 +11880,12 @@
       "verification": {
         "status": "Published set-slot route; individual eligibility pending",
         "route": "Don Manzana; Masterpiece crafting alternative; off-school drops reported",
-        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/"
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/",
+        "name": "Fractal Aeon Deck",
+        "sources": [
+          "https://www.wizard404.com/npc/1588173"
+        ],
+        "identity": "Storm school, Deck; crafting inventory confirms name and school"
       }
     },
     {
@@ -11944,7 +11997,7 @@
         "status": "Published set-slot route; individual eligibility pending",
         "route": "Aeon of Atavus; Masterpiece crafting alternative; off-school drops reported",
         "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/",
-        "identity": "Storm-only; level 160+ hat",
+        "identity": "Storm school, Hat; crafting inventory confirms name and school",
         "itemSource": "https://www.wizard404.com/gear/1588118",
         "baseStats": [
           "Health +749",
@@ -11953,12 +12006,16 @@
           "Storm pierce +6%",
           "Storm critical +188"
         ],
-        "properties": "One shield pin, two sword pins; no item cards listed; three remaining stats not exposed in summary"
+        "properties": "One shield pin, two sword pins; no item cards listed; three remaining stats not exposed in summary",
+        "name": "Fractal Aeon Helm",
+        "sources": [
+          "https://www.wizard404.com/npc/1588173"
+        ]
       }
     },
     {
       "id": "gear-fractal%20aeon%20helm%7CStorm%7CRobe%7C160%7C%3F%7C",
-      "name": "Fractal Aeon Helm",
+      "name": "Fractal Aeon Cape",
       "school": "Storm",
       "level": 160,
       "slot": "Robe",
@@ -12044,13 +12101,30 @@
           "possibleSlotConflict": true
         }
       ],
-      "aliases": [],
+      "aliases": [
+        "Fractal Aeon Helm"
+      ],
       "availability": null,
       "verification": {
-        "status": "Historical identity/slot conflict; route is for robes generally, not this named item",
+        "status": "Name/slot discrepancy resolved against crafting inventory; historical stats retained",
         "route": "Aeon of Atavus; Masterpiece crafting alternative; off-school drops reported",
         "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/",
-        "identityConflict": true
+        "identityConflict": false,
+        "historicalName": "Fractal Aeon Helm",
+        "name": "Fractal Aeon Cape",
+        "sources": [
+          "https://www.wizard404.com/npc/1588173"
+        ],
+        "identity": "Storm-only; level 160+ robe",
+        "itemSource": "https://www.wizard404.com/gear/1588125",
+        "baseStats": [
+          "Health +1153",
+          "Power pip chance +7%",
+          "Storm damage +28%",
+          "Storm pierce +8%",
+          "Storm critical +120"
+        ],
+        "properties": "No item set bonus listed; remaining stats and pin types pending."
       }
     },
     {
@@ -12154,7 +12228,12 @@
       "verification": {
         "status": "Published set-slot route; individual eligibility pending",
         "route": "Dasein's Duelist; Masterpiece crafting alternative; off-school drops reported",
-        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/"
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/",
+        "name": "Fractal Aeon Ring",
+        "sources": [
+          "https://www.wizard404.com/npc/1588173"
+        ],
+        "identity": "Storm school, Ring; crafting inventory confirms name and school"
       }
     },
     {
@@ -12265,7 +12344,12 @@
       "verification": {
         "status": "Published set-slot route; individual eligibility pending",
         "route": "Aeon of Atavus; Masterpiece crafting alternative; off-school drops reported",
-        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/"
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/",
+        "name": "Fractal Aeon Sword",
+        "sources": [
+          "https://www.wizard404.com/npc/1588173"
+        ],
+        "identity": "Storm school, Wand; crafting inventory confirms name and school"
       }
     },
     {
@@ -13340,7 +13424,8 @@
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
+          "https://wizard101folio.com/waterworks-wizard101/"
         ],
         "identity": "Ice-only; level 60+; Boots",
         "itemSource": "https://www.wizard404.com/gear/455371",
@@ -13356,7 +13441,8 @@
           "shown": 5,
           "omitted": 1,
           "complete": false
-        }
+        },
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
       }
     },
     {
@@ -13458,7 +13544,8 @@
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
+          "https://wizard101folio.com/waterworks-wizard101/"
         ],
         "identity": "Ice-only; level 60+; Robe",
         "itemSource": "https://www.wizard404.com/gear/455364",
@@ -13474,7 +13561,8 @@
           "shown": 5,
           "omitted": 2,
           "complete": false
-        }
+        },
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
       }
     },
     {
@@ -13570,7 +13658,8 @@
         "route": "Luska Charmbeak (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
+          "https://wizard101folio.com/waterworks-wizard101/"
         ],
         "identity": "Ice-only; level 60+; Hat",
         "itemSource": "https://www.wizard404.com/gear/455357",
@@ -13586,7 +13675,8 @@
           "shown": 5,
           "omitted": 1,
           "complete": false
-        }
+        },
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
       }
     },
     {
@@ -13808,7 +13898,8 @@
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
+          "https://wizard101folio.com/waterworks-wizard101/"
         ],
         "identity": "Death-only; level 60+; Boots",
         "itemSource": "https://www.wizard404.com/gear/455369",
@@ -13824,7 +13915,8 @@
           "shown": 5,
           "omitted": 1,
           "complete": false
-        }
+        },
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
       }
     },
     {
@@ -13926,7 +14018,8 @@
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
+          "https://wizard101folio.com/waterworks-wizard101/"
         ],
         "identity": "Death-only; level 60+; Robe",
         "itemSource": "https://www.wizard404.com/gear/455362",
@@ -13942,7 +14035,8 @@
           "shown": 5,
           "omitted": 2,
           "complete": false
-        }
+        },
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
       }
     },
     {
@@ -14038,7 +14132,8 @@
         "route": "Luska Charmbeak (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
+          "https://wizard101folio.com/waterworks-wizard101/"
         ],
         "identity": "Death-only; level 60+; Hat",
         "itemSource": "https://www.wizard404.com/gear/455355",
@@ -14054,7 +14149,8 @@
           "shown": 5,
           "omitted": 1,
           "complete": false
-        }
+        },
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
       }
     },
     {
@@ -14503,7 +14599,8 @@
         "route": "Luska Charmbeak (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
+          "https://wizard101folio.com/waterworks-wizard101/"
         ],
         "identity": "Life-only; level 60+; Hat",
         "itemSource": "https://www.wizard404.com/gear/455358",
@@ -14519,7 +14616,8 @@
           "shown": 5,
           "omitted": 1,
           "complete": false
-        }
+        },
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
       }
     },
     {
@@ -15523,8 +15621,8 @@
     {
       "id": "gear-inspired%20aeon%20helm%7CUnknown%7CHat%7C%3F%7C%3F%7C",
       "name": "Inspired Aeon Helm",
-      "school": null,
-      "level": null,
+      "school": "Life",
+      "level": 160,
       "slot": "Hat",
       "set": "Aeon",
       "tier": null,
@@ -15556,8 +15654,23 @@
       "verification": {
         "status": "Published set-slot route; individual eligibility pending",
         "route": "Aeon of Atavus; Masterpiece crafting alternative; off-school drops reported",
-        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/"
-      }
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/",
+        "name": "Inspired Aeon Helm",
+        "sources": [
+          "https://www.wizard404.com/npc/1588173"
+        ],
+        "identity": "Life-only; level 160+ hat",
+        "itemSource": "https://www.wizard404.com/gear/1588116",
+        "baseStats": [
+          "Health +1175",
+          "Power pip chance +11%",
+          "Life damage +32%",
+          "Life pierce +5%",
+          "Life critical +152"
+        ],
+        "properties": "One shield pin, two sword pins; no item cards, may cast or set bonus listed."
+      },
+      "levelEvidence": "published individual reference"
     },
     {
       "id": "gear-interstellar%20medic's%20band%7CUnknown%7CRing%7C%3F%7C%3F%7C",
@@ -20826,7 +20939,12 @@
         "asOf": "2026-12-04",
         "status": "Published set-slot route; individual eligibility pending",
         "route": "Maxine Rockhoppierre; Masterpiece crafting alternative; off-school drops reported",
-        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/"
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/",
+        "name": "Primordial Aeon Athame",
+        "sources": [
+          "https://www.wizard404.com/npc/1588173"
+        ],
+        "identity": "Fire school, Athame; crafting inventory confirms name and school"
       }
     },
     {
@@ -20938,7 +21056,12 @@
         "asOf": "2026-12-04",
         "status": "Published set-slot route; individual eligibility pending",
         "route": "Rententen; Masterpiece crafting alternative; off-school drops reported",
-        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/"
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/",
+        "name": "Primordial Aeon Boots",
+        "sources": [
+          "https://www.wizard404.com/npc/1588173"
+        ],
+        "identity": "Fire school, Boots; crafting inventory confirms name and school"
       }
     },
     {
@@ -21042,7 +21165,12 @@
       "verification": {
         "status": "Published set-slot route; individual eligibility pending",
         "route": "Dasein's Duelist; Masterpiece crafting alternative; off-school drops reported",
-        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/"
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/",
+        "name": "Primordial Aeon Charm",
+        "sources": [
+          "https://www.wizard404.com/npc/1588173"
+        ],
+        "identity": "Fire school, Amulet; crafting inventory confirms name and school"
       }
     },
     {
@@ -21138,7 +21266,12 @@
       "verification": {
         "status": "Published set-slot route; individual eligibility pending",
         "route": "Don Manzana; Masterpiece crafting alternative; off-school drops reported",
-        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/"
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/",
+        "name": "Primordial Aeon Deck",
+        "sources": [
+          "https://www.wizard404.com/npc/1588173"
+        ],
+        "identity": "Fire school, Deck; crafting inventory confirms name and school"
       }
     },
     {
@@ -21242,12 +21375,17 @@
       "verification": {
         "status": "Published set-slot route; individual eligibility pending",
         "route": "Aeon of Atavus; Masterpiece crafting alternative; off-school drops reported",
-        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/"
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/",
+        "name": "Primordial Aeon Helm",
+        "sources": [
+          "https://www.wizard404.com/npc/1588173"
+        ],
+        "identity": "Fire school, Hat; crafting inventory confirms name and school"
       }
     },
     {
       "id": "gear-primordial%20aeon%20helm%7CFire%7CRobe%7C160%7C%3F%7C",
-      "name": "Primordial Aeon Helm",
+      "name": "Primordial Aeon Cape",
       "school": "Fire",
       "level": 160,
       "slot": "Robe",
@@ -21333,13 +21471,21 @@
           "possibleSlotConflict": true
         }
       ],
-      "aliases": [],
+      "aliases": [
+        "Primordial Aeon Helm"
+      ],
       "availability": null,
       "verification": {
-        "status": "Historical identity/slot conflict; route is for robes generally, not this named item",
+        "status": "Name/slot discrepancy resolved against crafting inventory; historical stats retained",
         "route": "Aeon of Atavus; Masterpiece crafting alternative; off-school drops reported",
         "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/",
-        "identityConflict": true
+        "identityConflict": false,
+        "historicalName": "Primordial Aeon Helm",
+        "name": "Primordial Aeon Cape",
+        "sources": [
+          "https://www.wizard404.com/npc/1588173"
+        ],
+        "identity": "Fire school, Robe; crafting inventory confirms name and school"
       }
     },
     {
@@ -21443,7 +21589,12 @@
       "verification": {
         "status": "Published set-slot route; individual eligibility pending",
         "route": "Dasein's Duelist; Masterpiece crafting alternative; off-school drops reported",
-        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/"
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/",
+        "name": "Primordial Aeon Ring",
+        "sources": [
+          "https://www.wizard404.com/npc/1588173"
+        ],
+        "identity": "Fire school, Ring; crafting inventory confirms name and school"
       }
     },
     {
@@ -21547,7 +21698,12 @@
       "verification": {
         "status": "Published set-slot route; individual eligibility pending",
         "route": "Aeon of Atavus; Masterpiece crafting alternative; off-school drops reported",
-        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/"
+        "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-novus-gear-guide/",
+        "name": "Primordial Aeon Sword",
+        "sources": [
+          "https://www.wizard404.com/npc/1588173"
+        ],
+        "identity": "Fire school, Wand; crafting inventory confirms name and school"
       }
     },
     {
@@ -22757,7 +22913,8 @@
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
+          "https://wizard101folio.com/waterworks-wizard101/"
         ],
         "identity": "Storm-only; level 60+; Boots",
         "itemSource": "https://www.wizard404.com/gear/455374",
@@ -22773,7 +22930,8 @@
           "shown": 5,
           "omitted": 1,
           "complete": false
-        }
+        },
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
       }
     },
     {
@@ -22875,7 +23033,8 @@
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
+          "https://wizard101folio.com/waterworks-wizard101/"
         ],
         "identity": "Storm-only; level 60+; Robe",
         "itemSource": "https://www.wizard404.com/gear/455367",
@@ -22891,7 +23050,8 @@
           "shown": 5,
           "omitted": 2,
           "complete": false
-        }
+        },
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
       }
     },
     {
@@ -22987,7 +23147,8 @@
         "route": "Luska Charmbeak (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
+          "https://wizard101folio.com/waterworks-wizard101/"
         ],
         "identity": "Storm-only; level 60+; Hat",
         "itemSource": "https://www.wizard404.com/gear/455360",
@@ -23003,7 +23164,8 @@
           "shown": 5,
           "omitted": 1,
           "complete": false
-        }
+        },
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
       }
     },
     {
@@ -24216,7 +24378,8 @@
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
+          "https://wizard101folio.com/waterworks-wizard101/"
         ],
         "identity": "Myth-only; level 60+; Boots",
         "itemSource": "https://www.wizard404.com/gear/455373",
@@ -24232,7 +24395,8 @@
           "shown": 5,
           "omitted": 1,
           "complete": false
-        }
+        },
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
       }
     },
     {
@@ -24334,7 +24498,8 @@
         "route": "Sylster Glowstorm (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
+          "https://wizard101folio.com/waterworks-wizard101/"
         ],
         "identity": "Myth-only; level 60+; Robe",
         "itemSource": "https://www.wizard404.com/gear/455366",
@@ -24350,7 +24515,8 @@
           "shown": 5,
           "omitted": 2,
           "complete": false
-        }
+        },
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
       }
     },
     {
@@ -24446,7 +24612,8 @@
         "route": "Luska Charmbeak (direct); Waterworks Chest (second chance)",
         "sources": [
           "https://wizard404.com/scene-object/1451879",
-          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/"
+          "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/waterworks-gear-guide/",
+          "https://wizard101folio.com/waterworks-wizard101/"
         ],
         "identity": "Myth-only; level 60+; Hat",
         "itemSource": "https://www.wizard404.com/gear/455359",
@@ -24462,7 +24629,8 @@
           "shown": 5,
           "omitted": 1,
           "complete": false
-        }
+        },
+        "historicalCrosscheck": "Independent 2020 published school-set aggregate matches all seven summed historical categories. This is not individual current-stat certification."
       }
     },
     {
@@ -28633,9 +28801,138 @@
       },
       "policy": "Historical fields retained; published reference checks are not live-game certification.",
       "setRouteRecords": 62,
-      "individualReferenceRecords": 22,
-      "partialNumericRecords": 22,
-      "waterworksIndividualRecords": 21
+      "individualReferenceRecords": 27,
+      "partialNumericRecords": 24,
+      "waterworksIndividualRecords": 21,
+      "waterworksHistoricalAggregateAudit": {
+        "Death": {
+          "matched": true,
+          "sums": [
+            733,
+            22,
+            38,
+            28,
+            11,
+            96,
+            56
+          ],
+          "published": [
+            733,
+            22,
+            38,
+            28,
+            11,
+            96,
+            56
+          ]
+        },
+        "Fire": {
+          "matched": true,
+          "sums": [
+            700,
+            19,
+            40,
+            29,
+            15,
+            114,
+            48
+          ],
+          "published": [
+            700,
+            19,
+            40,
+            29,
+            15,
+            114,
+            48
+          ]
+        },
+        "Ice": {
+          "matched": true,
+          "sums": [
+            1040,
+            9,
+            45,
+            34,
+            15,
+            80,
+            34
+          ],
+          "published": [
+            1040,
+            9,
+            45,
+            34,
+            15,
+            80,
+            34
+          ]
+        },
+        "Storm": {
+          "matched": true,
+          "sums": [
+            498,
+            22,
+            27,
+            26,
+            12,
+            121,
+            67
+          ],
+          "published": [
+            498,
+            22,
+            27,
+            26,
+            12,
+            121,
+            67
+          ]
+        },
+        "Myth": {
+          "matched": true,
+          "sums": [
+            699,
+            19,
+            40,
+            31,
+            16,
+            99,
+            47
+          ],
+          "published": [
+            699,
+            19,
+            40,
+            31,
+            16,
+            99,
+            47
+          ]
+        },
+        "Life": {
+          "matched": true,
+          "sums": [
+            776,
+            25,
+            40,
+            27,
+            13,
+            90,
+            53
+          ],
+          "published": [
+            776,
+            25,
+            40,
+            27,
+            13,
+            90,
+            53
+          ]
+        }
+      },
+      "aeonCraftingIdentityRecords": 16
     }
   },
   "relatedMounts": [
