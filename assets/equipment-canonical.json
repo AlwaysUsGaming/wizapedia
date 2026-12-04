@@ -15780,6 +15780,13 @@
           "corroboration": [
             "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
           ]
+        },
+        {
+          "method": "Drop",
+          "location": "Palace of Atlantea, Aquila",
+          "detail": "Poseidon Earth Shaker (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/819526",
+          "status": "published individual item route"
         }
       ],
       "artwork": [
@@ -15799,7 +15806,33 @@
       "aliases": [],
       "availability": null,
       "levelEvidence": "original artwork",
-      "auctionable": false
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; matches historical artwork",
+        "identity": "Myth-only; level 70+; Hat",
+        "itemSource": "https://wizard404.com/gear/819526",
+        "sources": [
+          "https://wizard404.com/gear/819526",
+          "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+        ],
+        "baseStats": [
+          "Max Health +260",
+          "Power Pip Chance +6%",
+          "Pierce +2%",
+          "Universal Resistance +4%",
+          "Myth Accuracy +4%",
+          "Myth Critical +120",
+          "Myth Damage +11%",
+          "Incoming Healing +5%"
+        ],
+        "statCoverage": {
+          "shown": 8,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, granted item cards or may cast listed; jewel socket status unresolved."
+      }
     },
     {
       "id": "gear-helm%20of%20the%20living%20dead%7CLife%7CHat%7C100%7C3%7C",
@@ -21173,6 +21206,13 @@
           "corroboration": [
             "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
           ]
+        },
+        {
+          "method": "Drop",
+          "location": "Palace of Atlantea, Aquila",
+          "detail": "Poseidon Earth Shaker (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/819523",
+          "status": "published individual item route"
         }
       ],
       "artwork": [
@@ -21192,7 +21232,33 @@
       "aliases": [],
       "availability": null,
       "levelEvidence": "original artwork",
-      "auctionable": false
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; matches historical artwork",
+        "identity": "Fire-only; level 70+; Hat",
+        "itemSource": "https://wizard404.com/gear/819523",
+        "sources": [
+          "https://wizard404.com/gear/819523",
+          "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+        ],
+        "baseStats": [
+          "Max Health +260",
+          "Power Pip Chance +6%",
+          "Pierce +2%",
+          "Universal Resistance +3%",
+          "Fire Accuracy +4%",
+          "Fire Critical +132",
+          "Fire Damage +11%",
+          "Incoming Healing +5%"
+        ],
+        "statCoverage": {
+          "shown": 8,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, granted item cards or may cast listed; jewel socket status unresolved."
+      }
     },
     {
       "id": "gear-poseidon's%20calm%20seas%20cloak%7CBalance%7CRobe%7C70%7C%3F%7C",
@@ -21277,6 +21343,13 @@
           "corroboration": [
             "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
           ]
+        },
+        {
+          "method": "Drop",
+          "location": "Palace of Atlantea, Aquila",
+          "detail": "Poseidon Earth Shaker (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/819536",
+          "status": "published individual item route"
         }
       ],
       "artwork": [
@@ -21296,7 +21369,33 @@
       "aliases": [],
       "availability": null,
       "levelEvidence": "original artwork",
-      "auctionable": false
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; matches historical artwork",
+        "identity": "Balance-only; level 70+; Robe",
+        "itemSource": "https://wizard404.com/gear/819536",
+        "sources": [
+          "https://wizard404.com/gear/819536",
+          "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+        ],
+        "baseStats": [
+          "Max Health +504",
+          "Power Pip Chance +8%",
+          "Pierce +2%",
+          "Universal Resistance +4%",
+          "Balance Accuracy +4%",
+          "Balance Critical +60",
+          "Balance Damage +19%",
+          "Incoming Healing +5%"
+        ],
+        "statCoverage": {
+          "shown": 8,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, granted item cards or may cast listed; jewel socket status unresolved."
+      }
     },
     {
       "id": "gear-poseidon's%20cover%20of%20vim%7CLife%7CHat%7C70%7C%3F%7C",
@@ -21381,6 +21480,13 @@
           "corroboration": [
             "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
           ]
+        },
+        {
+          "method": "Drop",
+          "location": "Palace of Atlantea, Aquila",
+          "detail": "Poseidon Earth Shaker (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/819527",
+          "status": "published individual item route"
         }
       ],
       "artwork": [
@@ -21400,7 +21506,33 @@
       "aliases": [],
       "availability": null,
       "levelEvidence": "original artwork",
-      "auctionable": false
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; matches historical artwork",
+        "identity": "Life-only; level 70+; Hat",
+        "itemSource": "https://wizard404.com/gear/819527",
+        "sources": [
+          "https://wizard404.com/gear/819527",
+          "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+        ],
+        "baseStats": [
+          "Max Health +300",
+          "Power Pip Chance +6%",
+          "Pierce +2%",
+          "Universal Resistance +5%",
+          "Life Accuracy +2%",
+          "Life Critical +109",
+          "Life Damage +9%",
+          "Incoming Healing +7%"
+        ],
+        "statCoverage": {
+          "shown": 8,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, granted item cards or may cast listed; jewel socket status unresolved."
+      }
     },
     {
       "id": "gear-poseidon's%20fabled%20raiment%7CMyth%7CRobe%7C70%7C%3F%7C",
@@ -21485,6 +21617,13 @@
           "corroboration": [
             "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
           ]
+        },
+        {
+          "method": "Drop",
+          "location": "Palace of Atlantea, Aquila",
+          "detail": "Poseidon Earth Shaker (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/819533",
+          "status": "published individual item route"
         }
       ],
       "artwork": [
@@ -21504,7 +21643,33 @@
       "aliases": [],
       "availability": null,
       "levelEvidence": "original artwork",
-      "auctionable": false
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; matches historical artwork",
+        "identity": "Myth-only; level 70+; Robe",
+        "itemSource": "https://wizard404.com/gear/819533",
+        "sources": [
+          "https://wizard404.com/gear/819533",
+          "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+        ],
+        "baseStats": [
+          "Max Health +420",
+          "Power Pip Chance +7%",
+          "Pierce +3%",
+          "Universal Resistance +5%",
+          "Myth Accuracy +6%",
+          "Myth Critical +60",
+          "Myth Damage +18%",
+          "Incoming Healing +5%"
+        ],
+        "statCoverage": {
+          "shown": 8,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, granted item cards or may cast listed; jewel socket status unresolved."
+      }
     },
     {
       "id": "gear-poseidon's%20floodskimmers%7CStorm%7CBoots%7C70%7C%3F%7C",
@@ -21589,6 +21754,13 @@
           "corroboration": [
             "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
           ]
+        },
+        {
+          "method": "Drop",
+          "location": "Palace of Atlantea, Aquila",
+          "detail": "Poseidon Earth Shaker (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/1203016",
+          "status": "published individual item route"
         }
       ],
       "artwork": [
@@ -21608,7 +21780,33 @@
       "aliases": [],
       "availability": null,
       "levelEvidence": "original artwork",
-      "auctionable": false
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; matches historical artwork",
+        "identity": "Storm-only; level 70+; Boots",
+        "itemSource": "https://wizard404.com/gear/1203016",
+        "sources": [
+          "https://wizard404.com/gear/1203016",
+          "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+        ],
+        "baseStats": [
+          "Max Health +125",
+          "Power Pip Chance +5%",
+          "Pierce +4%",
+          "Universal Resistance +5%",
+          "Storm Accuracy +6%",
+          "Critical Block +35",
+          "Storm Damage +12%",
+          "Incoming Healing +5%"
+        ],
+        "statCoverage": {
+          "shown": 8,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, granted item cards or may cast listed; jewel socket status unresolved."
+      }
     },
     {
       "id": "gear-poseidon's%20frost%20runners%7CIce%7CBoots%7C70%7C%3F%7C",
@@ -21693,6 +21891,13 @@
           "corroboration": [
             "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
           ]
+        },
+        {
+          "method": "Drop",
+          "location": "Palace of Atlantea, Aquila",
+          "detail": "Poseidon Earth Shaker (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/1203015",
+          "status": "published individual item route"
         }
       ],
       "artwork": [
@@ -21712,7 +21917,33 @@
       "aliases": [],
       "availability": null,
       "levelEvidence": "original artwork",
-      "auctionable": false
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; matches historical artwork",
+        "identity": "Ice-only; level 70+; Boots",
+        "itemSource": "https://wizard404.com/gear/1203015",
+        "sources": [
+          "https://wizard404.com/gear/1203015",
+          "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+        ],
+        "baseStats": [
+          "Max Health +200",
+          "Power Pip Chance +5%",
+          "Pierce +2%",
+          "Universal Resistance +12%",
+          "Ice Accuracy +2%",
+          "Critical Block +42",
+          "Ice Damage +5%",
+          "Incoming Healing +5%"
+        ],
+        "statCoverage": {
+          "shown": 8,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, granted item cards or may cast listed; jewel socket status unresolved."
+      }
     },
     {
       "id": "gear-poseidon's%20iceberg%20helm%7CIce%7CHat%7C70%7C%3F%7C",
@@ -21937,6 +22168,13 @@
           "corroboration": [
             "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
           ]
+        },
+        {
+          "method": "Drop",
+          "location": "Palace of Atlantea, Aquila",
+          "detail": "Poseidon Earth Shaker (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/819531",
+          "status": "published individual item route"
         }
       ],
       "artwork": [
@@ -21956,7 +22194,33 @@
       "aliases": [],
       "availability": null,
       "levelEvidence": "original artwork",
-      "auctionable": false
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; matches historical artwork",
+        "identity": "Ice-only; level 70+; Robe",
+        "itemSource": "https://wizard404.com/gear/819531",
+        "sources": [
+          "https://wizard404.com/gear/819531",
+          "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+        ],
+        "baseStats": [
+          "Max Health +600",
+          "Power Pip Chance +7%",
+          "Pierce +2%",
+          "Universal Resistance +9%",
+          "Ice Accuracy +3%",
+          "Ice Critical +49",
+          "Ice Damage +10%",
+          "Incoming Healing +5%"
+        ],
+        "statCoverage": {
+          "shown": 8,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, granted item cards or may cast listed; jewel socket status unresolved."
+      }
     },
     {
       "id": "gear-poseidon's%20maritime%20boots%7CMyth%7CBoots%7C70%7C%3F%7C",
@@ -22041,6 +22305,13 @@
           "corroboration": [
             "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
           ]
+        },
+        {
+          "method": "Drop",
+          "location": "Palace of Atlantea, Aquila",
+          "detail": "Poseidon Earth Shaker (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/1203017",
+          "status": "published individual item route"
         }
       ],
       "artwork": [
@@ -22060,7 +22331,33 @@
       "aliases": [],
       "availability": null,
       "levelEvidence": "original artwork",
-      "auctionable": false
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; matches historical artwork",
+        "identity": "Myth-only; level 70+; Boots",
+        "itemSource": "https://wizard404.com/gear/1203017",
+        "sources": [
+          "https://wizard404.com/gear/1203017",
+          "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+        ],
+        "baseStats": [
+          "Max Health +140",
+          "Power Pip Chance +5%",
+          "Pierce +3%",
+          "Universal Resistance +8%",
+          "Myth Accuracy +4%",
+          "Critical Block +36",
+          "Myth Damage +9%",
+          "Incoming Healing +5%"
+        ],
+        "statCoverage": {
+          "shown": 8,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, granted item cards or may cast listed; jewel socket status unresolved."
+      }
     },
     {
       "id": "gear-poseidon's%20raging%20sea%20helm%7CDeath%7CHat%7C70%7C%3F%7C",
@@ -22145,6 +22442,13 @@
           "corroboration": [
             "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
           ]
+        },
+        {
+          "method": "Drop",
+          "location": "Palace of Atlantea, Aquila",
+          "detail": "Poseidon Earth Shaker (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/819528",
+          "status": "published individual item route"
         }
       ],
       "artwork": [
@@ -22164,7 +22468,33 @@
       "aliases": [],
       "availability": null,
       "levelEvidence": "original artwork",
-      "auctionable": false
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; matches historical artwork",
+        "identity": "Death-only; level 70+; Hat",
+        "itemSource": "https://wizard404.com/gear/819528",
+        "sources": [
+          "https://wizard404.com/gear/819528",
+          "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+        ],
+        "baseStats": [
+          "Max Health +290",
+          "Power Pip Chance +7%",
+          "Pierce +2%",
+          "Universal Resistance +4%",
+          "Death Accuracy +3%",
+          "Death Critical +120",
+          "Death Damage +9%",
+          "Incoming Healing +5%"
+        ],
+        "statCoverage": {
+          "shown": 8,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, granted item cards or may cast listed; jewel socket status unresolved."
+      }
     },
     {
       "id": "gear-poseidon's%20sizz%20ling%20garb%7CFire%7CRobe%7C70%7C%3F%7C",
@@ -22391,6 +22721,13 @@
           "corroboration": [
             "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
           ]
+        },
+        {
+          "method": "Drop",
+          "location": "Palace of Atlantea, Aquila",
+          "detail": "Poseidon Earth Shaker (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/1203014",
+          "status": "published individual item route"
         }
       ],
       "artwork": [
@@ -22410,7 +22747,33 @@
       "aliases": [],
       "availability": null,
       "levelEvidence": "original artwork",
-      "auctionable": false
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; matches historical artwork",
+        "identity": "Fire-only; level 70+; Boots",
+        "itemSource": "https://wizard404.com/gear/1203014",
+        "sources": [
+          "https://wizard404.com/gear/1203014",
+          "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+        ],
+        "baseStats": [
+          "Max Health +140",
+          "Power Pip Chance +5%",
+          "Pierce +3%",
+          "Universal Resistance +8%",
+          "Fire Accuracy +4%",
+          "Critical Block +37",
+          "Fire Damage +9%",
+          "Incoming Healing +5%"
+        ],
+        "statCoverage": {
+          "shown": 8,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, granted item cards or may cast listed; jewel socket status unresolved."
+      }
     },
     {
       "id": "gear-poseidon's%20tsunami%20garb%7CStorm%7CRobe%7C70%7C%3F%7C",
@@ -22495,6 +22858,13 @@
           "corroboration": [
             "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
           ]
+        },
+        {
+          "method": "Drop",
+          "location": "Palace of Atlantea, Aquila",
+          "detail": "Poseidon Earth Shaker (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/819532",
+          "status": "published individual item route"
         }
       ],
       "artwork": [
@@ -22514,7 +22884,33 @@
       "aliases": [],
       "availability": null,
       "levelEvidence": "original artwork",
-      "auctionable": false
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; matches historical artwork",
+        "identity": "Storm-only; level 70+; Robe",
+        "itemSource": "https://wizard404.com/gear/819532",
+        "sources": [
+          "https://wizard404.com/gear/819532",
+          "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+        ],
+        "baseStats": [
+          "Max Health +305",
+          "Power Pip Chance +7%",
+          "Pierce +4%",
+          "Universal Resistance +3%",
+          "Storm Accuracy +8%",
+          "Storm Critical +71",
+          "Storm Damage +23%",
+          "Incoming Healing +5%"
+        ],
+        "statCoverage": {
+          "shown": 8,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, granted item cards or may cast listed; jewel socket status unresolved."
+      }
     },
     {
       "id": "gear-poseidon's%20typhoon%20helmet%7CStorm%7CHat%7C70%7C%3F%7C",
@@ -22599,6 +22995,13 @@
           "corroboration": [
             "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
           ]
+        },
+        {
+          "method": "Drop",
+          "location": "Palace of Atlantea, Aquila",
+          "detail": "Poseidon Earth Shaker (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/819525",
+          "status": "published individual item route"
         }
       ],
       "artwork": [
@@ -22618,7 +23021,33 @@
       "aliases": [],
       "availability": null,
       "levelEvidence": "original artwork",
-      "auctionable": false
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; matches historical artwork",
+        "identity": "Storm-only; level 70+; Hat",
+        "itemSource": "https://wizard404.com/gear/819525",
+        "sources": [
+          "https://wizard404.com/gear/819525",
+          "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+        ],
+        "baseStats": [
+          "Max Health +185",
+          "Power Pip Chance +6%",
+          "Pierce +3%",
+          "Universal Resistance +1%",
+          "Storm Accuracy +5%",
+          "Storm Critical +143",
+          "Storm Damage +14%",
+          "Incoming Healing +5%"
+        ],
+        "statCoverage": {
+          "shown": 8,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, granted item cards or may cast listed; jewel socket status unresolved."
+      }
     },
     {
       "id": "gear-poseidon's%20undertow%20robe%7CDeath%7CRobe%7C70%7C%3F%7C",
@@ -22703,6 +23132,13 @@
           "corroboration": [
             "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
           ]
+        },
+        {
+          "method": "Drop",
+          "location": "Palace of Atlantea, Aquila",
+          "detail": "Poseidon Earth Shaker (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/819535",
+          "status": "published individual item route"
         }
       ],
       "artwork": [
@@ -22722,7 +23158,33 @@
       "aliases": [],
       "availability": null,
       "levelEvidence": "original artwork",
-      "auctionable": false
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; matches historical artwork",
+        "identity": "Death-only; level 70+; Robe",
+        "itemSource": "https://wizard404.com/gear/819535",
+        "sources": [
+          "https://wizard404.com/gear/819535",
+          "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+        ],
+        "baseStats": [
+          "Max Health +462",
+          "Power Pip Chance +8%",
+          "Pierce +2%",
+          "Universal Resistance +5%",
+          "Death Accuracy +4%",
+          "Death Critical +60",
+          "Death Damage +19%",
+          "Incoming Healing +5%"
+        ],
+        "statCoverage": {
+          "shown": 8,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, granted item cards or may cast listed; jewel socket status unresolved."
+      }
     },
     {
       "id": "gear-poseidon's%20waterwalkers%7CLife%7CBoots%7C70%7C%3F%7C",
@@ -22807,6 +23269,13 @@
           "corroboration": [
             "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
           ]
+        },
+        {
+          "method": "Drop",
+          "location": "Palace of Atlantea, Aquila",
+          "detail": "Poseidon Earth Shaker (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/1203018",
+          "status": "published individual item route"
         }
       ],
       "artwork": [
@@ -22826,7 +23295,33 @@
       "aliases": [],
       "availability": null,
       "levelEvidence": "original artwork",
-      "auctionable": false
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; matches historical artwork",
+        "identity": "Life-only; level 70+; Boots",
+        "itemSource": "https://wizard404.com/gear/1203018",
+        "sources": [
+          "https://wizard404.com/gear/1203018",
+          "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+        ],
+        "baseStats": [
+          "Max Health +155",
+          "Power Pip Chance +6%",
+          "Pierce +2%",
+          "Universal Resistance +8%",
+          "Life Accuracy +2%",
+          "Critical Block +36",
+          "Life Damage +10%",
+          "Incoming Healing +7%"
+        ],
+        "statCoverage": {
+          "shown": 8,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, granted item cards or may cast listed; jewel socket status unresolved."
+      }
     },
     {
       "id": "gear-poseidon's%20wave%20crest%20helm%7CBalance%7CHat%7C70%7C%3F%7C",
@@ -22911,6 +23406,13 @@
           "corroboration": [
             "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
           ]
+        },
+        {
+          "method": "Drop",
+          "location": "Palace of Atlantea, Aquila",
+          "detail": "Poseidon Earth Shaker (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/819529",
+          "status": "published individual item route"
         }
       ],
       "artwork": [
@@ -22930,7 +23432,33 @@
       "aliases": [],
       "availability": null,
       "levelEvidence": "original artwork",
-      "auctionable": false
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; matches historical artwork",
+        "identity": "Balance-only; level 70+; Hat",
+        "itemSource": "https://wizard404.com/gear/819529",
+        "sources": [
+          "https://wizard404.com/gear/819529",
+          "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+        ],
+        "baseStats": [
+          "Max Health +300",
+          "Power Pip Chance +7%",
+          "Pierce +2%",
+          "Universal Resistance +4%",
+          "Balance Accuracy +3%",
+          "Balance Critical +120",
+          "Balance Damage +9%",
+          "Incoming Healing +5%"
+        ],
+        "statCoverage": {
+          "shown": 8,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, granted item cards or may cast listed; jewel socket status unresolved."
+      }
     },
     {
       "id": "gear-poseidon's%20wave%20walkers%7CBalance%7CBoots%7C70%7C%3F%7C",
@@ -23015,6 +23543,13 @@
           "corroboration": [
             "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
           ]
+        },
+        {
+          "method": "Drop",
+          "location": "Palace of Atlantea, Aquila",
+          "detail": "Poseidon Earth Shaker (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/1203020",
+          "status": "published individual item route"
         }
       ],
       "artwork": [
@@ -23034,7 +23569,33 @@
       "aliases": [],
       "availability": null,
       "levelEvidence": "original artwork",
-      "auctionable": false
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; matches historical artwork",
+        "identity": "Balance-only; level 70+; Boots",
+        "itemSource": "https://wizard404.com/gear/1203020",
+        "sources": [
+          "https://wizard404.com/gear/1203020",
+          "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+        ],
+        "baseStats": [
+          "Max Health +155",
+          "Power Pip Chance +6%",
+          "Pierce +2%",
+          "Universal Resistance +8%",
+          "Balance Accuracy +3%",
+          "Critical Block +36",
+          "Balance Damage +10%",
+          "Incoming Healing +5%"
+        ],
+        "statCoverage": {
+          "shown": 8,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, granted item cards or may cast listed; jewel socket status unresolved."
+      }
     },
     {
       "id": "gear-poseidon's%20whirlpool%20boots%7CDeath%7CBoots%7C70%7C%3F%7C",
@@ -23119,6 +23680,13 @@
           "corroboration": [
             "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
           ]
+        },
+        {
+          "method": "Drop",
+          "location": "Palace of Atlantea, Aquila",
+          "detail": "Poseidon Earth Shaker (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/1203019",
+          "status": "published individual item route"
         }
       ],
       "artwork": [
@@ -23138,7 +23706,33 @@
       "aliases": [],
       "availability": null,
       "levelEvidence": "original artwork",
-      "auctionable": false
+      "auctionable": false,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; matches historical artwork",
+        "identity": "Death-only; level 70+; Boots",
+        "itemSource": "https://wizard404.com/gear/1203019",
+        "sources": [
+          "https://wizard404.com/gear/1203019",
+          "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
+        ],
+        "baseStats": [
+          "Max Health +155",
+          "Power Pip Chance +6%",
+          "Pierce +2%",
+          "Universal Resistance +8%",
+          "Death Accuracy +3%",
+          "Critical Block +36",
+          "Death Damage +10%",
+          "Incoming Healing +5%"
+        ],
+        "statCoverage": {
+          "shown": 8,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "No pins, granted item cards or may cast listed; jewel socket status unresolved."
+      }
     },
     {
       "id": "gear-primordial%20aeon%20athame%7CFire%7CAthame%7C160%7C%3F%7C",
@@ -27504,6 +28098,13 @@
           "corroboration": [
             "https://akamaieu.wizard101.com/game/updatenotes/ghastlyconspiracyraid"
           ]
+        },
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Level 70+; 20 Poseidon defeats in Atlantea; 160 Olympian Dust",
+          "source": "https://www.wizard404.com/recipe/4611686019015485480",
+          "status": "published individual recipe"
         }
       ],
       "artwork": [
@@ -29390,6 +29991,179 @@
           "complete": true
         },
         "properties": "Granted card section present; identity/count unresolved. No pins or may cast listed; socket status unresolved."
+      }
+    },
+    {
+      "id": "gear-poseidon's%20wavemaker%20staff%7CLife%7CWand%7C70%7C%3F%7C",
+      "name": "Poseidon's Wavemaker Staff",
+      "school": "Life",
+      "level": 70,
+      "slot": "Wand",
+      "set": "Poseidon / Atlantea",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Level 70+; 20 Poseidon defeats in Atlantea; 140 Olympian Dust",
+          "source": "https://www.wizard404.com/recipe/4611686018612833706",
+          "status": "published individual recipe"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/npc/1206001",
+          "raw": "Poseidon's Wavemaker Staff",
+          "status": "published vendor identity/school/slot"
+        },
+        {
+          "page": "https://www.wizard404.com/recipe/4611686018612833706",
+          "raw": "Poseidon's Wavemaker Staff",
+          "status": "published recipe"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Vendor identity and crafting verified; individual statistics and properties unresolved",
+        "sources": [
+          "https://www.wizard404.com/recipe/4611686018612833706",
+          "https://www.wizard404.com/npc/1206001"
+        ]
+      }
+    },
+    {
+      "id": "gear-trident%20of%20poseidon's%20fury%7CDeath%7CWand%7C70%7C%3F%7C",
+      "name": "Trident of Poseidon's Fury",
+      "school": "Death",
+      "level": 70,
+      "slot": "Wand",
+      "set": "Poseidon / Atlantea",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Level 70+; 20 Poseidon defeats in Atlantea; 140 Olympian Dust",
+          "source": "https://www.wizard404.com/recipe/4611686018612817322",
+          "status": "published individual recipe"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/npc/1206001",
+          "raw": "Trident of Poseidon's Fury",
+          "status": "published vendor identity/school/slot"
+        },
+        {
+          "page": "https://www.wizard404.com/recipe/4611686018612817322",
+          "raw": "Trident of Poseidon's Fury",
+          "status": "published recipe"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Vendor identity and crafting verified; individual statistics and properties unresolved",
+        "sources": [
+          "https://www.wizard404.com/recipe/4611686018612817322",
+          "https://www.wizard404.com/npc/1206001"
+        ]
+      }
+    },
+    {
+      "id": "gear-poseidon's%20staff%20of%20tides%7CBalance%7CWand%7C70%7C%3F%7C",
+      "name": "Poseidon's Staff of Tides",
+      "school": "Balance",
+      "level": 70,
+      "slot": "Wand",
+      "set": "Poseidon / Atlantea",
+      "tier": null,
+      "variant": null,
+      "stats": [
+        {
+          "source": "https://wizard404.com/gear/819714",
+          "status": "published individual statistics",
+          "values": [
+            {
+              "label": "Starting Power Pip",
+              "value": 1,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Universal Critical",
+              "value": 32,
+              "unit": "rating",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Craft",
+          "location": "Khalkos Coppersmith, Aquila",
+          "detail": "Level 70+; 20 Poseidon defeats in Atlantea; 140 Olympian Dust",
+          "source": "https://www.wizard404.com/recipe/4611686018612800938",
+          "status": "published individual recipe"
+        },
+        {
+          "method": "Drop",
+          "location": "Palace of Atlantea, Aquila",
+          "detail": "Poseidon Earth Shaker (standard and advanced listings)",
+          "source": "https://wizard404.com/gear/819714",
+          "status": "published individual route"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/npc/1206001",
+          "raw": "Poseidon's Staff of Tides",
+          "status": "published vendor identity/school/slot"
+        },
+        {
+          "page": "https://www.wizard404.com/recipe/4611686018612800938",
+          "raw": "Poseidon's Staff of Tides",
+          "status": "published recipe"
+        }
+      ],
+      "aliases": [],
+      "availability": null,
+      "verification": {
+        "asOf": "2026-12-04",
+        "status": "Complete published base-stat profile; granted spell identity pending",
+        "identity": "Balance-only; level 70+; Wand",
+        "itemSource": "https://wizard404.com/gear/819714",
+        "sources": [
+          "https://wizard404.com/gear/819714",
+          "https://www.wizard404.com/recipe/4611686018612800938"
+        ],
+        "baseStats": [
+          "Starting Power Pip +1",
+          "Universal Critical +32"
+        ],
+        "statCoverage": {
+          "shown": 2,
+          "omitted": 0,
+          "complete": true
+        },
+        "properties": "Five item cards indicated; identities unresolved; no jewel sockets or may cast listed."
       }
     }
   ],
