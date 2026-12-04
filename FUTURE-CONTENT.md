@@ -1069,3 +1069,8 @@ Canonical commit [784d930](https://github.com/AlwaysUsGaming/wizapedia/commit/78
 ### GEAR-04 — Vanguard helm reconciliation (December 4, 2026)
 
 Canonical commit f46152cdf5550728aa09f34318e0e3e6cd3f556d; exact readback verified. Balance already had five published fields at retrieval; preserved without double counting. Death and Fire added five each, declared fields 822 to 832, complete profiles 113 unchanged, 1385 stable records. Individual sources https://www.wizard404.com/gear/1489334, https://www.wizard404.com/gear/1489333, https://www.wizard404.com/gear/1489328. Two omitted fields per helm unresolved. Homepage tab, dashboard, deployment and browser testing outstanding. GEAR-04 active.
+
+
+### GEAR-04 — remaining Vanguard helms (December 4, 2026)
+
+Canonical commit 201aa2338798468204b78753e4de93aeccc1f4dd; exact readback true. Five existing Ice, Life, Myth, Storm and Universal helms updated with five published fields each; two omitted per item remain unknown. Before {"records":1385,"unique":1385,"complete":113,"fields":832}; after {"records":1385,"unique":1385,"complete":113,"fields":857}. Sources https://www.wizard404.com/gear/1489329, https://www.wizard404.com/gear/1489332, https://www.wizard404.com/gear/1489331, https://www.wizard404.com/gear/1489330, https://www.wizard404.com/gear/1489335; King Detritus inventory https://www.wizard404.com/mob/1489293. No new complete profiles. Homepage tab, dashboard, deployment and full browser testing outstanding. GEAR-04 active.
