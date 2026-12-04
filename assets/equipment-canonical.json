@@ -66233,6 +66233,1502 @@
         },
         "properties": "No jewel sockets, May Cast or set bonus; four copies of an unidentified item card shown."
       }
+    },
+    {
+      "id": "gear-vanguard's%20mythic%20helm%7CMyth%7CHat%7C130%7C%3F%7C",
+      "name": "Vanguard's Mythic Helm",
+      "school": "Myth",
+      "level": 130,
+      "slot": "Hat",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "King Detritus",
+          "source": "https://www.wizard404.com/mob/1489293",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/mob/1489293",
+          "raw": "Vanguard's Mythic Helm",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Vanguard's Mythic Helm",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-vanguard's%20mythic%20armor%7CMyth%7CRobe%7C130%7C%3F%7C",
+      "name": "Vanguard's Mythic Armor",
+      "school": "Myth",
+      "level": 130,
+      "slot": "Robe",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Sir Greggor",
+          "source": "https://www.wizard404.com/mob/1489267",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/mob/1489267",
+          "raw": "Vanguard's Mythic Armor",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Vanguard's Mythic Armor",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-vanguard's%20mythic%20boots%7CMyth%7CBoots%7C130%7C%3F%7C",
+      "name": "Vanguard's Mythic Boots",
+      "school": "Myth",
+      "level": 130,
+      "slot": "Boots",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Prince Viggor",
+          "source": "https://www.wizard404.com/mob/1489279",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/mob/1489279",
+          "raw": "Vanguard's Mythic Boots",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Vanguard's Mythic Boots",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-vanguard's%20mythic%20sword%7CMyth%7CWand%7C130%7C%3F%7C",
+      "name": "Vanguard's Mythic Sword",
+      "school": "Myth",
+      "level": 130,
+      "slot": "Wand",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Devourer's Chest",
+          "source": "https://www.wizard404.com/scene-object/1488138",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/scene-object/1488138",
+          "raw": "Vanguard's Mythic Sword",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Vanguard's Mythic Sword",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-vanguard's%20mythic%20dagger%7CMyth%7CAthame%7C130%7C%3F%7C",
+      "name": "Vanguard's Mythic Dagger",
+      "school": "Myth",
+      "level": 130,
+      "slot": "Athame",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Renegade Druid",
+          "source": "https://www.wizard404.com/mob/1489253",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/mob/1489253",
+          "raw": "Vanguard's Mythic Dagger",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Vanguard's Mythic Dagger",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-vanguard's%20mythic%20charm%7CMyth%7CAmulet%7C130%7C%3F%7C",
+      "name": "Vanguard's Mythic Charm",
+      "school": "Myth",
+      "level": 130,
+      "slot": "Amulet",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Satharilith's Chest",
+          "source": "https://www.wizard404.com/scene-object/1488140",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/scene-object/1488140",
+          "raw": "Vanguard's Mythic Charm",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Vanguard's Mythic Charm",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-vanguard's%20mythic%20ring%7CMyth%7CRing%7C130%7C%3F%7C",
+      "name": "Vanguard's Mythic Ring",
+      "school": "Myth",
+      "level": 130,
+      "slot": "Ring",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Devourer's Chest",
+          "source": "https://www.wizard404.com/scene-object/1488138",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/scene-object/1488138",
+          "raw": "Vanguard's Mythic Ring",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Vanguard's Mythic Ring",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-vanguard's%20icy%20armor%7CIce%7CRobe%7C130%7C%3F%7C",
+      "name": "Vanguard's Icy Armor",
+      "school": "Ice",
+      "level": 130,
+      "slot": "Robe",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Sir Greggor",
+          "source": "https://www.wizard404.com/mob/1489267",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/mob/1489267",
+          "raw": "Vanguard's Icy Armor",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Vanguard's Icy Armor",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-vanguard's%20icy%20boots%7CIce%7CBoots%7C130%7C%3F%7C",
+      "name": "Vanguard's Icy Boots",
+      "school": "Ice",
+      "level": 130,
+      "slot": "Boots",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Prince Viggor",
+          "source": "https://www.wizard404.com/mob/1489279",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/mob/1489279",
+          "raw": "Vanguard's Icy Boots",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Vanguard's Icy Boots",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-vanguard's%20icy%20sword%7CIce%7CWand%7C130%7C%3F%7C",
+      "name": "Vanguard's Icy Sword",
+      "school": "Ice",
+      "level": 130,
+      "slot": "Wand",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Devourer's Chest",
+          "source": "https://www.wizard404.com/scene-object/1488138",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/scene-object/1488138",
+          "raw": "Vanguard's Icy Sword",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Vanguard's Icy Sword",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-vanguard's%20icy%20dagger%7CIce%7CAthame%7C130%7C%3F%7C",
+      "name": "Vanguard's Icy Dagger",
+      "school": "Ice",
+      "level": 130,
+      "slot": "Athame",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Renegade Druid",
+          "source": "https://www.wizard404.com/mob/1489253",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/mob/1489253",
+          "raw": "Vanguard's Icy Dagger",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Vanguard's Icy Dagger",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-vanguard's%20icy%20charm%7CIce%7CAmulet%7C130%7C%3F%7C",
+      "name": "Vanguard's Icy Charm",
+      "school": "Ice",
+      "level": 130,
+      "slot": "Amulet",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Satharilith's Chest",
+          "source": "https://www.wizard404.com/scene-object/1488140",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/scene-object/1488140",
+          "raw": "Vanguard's Icy Charm",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Vanguard's Icy Charm",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-vanguard's%20icy%20ring%7CIce%7CRing%7C130%7C%3F%7C",
+      "name": "Vanguard's Icy Ring",
+      "school": "Ice",
+      "level": 130,
+      "slot": "Ring",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Devourer's Chest",
+          "source": "https://www.wizard404.com/scene-object/1488138",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/scene-object/1488138",
+          "raw": "Vanguard's Icy Ring",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Vanguard's Icy Ring",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-vanguard's%20vibrant%20helm%7CLife%7CHat%7C130%7C%3F%7C",
+      "name": "Vanguard's Vibrant Helm",
+      "school": "Life",
+      "level": 130,
+      "slot": "Hat",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "King Detritus",
+          "source": "https://www.wizard404.com/mob/1489293",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/mob/1489293",
+          "raw": "Vanguard's Vibrant Helm",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Vanguard's Vibrant Helm",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-vanguard's%20vibrant%20armor%7CLife%7CRobe%7C130%7C%3F%7C",
+      "name": "Vanguard's Vibrant Armor",
+      "school": "Life",
+      "level": 130,
+      "slot": "Robe",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Sir Greggor",
+          "source": "https://www.wizard404.com/mob/1489267",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/mob/1489267",
+          "raw": "Vanguard's Vibrant Armor",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Vanguard's Vibrant Armor",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-vanguard's%20vibrant%20boots%7CLife%7CBoots%7C130%7C%3F%7C",
+      "name": "Vanguard's Vibrant Boots",
+      "school": "Life",
+      "level": 130,
+      "slot": "Boots",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Prince Viggor",
+          "source": "https://www.wizard404.com/mob/1489279",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/mob/1489279",
+          "raw": "Vanguard's Vibrant Boots",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Vanguard's Vibrant Boots",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-vanguard's%20vibrant%20sword%7CLife%7CWand%7C130%7C%3F%7C",
+      "name": "Vanguard's Vibrant Sword",
+      "school": "Life",
+      "level": 130,
+      "slot": "Wand",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Devourer's Chest",
+          "source": "https://www.wizard404.com/scene-object/1488138",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/scene-object/1488138",
+          "raw": "Vanguard's Vibrant Sword",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Vanguard's Vibrant Sword",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-vanguard's%20vibrant%20dagger%7CLife%7CAthame%7C130%7C%3F%7C",
+      "name": "Vanguard's Vibrant Dagger",
+      "school": "Life",
+      "level": 130,
+      "slot": "Athame",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Renegade Druid",
+          "source": "https://www.wizard404.com/mob/1489253",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/mob/1489253",
+          "raw": "Vanguard's Vibrant Dagger",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Vanguard's Vibrant Dagger",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-vanguard's%20vibrant%20charm%7CLife%7CAmulet%7C130%7C%3F%7C",
+      "name": "Vanguard's Vibrant Charm",
+      "school": "Life",
+      "level": 130,
+      "slot": "Amulet",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Satharilith's Chest",
+          "source": "https://www.wizard404.com/scene-object/1488140",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/scene-object/1488140",
+          "raw": "Vanguard's Vibrant Charm",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Vanguard's Vibrant Charm",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-vanguard's%20vibrant%20ring%7CLife%7CRing%7C130%7C%3F%7C",
+      "name": "Vanguard's Vibrant Ring",
+      "school": "Life",
+      "level": 130,
+      "slot": "Ring",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Devourer's Chest",
+          "source": "https://www.wizard404.com/scene-object/1488138",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/scene-object/1488138",
+          "raw": "Vanguard's Vibrant Ring",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Vanguard's Vibrant Ring",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-vanguard's%20shocking%20helm%7CStorm%7CHat%7C130%7C%3F%7C",
+      "name": "Vanguard's Shocking Helm",
+      "school": "Storm",
+      "level": 130,
+      "slot": "Hat",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "King Detritus",
+          "source": "https://www.wizard404.com/mob/1489293",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/mob/1489293",
+          "raw": "Vanguard's Shocking Helm",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Vanguard's Shocking Helm",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-vanguard's%20shocking%20armor%7CStorm%7CRobe%7C130%7C%3F%7C",
+      "name": "Vanguard's Shocking Armor",
+      "school": "Storm",
+      "level": 130,
+      "slot": "Robe",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Sir Greggor",
+          "source": "https://www.wizard404.com/mob/1489267",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/mob/1489267",
+          "raw": "Vanguard's Shocking Armor",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Vanguard's Shocking Armor",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-vanguard's%20shocking%20boots%7CStorm%7CBoots%7C130%7C%3F%7C",
+      "name": "Vanguard's Shocking Boots",
+      "school": "Storm",
+      "level": 130,
+      "slot": "Boots",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Prince Viggor",
+          "source": "https://www.wizard404.com/mob/1489279",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/mob/1489279",
+          "raw": "Vanguard's Shocking Boots",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Vanguard's Shocking Boots",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-vanguard's%20shocking%20sword%7CStorm%7CWand%7C130%7C%3F%7C",
+      "name": "Vanguard's Shocking Sword",
+      "school": "Storm",
+      "level": 130,
+      "slot": "Wand",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Devourer's Chest",
+          "source": "https://www.wizard404.com/scene-object/1488138",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/scene-object/1488138",
+          "raw": "Vanguard's Shocking Sword",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Vanguard's Shocking Sword",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-vanguard's%20shocking%20dagger%7CStorm%7CAthame%7C130%7C%3F%7C",
+      "name": "Vanguard's Shocking Dagger",
+      "school": "Storm",
+      "level": 130,
+      "slot": "Athame",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Renegade Druid",
+          "source": "https://www.wizard404.com/mob/1489253",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/mob/1489253",
+          "raw": "Vanguard's Shocking Dagger",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Vanguard's Shocking Dagger",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-vanguard's%20shocking%20charm%7CStorm%7CAmulet%7C130%7C%3F%7C",
+      "name": "Vanguard's Shocking Charm",
+      "school": "Storm",
+      "level": 130,
+      "slot": "Amulet",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Satharilith's Chest",
+          "source": "https://www.wizard404.com/scene-object/1488140",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/scene-object/1488140",
+          "raw": "Vanguard's Shocking Charm",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Vanguard's Shocking Charm",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-vanguard's%20shocking%20ring%7CStorm%7CRing%7C130%7C%3F%7C",
+      "name": "Vanguard's Shocking Ring",
+      "school": "Storm",
+      "level": 130,
+      "slot": "Ring",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Devourer's Chest",
+          "source": "https://www.wizard404.com/scene-object/1488138",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/scene-object/1488138",
+          "raw": "Vanguard's Shocking Ring",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Vanguard's Shocking Ring",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-dragonspyre%20vanguard's%20helm%7CUniversal%7CHat%7C130%7C%3F%7C",
+      "name": "Dragonspyre Vanguard's Helm",
+      "school": "Universal",
+      "level": 130,
+      "slot": "Hat",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "King Detritus",
+          "source": "https://www.wizard404.com/mob/1489293",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/mob/1489293",
+          "raw": "Dragonspyre Vanguard's Helm",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Dragonspyre Vanguard's Helm",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-dragonspyre%20vanguard's%20armor%7CUniversal%7CRobe%7C130%7C%3F%7C",
+      "name": "Dragonspyre Vanguard's Armor",
+      "school": "Universal",
+      "level": 130,
+      "slot": "Robe",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Sir Greggor",
+          "source": "https://www.wizard404.com/mob/1489267",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/mob/1489267",
+          "raw": "Dragonspyre Vanguard's Armor",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Dragonspyre Vanguard's Armor",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-dragonspyre%20vanguard's%20boots%7CUniversal%7CBoots%7C130%7C%3F%7C",
+      "name": "Dragonspyre Vanguard's Boots",
+      "school": "Universal",
+      "level": 130,
+      "slot": "Boots",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Prince Viggor",
+          "source": "https://www.wizard404.com/mob/1489279",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/mob/1489279",
+          "raw": "Dragonspyre Vanguard's Boots",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Dragonspyre Vanguard's Boots",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-dragonspyre%20vanguard%20sword%7CUniversal%7CWand%7C130%7C%3F%7C",
+      "name": "Dragonspyre Vanguard Sword",
+      "school": "Universal",
+      "level": 130,
+      "slot": "Wand",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Devourer's Chest",
+          "source": "https://www.wizard404.com/scene-object/1488138",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/scene-object/1488138",
+          "raw": "Dragonspyre Vanguard Sword",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Dragonspyre Vanguard Sword",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-dragonspyre%20vanguard's%20dagger%7CUniversal%7CAthame%7C130%7C%3F%7C",
+      "name": "Dragonspyre Vanguard's Dagger",
+      "school": "Universal",
+      "level": 130,
+      "slot": "Athame",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Renegade Druid",
+          "source": "https://www.wizard404.com/mob/1489253",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/mob/1489253",
+          "raw": "Dragonspyre Vanguard's Dagger",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Dragonspyre Vanguard's Dagger",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-dragonspyre%20vanguard's%20charm%7CUniversal%7CAmulet%7C130%7C%3F%7C",
+      "name": "Dragonspyre Vanguard's Charm",
+      "school": "Universal",
+      "level": 130,
+      "slot": "Amulet",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Satharilith's Chest",
+          "source": "https://www.wizard404.com/scene-object/1488140",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/scene-object/1488140",
+          "raw": "Dragonspyre Vanguard's Charm",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Dragonspyre Vanguard's Charm",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
+    },
+    {
+      "id": "gear-dragonspyre%20vanguard's%20ring%7CUniversal%7CRing%7C130%7C%3F%7C",
+      "name": "Dragonspyre Vanguard's Ring",
+      "school": "Universal",
+      "level": 130,
+      "slot": "Ring",
+      "set": "Vanguard",
+      "tier": null,
+      "variant": null,
+      "stats": [],
+      "sockets": [],
+      "cards": [],
+      "acquisition": [
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Devourer's Chest",
+          "source": "https://www.wizard404.com/scene-object/1488138",
+          "status": "published named drop listing; individual conditions pending"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
+          "source": "https://www.wizard404.com/reagent/1479460",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "artwork": [],
+      "sources": [
+        {
+          "page": "https://www.wizard404.com/scene-object/1488138",
+          "raw": "Dragonspyre Vanguard's Ring",
+          "status": "published named drop listing"
+        },
+        {
+          "page": "https://www.wizard404.com/reagent/1479460",
+          "raw": "Dragonspyre Vanguard's Ring",
+          "status": "published recipe usage listing"
+        }
+      ],
+      "aliases": [],
+      "availability": null
     }
   ],
   "setLeads": [
