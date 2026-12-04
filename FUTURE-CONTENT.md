@@ -68,6 +68,17 @@ This compact index is part of the authoritative Research Register, not a separat
 | completed | Provisionally approved; deployed; visual inspection pending | HOUSE-04 Houses and Dormitories | guides/houses-and-dormitories.html | 80 records; 78 acquisition descriptions, 23 price entries, 23 capacity pairs, 25 reward leads, seven direct recipes; outstanding evidence documented. Final research revision f294758 deployed successfully in Pages run 47308854141; Management provisionally approved December 4, 2026. |
 | completed | Provisionally approved; visual inspection pending | Daily Housing Rewards | guides/daily-housing-rewards.html | Searchable derived view of 24 existing canonical daily reward entries; no duplicate reward dataset. Tour eligibility and exact reset rules remain unverified individually. |
 | management | Active | Collect property artwork | guides/image-collection-checklist.html#property-images | Collect original identified property screenshots using normal gameplay or previews; permission and identity required before incorporation. |
+| completed | Audit recorded; planning only | AUDIT-01 comprehensive content gap audit | management.html | Inventory and proposed sequence below; all new development awaits Management authorization. Static sample verified; live QA and exhaustive source inventory remain open. |
+| jr | Proposed / not authorized | GEAR-01 integrated gear progression and jewels | categories/farming.html | First reconcile F/G-R01/R02 and historical equipment; then level/school/role progression and sockets. |
+| jr | Proposed / not authorized | COMBAT-01 combat and advanced systems | categories/spells.html | Canonical mechanics, Archmastery, Magic Weaving, Magic Wheel, spell restrictions and deck building; preserve SPELL-01 hold. |
+| jr | Proposed / not authorized | DAILY-01 recurring activities and events | guides/daily-housing-rewards.html | Link existing housing rewards; inventory daily assignments, events, currencies and availability. |
+| jr | Proposed / not authorized | WORLD-01 expansion and progression | categories/worlds.html | Reuse existing WORLD assignments; prioritize missing world destinations and Ahmarra. |
+| jr | Proposed / not authorized | ENCOUNTER-01 keys, rematches and gauntlets | categories/farming.html | Index existing strategies, then missing access, tiers and rewards; coordinate gear and spellement evidence. |
+| jr | Proposed / not authorized | GUILD-01 guild systems | guides/raids.html | Guild onboarding and island progression; do not reopen RAID-02. |
+| jr | Proposed / not authorized | MOUNT-01 mounts and travel | guides/cantrips.html | Mount acquisition and transport; preserve CAN assignments. |
+| jr | Proposed / not authorized | CASTLE-01 Castle Magic | categories/housing.html | Mechanics and examples only; HOUSE-01–04 remain closed. |
+| jr | Proposed / not authorized | ACT-VERIFY-01 activity verification | categories/crafting.html | Consolidate GARD-02, CRAFT-02, FISH verification, BEAST-02 and DECK-01; prioritize practical gaps. |
+| website | Proposed / not authorized | QA-01/02 and LINK-01 audit follow-up | management.html | Complete full local destination/anchor checks, desktop/mobile controls, dynamic fetch and external playback; preserve private access. |
 <!-- MANAGEMENT-DASHBOARD:END -->
 
 ## Phase 9 — authorized knowledge verification (December 3, 2026)
@@ -763,3 +774,50 @@ Prior revision `61b59b6` verified successful [Pages deployment 47308354580](http
 ### HOUSE-04 — Management provisional approval and deployment verification (December 4, 2026)
 
 Management provisionally approved Houses and Dormitories, Daily Housing Rewards and consolidated crafting requirements. Final research revision `f294758` verified successful via [GitHub Pages run 47308854141](https://github.com/AlwaysUsGaming/wizapedia/actions/runs/47308854141) (completed, success). Final approval remains subject to Management visual inspection; no live visual inspection claimed. Research phase closed; do not reopen completed research. All previously documented deficiencies remain outstanding for future authorized investigation. Property artwork collection remains active in the unified [Image Collection Checklist](guides/image-collection-checklist.html#property-images). Approved references and private tracking documents remain unchanged by this administrative update.
+
+## AUDIT-01 — comprehensive content gap audit (December 4, 2026)
+
+**Planning only.** No new gameplay development authorized. HOUSE-04 administrative revision 98d29f6 verified successful [Pages run 47309513923](https://github.com/AlwaysUsGaming/wizapedia/actions/runs/47309513923). Preserve all approved references, art, private records and research holds. Baseline: homepage, category and archive navigation, sampled guide source and existing register, compared with [official player guide](https://www.wizard101.com/w101playersguide/tableofcontents), [Ahmarra notes](https://www.play.wizard101.com/news/ahmarra-update-notes), [Magic Weaving](https://eu.wizard101.com/game/community/updatenotes/magicweavingandmore), [Archmastery](https://eu.wizard101.com/game/community/updatenotes/may2024), [events](https://www.wizard101.com/w101playersguide/events3), [Winter 2026 Scroll](https://www.play.wizard101.com/news/winter-sof-2026-pc). PC baseline; console differences not assumed equivalent.
+
+### Coverage inventory
+
+| Area | Existing references and maturity | Gap / disposition |
+| --- | --- | --- |
+| Worlds | 19 linked guides: Wizard City, Marleybone, MooShu, Dragonspyre, Celestia, Zafaria, Avalon, Azteca, Khrysalis, Polaris, Mirage, Empyrea, Karamelle, Lemuria, Novus, Wallaru, Selenopolis, Darkmoor, Ahmarra; progression index and Zeke/Eloise archive | Selected encounters, not full quest guides. Krokotopia, Grizzleheim/Wintertusk, Wysteria, Aquila missing dedicated standard-path pages; Ahmarra thin. Reuse WORLD-01/03/05. |
+| Combat | Spell Conditions, AOE, training points, spellements, Cantrips | Missing unified combat/stat/deck handbook, Archmastery, weaving, Magic Wheel, shadow/astral progression, advanced restrictions. SPELL-01 firsthand hold preserved; SPL-01–05 existing. |
+| Equipment | Historical equipment, Waterworks, Aquila/Poseidon/Tartarus, Castle Darkmoor gear and strategy, Dragoon/Vanguard, Merciless, Aeon, Manticore, Wallaru (illustrated Storm/Myth), Dreamstones, Novus farming, Grandfather Spider | Current all-school level/role progression, sockets, jewels, set bonuses, endgame, stitching, verified drops. Consolidate F/G-R01–03. |
+| Pets and mounts | Extensive pet reference, talents, hatching, tokens, energy, portraits, private tracker | Pet research closed, 1233 portrait requirements per register, calculator deferred. Mount reference not found in reviewed navigation. |
+| Gardening | Planting, plant needs, garden spells, seed catalog, seed farming, energy gear/pets | Current requirements and rewards; GARD-02. |
+| Fishing | 217 original fish records | Current fish/locations, quests, trainers and benefits; preserve FISH-02 recovery. |
+| Crafting | Quests, reagents, housing recipes | Current recipes/ranks, transmute/vendor routes; CRAFT-02. |
+| Housing | Item catalog, property guide, daily rewards, decoration catalog, tapestries, extras, furniture drops, crafted items | HOUSE-01–04 closed, deficiencies and art retained; Castle Magic and practical decorating/ tours separate gap. |
+| Monstrology | Extensive creature/extract/encounter catalog | Existing research closure and screenshot collection; no restart. |
+| Beastmoon/Deckathalon | Hunt/Mayhem forms/cards, historical tables, Death strategy | Current form changes and seven-tower strategies, rewards, DECK-01 disputed HP; consolidate BEAST-02. |
+| Keys/rematches/gauntlets | King Borr, Drowned Dan, Baron von Bracken, Krokopatra and other individual strategies | Unified access, tiers, rewards, modes, gauntlets, Portal of Peril; link existing records. |
+| Guilds/raids | Extensive raid reference including recent raids | Guild membership/island/resources and unlocks; RAID-02 remains closed. |
+| Daily/events | Housing reward view, Beastmoon, Deckathalon | Daily Assignments, loyalty, Scroll, Showcase/Scene, rotating/seasonal activities and currencies. |
+| Badges | 493-record snapshot, private checklist | Continue existing BADGE-01; BADGE-02 manual installation/live acceptance pending; Derby/PvP badge exclusions unchanged. |
+| Cantrips/travel | Maps, spells, leveling, chest rewards | Existing CAN assignments; teleport/recall/follow/group/world access guide. |
+| Other systems | Scattered references | Bazaar, inventory/bank, currencies, Team Up, adventure parties, social/accessibility settings, quest finder, challenge modes, update index; PvP/Derby gameplay scope requires explicit Management decision. |
+| Supporting resources | Original archive, image checklist, dashboard | Existing QA-01/02, LINK-01, MAINT-01; do not duplicate. |
+
+### Recommended sequence and bounded scope (estimates, not promises)
+
+| Order / priority | Assignment | Scope estimate | Dependency |
+| --- | --- | --- | --- |
+| 0 / P1 | Existing QA-01/02, LINK-01 and BADGE-02 acceptance | Medium: site routes, anchors, mobile/theme, embeds, dynamic controls; private owner installation separately | Management browser and private owner access |
+| 1 / P1 | GEAR-01 | XL: 7 schools, level tiers and roles; begin with progression framework and selected verified gear, then jewels and source tables | F/G existing records; combat stat glossary coordinated |
+| 2 / P1 | COMBAT-01 | Large: 8–10 mechanics modules, worked examples | Existing spells, official current mechanics; no duplicate condition catalog |
+| 3 / P1 | DAILY-01 | Medium: 10–15 recurring systems, reward/access/currency directory | Housing rewards, event references; calendar is dated not perpetual |
+| 4 / P1 | WORLD-01 expansion | Large: 4 missing destination groups plus Ahmarra priority encounters; staged by arc | Original-source comparison only where unverified; firsthand WORLD-05 |
+| 5 / P2 | ENCOUNTER-01 | Large: key bosses, rematches, gauntlets and Portal of Peril index; individual strategies staged | GEAR-01, COMBAT-01, SPL work, DAILY-01 |
+| 6 / P2 | SPL-01–05 existing | Large: missing Avalon/Azteca school pools, Arc 1 reconciliation, Retriever | Current drop evidence and ENCOUNTER-01 |
+| 7 / P2 | GUILD-01 | Medium: membership, island, roles, resources and raid onboarding | Existing raid reference; no reopening RAID-02 |
+| 8 / P2 | MOUNT-01 | Medium: mount categories and useful acquisition, travel mechanics | World access, CAN references |
+| 9 / P2 | CASTLE-01 | Medium: triggers/actions/timers/detectors and practical examples | Existing housing reference; HOUSE closure |
+| 10 / P2 | ACT-VERIFY-01 | Large, split by activity: gardening, fishing, crafting, Beastmoon, Deckathalon | Reuse GARD-02/CRAFT-02/BEAST-02/DECK-01 and original records |
+| 11 / P3 | Player utilities and update index | Medium: inventory/Bazaar, Team Up, social, settings, patch index | Cross-reference all above; MAINT-01 |
+
+### Navigation and limitations
+
+All 16 homepage topics represented in inventory; category pages and progression index inspected, plus selected linked guides. Four candidate standard world paths returned 404 (worlds/krokotopia.html, worlds/grizzleheim.html, worlds/wysteria.html, worlds/aquila.html); these were not linked from the world category, so classify missing destinations, not broken existing links. Reviewed gear, housing, gardening, crafting, pet and key boss destination samples returned content. No confirmed new broken link in those samples. BADGE-02 direct badge-browser checkbox requires manual owner Apps Script installation/live acceptance; native fallback retained. External videos/embeds, dynamic JSON fetch, all local anchors/assets, phone/desktop layout, private tracker functionality and complete recursive repository tree not independently tested in this audit. A bulk traversal exceeded connector call limit; repository search returned no matches for tested gap keywords, not proof of absence. Prior 90-page static audit is historical evidence only. Remaining original 170-export semantic comparison still open; metadata matches do not certify full recovery. All proposed work remains deferred until Management authorization; no content, artwork or private files changed.
