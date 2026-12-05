@@ -7606,7 +7606,26 @@
       "set": "Dragoon",
       "tier": null,
       "variant": null,
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-best-max-death-gear/",
+          "status": "historical published partial numerical profile; current values unverified",
+          "values": [
+            {
+              "label": "Death Critical",
+              "value": 129,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Death Damage",
+              "value": 30,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [],
       "acquisition": [
@@ -7643,10 +7662,23 @@
           "page": "https://www.wizard404.com/mob/1502509",
           "raw": "Dragoon's Deadly Boots",
           "status": "published named boss drop list"
+        },
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-best-max-death-gear/",
+          "raw": "Dragoon's Deadly Boots",
+          "status": "historical published build breakdown"
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Historical partial numerical profile; current values unverified",
+        "statCoverage": {
+          "shown": 2,
+          "omitted": null,
+          "complete": false
+        }
+      }
     },
     {
       "id": "gear-dragoon's%20deadly%20broadsword%7CDeath%7CWand%7C130%7C%3F%7C",
@@ -7841,7 +7873,14 @@
       "variant": null,
       "stats": [],
       "sockets": [],
-      "cards": [],
+      "cards": [
+        {
+          "name": "Avenging Fossil",
+          "pipCost": 4,
+          "source": "https://wizard101folio.com/rarest-item-cards/",
+          "status": "historical published item card; current effect and copies unverified"
+        }
+      ],
       "acquisition": [
         {
           "method": "Crafting",
@@ -7870,6 +7909,11 @@
           "page": "https://www.wizard404.com/mob/1502509",
           "raw": "Dragoon's Deadly Charm",
           "status": "published named boss drop list"
+        },
+        {
+          "page": "https://wizard101folio.com/rarest-item-cards/",
+          "raw": "Dragoon's Deadly Charm",
+          "status": "published item card evidence"
         }
       ],
       "aliases": [],
@@ -7929,7 +7973,26 @@
       "set": "Dragoon",
       "tier": null,
       "variant": null,
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-best-max-death-gear/",
+          "status": "historical published partial numerical profile; current values unverified",
+          "values": [
+            {
+              "label": "Death Critical",
+              "value": 155,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Death Damage",
+              "value": 25,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [
         {
@@ -7970,10 +8033,23 @@
           "page": "https://www.wizard404.com/mob/1502509",
           "raw": "Dragoon's Deadly Helm",
           "status": "published named boss drop list"
+        },
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-best-max-death-gear/",
+          "raw": "Dragoon's Deadly Helm",
+          "status": "historical published build breakdown"
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "verification": {
+        "status": "Historical partial numerical profile; current values unverified",
+        "statCoverage": {
+          "shown": 2,
+          "omitted": null,
+          "complete": false
+        }
+      }
     },
     {
       "id": "gear-dragoon's%20deadly%20ring%7CDeath%7CRing%7C130%7C%3F%7C",
@@ -50758,7 +50834,14 @@
         }
       ],
       "sockets": [],
-      "cards": [],
+      "cards": [
+        {
+          "name": "Avenging Fossil",
+          "pipCost": 4,
+          "source": "https://wizard101folio.com/rarest-item-cards/",
+          "status": "historical published item card; current effect and copies unverified"
+        }
+      ],
       "acquisition": [
         {
           "method": "Drop",
@@ -50807,6 +50890,11 @@
           "page": "https://www.wizard404.com/gear/1489412",
           "raw": "Vanguard's Deadly Charm",
           "status": "individual published item reference"
+        },
+        {
+          "page": "https://wizard101folio.com/rarest-item-cards/",
+          "raw": "Vanguard's Deadly Charm",
+          "status": "published item card evidence"
         }
       ],
       "aliases": [],
