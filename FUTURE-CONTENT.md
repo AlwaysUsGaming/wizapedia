@@ -1220,7 +1220,8 @@ Roadmap registration directed by Supervisor December 4, 2026. Priority: followin
 Proposed scope:
 - Dedicated News & Updates homepage tab.
 - Automated monitoring of official Wizard101 announcements, patch notes, maintenance notices, events, member benefits and promotions.
-- Approved X (Twitter) accounts: official Wizard101 and KingsIsle, Final Bastion, The Atmoplex and additional Management-approved sources; community websites, Reddit, official forums and YouTube.
+- Approved X (Twitter) accounts: official Wizard101 and KingsIsle, Final Bastion, The Atmoplex, [@W101Spoilers](https://x.com/W101Spoilers) (Management-approved December 5, 2026; community news/spoiler source, not official confirmation), and additional Management-approved sources; community websites, Reddit, official forums and YouTube.
+- Clearly label spoilers and unreleased content, provide spoiler warnings, and distinguish such reports from verified live-game information. Source-list registration only; NEWS-01 development and monitoring remain deferred.
 - Configurable monitored source list, publication dates, original source links and concise summaries; duplicate detection and chronological news organization.
 - Distinguish official announcements, community reports, datamining and speculation; identify PC, console and regional updates.
 - Automatic refresh using existing GitHub infrastructure where feasible; last successful refresh and source availability indicators.
