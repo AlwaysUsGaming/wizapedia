@@ -47,6 +47,15 @@ PRIORITY SEQUENCE
 4. Critical/block/accuracy: keep equipment, level, mode and target constant.
    Record attempted casts, fizzles, landed hits, criticals and blocks individually.
    Denominator and sample size: ______; do not infer probabilities from short runs.
+   C0-C3: record displayed p (critical) and q (block); compare p(1-q),
+   p-q and p as alternative enhanced-hit fractions. Mark unobservable indicators
+   unknown. Start with 100 eligible landed attacks per feasible condition; report
+   counts and uncertainty, not a certified probability. Keep fizzles separate.
+   C4: record level, raw ratings, preview precision and actual multiplier;
+   compare 95% historical ceiling with uncapped 95.4545% candidate at 630/90.
+   C5: fixed 300 heal, critical 600, recipient block 100 vs 200: historical
+   candidate 500 vs 450 crit heals before other modifiers. Establish 300
+   noncritical control, sufficient missing HP, same outgoing/incoming modifiers.
 5. Stacking: cast baseline; each charm alone; each pair in both orders;
    then triple if applicable. Record spell source, enchant and effect consumption.
 6. Fusion: capture both components, card sources, path/tier, hand state/glow,
