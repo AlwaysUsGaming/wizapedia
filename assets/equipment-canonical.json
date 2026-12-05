@@ -431,15 +431,17 @@
       "artwork": [
         {
           "path": "../assets/equipment-management/armor-of-carpathesian-fury-100-male.png",
-          "kind": "appearance-male",
+          "kind": "appearance",
           "originalFilename": "Armor of Carpathesian Fury Male.png",
-          "provenance": "Management-supplied preview, December 5, 2026; original bytes retained; source not independently established."
+          "provenance": "Management-supplied preview, December 5, 2026; original bytes retained; source not independently established.",
+          "variant": "male"
         },
         {
           "path": "../assets/equipment-management/armor-of-carpathesian-fury-100-female.png",
-          "kind": "appearance-female",
+          "kind": "appearance",
           "originalFilename": "Armor of Carpathesian Fury Female.png",
-          "provenance": "Management-supplied preview, December 5, 2026; original bytes retained; source not independently established."
+          "provenance": "Management-supplied preview, December 5, 2026; original bytes retained; source not independently established.",
+          "variant": "female"
         }
       ],
       "sources": [
@@ -481,15 +483,17 @@
       "artwork": [
         {
           "path": "../assets/equipment-management/armor-of-the-cold-hearted-100-male.png",
-          "kind": "appearance-male",
+          "kind": "appearance",
           "originalFilename": "Armor of the Cold Hearted Male.png",
-          "provenance": "Management-supplied preview, December 5, 2026; original bytes retained; source not independently established."
+          "provenance": "Management-supplied preview, December 5, 2026; original bytes retained; source not independently established.",
+          "variant": "male"
         },
         {
           "path": "../assets/equipment-management/armor-of-the-cold-hearted-100-female.png",
-          "kind": "appearance-female",
+          "kind": "appearance",
           "originalFilename": "Armor of the Cold Hearted Female.png",
-          "provenance": "Management-supplied preview, December 5, 2026; original bytes retained; source not independently established."
+          "provenance": "Management-supplied preview, December 5, 2026; original bytes retained; source not independently established.",
+          "variant": "female"
         }
       ],
       "sources": [

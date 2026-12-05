@@ -37,7 +37,7 @@ This compact index is part of the authoritative Research Register, not a separat
 <!-- MANAGEMENT-DASHBOARD:BEGIN -->
 | Group | Status | Assignment | Reference | Next step |
 | --- | --- | --- | --- | --- |
-| management | Active | Collect reference images | guides/image-collection-checklist.html | Intake: all 159 new submissions inspected, 149 incorporated and ten held; Monstrology 1,163/1,220 (95.3%), 57 outstanding; 1,125/1,182 illustrated identities; 54 labeled variants. Pet 32/1,233, 1,201 outstanding. 19 formal holds; zero unprocessed new submissions. Supervisor-confirmed Build 591 deployment and accepted exact-artifact recount 1,928/6,112 (31.54%), 4,184 outstanding; new artifact recount/regression pending. Permanent intake authorized; IMAGE-01 closed. |
+| management | Active | Collect reference images | guides/image-collection-checklist.html | All 159 submissions reconciled: 149 incorporated, ten held; 19 holds total, zero unprocessed. Monstrology 1,163/1,220 (95.33%), 57 outstanding; 1,125/1,182 illustrated identities; 54 labeled variants. Pet 32/1,233, 1,201 outstanding. Equipment 4 appearances / 2 identities and 2 qualified statistics evidence images; housing 8 portraits. Build 607 exact artifact: 2,085/6,123 (34.05%), 4,038 outstanding; 439/440 offline checks, mobile equipment set-selector overflow recorded. Appearance-kind compatibility correction adds 2 expected recorded requirements; new artifact recount pending. Canonical discrepancy audit recorded, no destructive changes. Permanent intake authorized; IMAGE-01 closed. |
 | completed | Completed — infrastructure accepted; ongoing collection retained | IMAGE-01 Unified Image Collection Improvements | guides/image-collection-checklist.html | Management explicitly closed December 4, 2026 after eight live checks. Accepted checkpoint: 14 categories, 6,058 requirements, 1,080 recorded, 4,978 outstanding; 40 creature images incorporated. Ongoing collection remains active separately. |
 | management | Awaiting inspection | Inspect remaining reference pages | management.html | Inspect the Dashboard and any other unaccepted reference pages as applicable; report exact defects. |
 | management | Deferred / optional | Record encounter observations | worlds/ahmarra.html | During gameplay, record boss name, round, cheat trigger and puzzle answer in Ahmarra or disputed encounters (Dasein, Grave Goliath, Maycast triggers and Dreamstone spawns) so Jr can distinguish observed mechanics from historical notes. |
@@ -55,7 +55,7 @@ This compact index is part of the authoritative Research Register, not a separat
 | website | Awaiting inspection | Site layout and links |  | Open homepage topics on desktop and phone; switch Light/Dark mode, check long tables and image sizing, and test outstanding external video/media access separately from accepted presentation checks. Report the exact page and defect. |
 | website | Ongoing | Maintain reference and register |  | When a task changes, update the authoritative register index and corresponding guide so the dashboard remains current; retain credits and avoid duplicated reference data. |
 | website | Deferred | PET-CALC-01 Pet Talent Calculator | guides/pet-talents.html | Build a calculator using verified trained-attribute formulas, distinguishing fixed effects and rounding uncertainty, so players can estimate talent values. Management-approved roadmap December 4; remains deferred, development not authorized. |
-| website | Research closed — collection active | PET-IMAGE-01 — Wiz Pets portraits | guides/pet-reference.html#pet-portraits | 32/1,233 portraits, 1,201 outstanding; separate creature/pet identities protected. Spellwrit Ronin and Screamer held pending creature/pet clarification. Build 591 accepted: 64 incorporated pet portrait groups and six separate pet placeholder checks passed across desktop/mobile; new artifact regression pending. Permanent collection authorized. |
+| website | Research closed — collection active | PET-IMAGE-01 — Wiz Pets portraits | guides/pet-reference.html#pet-portraits | 32/1,233 portraits, 1,201 outstanding; separate creature/pet identities protected. Spellwrit Ronin and Screamer held for clarification; Stalker pet-only art preserved. Build 607 exact artifact: all 32 pet portrait groups passed desktop and mobile, five separate pet placeholders per viewport verified; pagination and containment passed. Permanent collection authorized. |
 | completed | Verified in repository | Marked Cantrip maps | guides/cantrips.html | Integrated 43 supplied marked maps across eight worlds, completing 11 named requirements and five first-location leads. Earlier Drum Jungle and Aggrobah maps remain accessible. |
 | completed | Verified | Phases 1–8 migration and register |  | Management approved original material recovery, world guides, activity references and organization; browse the homepage to use the recovered references. |
 | website | Enlargement implemented — deployed — Management inspection pending | Monstrology presentation | guides/monstrology.html | Management authorized 144px desktop / 120px mobile primary and variant frames; compact 72/64/60px placeholders; targeted Chromium synthetic layout scenarios passed at 1280, 781, 390 and 320px in Light/Dark. Canonical data and image assets unchanged. Build 547 succeeded; Build 548 exact artifact regression passed at four widths; Management visual acceptance remains pending. |
@@ -2000,3 +2000,96 @@ Four equipment appearance previews, two statistics screenshots and eight housing
 ## Artwork Department — 159-submission intake, checkpoint 9 (December 5, 2026)
 
 Final 29 originals visually inspected and decoded; 2655164 bytes, all staged Git identities independently verified and no prior tree collision. Accepted Mr. Carver (1001), Mina Clark (1000), Lord Vlad (999), Lord Spike (998), Lord Hearse (997), Lord Arthur Easton (996), Knight of Swords (995), Kain Von Shane (994), Jackson Daytona (993), Goliath (992), Gargoyle Underwing (991), Gargoyle Blade (990), Drew Roxanne (989), Demimortal Vassal (988), Count Strigoi (987), Commander Ahk'To (986), Cleric Elezar (985), Beth (984), Bartle-D (983), Bartle-C (982), Bartle-A (981), Ancient Spirit (980), Library Guard (979), Bartle-B (978), Vampire Guard (977), Vampire Demimortal (973), The Gray Man (971), Gray Man Golem (970), Balaur (969). Exact creature name matches; Bartle A/B/C/D and Lords Vlad/Spike/Hearse have distinct original bytes and captures, separate identities retained. Some dim portraits and small Vampire Demimortal crop remain identifiable; clearer replacements optional. Exact reversal passes; 1,182 creature identities and 1,340 encounters unchanged; 1,109 primary portraits, 54 labeled variants in 16 groups, 1,125 illustrated identities, 1,163/1,220 requirements (95.33%), 57 outstanding, 2172 local creature references resolve. Pet 32/1,233 unchanged. Cumulative batch 149 incorporated (148 PNG, one JPEG; 16714049 original bytes), ten new holds, zero unprocessed; 19 total holds. All 159 inspected. Both compact Dashboard rows synchronized, prior Build 591 verification retained; no new exact artifact recount or live acceptance claim. Concurrent contributions preserved. IMAGE-01 CLOSED; permanent intake AUTHORIZED; COMBAT-01 separate.
+
+
+## Artwork Department — Build 607 exact-artifact regression and final Monstrology inventory discrepancy audit (December 5, 2026)
+
+Build 607 [run](https://github.com/AlwaysUsGaming/wizapedia/actions/runs/47547889506) completed successfully at 85bb6e3a810e8f167be817bc79bf889627680548. Exact github-pages artifact 15944765777, 235,609,065 bytes, SHA-256 7cc8292017d5d7d7e62eeffe9bb3289b5d4d2bc840d61649253c6f21de700f50 matches published metadata; extracted 2,300 files. All 14 relevant text Git identities matched; complete sorted URL-encoded image-path/Git-blob manifest SHA-1 f67163802a81bd864662d743fc1de30501241862 matches all 2,177 artifact image paths and committed blobs. Compared to Supervisor relocation revision f0b040bcabfca46674764776614f14a29799f262: all 2,014 original image identities retained, exactly 163 new image blobs (149 Monstrology, 14 equipment/housing), no removed/changed prior image paths or duplicate new blobs. Developer directly inspected the final 29 and seven earlier bird originals; 36/36 original Git hashes match committed paths. All 14 equipment/housing originals individually decoded and hashes matched. All 159 Monstrology submissions reconciled; 149 incorporated, ten held, zero unprocessed. All eleven designated folders and all three My Drive root pages freshly inspected: 950 creature-folder files, 43 marked maps, six equipment and eight housing submissions; no additional unprocessed files. No private links or permissions exposed or changed.
+
+Qualified exact-artifact Chromium 144.0.7559.96 offline fixture: desktop 1280x800 220/220; mobile 390x844 219/220; combined 439/440. Both viewports: 149/149 newly incorporated creature groups, 32/32 pet groups, 8/8 housing groups, 2/2 displayed equipment first-appearance groups, 191 per viewport (382/382 combined); verified original decoded dimensions, generated src/alt/full-resolution creature href and 144/120px creature frames, 64px pet frames, contain sizing, exact 1,182 identities/1,340 encounters, search/reset/empty/dark, five protected separate pet placeholders, pagination, all 14 collection categories, 57-line outstanding export and protected names, both actual compact Dashboard rows (titles/status/links/note), all 78 assignments and zero JavaScript exceptions. Actual image bytes embedded into generated DOM elements only after recording original src/alt/href; exact artifact styles/scripts inlined; local artifact text served by simulated fetch, local storage/clipboard simulated. Direct navigation blocked; no live HTTP/image delivery, real save/download or browser persistence certification. One mobile failure: equipment #set select is 229px wide, begins at x=200, extends to x=429 in 390px viewport (39px document overflow), present in initial inventory and both robe searches. No production presentation code changed; proposed responsive filter shrink/wrap and labeled male/female gallery plus separate statistics link require Management authorization. Four appearance images preserved; female previews not yet rendered in current single-image interface. Two cropped statistics screenshots remain qualified evidence, not certified full item-card requirements or current-stat rubrics.
+
+Exact Build 607 collection count on both viewports: 2,085/6,123 (34.05%), 4,038 outstanding, 0 locally collected in empty fixture; category recorded/total: Monstrology 1,163/1,220; pets 32/1,233; property 0/80; furniture 362/525; housing collectibles 238/239; clothing appearances 0/531; equipment cards 58/1,385; weapons 0/372; mounts 0/19; spell conditions 0/17; spell cards 155/409; cantrip maps 16/26; world guides 0/6; other 61/61. Previous accepted Build 591 1,928/6,112; +149 creature and +8 housing requirements fulfilled, +11 total named spell-card requirements. Checklist recognizes artwork.kind === appearance; intake's gender-specific kinds were not counted, despite valid associations. Data-only correction: four records use existing appearance kind and separate male/female variant value; paths, names, original filenames, provenance, stats, sources and all other data retained. Expected correction 2 new recorded requirements (one per equipment identity), 2,087/6,123, 4,036 outstanding; exact new artifact recount pending. No statistics screenshot counted as a complete item card. Exact reversal verified. No presentation change.
+
+### Canonical inventory discrepancy audit — evidence-preserving review, not approval to remove records
+
+Complete canonical screen: 1,182 stable creature IDs, 1,340 distinct encounter IDs, 54 distinct labeled variant IDs in 16 groups, zero duplicate normalized primary names (case, punctuation, diacritics ignored); 1,109 primary portraits, 1,125 illustrated identities, 1,163 individual requirements recorded, 57 outstanding. All 2,172 local artwork references resolve. All 57 outstanding records individually reconciled below, partitioned into 24 suspected historical grouped/naming/color overlaps, 19 formal holds, 14 other outstanding identities requiring ordinary collection or targeted source review. This is a complete review of current outstanding inventory and systematic normalized-name/same-location encounter screening, not an independent certification of all game records. No automatic merging, removal, denominator reduction, transfer retry or extraction assumption. Source records, labels, stable IDs, images, history and current counters retained pending Management review.
+
+#### 24 suspected historical overlaps — individually identified
+
+| ID | Canonical identity | Compare | Evidence / disposition |
+|---|---|---|---|
+| 795 | R0S1E / Sani-Bot | 813 R0S1E; 814 Sani-Bot | Historical grouped name/location; both individual identities now illustrated. |
+| 821 | Gummy Bunny - Orange | 859 Gummy Bunny, school variants | Orange historical color label; no color-to-school equivalence established. |
+| 822 | Gummy Bunny - White | 859 Gummy Bunny, school variants | White historical color label; no color-to-school equivalence established. |
+| 823 | Gummy Bunny - Blue | 859 Gummy Bunny, school variants | Blue historical color label; no color-to-school equivalence established. |
+| 824 | Gummy Bunny - Green | 859 Gummy Bunny, school variants | Green historical color label; no color-to-school equivalence established. |
+| 825 | Gummy Bunny - Dark Green | 859 Gummy Bunny, school variants | Dark Green historical color label; no color-to-school equivalence established. |
+| 826 | Gummy Bunny - Red | 859 Gummy Bunny, school variants | Red historical color label; no color-to-school equivalence established. |
+| 827 | Gummy Worm - Green/Yellow | 849 Gummy Worm, ordered school pairs | Green/Yellow historical color pair; Sweetzburg also in retained encounter evidence; mapping not established. |
+| 828 | Gummy Worm - Yellow/Red | 849 Gummy Worm, ordered school pairs | Yellow/Red historical color pair; Sweetzburg also in retained encounter evidence; mapping not established. |
+| 829 | Gummy Worm - Blue/Red | 849 Gummy Worm, ordered school pairs | Blue/Red historical color pair; Sweetzburg also in retained encounter evidence; mapping not established. |
+| 834 | Ubear / Uber-Bear | 860 Ubear; 861 Uber-Bear | Historical grouped name/location; both separate records are held; no merger or shared-artwork inference. |
+| 867 | Demon Eye - Red | 922 Demon Eye, four school variants | Red historical Telos color label; no color-to-school mapping. |
+| 868 | Demon Eye - Blue | 922 Demon Eye, four school variants | Blue historical Telos color label; no color-to-school mapping. |
+| 869 | Demon Eye - Purple | 922 Demon Eye, four school variants | Purple historical Telos color label; no color-to-school mapping. |
+| 870 | Demon Eye - Black | 922 Demon Eye, four school variants | Black historical Telos color label; no color-to-school mapping. |
+| 872 | Evil Eye - Orange | 923 Evil Eye, three school variants | Orange historical Ursai color label; mapping not established. |
+| 873 | Evil Eye - Yellow | 923 Evil Eye, three school variants | Yellow historical Telos color label; mapping not established. |
+| 884 | Stink Eye - Pink | 925 Stink Eye | Historical Pink color label, same Telos location/extraction; model/identity equivalence unverified. |
+| 890 | Very Evil Eye - Yellow | 892 Very Evil Eye, three school variants | Yellow historical color label; source says larger eye camera; mapping not established. |
+| 891 | Very Evil Eye - Black | 892 Very Evil Eye, three school variants | Black historical color label; source says larger eye camera; mapping not established. |
+| 921 | Unforgiving Root / Tree | 926 Unforgiving Roots; 927 Unforgiving Tree | Historical grouped side-quest name; separate Fire and Life records preserved; singular Root submission reconciled to 926. |
+| 924 | Steely Eye | 883 Steely Eye - Tiger | Same Mandoria location and extraction code; suffix and variant distinction unresolved. |
+| 953 | The Mad Chronomonger | 949 Mad Chronomonger | Article-only name difference at Puerto Nuovo; retained source records and distinct IDs; likely naming overlap, not confirmed. |
+| 1036 | Cheliceran Crawler | 233 Chelicaran Crawler | One-letter spelling difference, same Tower of the Helephant and extraction; likely spelling overlap, not confirmed. |
+
+#### 19 formal artwork holds — no change
+
+| ID | Canonical identity | Reason |
+|---|---|---|
+| 137 | Asrik Widebelt | Obscured original; clearer image |
+| 142 | Osvud Fleetpaw | Source/permission clarification |
+| 312 | Loremaster | Identity; preserve High Loremagus |
+| 529 | Gold Frill Spike Horn | Protected transfer restriction; no retry |
+| 587 | Zolo Stone Heart | Forest Clearing versus canonical dock/lake location |
+| 673 | Second Column Captain | Source and reuse permission |
+| 860 | Ubear | Byte-identical Ubear/Uber-Bear pair |
+| 861 | Uber-Bear | Byte-identical Ubear/Uber-Bear pair |
+| 914 | Primeval Eye | Protected transfer restriction; no retry |
+| 1005 | Preceptor of Decadence | Preceptor same-size/suspected shared original group; Management clarification |
+| 1006 | Preceptor of Deviousness | Preceptor group clarification |
+| 1007 | Preceptor of Order | Preceptor group clarification |
+| 1008 | Preceptor of Savagery | Preceptor group clarification |
+| 1079 | Spellwrit Ronin | Creature/pet distinction |
+| 1080 | Spellwrit Screamer | Creature/pet distinction |
+| 1146 | Silas' Conviction | Silas group clarification |
+| 1147 | Silas' Doubt | Silas group clarification |
+| 1148 | Silas' Rage | Silas group clarification |
+| 1149 | Silas' Weariness | Silas group clarification |
+
+#### 14 other outstanding identities — no destructive assumptions
+
+| ID | Canonical identity | Evidence / next action |
+|---|---|---|
+| 41 | Rotted Fodder | Alternate-source Triton Avenue record; current extraction/identity not independently verified. |
+| 59 | The Reaper | Seasonal Hallowe'en Adept Tower record; current availability and identity unverified. |
+| 65 | Wormguts | Firecat Alley alternate-source boss record; verify current identity/eligibility. |
+| 173 | Runed Guardian | Hall of Valor alternate-source Myth construct; verify current identity/eligibility. |
+| 174 | Sand Behemoth | Helgrind Warren alternate-source Balance boss; verify current identity/eligibility. |
+| 179 | Skathi | Sarvarstaad Pass alternate-source Fire boss; verify current identity/eligibility. |
+| 277 | Otomo Grappler | Otomo Grappler; compare 285 Otomo Wrestler (same rank/school/location/code, different names); no synonym merger. |
+| 937 | Captain Argento | Captain Argento; two sources agree; missing portrait, not proven invalid. |
+| 972 | Headless Horseman | Headless Horseman; existing individual record and alternate-source agreement; keep separate. |
+| 974 | Demimortal Vampire | Demimortal Vampire; compare 973 Vampire Demimortal. Different retained locations and school/rank evidence; do not merge solely for reversed name. |
+| 1020 | Inhuman Flying Fish | Inhuman Flying Fish; standard mode record; preserve distinct name. |
+| 1043 | Volcanis Golem | Volcanis Golem; dated Tower of the Helephant roster, present eligibility unresolved. |
+| 1081 | Spellwrit Stalker | Spellwrit Stalker; protected separate creature placeholder, existing art is pet only; extraction discrepancy retained. |
+| 1161 | Dead Beets | Dead Beets; compare 846 Dead Beet, Tanglewood Terror versus Black Licorice Forest; separate source evidence, no plural-name merger. |
+
+#### Additional catalog-wide candidate and encounter review
+
+- Skratch (219) / Skritch (220): Kensington Park, rank 5 Storm boss, GL in alternate-source rows. One-letter distinction may be separate named templates or spelling error; verify exact game records. Jazzon (641) / Rezzon (663) and Jawniak (707) / Tajniak (737) have different retained rank/school evidence, not automatic duplicates. Bartle-B (978), Bartle-A (981), Bartle-C (982), Bartle-D (983) are separately named original captures with distinct Git hashes; preserve. Mr. Carver (1001) / Ms. Carver (1002) distinct models; Fire Cybermander (1096) / Ice Cybermander (1105) distinct named schools; preserve.
+- Repeated normalized encounter name/location/code/world keys within identities: Baron von Bracken 232 (234–237), Drowned Dan 446 (451–454), Lambent Fire 520 (532–535), Ixcax Cursedwing 553 (571–574) have explicit tier distinctions; keep, review historical vs alternate-source tier mapping before any deduplication. Crying Sky Priestess 527 (542,558) and Crazy Eye 706 (733,747) have separate documented school/rank evidence; preserve. Beans 778 (807,831; alternate 846,847) and Pork 794 (823,842; alternate 848,849) distinguish standard/challenge; preserve source rows, investigate exact cross-source template mapping. Balaur 969 (1017,1020,1021,1022) distinct head school-pair records; preserve. Monstro-Whalebird 1016 (1099,1100) distinct Ice/Life minions with unresolved individual extraction; preserve. Lunar Protector 449 (457–460) four dated variant placeholders without individual template mapping; Buster Bot 864 (904,935) historical Morg minion and alternate-source variants unresolved; do not merge.
+- Additional source-template multiplicity flags: Otomo Soldier 281 encounter 286 (2 source rows, one distinguishable); Lunar Protector 449 encounter 457 (4, one); Corrupted Zebra 611 encounter 633 (2, one); Demon Monkey 936 encounter 982 (4, three); Gargoyle Underwing 991 encounter 1052 (2, one); Ancient Archivist 1082 encounter 1167 (six dated entries, three rank tiers; exact six-template mapping unresolved). Preserve all evidence and do not count inaccessible templates as confirmed distinct or duplicates.
+
+Management review needed: adjudicate suspected overlap records individually using exact current creature/template evidence and retain historical aliases/source rows even if approved for consolidation. Color labels are not school labels. No changes to canonical creature/encounter identities, availability or extraction; no denominator adjustment. 19 holds remain. IMAGE-01 CLOSED; permanent intake AUTHORIZED; pet collection ACTIVE; COMBAT-01 separate.
