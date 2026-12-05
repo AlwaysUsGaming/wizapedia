@@ -5,7 +5,7 @@ main{width:min(100% - 32px,1100px);margin:auto;padding:24px 0 40px}h1{font-size:
   const compare=(a,b)=>a.localeCompare(b,"en",{sensitivity:"base",numeric:true});
   const codes=s=>String(s).replace(/&amp;/g,"&").split(/\s*[&/]\s*/).map(x=>x.trim()).filter(Boolean);
   const clean=s=>String(s||"Location not recorded").replace(/&amp;/g,"&").replace(/&#39;|&apos;/g,"'");
-  const slots=d.creatures.flatMap(c=>c[6]?.length?c[6].map(v=>[v.id,c[1]+" — "+v.school,c[2],c[3],v.artwork,c[5]]):[c]),missing=slots.filter(c=>!c[4]),rows=[];
+  const slots=d.creatures.flatMap(c=>c[6]?.length?c[6].map(v=>[v.id,c[1]+" — "+(v.label||v.school),c[2],c[3],v.artwork,c[5]]):[c]),missing=slots.filter(c=>!c[4]),rows=[];
   for(const c of missing){
     const matches=c[5].filter(r=>(!world||d.worlds[r[6]][0]===world||d.worlds[r[5]][0]===world)&&(!type||codes(r[2]).includes(type)));
     if(!matches.length)continue;
