@@ -308,6 +308,587 @@
           ]
         ]
       ]
+    },
+    {
+      "id": 41,
+      "disposition": "duplicate",
+      "retainedComparisonIds": [
+        42
+      ],
+      "authority": "Management explicit adjudication recovered by Supervisor and final three decisions, December 5, 2026",
+      "sourceRevision": "a82b40ca96edba648f5dc917008d4b0f44437c83",
+      "record": [
+        41,
+        "Rotted Fodder",
+        "U",
+        [
+          "U"
+        ],
+        null,
+        [
+          [
+            41,
+            "Rotted Fodder",
+            "U",
+            "Triton Avenue",
+            "<a href=\"https://docs.google.com/spreadsheets/d/1FiM95eJ4KCSByj1A5FzIqDr_7HGdJy91D5-zoFSSGyY/edit#gid=1554042801\">Anima Chambers (March 2026)</a>: Triton Avenue; 2; Storm; U. Alternate-source addition; grouping and present eligibility unverified.",
+            0,
+            0,
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 795,
+      "disposition": "duplicate",
+      "retainedComparisonIds": [
+        813,
+        814
+      ],
+      "authority": "Management explicit adjudication recovered by Supervisor and final three decisions, December 5, 2026",
+      "sourceRevision": "a82b40ca96edba648f5dc917008d4b0f44437c83",
+      "record": [
+        795,
+        "R0S1E / Sani-Bot",
+        "GL",
+        [
+          "GL"
+        ],
+        null,
+        [
+          [
+            824,
+            "R0S1E / Sani-Bot",
+            "GL",
+            "Zanadu / Zanadu Sewers",
+            "",
+            15,
+            15,
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 821,
+      "disposition": "incorrect historical color label",
+      "retainedComparisonIds": [
+        859
+      ],
+      "authority": "Management explicit adjudication recovered by Supervisor and final three decisions, December 5, 2026",
+      "sourceRevision": "a82b40ca96edba648f5dc917008d4b0f44437c83",
+      "record": [
+        821,
+        "Gummy Bunny - Orange",
+        "GL",
+        [
+          "GL"
+        ],
+        null,
+        [
+          [
+            858,
+            "Gummy Bunny - Orange",
+            "GL",
+            "Nibbleheim Mine",
+            "",
+            16,
+            16,
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 822,
+      "disposition": "incorrect historical color label",
+      "retainedComparisonIds": [
+        859
+      ],
+      "authority": "Management explicit adjudication recovered by Supervisor and final three decisions, December 5, 2026",
+      "sourceRevision": "a82b40ca96edba648f5dc917008d4b0f44437c83",
+      "record": [
+        822,
+        "Gummy Bunny - White",
+        "GL",
+        [
+          "GL"
+        ],
+        null,
+        [
+          [
+            859,
+            "Gummy Bunny - White",
+            "GL",
+            "Nibbleheim Mine",
+            "",
+            16,
+            16,
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 823,
+      "disposition": "incorrect historical color label",
+      "retainedComparisonIds": [
+        859
+      ],
+      "authority": "Management explicit adjudication recovered by Supervisor and final three decisions, December 5, 2026",
+      "sourceRevision": "a82b40ca96edba648f5dc917008d4b0f44437c83",
+      "record": [
+        823,
+        "Gummy Bunny - Blue",
+        "GL",
+        [
+          "GL"
+        ],
+        null,
+        [
+          [
+            860,
+            "Gummy Bunny - Blue",
+            "GL",
+            "Nibbleheim Mine",
+            "",
+            16,
+            16,
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 824,
+      "disposition": "incorrect historical color label",
+      "retainedComparisonIds": [
+        859
+      ],
+      "authority": "Management explicit adjudication recovered by Supervisor and final three decisions, December 5, 2026",
+      "sourceRevision": "a82b40ca96edba648f5dc917008d4b0f44437c83",
+      "record": [
+        824,
+        "Gummy Bunny - Green",
+        "GL",
+        [
+          "GL"
+        ],
+        null,
+        [
+          [
+            861,
+            "Gummy Bunny - Green",
+            "GL",
+            "Nibbleheim Mine",
+            "",
+            16,
+            16,
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 825,
+      "disposition": "incorrect historical color label",
+      "retainedComparisonIds": [
+        859
+      ],
+      "authority": "Management explicit adjudication recovered by Supervisor and final three decisions, December 5, 2026",
+      "sourceRevision": "a82b40ca96edba648f5dc917008d4b0f44437c83",
+      "record": [
+        825,
+        "Gummy Bunny - Dark Green",
+        "GL",
+        [
+          "GL"
+        ],
+        null,
+        [
+          [
+            862,
+            "Gummy Bunny - Dark Green",
+            "GL",
+            "Nibbleheim Mine",
+            "",
+            16,
+            16,
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 826,
+      "disposition": "incorrect historical color label",
+      "retainedComparisonIds": [
+        859
+      ],
+      "authority": "Management explicit adjudication recovered by Supervisor and final three decisions, December 5, 2026",
+      "sourceRevision": "a82b40ca96edba648f5dc917008d4b0f44437c83",
+      "record": [
+        826,
+        "Gummy Bunny - Red",
+        "GL",
+        [
+          "GL"
+        ],
+        null,
+        [
+          [
+            863,
+            "Gummy Bunny - Red",
+            "GL",
+            "Nibbleheim Mine",
+            "",
+            16,
+            16,
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 827,
+      "disposition": "incorrect historical color label",
+      "retainedComparisonIds": [
+        849
+      ],
+      "authority": "Management explicit adjudication recovered by Supervisor and final three decisions, December 5, 2026",
+      "sourceRevision": "a82b40ca96edba648f5dc917008d4b0f44437c83",
+      "record": [
+        827,
+        "Gummy Worm - Green/Yellow",
+        "GL",
+        [
+          "GL"
+        ],
+        null,
+        [
+          [
+            864,
+            "Gummy Worm - Green/Yellow",
+            "GL",
+            "Sweetzburg",
+            "",
+            16,
+            16,
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 828,
+      "disposition": "incorrect historical color label",
+      "retainedComparisonIds": [
+        849
+      ],
+      "authority": "Management explicit adjudication recovered by Supervisor and final three decisions, December 5, 2026",
+      "sourceRevision": "a82b40ca96edba648f5dc917008d4b0f44437c83",
+      "record": [
+        828,
+        "Gummy Worm - Yellow/Red",
+        "GL",
+        [
+          "GL"
+        ],
+        null,
+        [
+          [
+            865,
+            "Gummy Worm - Yellow/Red",
+            "GL",
+            "Sweetzburg",
+            "",
+            16,
+            16,
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 829,
+      "disposition": "incorrect historical color label",
+      "retainedComparisonIds": [
+        849
+      ],
+      "authority": "Management explicit adjudication recovered by Supervisor and final three decisions, December 5, 2026",
+      "sourceRevision": "a82b40ca96edba648f5dc917008d4b0f44437c83",
+      "record": [
+        829,
+        "Gummy Worm - Blue/Red",
+        "GL",
+        [
+          "GL"
+        ],
+        null,
+        [
+          [
+            866,
+            "Gummy Worm - Blue/Red",
+            "GL",
+            "Sweetzburg",
+            "",
+            16,
+            16,
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 867,
+      "disposition": "incorrect historical color label",
+      "retainedComparisonIds": [
+        922
+      ],
+      "authority": "Management explicit adjudication recovered by Supervisor and final three decisions, December 5, 2026",
+      "sourceRevision": "a82b40ca96edba648f5dc917008d4b0f44437c83",
+      "record": [
+        867,
+        "Demon Eye - Red",
+        "GL",
+        [
+          "GL"
+        ],
+        null,
+        [
+          [
+            907,
+            "Demon Eye - Red",
+            "GL",
+            "Telos",
+            "",
+            17,
+            17,
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 868,
+      "disposition": "incorrect historical color label",
+      "retainedComparisonIds": [
+        922
+      ],
+      "authority": "Management explicit adjudication recovered by Supervisor and final three decisions, December 5, 2026",
+      "sourceRevision": "a82b40ca96edba648f5dc917008d4b0f44437c83",
+      "record": [
+        868,
+        "Demon Eye - Blue",
+        "GL",
+        [
+          "GL"
+        ],
+        null,
+        [
+          [
+            908,
+            "Demon Eye - Blue",
+            "GL",
+            "Telos",
+            "",
+            17,
+            17,
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 869,
+      "disposition": "incorrect historical color label",
+      "retainedComparisonIds": [
+        922
+      ],
+      "authority": "Management explicit adjudication recovered by Supervisor and final three decisions, December 5, 2026",
+      "sourceRevision": "a82b40ca96edba648f5dc917008d4b0f44437c83",
+      "record": [
+        869,
+        "Demon Eye - Purple",
+        "GL",
+        [
+          "GL"
+        ],
+        null,
+        [
+          [
+            909,
+            "Demon Eye - Purple",
+            "GL",
+            "Telos",
+            "",
+            17,
+            17,
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 870,
+      "disposition": "incorrect historical color label",
+      "retainedComparisonIds": [
+        922
+      ],
+      "authority": "Management explicit adjudication recovered by Supervisor and final three decisions, December 5, 2026",
+      "sourceRevision": "a82b40ca96edba648f5dc917008d4b0f44437c83",
+      "record": [
+        870,
+        "Demon Eye - Black",
+        "GL",
+        [
+          "GL"
+        ],
+        null,
+        [
+          [
+            910,
+            "Demon Eye - Black",
+            "GL",
+            "Telos",
+            "",
+            17,
+            17,
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 921,
+      "disposition": "historical combined listing retired",
+      "retainedComparisonIds": [
+        926,
+        927
+      ],
+      "authority": "Management explicit adjudication recovered by Supervisor and final three decisions, December 5, 2026",
+      "sourceRevision": "a82b40ca96edba648f5dc917008d4b0f44437c83",
+      "record": [
+        921,
+        "Unforgiving Root / Tree",
+        "T",
+        [
+          "T"
+        ],
+        null,
+        [
+          [
+            964,
+            "Unforgiving Root / Tree",
+            "T",
+            "Night Forest",
+            "Side quest; identities not separately established. <a href=\"https://finalbastion.com/wizard101-guides/w101-monstrology-guides/lemuria-monstrology-creatures/\">Dated world list</a>; current variant not independently tested.",
+            17,
+            17,
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 953,
+      "disposition": "duplicate",
+      "retainedComparisonIds": [
+        949
+      ],
+      "authority": "Management explicit adjudication recovered by Supervisor and final three decisions, December 5, 2026",
+      "sourceRevision": "a82b40ca96edba648f5dc917008d4b0f44437c83",
+      "record": [
+        953,
+        "The Mad Chronomonger",
+        "Q",
+        [
+          "Q"
+        ],
+        null,
+        [
+          [
+            999,
+            "The Mad Chronomonger",
+            "Q",
+            "Puerto Nuovo",
+            "<a href=\"https://docs.google.com/spreadsheets/d/1FiM95eJ4KCSByj1A5FzIqDr_7HGdJy91D5-zoFSSGyY/edit#gid=584751126\">Anima Chambers (March 2026)</a>: Puerto Nuovo; 22 Boss; Balance; Q. Alternate-source addition; grouping and present eligibility unverified.",
+            18,
+            18,
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 974,
+      "disposition": "duplicate",
+      "retainedComparisonIds": [
+        973
+      ],
+      "authority": "Management explicit adjudication recovered by Supervisor and final three decisions, December 5, 2026",
+      "sourceRevision": "a82b40ca96edba648f5dc917008d4b0f44437c83",
+      "record": [
+        974,
+        "Demimortal Vampire",
+        "U",
+        [
+          "U"
+        ],
+        null,
+        [
+          [
+            1025,
+            "<a href=\"https://www.wizard404.com/mob/1702087\">Demimortal Vampire</a>",
+            "U",
+            "Ghost Passage / Old House / Secret Lab",
+            "Standard mode; current database record, not live-tested.",
+            21,
+            21,
+            ""
+          ],
+          [
+            1046,
+            "Demimortal Vampire (Variant A)",
+            "U",
+            "Graveholm",
+            "<a href=\"https://docs.google.com/spreadsheets/d/1FiM95eJ4KCSByj1A5FzIqDr_7HGdJy91D5-zoFSSGyY/edit#gid=1913467466\">Anima Chambers (March 2026)</a>: Graveholm; 22; Death; U. Alternate-source addition; grouping and present eligibility unverified.",
+            21,
+            21,
+            "Variant A"
+          ],
+          [
+            1047,
+            "Demimortal Vampire (Variant B)",
+            "U",
+            "Graveholm",
+            "<a href=\"https://docs.google.com/spreadsheets/d/1FiM95eJ4KCSByj1A5FzIqDr_7HGdJy91D5-zoFSSGyY/edit#gid=1913467466\">Anima Chambers (March 2026)</a>: Graveholm; 22; Death; U. Alternate-source addition; grouping and present eligibility unverified.",
+            21,
+            21,
+            "Variant B"
+          ]
+        ]
+      ]
+    }
+  ],
+  "locationCorrections": [
+    {
+      "id": 587,
+      "name": "Zolo Stone Heart",
+      "sourceRevision": "a82b40ca96edba648f5dc917008d4b0f44437c83",
+      "originalEncounter": [
+        608,
+        "Zolo Stone Heart",
+        "D",
+        "Zultun Dock / Pitch Black Lake",
+        "<a href=\"https://finalbastion.com/wizard101-guides/w101-monstrology-guides/monstrology-creatures-list-azteca/\">Dated world list</a>; current variant not independently tested. <a href=\"https://docs.google.com/spreadsheets/d/1FiM95eJ4KCSByj1A5FzIqDr_7HGdJy91D5-zoFSSGyY/edit#gid=1135571257\">Anima Chambers (March 2026)</a>: Pitch Black Lake / Zultan Dock; 12 Boss; Ice; D. Same name; compare location/category/variant details above rather than assuming exact identity.",
+        11,
+        11,
+        ""
+      ],
+      "managementFirsthandLocation": "Azteca — Zultun Dock — Forest Clearing",
+      "date": "2026-12-05"
     }
   ]
 }
