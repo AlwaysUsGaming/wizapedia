@@ -1,0 +1,3015 @@
+{
+  "format": "Wizapedia equipment form evidence pilot v1",
+  "date": "2026-12-05",
+  "source": "Management-supplied Clothing and Equipment form, Form Responses 1; private source link withheld",
+  "baseline": "1307b92f290781ec1edc2ab70e2cf7d56905492c",
+  "headers": [
+    "Timestamp",
+    "Item Name",
+    "Level",
+    "Slot",
+    "School",
+    "'+ Max Health",
+    "Power Pip",
+    "Universal Accuracy",
+    "School Accuracy",
+    "Universal Crit",
+    "School Crit",
+    "Universal Crit Block",
+    "School Crit Block",
+    "Universal Damage",
+    "School Damage",
+    "Universal Resist",
+    "School Resist",
+    "Universal Peirce",
+    "School Peirce",
+    "Item Card",
+    "Jewel Sockets",
+    "Pin Sockets",
+    "Tradeable",
+    "Auctionable",
+    "Dropped by",
+    "Vendor",
+    "Purchase Price",
+    "Recipe",
+    "Notes",
+    "Tier",
+    "Vendor Sell Price",
+    "Source",
+    "Universal Pip Conversion",
+    "At the start of battle",
+    "'+ Mana",
+    "Incoming Health",
+    "Outgoing Health",
+    "Size:",
+    "Maximum Copies:",
+    "Maximum School Copies:",
+    "Sideboard:",
+    "Archmastery",
+    "School Pip Conversion"
+  ],
+  "blankPolicy": "Not Applicable, not zero, no resubmission",
+  "records": [
+    {
+      "key": "equipment-form-pilot:12/5/2026 12:22:12:Baleful Hardback Helmet",
+      "canonicalId": "gear-baleful%20hardback%20helmet%7CDeath%7CHat%7C%3F%7C%3F%7C",
+      "name": "Baleful Hardback Helmet",
+      "originalResponse": {
+        "Timestamp": {
+          "formattedValue": "12/5/2026 12:22:12",
+          "userEnteredValue": {
+            "numberValue": 46361.51541586805
+          },
+          "effectiveValue": {
+            "numberValue": 46361.51541586805
+          },
+          "effectiveFormat": {
+            "numberFormat": {
+              "type": "DATE_TIME"
+            }
+          }
+        },
+        "Item Name": {
+          "formattedValue": "Baleful Hardback Helmet",
+          "userEnteredValue": {
+            "stringValue": "Baleful Hardback Helmet"
+          },
+          "effectiveValue": {
+            "stringValue": "Baleful Hardback Helmet"
+          }
+        },
+        "Level": {
+          "formattedValue": "170+",
+          "userEnteredValue": {
+            "stringValue": "170+"
+          },
+          "effectiveValue": {
+            "stringValue": "170+"
+          }
+        },
+        "Slot": {
+          "formattedValue": "Hat",
+          "userEnteredValue": {
+            "stringValue": "Hat"
+          },
+          "effectiveValue": {
+            "stringValue": "Hat"
+          }
+        },
+        "School": {
+          "formattedValue": "Death",
+          "userEnteredValue": {
+            "stringValue": "Death"
+          },
+          "effectiveValue": {
+            "stringValue": "Death"
+          }
+        },
+        "'+ Max Health": {
+          "formattedValue": "997",
+          "userEnteredValue": {
+            "numberValue": 997
+          },
+          "effectiveValue": {
+            "numberValue": 997
+          }
+        },
+        "Power Pip": {
+          "formattedValue": "7.00%",
+          "userEnteredValue": {
+            "numberValue": 0.07
+          },
+          "effectiveValue": {
+            "numberValue": 0.07
+          },
+          "effectiveFormat": {
+            "numberFormat": {
+              "type": "PERCENT",
+              "pattern": "0.00%"
+            }
+          }
+        },
+        "Universal Accuracy": {},
+        "School Accuracy": {
+          "formattedValue": "Death 6%",
+          "userEnteredValue": {
+            "stringValue": "Death 6%"
+          },
+          "effectiveValue": {
+            "stringValue": "Death 6%"
+          }
+        },
+        "Universal Crit": {},
+        "School Crit": {
+          "formattedValue": "Death +155",
+          "userEnteredValue": {
+            "stringValue": "Death +155"
+          },
+          "effectiveValue": {
+            "stringValue": "Death +155"
+          }
+        },
+        "Universal Crit Block": {
+          "formattedValue": "+116",
+          "userEnteredValue": {
+            "stringValue": "+116"
+          },
+          "effectiveValue": {
+            "stringValue": "+116"
+          }
+        },
+        "School Crit Block": {},
+        "Universal Damage": {},
+        "School Damage": {
+          "formattedValue": "Death +34",
+          "userEnteredValue": {
+            "stringValue": "Death +34"
+          },
+          "effectiveValue": {
+            "stringValue": "Death +34"
+          }
+        },
+        "Universal Resist": {
+          "formattedValue": "+15",
+          "userEnteredValue": {
+            "stringValue": "+15"
+          },
+          "effectiveValue": {
+            "stringValue": "+15"
+          }
+        },
+        "School Resist": {},
+        "Universal Peirce": {},
+        "School Peirce": {
+          "formattedValue": "Death +6",
+          "userEnteredValue": {
+            "stringValue": "Death +6"
+          },
+          "effectiveValue": {
+            "stringValue": "Death +6"
+          }
+        },
+        "Item Card": {
+          "formattedValue": "Strangle",
+          "userEnteredValue": {
+            "stringValue": "Strangle"
+          },
+          "effectiveValue": {
+            "stringValue": "Strangle"
+          }
+        },
+        "Jewel Sockets": {},
+        "Pin Sockets": {
+          "formattedValue": "Sword, Shield, Sword",
+          "userEnteredValue": {
+            "stringValue": "Sword, Shield, Sword"
+          },
+          "effectiveValue": {
+            "stringValue": "Sword, Shield, Sword"
+          }
+        },
+        "Tradeable": {
+          "formattedValue": "Yes",
+          "userEnteredValue": {
+            "stringValue": "Yes"
+          },
+          "effectiveValue": {
+            "stringValue": "Yes"
+          }
+        },
+        "Auctionable": {
+          "formattedValue": "No",
+          "userEnteredValue": {
+            "stringValue": "No"
+          },
+          "effectiveValue": {
+            "stringValue": "No"
+          }
+        },
+        "Dropped by": {
+          "formattedValue": "Bodleian Harrow (Tier 3)",
+          "userEnteredValue": {
+            "stringValue": "Bodleian Harrow (Tier 3)"
+          },
+          "effectiveValue": {
+            "stringValue": "Bodleian Harrow (Tier 3)"
+          }
+        },
+        "Vendor": {
+          "formattedValue": "The Forbidden Library Hoard Pack",
+          "userEnteredValue": {
+            "stringValue": "The Forbidden Library Hoard Pack"
+          },
+          "effectiveValue": {
+            "stringValue": "The Forbidden Library Hoard Pack"
+          }
+        },
+        "Purchase Price": {
+          "formattedValue": "399 Crowns",
+          "userEnteredValue": {
+            "stringValue": "399 Crowns"
+          },
+          "effectiveValue": {
+            "stringValue": "399 Crowns"
+          }
+        },
+        "Recipe": {
+          "formattedValue": "Baleful Hardback Helmet (Level 170+)",
+          "userEnteredValue": {
+            "stringValue": "Baleful Hardback Helmet (Level 170+)"
+          },
+          "effectiveValue": {
+            "stringValue": "Baleful Hardback Helmet (Level 170+)"
+          }
+        },
+        "Notes": {},
+        "Tier": {},
+        "Vendor Sell Price": {},
+        "Source": {
+          "formattedValue": "https://wiki.wizard101central.com/wiki/Item:Baleful_Hardback_Helmet_(Level_170%2B)",
+          "userEnteredValue": {
+            "stringValue": "https://wiki.wizard101central.com/wiki/Item:Baleful_Hardback_Helmet_(Level_170%2B)"
+          },
+          "effectiveValue": {
+            "stringValue": "https://wiki.wizard101central.com/wiki/Item:Baleful_Hardback_Helmet_(Level_170%2B)"
+          },
+          "hyperlink": "https://wiki.wizard101central.com/wiki/Item:Baleful_Hardback_Helmet_(Level_170%2B)"
+        },
+        "Universal Pip Conversion": {},
+        "At the start of battle": {},
+        "'+ Mana": {},
+        "Incoming Health": {},
+        "Outgoing Health": {},
+        "Size:": {},
+        "Maximum Copies:": {},
+        "Maximum School Copies:": {},
+        "Sideboard:": {},
+        "Archmastery": {},
+        "School Pip Conversion": {}
+      },
+      "normalized": {
+        "name": "Baleful Hardback Helmet",
+        "level": 170,
+        "slot": "Hat",
+        "school": "Death",
+        "timestamp": "12/5/2026 12:22:12",
+        "stats": [
+          {
+            "label": "Max Health",
+            "value": 997,
+            "unit": null,
+            "raw": "997"
+          },
+          {
+            "label": "Power Pip Chance",
+            "value": 7,
+            "unit": "percent",
+            "raw": "7.00%"
+          },
+          {
+            "label": "Universal Critical Block Rating",
+            "value": 116,
+            "unit": "rating",
+            "raw": "+116"
+          },
+          {
+            "label": "Universal Resistance",
+            "value": 15,
+            "unit": "percent",
+            "raw": "+15"
+          },
+          {
+            "label": "Death Accuracy",
+            "value": 6,
+            "unit": "percent",
+            "raw": "Death 6%"
+          },
+          {
+            "label": "Death Critical Rating",
+            "value": 155,
+            "unit": "rating",
+            "raw": "Death +155"
+          },
+          {
+            "label": "Death Damage",
+            "value": 34,
+            "unit": "percent",
+            "raw": "Death +34"
+          },
+          {
+            "label": "Death Pierce",
+            "value": 6,
+            "unit": "percent",
+            "raw": "Death +6"
+          }
+        ],
+        "cards": [
+          "Strangle"
+        ],
+        "sockets": [
+          {
+            "shape": "Sword",
+            "kind": "pin"
+          },
+          {
+            "shape": "Shield",
+            "kind": "pin"
+          },
+          {
+            "shape": "Sword",
+            "kind": "pin"
+          }
+        ],
+        "deck": {
+          "maxSpells": null,
+          "maxCopies": null,
+          "schoolCopyLimits": [],
+          "maxTreasureCards": null
+        },
+        "tradeable": "Yes",
+        "auctionable": "No",
+        "drop": "Bodleian Harrow (Tier 3)",
+        "vendor": "The Forbidden Library Hoard Pack",
+        "purchase": {
+          "amount": 399,
+          "currency": "Crowns",
+          "raw": "399 Crowns"
+        },
+        "sell": null,
+        "recipe": "Baleful Hardback Helmet (Level 170+)",
+        "tier": null,
+        "notes": null,
+        "source": "https://wiki.wizard101central.com/wiki/Item:Baleful_Hardback_Helmet_(Level_170%2B)",
+        "unknown": {},
+        "unparsed": []
+      },
+      "published": {
+        "id": 1654163,
+        "slot": "Hat",
+        "sell": 29635,
+        "drop": "Bodleian Harrow",
+        "stats": [
+          [
+            "Max Health",
+            997
+          ],
+          [
+            "Power Pip Chance",
+            7,
+            "%"
+          ],
+          [
+            "Death Accuracy",
+            6,
+            "%"
+          ],
+          [
+            "Death Critical Rating",
+            155
+          ],
+          [
+            "Universal Critical Block Rating",
+            116
+          ],
+          [
+            "Death Damage",
+            34,
+            "%"
+          ],
+          [
+            "Universal Resistance",
+            15,
+            "%"
+          ],
+          [
+            "Death Pierce",
+            6,
+            "%"
+          ]
+        ],
+        "url": "https://wizard404.com/gear/1654163"
+      },
+      "notes": [
+        "Card names Management-supplied; item-specific published page does not identify these names in readable text; no quantities inferred."
+      ],
+      "disposition": "Reconciled historical identity in place; level minimum 170; no duplicate created"
+    },
+    {
+      "key": "equipment-form-pilot:12/5/2026 12:32:30:Baleful Plot Armor",
+      "canonicalId": "gear-baleful%20plot%20armor%7CDeath%7CRobe%7C%3F%7C%3F%7C",
+      "name": "Baleful Plot Armor",
+      "originalResponse": {
+        "Timestamp": {
+          "formattedValue": "12/5/2026 12:32:30",
+          "userEnteredValue": {
+            "numberValue": 46361.52256991898
+          },
+          "effectiveValue": {
+            "numberValue": 46361.52256991898
+          },
+          "effectiveFormat": {
+            "numberFormat": {
+              "type": "DATE_TIME"
+            }
+          }
+        },
+        "Item Name": {
+          "formattedValue": "Baleful Plot Armor",
+          "userEnteredValue": {
+            "stringValue": "Baleful Plot Armor"
+          },
+          "effectiveValue": {
+            "stringValue": "Baleful Plot Armor"
+          }
+        },
+        "Level": {
+          "formattedValue": "170+",
+          "userEnteredValue": {
+            "stringValue": "170+"
+          },
+          "effectiveValue": {
+            "stringValue": "170+"
+          }
+        },
+        "Slot": {
+          "formattedValue": "Robe",
+          "userEnteredValue": {
+            "stringValue": "Robe"
+          },
+          "effectiveValue": {
+            "stringValue": "Robe"
+          }
+        },
+        "School": {
+          "formattedValue": "Death",
+          "userEnteredValue": {
+            "stringValue": "Death"
+          },
+          "effectiveValue": {
+            "stringValue": "Death"
+          }
+        },
+        "'+ Max Health": {
+          "formattedValue": "1,443",
+          "userEnteredValue": {
+            "numberValue": 1443
+          },
+          "effectiveValue": {
+            "numberValue": 1443
+          },
+          "effectiveFormat": {
+            "numberFormat": {
+              "type": "NUMBER",
+              "pattern": "#,##0"
+            }
+          }
+        },
+        "Power Pip": {
+          "formattedValue": "10.00%",
+          "userEnteredValue": {
+            "numberValue": 0.1
+          },
+          "effectiveValue": {
+            "numberValue": 0.1
+          },
+          "effectiveFormat": {
+            "numberFormat": {
+              "type": "PERCENT",
+              "pattern": "0.00%"
+            }
+          }
+        },
+        "Universal Accuracy": {},
+        "School Accuracy": {
+          "formattedValue": "Death 6%",
+          "userEnteredValue": {
+            "stringValue": "Death 6%"
+          },
+          "effectiveValue": {
+            "stringValue": "Death 6%"
+          }
+        },
+        "Universal Crit": {},
+        "School Crit": {
+          "formattedValue": "Death 103",
+          "userEnteredValue": {
+            "stringValue": "Death 103"
+          },
+          "effectiveValue": {
+            "stringValue": "Death 103"
+          }
+        },
+        "Universal Crit Block": {
+          "formattedValue": "146",
+          "userEnteredValue": {
+            "numberValue": 146
+          },
+          "effectiveValue": {
+            "numberValue": 146
+          }
+        },
+        "School Crit Block": {},
+        "Universal Damage": {},
+        "School Damage": {
+          "formattedValue": "Death 30",
+          "userEnteredValue": {
+            "stringValue": "Death 30"
+          },
+          "effectiveValue": {
+            "stringValue": "Death 30"
+          }
+        },
+        "Universal Resist": {
+          "formattedValue": "20",
+          "userEnteredValue": {
+            "numberValue": 20
+          },
+          "effectiveValue": {
+            "numberValue": 20
+          }
+        },
+        "School Resist": {},
+        "Universal Peirce": {},
+        "School Peirce": {
+          "formattedValue": "Death 7",
+          "userEnteredValue": {
+            "stringValue": "Death 7"
+          },
+          "effectiveValue": {
+            "stringValue": "Death 7"
+          }
+        },
+        "Item Card": {
+          "formattedValue": "Entangle",
+          "userEnteredValue": {
+            "stringValue": "Entangle"
+          },
+          "effectiveValue": {
+            "stringValue": "Entangle"
+          }
+        },
+        "Jewel Sockets": {},
+        "Pin Sockets": {
+          "formattedValue": "Power, Sword, Sword",
+          "userEnteredValue": {
+            "stringValue": "Power, Sword, Sword"
+          },
+          "effectiveValue": {
+            "stringValue": "Power, Sword, Sword"
+          }
+        },
+        "Tradeable": {
+          "formattedValue": "Yes",
+          "userEnteredValue": {
+            "stringValue": "Yes"
+          },
+          "effectiveValue": {
+            "stringValue": "Yes"
+          }
+        },
+        "Auctionable": {
+          "formattedValue": "No",
+          "userEnteredValue": {
+            "stringValue": "No"
+          },
+          "effectiveValue": {
+            "stringValue": "No"
+          }
+        },
+        "Dropped by": {
+          "formattedValue": "No drop sources known",
+          "userEnteredValue": {
+            "stringValue": "No drop sources known"
+          },
+          "effectiveValue": {
+            "stringValue": "No drop sources known"
+          }
+        },
+        "Vendor": {
+          "formattedValue": "The Forbidden Library Hoard Pack",
+          "userEnteredValue": {
+            "stringValue": "The Forbidden Library Hoard Pack"
+          },
+          "effectiveValue": {
+            "stringValue": "The Forbidden Library Hoard Pack"
+          }
+        },
+        "Purchase Price": {
+          "formattedValue": "399 Crowns",
+          "userEnteredValue": {
+            "stringValue": "399 Crowns"
+          },
+          "effectiveValue": {
+            "stringValue": "399 Crowns"
+          }
+        },
+        "Recipe": {
+          "formattedValue": "Baleful Plot Armor (Level 170+)",
+          "userEnteredValue": {
+            "stringValue": "Baleful Plot Armor (Level 170+)"
+          },
+          "effectiveValue": {
+            "stringValue": "Baleful Plot Armor (Level 170+)"
+          }
+        },
+        "Notes": {},
+        "Tier": {},
+        "Vendor Sell Price": {},
+        "Source": {
+          "formattedValue": "https://wiki.wizard101central.com/wiki/Item:Baleful_Plot_Armor_(Level_170%2B)",
+          "userEnteredValue": {
+            "stringValue": "https://wiki.wizard101central.com/wiki/Item:Baleful_Plot_Armor_(Level_170%2B)"
+          },
+          "effectiveValue": {
+            "stringValue": "https://wiki.wizard101central.com/wiki/Item:Baleful_Plot_Armor_(Level_170%2B)"
+          },
+          "hyperlink": "https://wiki.wizard101central.com/wiki/Item:Baleful_Plot_Armor_(Level_170%2B)"
+        },
+        "Universal Pip Conversion": {},
+        "At the start of battle": {},
+        "'+ Mana": {},
+        "Incoming Health": {},
+        "Outgoing Health": {},
+        "Size:": {},
+        "Maximum Copies:": {},
+        "Maximum School Copies:": {},
+        "Sideboard:": {},
+        "Archmastery": {},
+        "School Pip Conversion": {}
+      },
+      "normalized": {
+        "name": "Baleful Plot Armor",
+        "level": 170,
+        "slot": "Robe",
+        "school": "Death",
+        "timestamp": "12/5/2026 12:32:30",
+        "stats": [
+          {
+            "label": "Max Health",
+            "value": 1443,
+            "unit": null,
+            "raw": "1,443"
+          },
+          {
+            "label": "Power Pip Chance",
+            "value": 10,
+            "unit": "percent",
+            "raw": "10.00%"
+          },
+          {
+            "label": "Universal Critical Block Rating",
+            "value": 146,
+            "unit": "rating",
+            "raw": "146"
+          },
+          {
+            "label": "Universal Resistance",
+            "value": 20,
+            "unit": "percent",
+            "raw": "20"
+          },
+          {
+            "label": "Death Accuracy",
+            "value": 6,
+            "unit": "percent",
+            "raw": "Death 6%"
+          },
+          {
+            "label": "Death Critical Rating",
+            "value": 103,
+            "unit": "rating",
+            "raw": "Death 103"
+          },
+          {
+            "label": "Death Damage",
+            "value": 30,
+            "unit": "percent",
+            "raw": "Death 30"
+          },
+          {
+            "label": "Death Pierce",
+            "value": 7,
+            "unit": "percent",
+            "raw": "Death 7"
+          }
+        ],
+        "cards": [
+          "Entangle"
+        ],
+        "sockets": [
+          {
+            "shape": "Power",
+            "kind": "pin"
+          },
+          {
+            "shape": "Sword",
+            "kind": "pin"
+          },
+          {
+            "shape": "Sword",
+            "kind": "pin"
+          }
+        ],
+        "deck": {
+          "maxSpells": null,
+          "maxCopies": null,
+          "schoolCopyLimits": [],
+          "maxTreasureCards": null
+        },
+        "tradeable": "Yes",
+        "auctionable": "No",
+        "drop": "No drop sources known",
+        "vendor": "The Forbidden Library Hoard Pack",
+        "purchase": {
+          "amount": 399,
+          "currency": "Crowns",
+          "raw": "399 Crowns"
+        },
+        "sell": null,
+        "recipe": "Baleful Plot Armor (Level 170+)",
+        "tier": null,
+        "notes": null,
+        "source": "https://wiki.wizard101central.com/wiki/Item:Baleful_Plot_Armor_(Level_170%2B)",
+        "unknown": {},
+        "unparsed": []
+      },
+      "published": {
+        "id": 1654170,
+        "slot": "Robe",
+        "sell": 29635,
+        "drop": "Bodleian Harrow",
+        "stats": [
+          [
+            "Max Health",
+            1443
+          ],
+          [
+            "Power Pip Chance",
+            10,
+            "%"
+          ],
+          [
+            "Death Accuracy",
+            6,
+            "%"
+          ],
+          [
+            "Death Critical Rating",
+            103
+          ],
+          [
+            "Universal Critical Block Rating",
+            146
+          ],
+          [
+            "Death Damage",
+            30,
+            "%"
+          ],
+          [
+            "Universal Resistance",
+            20,
+            "%"
+          ],
+          [
+            "Death Pierce",
+            7,
+            "%"
+          ]
+        ],
+        "url": "https://wizard404.com/gear/1654170"
+      },
+      "notes": [
+        "Submitted no known drop sources; published named Bodleian Harrow route retained; drop tier not independently established.",
+        "Card names Management-supplied; item-specific published page does not identify these names in readable text; no quantities inferred."
+      ],
+      "disposition": "Reconciled historical identity in place; level minimum 170; no duplicate created"
+    },
+    {
+      "key": "equipment-form-pilot:12/5/2026 14:13:32:Baleful Page Treaders",
+      "canonicalId": "gear-baleful%20page%20treaders%7CDeath%7CBoots%7C%3F%7C%3F%7C",
+      "name": "Baleful Page Treaders",
+      "originalResponse": {
+        "Timestamp": {
+          "formattedValue": "12/5/2026 14:13:32",
+          "userEnteredValue": {
+            "numberValue": 46361.59273222223
+          },
+          "effectiveValue": {
+            "numberValue": 46361.59273222223
+          },
+          "effectiveFormat": {
+            "numberFormat": {
+              "type": "DATE_TIME"
+            }
+          }
+        },
+        "Item Name": {
+          "formattedValue": "Baleful Page Treaders",
+          "userEnteredValue": {
+            "stringValue": "Baleful Page Treaders"
+          },
+          "effectiveValue": {
+            "stringValue": "Baleful Page Treaders"
+          }
+        },
+        "Level": {
+          "formattedValue": "170+",
+          "userEnteredValue": {
+            "stringValue": "170+"
+          },
+          "effectiveValue": {
+            "stringValue": "170+"
+          }
+        },
+        "Slot": {
+          "formattedValue": "Boots",
+          "userEnteredValue": {
+            "stringValue": "Boots"
+          },
+          "effectiveValue": {
+            "stringValue": "Boots"
+          }
+        },
+        "School": {
+          "formattedValue": "Death",
+          "userEnteredValue": {
+            "stringValue": "Death"
+          },
+          "effectiveValue": {
+            "stringValue": "Death"
+          }
+        },
+        "'+ Max Health": {
+          "formattedValue": "1280",
+          "userEnteredValue": {
+            "numberValue": 1280
+          },
+          "effectiveValue": {
+            "numberValue": 1280
+          }
+        },
+        "Power Pip": {
+          "formattedValue": "6.00%",
+          "userEnteredValue": {
+            "numberValue": 0.06
+          },
+          "effectiveValue": {
+            "numberValue": 0.06
+          },
+          "effectiveFormat": {
+            "numberFormat": {
+              "type": "PERCENT",
+              "pattern": "0.00%"
+            }
+          }
+        },
+        "Universal Accuracy": {},
+        "School Accuracy": {
+          "formattedValue": "Death 4",
+          "userEnteredValue": {
+            "stringValue": "Death 4"
+          },
+          "effectiveValue": {
+            "stringValue": "Death 4"
+          }
+        },
+        "Universal Crit": {},
+        "School Crit": {
+          "formattedValue": "Death 117",
+          "userEnteredValue": {
+            "stringValue": "Death 117"
+          },
+          "effectiveValue": {
+            "stringValue": "Death 117"
+          }
+        },
+        "Universal Crit Block": {
+          "formattedValue": "182",
+          "userEnteredValue": {
+            "numberValue": 182
+          },
+          "effectiveValue": {
+            "numberValue": 182
+          }
+        },
+        "School Crit Block": {},
+        "Universal Damage": {},
+        "School Damage": {
+          "formattedValue": "Death 39",
+          "userEnteredValue": {
+            "stringValue": "Death 39"
+          },
+          "effectiveValue": {
+            "stringValue": "Death 39"
+          }
+        },
+        "Universal Resist": {
+          "formattedValue": "12",
+          "userEnteredValue": {
+            "numberValue": 12
+          },
+          "effectiveValue": {
+            "numberValue": 12
+          }
+        },
+        "School Resist": {},
+        "Universal Peirce": {},
+        "School Peirce": {
+          "formattedValue": "Death 5",
+          "userEnteredValue": {
+            "stringValue": "Death 5"
+          },
+          "effectiveValue": {
+            "stringValue": "Death 5"
+          }
+        },
+        "Item Card": {
+          "formattedValue": "Dissipate",
+          "userEnteredValue": {
+            "stringValue": "Dissipate"
+          },
+          "effectiveValue": {
+            "stringValue": "Dissipate"
+          }
+        },
+        "Jewel Sockets": {},
+        "Pin Sockets": {
+          "formattedValue": "Power, Sword, Shield",
+          "userEnteredValue": {
+            "stringValue": "Power, Sword, Shield"
+          },
+          "effectiveValue": {
+            "stringValue": "Power, Sword, Shield"
+          }
+        },
+        "Tradeable": {
+          "formattedValue": "Yes",
+          "userEnteredValue": {
+            "stringValue": "Yes"
+          },
+          "effectiveValue": {
+            "stringValue": "Yes"
+          }
+        },
+        "Auctionable": {
+          "formattedValue": "No",
+          "userEnteredValue": {
+            "stringValue": "No"
+          },
+          "effectiveValue": {
+            "stringValue": "No"
+          }
+        },
+        "Dropped by": {
+          "formattedValue": "No drop sources known",
+          "userEnteredValue": {
+            "stringValue": "No drop sources known"
+          },
+          "effectiveValue": {
+            "stringValue": "No drop sources known"
+          }
+        },
+        "Vendor": {
+          "formattedValue": "The Forbidden Library Hoard Pack",
+          "userEnteredValue": {
+            "stringValue": "The Forbidden Library Hoard Pack"
+          },
+          "effectiveValue": {
+            "stringValue": "The Forbidden Library Hoard Pack"
+          }
+        },
+        "Purchase Price": {
+          "formattedValue": "399 Crowns",
+          "userEnteredValue": {
+            "stringValue": "399 Crowns"
+          },
+          "effectiveValue": {
+            "stringValue": "399 Crowns"
+          }
+        },
+        "Recipe": {
+          "formattedValue": "Baleful Page Treaders (Level 170+)",
+          "userEnteredValue": {
+            "stringValue": "Baleful Page Treaders (Level 170+)"
+          },
+          "effectiveValue": {
+            "stringValue": "Baleful Page Treaders (Level 170+)"
+          }
+        },
+        "Notes": {},
+        "Tier": {},
+        "Vendor Sell Price": {},
+        "Source": {
+          "formattedValue": "https://wiki.wizard101central.com/wiki/Item:Baleful_Page_Treaders_(Level_170%2B)",
+          "userEnteredValue": {
+            "stringValue": "https://wiki.wizard101central.com/wiki/Item:Baleful_Page_Treaders_(Level_170%2B)"
+          },
+          "effectiveValue": {
+            "stringValue": "https://wiki.wizard101central.com/wiki/Item:Baleful_Page_Treaders_(Level_170%2B)"
+          },
+          "hyperlink": "https://wiki.wizard101central.com/wiki/Item:Baleful_Page_Treaders_(Level_170%2B)"
+        },
+        "Universal Pip Conversion": {},
+        "At the start of battle": {},
+        "'+ Mana": {},
+        "Incoming Health": {},
+        "Outgoing Health": {},
+        "Size:": {},
+        "Maximum Copies:": {},
+        "Maximum School Copies:": {},
+        "Sideboard:": {},
+        "Archmastery": {},
+        "School Pip Conversion": {}
+      },
+      "normalized": {
+        "name": "Baleful Page Treaders",
+        "level": 170,
+        "slot": "Boots",
+        "school": "Death",
+        "timestamp": "12/5/2026 14:13:32",
+        "stats": [
+          {
+            "label": "Max Health",
+            "value": 1280,
+            "unit": null,
+            "raw": "1280"
+          },
+          {
+            "label": "Power Pip Chance",
+            "value": 6,
+            "unit": "percent",
+            "raw": "6.00%"
+          },
+          {
+            "label": "Universal Critical Block Rating",
+            "value": 182,
+            "unit": "rating",
+            "raw": "182"
+          },
+          {
+            "label": "Universal Resistance",
+            "value": 12,
+            "unit": "percent",
+            "raw": "12"
+          },
+          {
+            "label": "Death Accuracy",
+            "value": 4,
+            "unit": "percent",
+            "raw": "Death 4"
+          },
+          {
+            "label": "Death Critical Rating",
+            "value": 117,
+            "unit": "rating",
+            "raw": "Death 117"
+          },
+          {
+            "label": "Death Damage",
+            "value": 39,
+            "unit": "percent",
+            "raw": "Death 39"
+          },
+          {
+            "label": "Death Pierce",
+            "value": 5,
+            "unit": "percent",
+            "raw": "Death 5"
+          }
+        ],
+        "cards": [
+          "Dissipate"
+        ],
+        "sockets": [
+          {
+            "shape": "Power",
+            "kind": "pin"
+          },
+          {
+            "shape": "Sword",
+            "kind": "pin"
+          },
+          {
+            "shape": "Shield",
+            "kind": "pin"
+          }
+        ],
+        "deck": {
+          "maxSpells": null,
+          "maxCopies": null,
+          "schoolCopyLimits": [],
+          "maxTreasureCards": null
+        },
+        "tradeable": "Yes",
+        "auctionable": "No",
+        "drop": "No drop sources known",
+        "vendor": "The Forbidden Library Hoard Pack",
+        "purchase": {
+          "amount": 399,
+          "currency": "Crowns",
+          "raw": "399 Crowns"
+        },
+        "sell": null,
+        "recipe": "Baleful Page Treaders (Level 170+)",
+        "tier": null,
+        "notes": null,
+        "source": "https://wiki.wizard101central.com/wiki/Item:Baleful_Page_Treaders_(Level_170%2B)",
+        "unknown": {},
+        "unparsed": []
+      },
+      "published": {
+        "id": 1654177,
+        "slot": "Boots",
+        "sell": 29635,
+        "drop": "Bodleian Harrow",
+        "stats": [
+          [
+            "Max Health",
+            1280
+          ],
+          [
+            "Power Pip Chance",
+            6,
+            "%"
+          ],
+          [
+            "Death Accuracy",
+            4,
+            "%"
+          ],
+          [
+            "Death Critical Rating",
+            117
+          ],
+          [
+            "Universal Critical Block Rating",
+            182
+          ],
+          [
+            "Death Damage",
+            39,
+            "%"
+          ],
+          [
+            "Universal Resistance",
+            12,
+            "%"
+          ],
+          [
+            "Death Pierce",
+            5,
+            "%"
+          ]
+        ],
+        "url": "https://wizard404.com/gear/1654177"
+      },
+      "notes": [
+        "Submitted no known drop sources; published named Bodleian Harrow route retained; drop tier not independently established.",
+        "Card names Management-supplied; item-specific published page does not identify these names in readable text; no quantities inferred."
+      ],
+      "disposition": "Reconciled historical identity in place; level minimum 170; no duplicate created"
+    },
+    {
+      "key": "equipment-form-pilot:12/5/2026 14:17:03:Baleful Archival Quill",
+      "canonicalId": "gear-baleful%20archival%20quill%7CDeath%7CWand%7C%3F%7C%3F%7C",
+      "name": "Baleful Archival Quill",
+      "originalResponse": {
+        "Timestamp": {
+          "formattedValue": "12/5/2026 14:17:03",
+          "userEnteredValue": {
+            "numberValue": 46361.59517050926
+          },
+          "effectiveValue": {
+            "numberValue": 46361.59517050926
+          },
+          "effectiveFormat": {
+            "numberFormat": {
+              "type": "DATE_TIME"
+            }
+          }
+        },
+        "Item Name": {
+          "formattedValue": "Baleful Archival Quill",
+          "userEnteredValue": {
+            "stringValue": "Baleful Archival Quill"
+          },
+          "effectiveValue": {
+            "stringValue": "Baleful Archival Quill"
+          }
+        },
+        "Level": {
+          "formattedValue": "170",
+          "userEnteredValue": {
+            "numberValue": 170
+          },
+          "effectiveValue": {
+            "numberValue": 170
+          }
+        },
+        "Slot": {
+          "formattedValue": "Wand",
+          "userEnteredValue": {
+            "stringValue": "Wand"
+          },
+          "effectiveValue": {
+            "stringValue": "Wand"
+          }
+        },
+        "School": {
+          "formattedValue": "Death",
+          "userEnteredValue": {
+            "stringValue": "Death"
+          },
+          "effectiveValue": {
+            "stringValue": "Death"
+          }
+        },
+        "'+ Max Health": {},
+        "Power Pip": {
+          "effectiveFormat": {
+            "numberFormat": {
+              "type": "PERCENT",
+              "pattern": "0.00%"
+            }
+          }
+        },
+        "Universal Accuracy": {},
+        "School Accuracy": {
+          "formattedValue": "Death 4",
+          "userEnteredValue": {
+            "stringValue": "Death 4"
+          },
+          "effectiveValue": {
+            "stringValue": "Death 4"
+          }
+        },
+        "Universal Crit": {
+          "formattedValue": "51",
+          "userEnteredValue": {
+            "numberValue": 51
+          },
+          "effectiveValue": {
+            "numberValue": 51
+          }
+        },
+        "School Crit": {
+          "formattedValue": "Death 68",
+          "userEnteredValue": {
+            "stringValue": "Death 68"
+          },
+          "effectiveValue": {
+            "stringValue": "Death 68"
+          }
+        },
+        "Universal Crit Block": {
+          "formattedValue": "105",
+          "userEnteredValue": {
+            "numberValue": 105
+          },
+          "effectiveValue": {
+            "numberValue": 105
+          }
+        },
+        "School Crit Block": {},
+        "Universal Damage": {
+          "formattedValue": "14",
+          "userEnteredValue": {
+            "numberValue": 14
+          },
+          "effectiveValue": {
+            "numberValue": 14
+          }
+        },
+        "School Damage": {
+          "formattedValue": "Death 12",
+          "userEnteredValue": {
+            "stringValue": "Death 12"
+          },
+          "effectiveValue": {
+            "stringValue": "Death 12"
+          }
+        },
+        "Universal Resist": {},
+        "School Resist": {},
+        "Universal Peirce": {},
+        "School Peirce": {
+          "formattedValue": "Death 7",
+          "userEnteredValue": {
+            "stringValue": "Death 7"
+          },
+          "effectiveValue": {
+            "stringValue": "Death 7"
+          }
+        },
+        "Item Card": {
+          "formattedValue": "Tower Shield, Deer Knight, Super Scorch",
+          "userEnteredValue": {
+            "stringValue": "Tower Shield, Deer Knight, Super Scorch"
+          },
+          "effectiveValue": {
+            "stringValue": "Tower Shield, Deer Knight, Super Scorch"
+          }
+        },
+        "Jewel Sockets": {
+          "formattedValue": "Square",
+          "userEnteredValue": {
+            "stringValue": "Square"
+          },
+          "effectiveValue": {
+            "stringValue": "Square"
+          }
+        },
+        "Pin Sockets": {},
+        "Tradeable": {
+          "formattedValue": "Yes",
+          "userEnteredValue": {
+            "stringValue": "Yes"
+          },
+          "effectiveValue": {
+            "stringValue": "Yes"
+          }
+        },
+        "Auctionable": {
+          "formattedValue": "No",
+          "userEnteredValue": {
+            "stringValue": "No"
+          },
+          "effectiveValue": {
+            "stringValue": "No"
+          }
+        },
+        "Dropped by": {
+          "formattedValue": "No drop sources known",
+          "userEnteredValue": {
+            "stringValue": "No drop sources known"
+          },
+          "effectiveValue": {
+            "stringValue": "No drop sources known"
+          }
+        },
+        "Vendor": {
+          "formattedValue": "The Forbidden Library Hoard Pack",
+          "userEnteredValue": {
+            "stringValue": "The Forbidden Library Hoard Pack"
+          },
+          "effectiveValue": {
+            "stringValue": "The Forbidden Library Hoard Pack"
+          }
+        },
+        "Purchase Price": {
+          "formattedValue": "399 Crowns",
+          "userEnteredValue": {
+            "stringValue": "399 Crowns"
+          },
+          "effectiveValue": {
+            "stringValue": "399 Crowns"
+          }
+        },
+        "Recipe": {
+          "formattedValue": "Baleful Archival Quill (Level 170+)",
+          "userEnteredValue": {
+            "stringValue": "Baleful Archival Quill (Level 170+)"
+          },
+          "effectiveValue": {
+            "stringValue": "Baleful Archival Quill (Level 170+)"
+          }
+        },
+        "Notes": {},
+        "Tier": {},
+        "Vendor Sell Price": {
+          "formattedValue": "1,308 Gold",
+          "userEnteredValue": {
+            "stringValue": "1,308 Gold"
+          },
+          "effectiveValue": {
+            "stringValue": "1,308 Gold"
+          }
+        },
+        "Source": {
+          "formattedValue": "https://wiki.wizard101central.com/wiki/Item:Baleful_Archival_Quill_(Level_170%2B)",
+          "userEnteredValue": {
+            "stringValue": "https://wiki.wizard101central.com/wiki/Item:Baleful_Archival_Quill_(Level_170%2B)"
+          },
+          "effectiveValue": {
+            "stringValue": "https://wiki.wizard101central.com/wiki/Item:Baleful_Archival_Quill_(Level_170%2B)"
+          },
+          "hyperlink": "https://wiki.wizard101central.com/wiki/Item:Baleful_Archival_Quill_(Level_170%2B)"
+        },
+        "Universal Pip Conversion": {
+          "formattedValue": "1",
+          "userEnteredValue": {
+            "numberValue": 1
+          },
+          "effectiveValue": {
+            "numberValue": 1
+          }
+        },
+        "At the start of battle": {
+          "formattedValue": "1 Power Pip",
+          "userEnteredValue": {
+            "stringValue": "1 Power Pip"
+          },
+          "effectiveValue": {
+            "stringValue": "1 Power Pip"
+          }
+        },
+        "'+ Mana": {},
+        "Incoming Health": {},
+        "Outgoing Health": {},
+        "Size:": {},
+        "Maximum Copies:": {},
+        "Maximum School Copies:": {},
+        "Sideboard:": {},
+        "Archmastery": {},
+        "School Pip Conversion": {}
+      },
+      "normalized": {
+        "name": "Baleful Archival Quill",
+        "level": 170,
+        "slot": "Wand",
+        "school": "Death",
+        "timestamp": "12/5/2026 14:17:03",
+        "stats": [
+          {
+            "label": "Universal Critical Rating",
+            "value": 51,
+            "unit": "rating",
+            "raw": "51"
+          },
+          {
+            "label": "Universal Critical Block Rating",
+            "value": 105,
+            "unit": "rating",
+            "raw": "105"
+          },
+          {
+            "label": "Universal Damage",
+            "value": 14,
+            "unit": "percent",
+            "raw": "14"
+          },
+          {
+            "label": "Universal Pip Conversion",
+            "value": 1,
+            "unit": "rating",
+            "raw": "1"
+          },
+          {
+            "label": "Death Accuracy",
+            "value": 4,
+            "unit": "percent",
+            "raw": "Death 4"
+          },
+          {
+            "label": "Death Critical Rating",
+            "value": 68,
+            "unit": "rating",
+            "raw": "Death 68"
+          },
+          {
+            "label": "Death Damage",
+            "value": 12,
+            "unit": "percent",
+            "raw": "Death 12"
+          },
+          {
+            "label": "Death Pierce",
+            "value": 7,
+            "unit": "percent",
+            "raw": "Death 7"
+          },
+          {
+            "label": "Starting Power Pip",
+            "value": 1,
+            "unit": null,
+            "raw": "1 Power Pip"
+          }
+        ],
+        "cards": [
+          "Tower Shield",
+          "Deer Knight",
+          "Super Scorch"
+        ],
+        "sockets": [
+          {
+            "shape": "Square",
+            "kind": "jewel"
+          }
+        ],
+        "deck": {
+          "maxSpells": null,
+          "maxCopies": null,
+          "schoolCopyLimits": [],
+          "maxTreasureCards": null
+        },
+        "tradeable": "Yes",
+        "auctionable": "No",
+        "drop": "No drop sources known",
+        "vendor": "The Forbidden Library Hoard Pack",
+        "purchase": {
+          "amount": 399,
+          "currency": "Crowns",
+          "raw": "399 Crowns"
+        },
+        "sell": {
+          "amount": 1308,
+          "currency": "Gold",
+          "raw": "1,308 Gold"
+        },
+        "recipe": "Baleful Archival Quill (Level 170+)",
+        "tier": null,
+        "notes": null,
+        "source": "https://wiki.wizard101central.com/wiki/Item:Baleful_Archival_Quill_(Level_170%2B)",
+        "unknown": {},
+        "unparsed": []
+      },
+      "published": {
+        "id": 1653287,
+        "slot": "Wand",
+        "sell": 26150,
+        "drop": "Bodleian Harrow",
+        "stats": [
+          [
+            "Death Accuracy",
+            4,
+            "%"
+          ],
+          [
+            "Universal Critical Rating",
+            51
+          ],
+          [
+            "Death Critical Rating",
+            68
+          ],
+          [
+            "Universal Critical Block Rating",
+            105
+          ],
+          [
+            "Universal Damage",
+            14,
+            "%"
+          ],
+          [
+            "Death Damage",
+            12,
+            "%"
+          ],
+          [
+            "Death Pierce",
+            7,
+            "%"
+          ],
+          [
+            "Death Pip Conversion",
+            182
+          ],
+          [
+            "Starting Power Pip",
+            1
+          ]
+        ],
+        "url": "https://wizard404.com/gear/1653287"
+      },
+      "notes": [
+        "Submitted Universal Pip Conversion 1 not promoted; published Death Pip Conversion 182 and separately one starting Power Pip; historical 51 Universal Damage corrected in published profile to Universal Critical Rating. Submitted resale 1308 Gold versus published 26150 Gold remains unresolved. Wizard404 weapon subtype Sword; canonical slot Wand retained.",
+        "Submitted no known drop sources; published named Bodleian Harrow route retained; drop tier not independently established.",
+        "Card names Management-supplied; item-specific published page does not identify these names in readable text; no quantities inferred."
+      ],
+      "disposition": "Reconciled historical identity in place; level minimum 170; no duplicate created"
+    },
+    {
+      "key": "equipment-form-pilot:12/5/2026 14:23:24:Baleful Archival Dirk",
+      "canonicalId": "gear-baleful%20archival%20dirk%7CDeath%7CAthame%7C%3F%7C%3F%7C",
+      "name": "Baleful Archival Dirk",
+      "originalResponse": {
+        "Timestamp": {
+          "formattedValue": "12/5/2026 14:23:24",
+          "userEnteredValue": {
+            "numberValue": 46361.59958864583
+          },
+          "effectiveValue": {
+            "numberValue": 46361.59958864583
+          },
+          "effectiveFormat": {
+            "numberFormat": {
+              "type": "DATE_TIME"
+            }
+          }
+        },
+        "Item Name": {
+          "formattedValue": "Baleful Archival Dirk",
+          "userEnteredValue": {
+            "stringValue": "Baleful Archival Dirk"
+          },
+          "effectiveValue": {
+            "stringValue": "Baleful Archival Dirk"
+          }
+        },
+        "Level": {
+          "formattedValue": "170",
+          "userEnteredValue": {
+            "numberValue": 170
+          },
+          "effectiveValue": {
+            "numberValue": 170
+          }
+        },
+        "Slot": {
+          "formattedValue": "Athame",
+          "userEnteredValue": {
+            "stringValue": "Athame"
+          },
+          "effectiveValue": {
+            "stringValue": "Athame"
+          }
+        },
+        "School": {
+          "formattedValue": "Death",
+          "userEnteredValue": {
+            "stringValue": "Death"
+          },
+          "effectiveValue": {
+            "stringValue": "Death"
+          }
+        },
+        "'+ Max Health": {
+          "formattedValue": "978",
+          "userEnteredValue": {
+            "numberValue": 978
+          },
+          "effectiveValue": {
+            "numberValue": 978
+          }
+        },
+        "Power Pip": {
+          "effectiveFormat": {
+            "numberFormat": {
+              "type": "PERCENT",
+              "pattern": "0.00%"
+            }
+          }
+        },
+        "Universal Accuracy": {},
+        "School Accuracy": {},
+        "Universal Crit": {},
+        "School Crit": {},
+        "Universal Crit Block": {
+          "formattedValue": "134",
+          "userEnteredValue": {
+            "numberValue": 134
+          },
+          "effectiveValue": {
+            "numberValue": 134
+          }
+        },
+        "School Crit Block": {},
+        "Universal Damage": {
+          "formattedValue": "13",
+          "userEnteredValue": {
+            "numberValue": 13
+          },
+          "effectiveValue": {
+            "numberValue": 13
+          }
+        },
+        "School Damage": {
+          "formattedValue": "Death 10",
+          "userEnteredValue": {
+            "stringValue": "Death 10"
+          },
+          "effectiveValue": {
+            "stringValue": "Death 10"
+          }
+        },
+        "Universal Resist": {},
+        "School Resist": {},
+        "Universal Peirce": {},
+        "School Peirce": {},
+        "Item Card": {},
+        "Jewel Sockets": {
+          "formattedValue": "Circle, Square, Tear, Circle",
+          "userEnteredValue": {
+            "stringValue": "Circle, Square, Tear, Circle"
+          },
+          "effectiveValue": {
+            "stringValue": "Circle, Square, Tear, Circle"
+          }
+        },
+        "Pin Sockets": {},
+        "Tradeable": {
+          "formattedValue": "Yes",
+          "userEnteredValue": {
+            "stringValue": "Yes"
+          },
+          "effectiveValue": {
+            "stringValue": "Yes"
+          }
+        },
+        "Auctionable": {
+          "formattedValue": "No",
+          "userEnteredValue": {
+            "stringValue": "No"
+          },
+          "effectiveValue": {
+            "stringValue": "No"
+          }
+        },
+        "Dropped by": {
+          "formattedValue": "Imogen Nightgrove (Tier 3)",
+          "userEnteredValue": {
+            "stringValue": "Imogen Nightgrove (Tier 3)"
+          },
+          "effectiveValue": {
+            "stringValue": "Imogen Nightgrove (Tier 3)"
+          }
+        },
+        "Vendor": {
+          "formattedValue": "The Forbidden Library Hoard Pack",
+          "userEnteredValue": {
+            "stringValue": "The Forbidden Library Hoard Pack"
+          },
+          "effectiveValue": {
+            "stringValue": "The Forbidden Library Hoard Pack"
+          }
+        },
+        "Purchase Price": {
+          "formattedValue": "399 Crowns",
+          "userEnteredValue": {
+            "stringValue": "399 Crowns"
+          },
+          "effectiveValue": {
+            "stringValue": "399 Crowns"
+          }
+        },
+        "Recipe": {
+          "formattedValue": "Baleful Archival Dirk (Level 170+)",
+          "userEnteredValue": {
+            "stringValue": "Baleful Archival Dirk (Level 170+)"
+          },
+          "effectiveValue": {
+            "stringValue": "Baleful Archival Dirk (Level 170+)"
+          }
+        },
+        "Notes": {},
+        "Tier": {},
+        "Vendor Sell Price": {},
+        "Source": {
+          "formattedValue": "https://wiki.wizard101central.com/wiki/Item:Baleful_Archival_Dirk_(Level_170%2B)",
+          "userEnteredValue": {
+            "stringValue": "https://wiki.wizard101central.com/wiki/Item:Baleful_Archival_Dirk_(Level_170%2B)"
+          },
+          "effectiveValue": {
+            "stringValue": "https://wiki.wizard101central.com/wiki/Item:Baleful_Archival_Dirk_(Level_170%2B)"
+          },
+          "hyperlink": "https://wiki.wizard101central.com/wiki/Item:Baleful_Archival_Dirk_(Level_170%2B)"
+        },
+        "Universal Pip Conversion": {},
+        "At the start of battle": {},
+        "'+ Mana": {
+          "formattedValue": "232",
+          "userEnteredValue": {
+            "numberValue": 232
+          },
+          "effectiveValue": {
+            "numberValue": 232
+          }
+        },
+        "Incoming Health": {},
+        "Outgoing Health": {
+          "formattedValue": "8%",
+          "userEnteredValue": {
+            "numberValue": 0.08
+          },
+          "effectiveValue": {
+            "numberValue": 0.08
+          },
+          "effectiveFormat": {
+            "numberFormat": {
+              "type": "PERCENT",
+              "pattern": "0%"
+            }
+          }
+        },
+        "Size:": {},
+        "Maximum Copies:": {},
+        "Maximum School Copies:": {},
+        "Sideboard:": {},
+        "Archmastery": {},
+        "School Pip Conversion": {}
+      },
+      "normalized": {
+        "name": "Baleful Archival Dirk",
+        "level": 170,
+        "slot": "Athame",
+        "school": "Death",
+        "timestamp": "12/5/2026 14:23:24",
+        "stats": [
+          {
+            "label": "Max Health",
+            "value": 978,
+            "unit": null,
+            "raw": "978"
+          },
+          {
+            "label": "Universal Critical Block Rating",
+            "value": 134,
+            "unit": "rating",
+            "raw": "134"
+          },
+          {
+            "label": "Universal Damage",
+            "value": 13,
+            "unit": "percent",
+            "raw": "13"
+          },
+          {
+            "label": "Max Mana",
+            "value": 232,
+            "unit": null,
+            "raw": "232"
+          },
+          {
+            "label": "Outgoing Healing",
+            "value": 8,
+            "unit": "percent",
+            "raw": "8%"
+          },
+          {
+            "label": "Death Damage",
+            "value": 10,
+            "unit": "percent",
+            "raw": "Death 10"
+          }
+        ],
+        "cards": [],
+        "sockets": [
+          {
+            "shape": "Circle",
+            "kind": "jewel"
+          },
+          {
+            "shape": "Square",
+            "kind": "jewel"
+          },
+          {
+            "shape": "Tear",
+            "kind": "jewel"
+          },
+          {
+            "shape": "Circle",
+            "kind": "jewel"
+          }
+        ],
+        "deck": {
+          "maxSpells": null,
+          "maxCopies": null,
+          "schoolCopyLimits": [],
+          "maxTreasureCards": null
+        },
+        "tradeable": "Yes",
+        "auctionable": "No",
+        "drop": "Imogen Nightgrove (Tier 3)",
+        "vendor": "The Forbidden Library Hoard Pack",
+        "purchase": {
+          "amount": 399,
+          "currency": "Crowns",
+          "raw": "399 Crowns"
+        },
+        "sell": null,
+        "recipe": "Baleful Archival Dirk (Level 170+)",
+        "tier": null,
+        "notes": null,
+        "source": "https://wiki.wizard101central.com/wiki/Item:Baleful_Archival_Dirk_(Level_170%2B)",
+        "unknown": {},
+        "unparsed": []
+      },
+      "published": {
+        "id": 1653785,
+        "slot": "Athame",
+        "sell": 17435,
+        "drop": "Imogen Nightgrove",
+        "stats": [
+          [
+            "Max Health",
+            978
+          ],
+          [
+            "Max Mana",
+            232
+          ],
+          [
+            "Universal Critical Block Rating",
+            134
+          ],
+          [
+            "Universal Damage",
+            13,
+            "%"
+          ],
+          [
+            "Death Damage",
+            10,
+            "%"
+          ],
+          [
+            "Outgoing Healing",
+            8,
+            "%"
+          ]
+        ],
+        "url": "https://wizard404.com/gear/1653785"
+      },
+      "notes": [],
+      "disposition": "Reconciled historical identity in place; level minimum 170; no duplicate created"
+    },
+    {
+      "key": "equipment-form-pilot:12/5/2026 14:26:28:Baleful Archival Band",
+      "canonicalId": "gear-baleful%20archival%20band%7CDeath%7CRing%7C%3F%7C%3F%7C",
+      "name": "Baleful Archival Band",
+      "originalResponse": {
+        "Timestamp": {
+          "formattedValue": "12/5/2026 14:26:28",
+          "userEnteredValue": {
+            "numberValue": 46361.60171645833
+          },
+          "effectiveValue": {
+            "numberValue": 46361.60171645833
+          },
+          "effectiveFormat": {
+            "numberFormat": {
+              "type": "DATE_TIME"
+            }
+          }
+        },
+        "Item Name": {
+          "formattedValue": "Baleful Archival Band",
+          "userEnteredValue": {
+            "stringValue": "Baleful Archival Band"
+          },
+          "effectiveValue": {
+            "stringValue": "Baleful Archival Band"
+          }
+        },
+        "Level": {
+          "formattedValue": "170+",
+          "userEnteredValue": {
+            "stringValue": "170+"
+          },
+          "effectiveValue": {
+            "stringValue": "170+"
+          }
+        },
+        "Slot": {
+          "formattedValue": "Ring",
+          "userEnteredValue": {
+            "stringValue": "Ring"
+          },
+          "effectiveValue": {
+            "stringValue": "Ring"
+          }
+        },
+        "School": {
+          "formattedValue": "Death",
+          "userEnteredValue": {
+            "stringValue": "Death"
+          },
+          "effectiveValue": {
+            "stringValue": "Death"
+          }
+        },
+        "'+ Max Health": {
+          "formattedValue": "606",
+          "userEnteredValue": {
+            "numberValue": 606
+          },
+          "effectiveValue": {
+            "numberValue": 606
+          }
+        },
+        "Power Pip": {
+          "effectiveFormat": {
+            "numberFormat": {
+              "type": "PERCENT",
+              "pattern": "0.00%"
+            }
+          }
+        },
+        "Universal Accuracy": {},
+        "School Accuracy": {},
+        "Universal Crit": {
+          "formattedValue": "64",
+          "userEnteredValue": {
+            "numberValue": 64
+          },
+          "effectiveValue": {
+            "numberValue": 64
+          }
+        },
+        "School Crit": {
+          "formattedValue": "Death 51",
+          "userEnteredValue": {
+            "stringValue": "Death 51"
+          },
+          "effectiveValue": {
+            "stringValue": "Death 51"
+          }
+        },
+        "Universal Crit Block": {},
+        "School Crit Block": {},
+        "Universal Damage": {},
+        "School Damage": {
+          "formattedValue": "Death 14",
+          "userEnteredValue": {
+            "stringValue": "Death 14"
+          },
+          "effectiveValue": {
+            "stringValue": "Death 14"
+          }
+        },
+        "Universal Resist": {},
+        "School Resist": {},
+        "Universal Peirce": {},
+        "School Peirce": {},
+        "Item Card": {},
+        "Jewel Sockets": {
+          "formattedValue": "Square, Tear, Tear",
+          "userEnteredValue": {
+            "stringValue": "Square, Tear, Tear"
+          },
+          "effectiveValue": {
+            "stringValue": "Square, Tear, Tear"
+          }
+        },
+        "Pin Sockets": {},
+        "Tradeable": {
+          "formattedValue": "Yes",
+          "userEnteredValue": {
+            "stringValue": "Yes"
+          },
+          "effectiveValue": {
+            "stringValue": "Yes"
+          }
+        },
+        "Auctionable": {
+          "formattedValue": "No",
+          "userEnteredValue": {
+            "stringValue": "No"
+          },
+          "effectiveValue": {
+            "stringValue": "No"
+          }
+        },
+        "Dropped by": {
+          "formattedValue": "Imogen Nightgrove (Tier 3)",
+          "userEnteredValue": {
+            "stringValue": "Imogen Nightgrove (Tier 3)"
+          },
+          "effectiveValue": {
+            "stringValue": "Imogen Nightgrove (Tier 3)"
+          }
+        },
+        "Vendor": {
+          "formattedValue": "The Forbidden Library Hoard Pack",
+          "userEnteredValue": {
+            "stringValue": "The Forbidden Library Hoard Pack"
+          },
+          "effectiveValue": {
+            "stringValue": "The Forbidden Library Hoard Pack"
+          }
+        },
+        "Purchase Price": {
+          "formattedValue": "399 Crowns)",
+          "userEnteredValue": {
+            "stringValue": "399 Crowns)"
+          },
+          "effectiveValue": {
+            "stringValue": "399 Crowns)"
+          }
+        },
+        "Recipe": {
+          "formattedValue": "Baleful Archival Band (Level 170+)",
+          "userEnteredValue": {
+            "stringValue": "Baleful Archival Band (Level 170+)"
+          },
+          "effectiveValue": {
+            "stringValue": "Baleful Archival Band (Level 170+)"
+          }
+        },
+        "Notes": {},
+        "Tier": {},
+        "Vendor Sell Price": {},
+        "Source": {
+          "formattedValue": "https://wiki.wizard101central.com/wiki/Item:Baleful_Archival_Band_(Level_170%2B)",
+          "userEnteredValue": {
+            "stringValue": "https://wiki.wizard101central.com/wiki/Item:Baleful_Archival_Band_(Level_170%2B)"
+          },
+          "effectiveValue": {
+            "stringValue": "https://wiki.wizard101central.com/wiki/Item:Baleful_Archival_Band_(Level_170%2B)"
+          },
+          "hyperlink": "https://wiki.wizard101central.com/wiki/Item:Baleful_Archival_Band_(Level_170%2B)"
+        },
+        "Universal Pip Conversion": {},
+        "At the start of battle": {},
+        "'+ Mana": {
+          "formattedValue": "192",
+          "userEnteredValue": {
+            "numberValue": 192
+          },
+          "effectiveValue": {
+            "numberValue": 192
+          }
+        },
+        "Incoming Health": {},
+        "Outgoing Health": {
+          "formattedValue": "10%",
+          "userEnteredValue": {
+            "numberValue": 0.1
+          },
+          "effectiveValue": {
+            "numberValue": 0.1
+          },
+          "effectiveFormat": {
+            "numberFormat": {
+              "type": "PERCENT",
+              "pattern": "0%"
+            }
+          }
+        },
+        "Size:": {},
+        "Maximum Copies:": {},
+        "Maximum School Copies:": {},
+        "Sideboard:": {},
+        "Archmastery": {},
+        "School Pip Conversion": {}
+      },
+      "normalized": {
+        "name": "Baleful Archival Band",
+        "level": 170,
+        "slot": "Ring",
+        "school": "Death",
+        "timestamp": "12/5/2026 14:26:28",
+        "stats": [
+          {
+            "label": "Max Health",
+            "value": 606,
+            "unit": null,
+            "raw": "606"
+          },
+          {
+            "label": "Universal Critical Rating",
+            "value": 64,
+            "unit": "rating",
+            "raw": "64"
+          },
+          {
+            "label": "Max Mana",
+            "value": 192,
+            "unit": null,
+            "raw": "192"
+          },
+          {
+            "label": "Outgoing Healing",
+            "value": 10,
+            "unit": "percent",
+            "raw": "10%"
+          },
+          {
+            "label": "Death Critical Rating",
+            "value": 51,
+            "unit": "rating",
+            "raw": "Death 51"
+          },
+          {
+            "label": "Death Damage",
+            "value": 14,
+            "unit": "percent",
+            "raw": "Death 14"
+          }
+        ],
+        "cards": [],
+        "sockets": [
+          {
+            "shape": "Square",
+            "kind": "jewel"
+          },
+          {
+            "shape": "Tear",
+            "kind": "jewel"
+          },
+          {
+            "shape": "Tear",
+            "kind": "jewel"
+          }
+        ],
+        "deck": {
+          "maxSpells": null,
+          "maxCopies": null,
+          "schoolCopyLimits": [],
+          "maxTreasureCards": null
+        },
+        "tradeable": "Yes",
+        "auctionable": "No",
+        "drop": "Imogen Nightgrove (Tier 3)",
+        "vendor": "The Forbidden Library Hoard Pack",
+        "purchase": {
+          "amount": 399,
+          "currency": "Crowns",
+          "raw": "399 Crowns)"
+        },
+        "sell": null,
+        "recipe": "Baleful Archival Band (Level 170+)",
+        "tier": null,
+        "notes": null,
+        "source": "https://wiki.wizard101central.com/wiki/Item:Baleful_Archival_Band_(Level_170%2B)",
+        "unknown": {},
+        "unparsed": []
+      },
+      "published": {
+        "id": 1653799,
+        "slot": "Ring",
+        "sell": 17435,
+        "drop": "Imogen Nightgrove",
+        "stats": [
+          [
+            "Max Health",
+            606
+          ],
+          [
+            "Max Mana",
+            192
+          ],
+          [
+            "Universal Critical Rating",
+            64
+          ],
+          [
+            "Death Critical Rating",
+            51
+          ],
+          [
+            "Death Damage",
+            14,
+            "%"
+          ],
+          [
+            "Outgoing Healing",
+            10,
+            "%"
+          ]
+        ],
+        "url": "https://wizard404.com/gear/1653799"
+      },
+      "notes": [
+        "Supervisor reported initial Amulet submission; refreshed response and independent published evidence say Ring. Original earlier value is supervisor-attributed, not a retrieved original cell."
+      ],
+      "disposition": "Reconciled historical identity in place; level minimum 170; no duplicate created"
+    },
+    {
+      "key": "equipment-form-pilot:12/5/2026 14:40:29:Baleful Archival Array",
+      "canonicalId": "gear-baleful%20archival%20array%7CDeath%7CDeck%7C%3F%7C%3F%7C",
+      "name": "Baleful Archival Array",
+      "originalResponse": {
+        "Timestamp": {
+          "formattedValue": "12/5/2026 14:40:29",
+          "userEnteredValue": {
+            "numberValue": 46361.611442974536
+          },
+          "effectiveValue": {
+            "numberValue": 46361.611442974536
+          },
+          "effectiveFormat": {
+            "numberFormat": {
+              "type": "DATE_TIME"
+            }
+          }
+        },
+        "Item Name": {
+          "formattedValue": "Baleful Archival Array",
+          "userEnteredValue": {
+            "stringValue": "Baleful Archival Array"
+          },
+          "effectiveValue": {
+            "stringValue": "Baleful Archival Array"
+          }
+        },
+        "Level": {
+          "formattedValue": "170+",
+          "userEnteredValue": {
+            "stringValue": "170+"
+          },
+          "effectiveValue": {
+            "stringValue": "170+"
+          }
+        },
+        "Slot": {
+          "formattedValue": "Deck",
+          "userEnteredValue": {
+            "stringValue": "Deck"
+          },
+          "effectiveValue": {
+            "stringValue": "Deck"
+          }
+        },
+        "School": {
+          "formattedValue": "Death",
+          "userEnteredValue": {
+            "stringValue": "Death"
+          },
+          "effectiveValue": {
+            "stringValue": "Death"
+          }
+        },
+        "'+ Max Health": {
+          "formattedValue": "200",
+          "userEnteredValue": {
+            "numberValue": 200
+          },
+          "effectiveValue": {
+            "numberValue": 200
+          }
+        },
+        "Power Pip": {
+          "effectiveFormat": {
+            "numberFormat": {
+              "type": "PERCENT",
+              "pattern": "0.00%"
+            }
+          }
+        },
+        "Universal Accuracy": {},
+        "School Accuracy": {},
+        "Universal Crit": {},
+        "School Crit": {
+          "formattedValue": "Death 70",
+          "userEnteredValue": {
+            "stringValue": "Death 70"
+          },
+          "effectiveValue": {
+            "stringValue": "Death 70"
+          }
+        },
+        "Universal Crit Block": {
+          "formattedValue": "84",
+          "userEnteredValue": {
+            "numberValue": 84
+          },
+          "effectiveValue": {
+            "numberValue": 84
+          }
+        },
+        "School Crit Block": {},
+        "Universal Damage": {},
+        "School Damage": {},
+        "Universal Resist": {},
+        "School Resist": {},
+        "Universal Peirce": {},
+        "School Peirce": {},
+        "Item Card": {
+          "formattedValue": "Weakness",
+          "userEnteredValue": {
+            "stringValue": "Weakness"
+          },
+          "effectiveValue": {
+            "stringValue": "Weakness"
+          }
+        },
+        "Jewel Sockets": {
+          "formattedValue": "Square",
+          "userEnteredValue": {
+            "stringValue": "Square"
+          },
+          "effectiveValue": {
+            "stringValue": "Square"
+          }
+        },
+        "Pin Sockets": {},
+        "Tradeable": {
+          "formattedValue": "Yes",
+          "userEnteredValue": {
+            "stringValue": "Yes"
+          },
+          "effectiveValue": {
+            "stringValue": "Yes"
+          }
+        },
+        "Auctionable": {
+          "formattedValue": "No",
+          "userEnteredValue": {
+            "stringValue": "No"
+          },
+          "effectiveValue": {
+            "stringValue": "No"
+          }
+        },
+        "Dropped by": {
+          "formattedValue": "Imogen Nightgrove (Tier 3)",
+          "userEnteredValue": {
+            "stringValue": "Imogen Nightgrove (Tier 3)"
+          },
+          "effectiveValue": {
+            "stringValue": "Imogen Nightgrove (Tier 3)"
+          }
+        },
+        "Vendor": {
+          "formattedValue": "The Forbidden Library Hoard Pack",
+          "userEnteredValue": {
+            "stringValue": "The Forbidden Library Hoard Pack"
+          },
+          "effectiveValue": {
+            "stringValue": "The Forbidden Library Hoard Pack"
+          }
+        },
+        "Purchase Price": {
+          "formattedValue": "399 Crowns",
+          "userEnteredValue": {
+            "stringValue": "399 Crowns"
+          },
+          "effectiveValue": {
+            "stringValue": "399 Crowns"
+          }
+        },
+        "Recipe": {
+          "formattedValue": "Baleful Archival Array (Level 170+)",
+          "userEnteredValue": {
+            "stringValue": "Baleful Archival Array (Level 170+)"
+          },
+          "effectiveValue": {
+            "stringValue": "Baleful Archival Array (Level 170+)"
+          }
+        },
+        "Notes": {},
+        "Tier": {},
+        "Vendor Sell Price": {},
+        "Source": {
+          "formattedValue": "https://wiki.wizard101central.com/wiki/Item:Baleful_Archival_Array_(Level_170%2B)",
+          "userEnteredValue": {
+            "stringValue": "https://wiki.wizard101central.com/wiki/Item:Baleful_Archival_Array_(Level_170%2B)"
+          },
+          "effectiveValue": {
+            "stringValue": "https://wiki.wizard101central.com/wiki/Item:Baleful_Archival_Array_(Level_170%2B)"
+          },
+          "hyperlink": "https://wiki.wizard101central.com/wiki/Item:Baleful_Archival_Array_(Level_170%2B)"
+        },
+        "Universal Pip Conversion": {},
+        "At the start of battle": {
+          "formattedValue": "1 Regular Pip",
+          "userEnteredValue": {
+            "stringValue": "1 Regular Pip"
+          },
+          "effectiveValue": {
+            "stringValue": "1 Regular Pip"
+          }
+        },
+        "'+ Mana": {},
+        "Incoming Health": {},
+        "Outgoing Health": {},
+        "Size:": {
+          "formattedValue": "64 Spells",
+          "userEnteredValue": {
+            "stringValue": "64 Spells"
+          },
+          "effectiveValue": {
+            "stringValue": "64 Spells"
+          }
+        },
+        "Maximum Copies:": {
+          "formattedValue": "4 Spells",
+          "userEnteredValue": {
+            "stringValue": "4 Spells"
+          },
+          "effectiveValue": {
+            "stringValue": "4 Spells"
+          }
+        },
+        "Maximum School Copies:": {
+          "formattedValue": "Death 6 Spells",
+          "userEnteredValue": {
+            "stringValue": "Death 6 Spells"
+          },
+          "effectiveValue": {
+            "stringValue": "Death 6 Spells"
+          }
+        },
+        "Sideboard:": {
+          "formattedValue": "36 Treasure Cards",
+          "userEnteredValue": {
+            "stringValue": "36 Treasure Cards"
+          },
+          "effectiveValue": {
+            "stringValue": "36 Treasure Cards"
+          }
+        },
+        "Archmastery": {
+          "formattedValue": "55",
+          "userEnteredValue": {
+            "numberValue": 55
+          },
+          "effectiveValue": {
+            "numberValue": 55
+          }
+        },
+        "School Pip Conversion": {}
+      },
+      "normalized": {
+        "name": "Baleful Archival Array",
+        "level": 170,
+        "slot": "Deck",
+        "school": "Death",
+        "timestamp": "12/5/2026 14:40:29",
+        "stats": [
+          {
+            "label": "Max Health",
+            "value": 200,
+            "unit": null,
+            "raw": "200"
+          },
+          {
+            "label": "Universal Critical Block Rating",
+            "value": 84,
+            "unit": "rating",
+            "raw": "84"
+          },
+          {
+            "label": "Archmastery Rating",
+            "value": 55,
+            "unit": "rating",
+            "raw": "55"
+          },
+          {
+            "label": "Death Critical Rating",
+            "value": 70,
+            "unit": "rating",
+            "raw": "Death 70"
+          },
+          {
+            "label": "Starting Pip",
+            "value": 1,
+            "unit": null,
+            "raw": "1 Regular Pip"
+          }
+        ],
+        "cards": [
+          "Weakness"
+        ],
+        "sockets": [
+          {
+            "shape": "Square",
+            "kind": "jewel"
+          }
+        ],
+        "deck": {
+          "maxSpells": 64,
+          "maxCopies": 4,
+          "schoolCopyLimits": [
+            {
+              "school": "Death",
+              "value": 6
+            }
+          ],
+          "maxTreasureCards": 36
+        },
+        "tradeable": "Yes",
+        "auctionable": "No",
+        "drop": "Imogen Nightgrove (Tier 3)",
+        "vendor": "The Forbidden Library Hoard Pack",
+        "purchase": {
+          "amount": 399,
+          "currency": "Crowns",
+          "raw": "399 Crowns"
+        },
+        "sell": null,
+        "recipe": "Baleful Archival Array (Level 170+)",
+        "tier": null,
+        "notes": null,
+        "source": "https://wiki.wizard101central.com/wiki/Item:Baleful_Archival_Array_(Level_170%2B)",
+        "unknown": {},
+        "unparsed": []
+      },
+      "published": {
+        "id": 1653421,
+        "slot": "Deck",
+        "sell": 10460,
+        "drop": "Imogen Nightgrove",
+        "stats": [
+          [
+            "Max Health",
+            200
+          ],
+          [
+            "Death Critical Rating",
+            70
+          ],
+          [
+            "Universal Critical Block Rating",
+            84
+          ],
+          [
+            "Archmastery Rating",
+            55
+          ],
+          [
+            "Starting Pip",
+            1
+          ]
+        ],
+        "deck": {
+          "maxSpells": 64,
+          "maxCopies": 4,
+          "maxSchoolCopies": 6,
+          "maxTreasureCards": 36,
+          "schoolCopyLimits": [
+            {
+              "school": "Death",
+              "value": 6
+            }
+          ]
+        },
+        "url": "https://wizard404.com/gear/1653421"
+      },
+      "notes": [
+        "Card names Management-supplied; item-specific published page does not identify these names in readable text; no quantities inferred."
+      ],
+      "disposition": "Reconciled historical identity in place; level minimum 170; no duplicate created"
+    },
+    {
+      "key": "equipment-form-pilot:12/5/2026 14:43:03:Baleful Archival Ampul",
+      "canonicalId": "gear-baleful%20archival%20ampul%7CDeath%7CAmulet%7C%3F%7C%3F%7C",
+      "name": "Baleful Archival Ampul",
+      "originalResponse": {
+        "Timestamp": {
+          "formattedValue": "12/5/2026 14:43:03",
+          "userEnteredValue": {
+            "numberValue": 46361.61322385416
+          },
+          "effectiveValue": {
+            "numberValue": 46361.61322385416
+          },
+          "effectiveFormat": {
+            "numberFormat": {
+              "type": "DATE_TIME"
+            }
+          }
+        },
+        "Item Name": {
+          "formattedValue": "Baleful Archival Ampul",
+          "userEnteredValue": {
+            "stringValue": "Baleful Archival Ampul"
+          },
+          "effectiveValue": {
+            "stringValue": "Baleful Archival Ampul"
+          }
+        },
+        "Level": {
+          "formattedValue": "170+",
+          "userEnteredValue": {
+            "stringValue": "170+"
+          },
+          "effectiveValue": {
+            "stringValue": "170+"
+          }
+        },
+        "Slot": {
+          "formattedValue": "Amulet",
+          "userEnteredValue": {
+            "stringValue": "Amulet"
+          },
+          "effectiveValue": {
+            "stringValue": "Amulet"
+          }
+        },
+        "School": {
+          "formattedValue": "Death",
+          "userEnteredValue": {
+            "stringValue": "Death"
+          },
+          "effectiveValue": {
+            "stringValue": "Death"
+          }
+        },
+        "'+ Max Health": {
+          "formattedValue": "566",
+          "userEnteredValue": {
+            "numberValue": 566
+          },
+          "effectiveValue": {
+            "numberValue": 566
+          }
+        },
+        "Power Pip": {
+          "effectiveFormat": {
+            "numberFormat": {
+              "type": "PERCENT",
+              "pattern": "0.00%"
+            }
+          }
+        },
+        "Universal Accuracy": {},
+        "School Accuracy": {},
+        "Universal Crit": {},
+        "School Crit": {},
+        "Universal Crit Block": {
+          "formattedValue": "77",
+          "userEnteredValue": {
+            "numberValue": 77
+          },
+          "effectiveValue": {
+            "numberValue": 77
+          }
+        },
+        "School Crit Block": {},
+        "Universal Damage": {},
+        "School Damage": {},
+        "Universal Resist": {
+          "formattedValue": "10",
+          "userEnteredValue": {
+            "numberValue": 10
+          },
+          "effectiveValue": {
+            "numberValue": 10
+          }
+        },
+        "School Resist": {},
+        "Universal Peirce": {},
+        "School Peirce": {},
+        "Item Card": {
+          "formattedValue": "Brace, Spirit Blade",
+          "userEnteredValue": {
+            "stringValue": "Brace, Spirit Blade"
+          },
+          "effectiveValue": {
+            "stringValue": "Brace, Spirit Blade"
+          }
+        },
+        "Jewel Sockets": {
+          "formattedValue": "Square, Triangle",
+          "userEnteredValue": {
+            "stringValue": "Square, Triangle"
+          },
+          "effectiveValue": {
+            "stringValue": "Square, Triangle"
+          }
+        },
+        "Pin Sockets": {},
+        "Tradeable": {
+          "formattedValue": "Yes",
+          "userEnteredValue": {
+            "stringValue": "Yes"
+          },
+          "effectiveValue": {
+            "stringValue": "Yes"
+          }
+        },
+        "Auctionable": {
+          "formattedValue": "No",
+          "userEnteredValue": {
+            "stringValue": "No"
+          },
+          "effectiveValue": {
+            "stringValue": "No"
+          }
+        },
+        "Dropped by": {
+          "formattedValue": "Imogen Nightgrove (Tier 3)",
+          "userEnteredValue": {
+            "stringValue": "Imogen Nightgrove (Tier 3)"
+          },
+          "effectiveValue": {
+            "stringValue": "Imogen Nightgrove (Tier 3)"
+          }
+        },
+        "Vendor": {
+          "formattedValue": "The Forbidden Library Hoard Pack",
+          "userEnteredValue": {
+            "stringValue": "The Forbidden Library Hoard Pack"
+          },
+          "effectiveValue": {
+            "stringValue": "The Forbidden Library Hoard Pack"
+          }
+        },
+        "Purchase Price": {
+          "formattedValue": "399 Crowns",
+          "userEnteredValue": {
+            "stringValue": "399 Crowns"
+          },
+          "effectiveValue": {
+            "stringValue": "399 Crowns"
+          }
+        },
+        "Recipe": {
+          "formattedValue": "Baleful Archival Ampul (Level 170+)",
+          "userEnteredValue": {
+            "stringValue": "Baleful Archival Ampul (Level 170+)"
+          },
+          "effectiveValue": {
+            "stringValue": "Baleful Archival Ampul (Level 170+)"
+          }
+        },
+        "Notes": {},
+        "Tier": {},
+        "Vendor Sell Price": {},
+        "Source": {
+          "formattedValue": "https://wiki.wizard101central.com/wiki/Item:Baleful_Archival_Ampul_(Level_170%2B)",
+          "userEnteredValue": {
+            "stringValue": "https://wiki.wizard101central.com/wiki/Item:Baleful_Archival_Ampul_(Level_170%2B)"
+          },
+          "effectiveValue": {
+            "stringValue": "https://wiki.wizard101central.com/wiki/Item:Baleful_Archival_Ampul_(Level_170%2B)"
+          },
+          "hyperlink": "https://wiki.wizard101central.com/wiki/Item:Baleful_Archival_Ampul_(Level_170%2B)"
+        },
+        "Universal Pip Conversion": {
+          "formattedValue": "98",
+          "userEnteredValue": {
+            "numberValue": 98
+          },
+          "effectiveValue": {
+            "numberValue": 98
+          }
+        },
+        "At the start of battle": {},
+        "'+ Mana": {},
+        "Incoming Health": {},
+        "Outgoing Health": {},
+        "Size:": {},
+        "Maximum Copies:": {},
+        "Maximum School Copies:": {},
+        "Sideboard:": {},
+        "Archmastery": {},
+        "School Pip Conversion": {
+          "formattedValue": "Death 98",
+          "userEnteredValue": {
+            "stringValue": "Death 98"
+          },
+          "effectiveValue": {
+            "stringValue": "Death 98"
+          }
+        }
+      },
+      "normalized": {
+        "name": "Baleful Archival Ampul",
+        "level": 170,
+        "slot": "Amulet",
+        "school": "Death",
+        "timestamp": "12/5/2026 14:43:03",
+        "stats": [
+          {
+            "label": "Max Health",
+            "value": 566,
+            "unit": null,
+            "raw": "566"
+          },
+          {
+            "label": "Universal Critical Block Rating",
+            "value": 77,
+            "unit": "rating",
+            "raw": "77"
+          },
+          {
+            "label": "Universal Resistance",
+            "value": 10,
+            "unit": "percent",
+            "raw": "10"
+          },
+          {
+            "label": "Universal Pip Conversion",
+            "value": 98,
+            "unit": "rating",
+            "raw": "98"
+          },
+          {
+            "label": "Death Pip Conversion",
+            "value": 98,
+            "unit": "rating",
+            "raw": "Death 98"
+          }
+        ],
+        "cards": [
+          "Brace",
+          "Spirit Blade"
+        ],
+        "sockets": [
+          {
+            "shape": "Square",
+            "kind": "jewel"
+          },
+          {
+            "shape": "Triangle",
+            "kind": "jewel"
+          }
+        ],
+        "deck": {
+          "maxSpells": null,
+          "maxCopies": null,
+          "schoolCopyLimits": [],
+          "maxTreasureCards": null
+        },
+        "tradeable": "Yes",
+        "auctionable": "No",
+        "drop": "Imogen Nightgrove (Tier 3)",
+        "vendor": "The Forbidden Library Hoard Pack",
+        "purchase": {
+          "amount": 399,
+          "currency": "Crowns",
+          "raw": "399 Crowns"
+        },
+        "sell": null,
+        "recipe": "Baleful Archival Ampul (Level 170+)",
+        "tier": null,
+        "notes": null,
+        "source": "https://wiki.wizard101central.com/wiki/Item:Baleful_Archival_Ampul_(Level_170%2B)",
+        "unknown": {},
+        "unparsed": []
+      },
+      "published": {
+        "id": 1653792,
+        "slot": "Amulet",
+        "sell": 13945,
+        "drop": "Imogen Nightgrove",
+        "stats": [
+          [
+            "Max Health",
+            566
+          ],
+          [
+            "Universal Critical Block Rating",
+            77
+          ],
+          [
+            "Universal Resistance",
+            10,
+            "%"
+          ],
+          [
+            "Universal Pip Conversion",
+            98
+          ],
+          [
+            "Death Pip Conversion",
+            98
+          ]
+        ],
+        "url": "https://wizard404.com/gear/1653792"
+      },
+      "notes": [
+        "Management clarification and published profile confirm separate Universal and Death Pip Conversion 98 each; no deduplication.",
+        "Card names Management-supplied; item-specific published page does not identify these names in readable text; no quantities inferred."
+      ],
+      "disposition": "Reconciled historical identity in place; level minimum 170; no duplicate created"
+    }
+  ],
+  "validation": {
+    "uniqueIds": 1415,
+    "changedRecords": 8,
+    "secondImportNoOp": true,
+    "syntheticParserPassed": true,
+    "publishedNumericFields": 55,
+    "deckProperties": 4,
+    "cards": 9,
+    "sockets": 20,
+    "completePublishedProfilesBefore": 113,
+    "completePublishedProfilesAfter": 121
+  }
+}
