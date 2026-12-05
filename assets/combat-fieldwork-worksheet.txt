@@ -1,0 +1,69 @@
+WIZAPEDIA — COMBAT-01 FIRSTHAND GAMEPLAY EVIDENCE WORKSHEET
+December 4, 2026 | Blank reusable template | No observations pre-entered
+Reference: guides/combat-systems.html#stats
+Do not include account names, credentials or private character records.
+
+SESSION
+Date/time and time zone:
+Client version / platform / region:
+Mode (Standard PvE, Advanced, housing PvP rules, etc.):
+Encounter / target species / school / scaled level:
+Attacker school / level / scaled level:
+Defender school / level / scaled level:
+Screenshots or video filenames:
+Record unknown as unknown, not zero.
+
+PER CAST — copy this block for every attempt
+Case ID / attempt:
+Fixed spell name / path / tier / learned, item, treasure or Fusion:
+Printed base or damage interval / enchant:
+Attacker raw and effective school damage % / flat damage:
+Attacker raw and effective pierce / crit / accuracy:
+Defender raw and effective school resist % / flat resist / block:
+Outgoing / incoming healing and healing reduction:
+Equipment changes; pet and mount; all hanging effects and order:
+Target health before / after; caster health before / after:
+Floating number / actual HP difference:
+Critical / block / fizzle / absorb / overkill / overheal:
+Consumed effects / remaining effects:
+Cheats, scaling, boosts, other confounders:
+Expected predictions and exact input calculations:
+Valid control? Rejection reason if not:
+Evidence filename / timestamp:
+Observed outcome and discrepancy:
+
+PRIORITY SEQUENCE
+1. Piercing P0-P3 baseline and single-defense controls, then P4-P11.
+   Use stable target and fixed attack. Compare shared-pierce and repeated-pierce
+   predictions and flat resistance order. Record effective resist before comparing.
+2. Rounding R0-R4. Hypothetical inputs (base, gear %, blade %):
+   R0 100,25,20; R1 102,25,20; R2 105,11,30; R3 105,30,0; R4 150,7,50.
+   If not available, substitute actual documented fixed inputs and recalculate.
+   Remove other modifiers. Compare final-only vs stage half-up, half-even and
+   floor. Repeat each valid test; do not treat rounded displayed stats as exact.
+3. Healing H0 no bonuses; H1 outgoing only; H2 incoming only; H3 both.
+   Use fixed base heal and sufficient missing HP; no overheal, crit or reduction.
+   Record both displayed heal and HP change. Test crit/reduction separately.
+4. Critical/block/accuracy: keep equipment, level, mode and target constant.
+   Record attempted casts, fizzles, landed hits, criticals and blocks individually.
+   Denominator and sample size: ______; do not infer probabilities from short runs.
+5. Stacking: cast baseline; each charm alone; each pair in both orders;
+   then triple if applicable. Record spell source, enchant and effect consumption.
+6. Fusion: capture both components, card sources, path/tier, hand state/glow,
+   before/after discard, resulting card, eligibility and enchantment. 
+7. Shadow Contract: capture target selection and icon, required effect, duration,
+   caster turn start, payment attempt, DOT/HOT timing, growth and backlash.
+8. Magic Weaving: primary/secondary schools, trainer and NPC location,
+   exact parent quest and objective text, badge requirement/progress,
+   named spell, visible rank prerequisite, training cost, reward and tooltip.
+   Do not associate separately listed trainer blocks by list order alone.
+9. Decks: item identity, total/main/sideboard/school-copy limits, family/path
+   limits, available cards, mode restrictions, starting hand and draw observations.
+
+SESSION SUMMARY
+Valid / invalid trials by case:
+Candidate models compatible with all valid observations:
+Conflicts and unresolved explanations:
+Independent replication required:
+Evidence files supplied:
+No formula certification from a single uncontrolled observation.
