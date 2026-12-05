@@ -1,0 +1,313 @@
+{
+  "format": "Wizapedia Monstrology retired canonical records v1",
+  "date": "2026-12-05",
+  "authority": "Management final inventory adjudication and earlier explicit not-in-Monstrology decisions",
+  "sourceRevision": "9ae86525ce0f261695af347729b4531a42fdeda7",
+  "sourcePath": "guides/monstrology.html",
+  "recordSchema": "Original creature-data.creatures array entries, including full encounter/source evidence, retained verbatim as JSON values. Active listing retirement is not a color-to-school or template equivalence assertion.",
+  "records": [
+    {
+      "id": 277,
+      "disposition": "not included in Monstrology",
+      "retainedComparisonIds": [],
+      "record": [
+        277,
+        "Otomo Grappler",
+        "P",
+        [
+          "P"
+        ],
+        null,
+        [
+          [
+            282,
+            "Otomo Grappler",
+            "P",
+            "Crimson Fields",
+            "<a href=\"https://docs.google.com/spreadsheets/d/1FiM95eJ4KCSByj1A5FzIqDr_7HGdJy91D5-zoFSSGyY/edit#gid=1096593368\">Anima Chambers (March 2026)</a>: Crimson Fields; 5; Balance; P. Alternate-source addition; grouping and present eligibility unverified.",
+            5,
+            5,
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 834,
+      "disposition": "duplicate",
+      "retainedComparisonIds": [
+        860,
+        861
+      ],
+      "record": [
+        834,
+        "Ubear / Uber-Bear",
+        "GL",
+        [
+          "GL"
+        ],
+        null,
+        [
+          [
+            871,
+            "Ubear / Uber-Bear",
+            "GL",
+            "Sweetzburg / Karamelle City",
+            "",
+            16,
+            16,
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 872,
+      "disposition": "incorrect",
+      "retainedComparisonIds": [
+        923
+      ],
+      "record": [
+        872,
+        "Evil Eye - Orange",
+        "GL",
+        [
+          "GL"
+        ],
+        null,
+        [
+          [
+            912,
+            "Evil Eye - Orange",
+            "GL",
+            "Ursai Village – Killawahoo",
+            "",
+            17,
+            17,
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 873,
+      "disposition": "incorrect",
+      "retainedComparisonIds": [
+        923
+      ],
+      "record": [
+        873,
+        "Evil Eye - Yellow",
+        "GL",
+        [
+          "GL"
+        ],
+        null,
+        [
+          [
+            913,
+            "Evil Eye - Yellow",
+            "GL",
+            "Telos",
+            "",
+            17,
+            17,
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 884,
+      "disposition": "incorrect",
+      "retainedComparisonIds": [
+        925
+      ],
+      "record": [
+        884,
+        "Stink Eye - Pink",
+        "GL",
+        [
+          "GL"
+        ],
+        null,
+        [
+          [
+            924,
+            "Stink Eye - Pink",
+            "GL",
+            "Telos",
+            "",
+            17,
+            17,
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 890,
+      "disposition": "incorrect",
+      "retainedComparisonIds": [
+        892
+      ],
+      "record": [
+        890,
+        "Very Evil Eye - Yellow",
+        "GL",
+        [
+          "GL"
+        ],
+        null,
+        [
+          [
+            930,
+            "Very Evil Eye - Yellow",
+            "GL",
+            "Telos",
+            "if bigger than other eye cameras",
+            17,
+            17,
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 891,
+      "disposition": "incorrect",
+      "retainedComparisonIds": [
+        892
+      ],
+      "record": [
+        891,
+        "Very Evil Eye - Black",
+        "GL",
+        [
+          "GL"
+        ],
+        null,
+        [
+          [
+            931,
+            "Very Evil Eye - Black",
+            "GL",
+            "Telos",
+            "if bigger than other eye cameras",
+            17,
+            17,
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 924,
+      "disposition": "incorrect",
+      "retainedComparisonIds": [
+        883
+      ],
+      "record": [
+        924,
+        "Steely Eye",
+        "GL",
+        [
+          "GL"
+        ],
+        null,
+        [
+          [
+            968,
+            "Steely Eye",
+            "GL",
+            "Mandoria",
+            "<a href=\"https://docs.google.com/spreadsheets/d/1FiM95eJ4KCSByj1A5FzIqDr_7HGdJy91D5-zoFSSGyY/edit#gid=868909184\">Anima Chambers (March 2026)</a>: Mandoria; 18; Balance; GL. Alternate-source addition; grouping and present eligibility unverified.",
+            17,
+            17,
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 972,
+      "disposition": "not included in Monstrology",
+      "retainedComparisonIds": [],
+      "record": [
+        972,
+        "Headless Horseman",
+        "U",
+        [
+          "U"
+        ],
+        null,
+        [
+          [
+            1023,
+            "<a href=\"https://www.wizard404.com/mob/1705021\">Headless Horseman</a>",
+            "U",
+            "Howling Lands",
+            "Individual creature record; current database record, not live-tested. <a href=\"https://docs.google.com/spreadsheets/d/1FiM95eJ4KCSByj1A5FzIqDr_7HGdJy91D5-zoFSSGyY/edit#gid=1913467466\">Anima Chambers (March 2026)</a>: Howling Lands; 25 Boss; Death; U. Name, location and extraction code agree with this second source.",
+            21,
+            21,
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 1036,
+      "disposition": "duplicate",
+      "retainedComparisonIds": [
+        233
+      ],
+      "record": [
+        1036,
+        "Cheliceran Crawler",
+        "S",
+        [
+          "S"
+        ],
+        null,
+        [
+          [
+            1116,
+            "Cheliceran Crawler",
+            "S",
+            "Tower of the Helephant",
+            "Dated roster; current eligibility not independently checked.",
+            23,
+            4,
+            ""
+          ]
+        ]
+      ]
+    },
+    {
+      "id": 1043,
+      "disposition": "not included in Monstrology",
+      "retainedComparisonIds": [],
+      "record": [
+        1043,
+        "Volcanis Golem",
+        "C",
+        [
+          "C"
+        ],
+        null,
+        [
+          [
+            1123,
+            "Volcanis Golem",
+            "C",
+            "Tower of the Helephant",
+            "Dated roster; current eligibility not independently checked.",
+            23,
+            4,
+            ""
+          ]
+        ]
+      ]
+    }
+  ]
+}
