@@ -428,12 +428,30 @@
           "status": "published set/slot route; individual live drop not confirmed"
         }
       ],
-      "artwork": [],
+      "artwork": [
+        {
+          "path": "../assets/equipment-management/armor-of-carpathesian-fury-100-male.png",
+          "kind": "appearance-male",
+          "originalFilename": "Armor of Carpathesian Fury Male.png",
+          "provenance": "Management-supplied preview, December 5, 2026; original bytes retained; source not independently established."
+        },
+        {
+          "path": "../assets/equipment-management/armor-of-carpathesian-fury-100-female.png",
+          "kind": "appearance-female",
+          "originalFilename": "Armor of Carpathesian Fury Female.png",
+          "provenance": "Management-supplied preview, December 5, 2026; original bytes retained; source not independently established."
+        }
+      ],
       "sources": [
         {
           "page": "guides/castle-darkmoor-gear.html#all-schools",
           "raw": "Robe | Robes of Malistaire’s Ire | Armor of Carpathesian Fury | Brimstone Gear of Darkmoor",
           "status": "historical"
+        },
+        {
+          "page": "../assets/equipment-management/armor-of-carpathesian-fury-100-statistics.png",
+          "raw": "Management-supplied cropped reference panel, level 100+ Fire robe; 630 health; 7% power pip chance; 10 shadow pip rating; 16% Fire accuracy; 99 Fire critical rating; 18 Fire damage; 11 universal resistance; one gold item-card icon, Shadow Trap card shown (+25% to next Shadow damage spell, 0 pips, 100% accuracy); Tradeable; No Auction; vendor sell price blank; Malistaire the Undying (Shadow) and Shane von Shane (Star) listed. Visible item name omitted by crop; association based on supplied filename plus school, level, slot. Icon interpretations and historical/current status require reconciliation; gold card icons are not verified copy counts. Original filename: Armor of Carpathesian Fury Statistics.png",
+          "status": "Management-supplied statistics screenshot; qualified evidence pending reconciliation"
         }
       ],
       "aliases": [],
@@ -460,12 +478,30 @@
           "status": "published set/slot route; individual live drop not confirmed"
         }
       ],
-      "artwork": [],
+      "artwork": [
+        {
+          "path": "../assets/equipment-management/armor-of-the-cold-hearted-100-male.png",
+          "kind": "appearance-male",
+          "originalFilename": "Armor of the Cold Hearted Male.png",
+          "provenance": "Management-supplied preview, December 5, 2026; original bytes retained; source not independently established."
+        },
+        {
+          "path": "../assets/equipment-management/armor-of-the-cold-hearted-100-female.png",
+          "kind": "appearance-female",
+          "originalFilename": "Armor of the Cold Hearted Female.png",
+          "provenance": "Management-supplied preview, December 5, 2026; original bytes retained; source not independently established."
+        }
+      ],
       "sources": [
         {
           "page": "guides/castle-darkmoor-gear.html#all-schools",
           "raw": "Robe | Armor of the Cold Hearted | Plate of the Bitter Ghost | Darkmoor Armor of Shivers",
           "status": "historical"
+        },
+        {
+          "page": "../assets/equipment-management/armor-of-the-cold-hearted-100-statistics.png",
+          "raw": "Management-supplied cropped reference panel, level 100+ Ice robe; 975 health; 9% power pip chance; 12 shadow pip rating; 12% Ice accuracy; 76 Ice critical rating; 13 Ice damage; 16 universal resistance; two gold item-card icons, Shadow Trap card shown (+25% to next Shadow damage spell, 0 pips, 100% accuracy); Tradeable; No Auction; 2,699 Gold vendor sell price; Malistaire the Undying (Shadow) listed. Visible item name omitted by crop; association based on supplied filename plus school, level, slot. Icon interpretations and historical/current status require reconciliation; gold card icons are not verified copy counts. Original filename: Armor of the Cold Hearted Statistics.png",
+          "status": "Management-supplied statistics screenshot; qualified evidence pending reconciliation"
         }
       ],
       "aliases": [],
