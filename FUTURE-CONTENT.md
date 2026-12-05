@@ -75,6 +75,7 @@ This compact index is part of the authoritative Research Register, not a separat
 | jr | Completed — infrastructure accepted; research deferred | GEAR-04 equipment coverage and set completion | guides/equipment-encyclopedia.html | Management explicitly authorized closure December 4, 2026; all 11 live checks accepted. Supervisor verified Build 466 at 20369c1 and handover abe417d. 1,385 identities; 113 complete numerical profiles; 1,025 current verified fields; 48 partial Vanguard profiles; 12 unresolved Vanguard accessory socket configurations. Research deferred; no new assignment authorized. |
 | website | Proposed / not authorized | ACCESS-01 private access portal |  | Roadmap approved only; evaluate Google Apps Script first when separately authorized. Owner-only access, private configuration and no public exposure of private destinations or records. |
 | jr | Active | COMBAT-01 combat and advanced systems | guides/combat-systems.html | Management authorized December 4, 2026. First 10/10 domain foundations implemented; five official foundations and five partial, zero exhaustive. Continue individual mechanics, mode-specific rules, browser and deployment verification; preserve SPELL-01 hold. |
+| jr | Proposed / not authorized — development deferred | NEWS-01 Automated News & Update Monitoring |  | Following COMBAT-01, subject to explicit Management authorization. Proposed news tab, monitored sources, deduplication, refresh indicators and research alerts; no implementation or paid services authorized. |
 | jr | Proposed / not authorized | DAILY-01 recurring activities and events | guides/daily-housing-rewards.html | Link existing housing rewards; inventory daily assignments, events, currencies and availability. |
 | jr | Proposed / not authorized | WORLD-01 expansion and progression | categories/worlds.html | Reuse existing WORLD assignments; prioritize missing world destinations and Ahmarra. |
 | jr | Proposed / not authorized | ENCOUNTER-01 keys, rematches and gauntlets | categories/farming.html | Index existing strategies, then missing access, tiers and rewards; coordinate gear and spellement evidence. |
@@ -1180,3 +1181,20 @@ Management authorized all five phases December 4; supervisor directed immediate 
 - Published evidence: official player guide (legacy fundamentals), Archmastery update (level 50, gear access, orb conversions and mode differences), Selenopolis (weaving introduction and six choices), rank 4 and 5 notes, 2020/2023 stats historical context, Darkmoor Shadow Pacts and Ahmarra 2026 restrictions. Secondary historical stacking guides explicitly identified. Sources in expandable section notes.
 - Repository readback: 10 distinct topic IDs; zero duplicate IDs, missing local paths or same-page anchors. Actual committed filter script executed in synthetic DOM with 10 topic nodes: initial 10, Feint 1 (stacking), Resources 2 (pips/Archmastery), no-match 0 with empty-state message, reset 10 and index restored. This is not a real-browser test. Theme/layout, mobile, expandable sections and actual external navigation not yet tested; deployment confirmation pending.
 - Next: verify precise combat sequence and current pip exceptions, full current Magic Wheel relationships, all 42 ordered weaving combinations and individual quest/reward inventory, current stats/caps and calculation order, stacking identities, pact/gambit exceptions, deck limits and encounter-specific restrictions. Preserve SPELL-01 firsthand requirements and all previously closed assignments. Direct inspection: [Combat & Advanced Systems](guides/combat-systems.html), [Spells & Cantrips](categories/spells.html), [Management Dashboard](management.html).
+
+
+## NEWS-01 — Automated News & Update Monitoring (proposed; development deferred)
+
+Roadmap registration directed by Supervisor December 4, 2026. Priority: following COMBAT-01, subject to explicit Management authorization. This entry is administrative only and does not authorize development, source retrieval experiments, scheduling or automated monitoring.
+
+Proposed scope:
+- Dedicated News & Updates homepage tab.
+- Automated monitoring of official Wizard101 announcements, patch notes, maintenance notices, events, member benefits and promotions.
+- Approved X (Twitter) accounts: official Wizard101 and KingsIsle, Final Bastion, The Atmoplex and additional Management-approved sources; community websites, Reddit, official forums and YouTube.
+- Configurable monitored source list, publication dates, original source links and concise summaries; duplicate detection and chronological news organization.
+- Distinguish official announcements, community reports, datamining and speculation; identify PC, console and regional updates.
+- Automatic refresh using existing GitHub infrastructure where feasible; last successful refresh and source availability indicators.
+- Management Dashboard research alerts identifying potentially outdated encyclopedia content.
+- Investigate permitted retrieval methods only during separately authorized development; no paid APIs or services without Management approval.
+
+COMBAT-01 remains the primary active development assignment. No NEWS-01 development or automation initiated.
