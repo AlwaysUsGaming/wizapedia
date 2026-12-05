@@ -7996,7 +7996,13 @@
       "sockets": [],
       "cards": [
         {
-          "name": "Mass Death Trap"
+          "name": "Mass Death Trap",
+          "school": "Death",
+          "accuracy": 100,
+          "effect": "Applies a +35% Death damage trap to all enemies",
+          "copies": null,
+          "source": "https://www.wizard404.com/spell/882727909",
+          "status": "published spell effect and gear association; copy count unknown"
         }
       ],
       "acquisition": [
@@ -8038,6 +8044,11 @@
           "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-best-max-death-gear/",
           "raw": "Dragoon's Deadly Helm",
           "status": "historical published build breakdown"
+        },
+        {
+          "page": "https://www.wizard404.com/spell/882727909",
+          "raw": "Dragoon's Deadly Helm",
+          "status": "published spell-to-equipment association"
         }
       ],
       "aliases": [],
@@ -50259,7 +50270,17 @@
         }
       ],
       "sockets": [],
-      "cards": [],
+      "cards": [
+        {
+          "name": "Mass Death Trap",
+          "school": "Death",
+          "accuracy": 100,
+          "effect": "Applies a +35% Death damage trap to all enemies",
+          "copies": null,
+          "source": "https://www.wizard404.com/spell/882727909",
+          "status": "published spell effect and gear association; copy count unknown"
+        }
+      ],
       "acquisition": [
         {
           "method": "Drop",
@@ -50281,6 +50302,13 @@
           "detail": "Individual recipe listed; quantities pending",
           "source": "https://www.wizard404.com/gear/1489333",
           "status": "published individual item reference"
+        },
+        {
+          "method": "Vendor",
+          "location": null,
+          "detail": "One vendor listed; identity unresolved",
+          "source": "https://www.wizard404.com/gear/1489333",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -50294,6 +50322,11 @@
           "page": "https://www.wizard404.com/gear/1489333",
           "raw": "Vanguard's Deadly Helm",
           "status": "individual published item reference"
+        },
+        {
+          "page": "https://www.wizard404.com/spell/882727909",
+          "raw": "Vanguard's Deadly Helm",
+          "status": "published spell-to-equipment association"
         }
       ],
       "aliases": [],
@@ -50318,7 +50351,7 @@
           "omitted": 2,
           "complete": false
         },
-        "properties": "No pins, May Cast or item set bonus. Card details and vendor identity unresolved."
+        "properties": "No pins, May Cast or item set bonus. Mass Death Trap association and effect verified; copies unknown. Resale 52,386 gold; one vendor listed, identity unresolved."
       }
     },
     {
