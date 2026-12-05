@@ -1,0 +1,2401 @@
+{
+  "format": "Wizapedia equipment screenshot evidence v1",
+  "date": "2026-12-05",
+  "source": "Management-supplied original screenshots; original reference publication and live-game accuracy not independently certified",
+  "baseline": "cecd6181ad6014f76e5a48ee307692bfec39a51f",
+  "notes": "Separate family previews and level-specific statistics evidence; no item-card coverage or cross-level appearance equivalence claimed. 2 filename/visible-level conflicts retained. Numeric units not shown explicitly remain null.",
+  "records": [
+    {
+      "kind": "appearance",
+      "familyId": "gear-astute%20hardback%20helmet%7CBalance%7CHat%7C%3F%7C%3F%7C",
+      "filename": "Astute Hardback Helmet Male.png",
+      "path": "assets/equipment-management/astute-helmet-male.png",
+      "sha": "82961b45ab6aa6b730fc58400600012e50256ad3",
+      "gender": "male",
+      "level": null,
+      "status": "qualified family-level preview"
+    },
+    {
+      "kind": "appearance",
+      "familyId": "gear-astute%20hardback%20helmet%7CBalance%7CHat%7C%3F%7C%3F%7C",
+      "filename": "Astute Hardback Helmet Female.png",
+      "path": "assets/equipment-management/astute-helmet-female.png",
+      "sha": "78259a85af18c1d29628ac205acbfc535ddcf18a",
+      "gender": "female",
+      "level": null,
+      "status": "qualified family-level preview"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20hardback%20helmet%7CBalance%7CHat%7C%3F%7C%3F%7C",
+      "filename": "Astute Hardback Helmet 10 Statistics.png",
+      "path": "assets/equipment-management/astute-helmet-10-statistics.png",
+      "sha": "ded9bcd4ee5b680bb30a6d80151002cac273f94a",
+      "filenameLevel": 10,
+      "visibleLevel": 10,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Hat",
+      "identityBasis": "filename plus visible school, slot, level and pack; name cropped",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 48,
+          "unit": null,
+          "raw": "+48 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Accuracy",
+          "value": 3,
+          "unit": "percent",
+          "raw": "+3% Balance Accuracy (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 6,
+          "unit": null,
+          "raw": "+6 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 1,
+          "unit": null,
+          "raw": "+1 Universal Resistance (visible icon/text interpretation)"
+        }
+      ],
+      "card": null,
+      "sockets": [],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "No drop sources known",
+      "recipeNamed": false,
+      "raw": "Original filename: Astute Hardback Helmet 10 Statistics.png. Visible Balance school and Hat icons; Level Required: 10+. Item name omitted from crop; association uses filename and visible slot, school and pack. Bonuses: +48 Max Health (visible icon/text interpretation); +3% Balance Accuracy (visible icon/text interpretation); +6 Balance Damage (visible icon/text interpretation); +1 Universal Resistance (visible icon/text interpretation). No item card section visible; absence not independently established. No socket section visible; absence not independently established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20hardback%20helmet%7CBalance%7CHat%7C%3F%7C%3F%7C",
+      "filename": "Astute Hardback Helmet 40 Statistics.png",
+      "path": "assets/equipment-management/astute-helmet-40-statistics.png",
+      "sha": "a7a3247a2518c70bed5b812aa7d907278bc099ee",
+      "filenameLevel": 40,
+      "visibleLevel": 40,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Hat",
+      "identityBasis": "filename plus visible school, slot, level and pack; name cropped",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 216,
+          "unit": null,
+          "raw": "+216 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Accuracy",
+          "value": 4,
+          "unit": "percent",
+          "raw": "+4% Balance Accuracy (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 10,
+          "unit": null,
+          "raw": "+10 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 4,
+          "unit": null,
+          "raw": "+4 Universal Resistance (visible icon/text interpretation)"
+        }
+      ],
+      "card": {
+        "name": "Unbalance",
+        "pipCost": 2,
+        "accuracy": 100,
+        "effect": "Dispel next Balance spell",
+        "copies": null
+      },
+      "sockets": [],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "No drop sources known",
+      "recipeNamed": false,
+      "raw": "Original filename: Astute Hardback Helmet 40 Statistics.png. Visible Balance school and Hat icons; Level Required: 40+. Item name omitted from crop; association uses filename and visible slot, school and pack. Bonuses: +216 Max Health (visible icon/text interpretation); +4% Balance Accuracy (visible icon/text interpretation); +10 Balance Damage (visible icon/text interpretation); +4 Universal Resistance (visible icon/text interpretation). Item card shown: Unbalance, 2 pips, 100% accuracy, Dispel next Balance spell; displayed card icon not verified copy count. No socket section visible; absence not independently established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20hardback%20helmet%7CBalance%7CHat%7C%3F%7C%3F%7C",
+      "filename": "Astute Hardback Helmet 50 Statistics.png",
+      "path": "assets/equipment-management/astute-helmet-50-statistics.png",
+      "sha": "1f1394a90cb717be64fe28fb5907380a8e08f5ef",
+      "filenameLevel": 50,
+      "visibleLevel": 50,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Hat",
+      "identityBasis": "visible recipe name, school, slot and level",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 249,
+          "unit": null,
+          "raw": "+249 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Accuracy",
+          "value": 4,
+          "unit": "percent",
+          "raw": "+4% Balance Accuracy (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 15,
+          "unit": null,
+          "raw": "+15 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 5,
+          "unit": null,
+          "raw": "+5 Universal Resistance (visible icon/text interpretation)"
+        }
+      ],
+      "card": {
+        "name": "Unbalance",
+        "pipCost": 2,
+        "accuracy": 100,
+        "effect": "Dispel next Balance spell",
+        "copies": null
+      },
+      "sockets": [],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "No drop sources known",
+      "recipeNamed": true,
+      "raw": "Original filename: Astute Hardback Helmet 50 Statistics.png. Visible Balance school and Hat icons; Level Required: 50+. Recipe link names Astute Hardback Helmet (Level 50+). Bonuses: +249 Max Health (visible icon/text interpretation); +4% Balance Accuracy (visible icon/text interpretation); +15 Balance Damage (visible icon/text interpretation); +5 Universal Resistance (visible icon/text interpretation). Item card shown: Unbalance, 2 pips, 100% accuracy, Dispel next Balance spell; displayed card icon not verified copy count. No socket section visible; absence not independently established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20hardback%20helmet%7CBalance%7CHat%7C%3F%7C%3F%7C",
+      "filename": "Astute Hardback Helmet 60 Statistics.png",
+      "path": "assets/equipment-management/astute-helmet-60-statistics.png",
+      "sha": "6276c8201989abd04558b5655557d5f9aa94c392",
+      "filenameLevel": 60,
+      "visibleLevel": 60,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Hat",
+      "identityBasis": "filename plus visible school, slot, level and pack; name cropped",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 281,
+          "unit": null,
+          "raw": "+281 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Accuracy",
+          "value": 4,
+          "unit": "percent",
+          "raw": "+4% Balance Accuracy (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Critical Rating",
+          "value": 56,
+          "unit": null,
+          "raw": "+56 Balance Critical Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Critical Block Rating",
+          "value": 35,
+          "unit": null,
+          "raw": "+35 Universal Critical Block Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 16,
+          "unit": null,
+          "raw": "+16 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 6,
+          "unit": null,
+          "raw": "+6 Universal Resistance (visible icon/text interpretation)"
+        }
+      ],
+      "card": {
+        "name": "Unbalance",
+        "pipCost": 2,
+        "accuracy": 100,
+        "effect": "Dispel next Balance spell",
+        "copies": null
+      },
+      "sockets": [],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "No drop sources known",
+      "recipeNamed": false,
+      "raw": "Original filename: Astute Hardback Helmet 60 Statistics.png. Visible Balance school and Hat icons; Level Required: 60+. Item name omitted from crop; association uses filename and visible slot, school and pack. Bonuses: +281 Max Health (visible icon/text interpretation); +4% Balance Accuracy (visible icon/text interpretation); +56 Balance Critical Rating (visible icon/text interpretation); +35 Universal Critical Block Rating (visible icon/text interpretation); +16 Balance Damage (visible icon/text interpretation); +6 Universal Resistance (visible icon/text interpretation). Item card shown: Unbalance, 2 pips, 100% accuracy, Dispel next Balance spell; displayed card icon not verified copy count. No socket section visible; absence not independently established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20hardback%20helmet%7CBalance%7CHat%7C%3F%7C%3F%7C",
+      "filename": "Astute Hardback Helmet 80 Statistics.png",
+      "path": "assets/equipment-management/astute-helmet-80-statistics.png",
+      "sha": "fe4fe338755a1fa6ebe1433def5ff9c8e6ae0e92",
+      "filenameLevel": 80,
+      "visibleLevel": 80,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Hat",
+      "identityBasis": "filename plus visible school, slot, level and pack; name cropped",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 389,
+          "unit": null,
+          "raw": "+389 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Accuracy",
+          "value": 5,
+          "unit": "percent",
+          "raw": "+5% Balance Accuracy (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Critical Rating",
+          "value": 82,
+          "unit": null,
+          "raw": "+82 Balance Critical Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Critical Block Rating",
+          "value": 51,
+          "unit": null,
+          "raw": "+51 Universal Critical Block Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 18,
+          "unit": null,
+          "raw": "+18 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 8,
+          "unit": null,
+          "raw": "+8 Universal Resistance (visible icon/text interpretation)"
+        }
+      ],
+      "card": {
+        "name": "Unbalance",
+        "pipCost": 2,
+        "accuracy": 100,
+        "effect": "Dispel next Balance spell",
+        "copies": null
+      },
+      "sockets": [],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "No drop sources known",
+      "recipeNamed": false,
+      "raw": "Original filename: Astute Hardback Helmet 80 Statistics.png. Visible Balance school and Hat icons; Level Required: 80+. Item name omitted from crop; association uses filename and visible slot, school and pack. Bonuses: +389 Max Health (visible icon/text interpretation); +5% Balance Accuracy (visible icon/text interpretation); +82 Balance Critical Rating (visible icon/text interpretation); +51 Universal Critical Block Rating (visible icon/text interpretation); +18 Balance Damage (visible icon/text interpretation); +8 Universal Resistance (visible icon/text interpretation). Item card shown: Unbalance, 2 pips, 100% accuracy, Dispel next Balance spell; displayed card icon not verified copy count. No socket section visible; absence not independently established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20hardback%20helmet%7CBalance%7CHat%7C%3F%7C%3F%7C",
+      "filename": "Astute Hardback Helmet 100 Statistics.png",
+      "path": "assets/equipment-management/astute-helmet-100-statistics.png",
+      "sha": "ad75e353b9698c42433ccc5e9db7d8e0b82f560a",
+      "filenameLevel": 100,
+      "visibleLevel": 100,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Hat",
+      "identityBasis": "visible recipe name, school, slot and level",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 497,
+          "unit": null,
+          "raw": "+497 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Accuracy",
+          "value": 6,
+          "unit": "percent",
+          "raw": "+6% Balance Accuracy (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Critical Rating",
+          "value": 116,
+          "unit": null,
+          "raw": "+116 Balance Critical Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Critical Block Rating",
+          "value": 65,
+          "unit": null,
+          "raw": "+65 Universal Critical Block Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 19,
+          "unit": null,
+          "raw": "+19 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 11,
+          "unit": null,
+          "raw": "+11 Universal Resistance (visible icon/text interpretation)"
+        }
+      ],
+      "card": {
+        "name": "Unbalance",
+        "pipCost": 2,
+        "accuracy": 100,
+        "effect": "Dispel next Balance spell",
+        "copies": null
+      },
+      "sockets": [],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "No drop sources known",
+      "recipeNamed": true,
+      "raw": "Original filename: Astute Hardback Helmet 100 Statistics.png. Visible Balance school and Hat icons; Level Required: 100+. Recipe link names Astute Hardback Helmet (Level 100+). Bonuses: +497 Max Health (visible icon/text interpretation); +6% Balance Accuracy (visible icon/text interpretation); +116 Balance Critical Rating (visible icon/text interpretation); +65 Universal Critical Block Rating (visible icon/text interpretation); +19 Balance Damage (visible icon/text interpretation); +11 Universal Resistance (visible icon/text interpretation). Item card shown: Unbalance, 2 pips, 100% accuracy, Dispel next Balance spell; displayed card icon not verified copy count. No socket section visible; absence not independently established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20hardback%20helmet%7CBalance%7CHat%7C%3F%7C%3F%7C",
+      "filename": "Astute Hardback Helmet 120 Statistics.png",
+      "path": "assets/equipment-management/astute-helmet-120-statistics.png",
+      "sha": "82c1b85a4a99d79efaa86c1d02227e239fedf632",
+      "filenameLevel": 120,
+      "visibleLevel": 120,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Hat",
+      "identityBasis": "filename plus visible school, slot, level and pack; name cropped",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 669,
+          "unit": null,
+          "raw": "+669 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Power Pip Chance",
+          "value": 7,
+          "unit": "percent",
+          "raw": "+7% Power Pip Chance (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Accuracy",
+          "value": 6,
+          "unit": "percent",
+          "raw": "+6% Balance Accuracy (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Critical Rating",
+          "value": 119,
+          "unit": null,
+          "raw": "+119 Balance Critical Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Critical Block Rating",
+          "value": 73,
+          "unit": null,
+          "raw": "+73 Universal Critical Block Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 23,
+          "unit": null,
+          "raw": "+23 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 11,
+          "unit": null,
+          "raw": "+11 Universal Resistance (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Pierce",
+          "value": 4,
+          "unit": null,
+          "raw": "+4 Balance Pierce (visible icon/text interpretation)"
+        }
+      ],
+      "card": {
+        "name": "Unbalance",
+        "pipCost": 2,
+        "accuracy": 100,
+        "effect": "Dispel next Balance spell",
+        "copies": null
+      },
+      "sockets": [
+        "Shield",
+        "Sword",
+        "Sword"
+      ],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "No drop sources known",
+      "recipeNamed": false,
+      "raw": "Original filename: Astute Hardback Helmet 120 Statistics.png. Visible Balance school and Hat icons; Level Required: 120+. Item name omitted from crop; association uses filename and visible slot, school and pack. Bonuses: +669 Max Health (visible icon/text interpretation); +7% Power Pip Chance (visible icon/text interpretation); +6% Balance Accuracy (visible icon/text interpretation); +119 Balance Critical Rating (visible icon/text interpretation); +73 Universal Critical Block Rating (visible icon/text interpretation); +23 Balance Damage (visible icon/text interpretation); +11 Universal Resistance (visible icon/text interpretation); +4 Balance Pierce (visible icon/text interpretation). Item card shown: Unbalance, 2 pips, 100% accuracy, Dispel next Balance spell; displayed card icon not verified copy count. Sockets shown: Shield, Sword, Sword; lock status not established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20hardback%20helmet%7CBalance%7CHat%7C%3F%7C%3F%7C",
+      "filename": "Astute Hardback Helmet 150 Statistics.png",
+      "path": "assets/equipment-management/astute-helmet-150-statistics.png",
+      "sha": "fe4bcccd72ce4b57bfda849af1e3085a8ec4b1cd",
+      "filenameLevel": 150,
+      "visibleLevel": 150,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Hat",
+      "identityBasis": "filename plus visible school, slot, level and pack; name cropped",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 927,
+          "unit": null,
+          "raw": "+927 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Power Pip Chance",
+          "value": 8,
+          "unit": "percent",
+          "raw": "+8% Power Pip Chance (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Accuracy",
+          "value": 6,
+          "unit": "percent",
+          "raw": "+6% Balance Accuracy (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Critical Rating",
+          "value": 140,
+          "unit": null,
+          "raw": "+140 Balance Critical Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Critical Block Rating",
+          "value": 90,
+          "unit": null,
+          "raw": "+90 Universal Critical Block Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 28,
+          "unit": null,
+          "raw": "+28 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 12,
+          "unit": null,
+          "raw": "+12 Universal Resistance (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Pierce",
+          "value": 6,
+          "unit": null,
+          "raw": "+6 Balance Pierce (visible icon/text interpretation)"
+        }
+      ],
+      "card": {
+        "name": "Unbalance",
+        "pipCost": 2,
+        "accuracy": 100,
+        "effect": "Dispel next Balance spell",
+        "copies": null
+      },
+      "sockets": [
+        "Shield",
+        "Sword",
+        "Sword"
+      ],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "No drop sources known",
+      "recipeNamed": false,
+      "raw": "Original filename: Astute Hardback Helmet 150 Statistics.png. Visible Balance school and Hat icons; Level Required: 150+. Item name omitted from crop; association uses filename and visible slot, school and pack. Bonuses: +927 Max Health (visible icon/text interpretation); +8% Power Pip Chance (visible icon/text interpretation); +6% Balance Accuracy (visible icon/text interpretation); +140 Balance Critical Rating (visible icon/text interpretation); +90 Universal Critical Block Rating (visible icon/text interpretation); +28 Balance Damage (visible icon/text interpretation); +12 Universal Resistance (visible icon/text interpretation); +6 Balance Pierce (visible icon/text interpretation). Item card shown: Unbalance, 2 pips, 100% accuracy, Dispel next Balance spell; displayed card icon not verified copy count. Sockets shown: Shield, Sword, Sword; lock status not established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20hardback%20helmet%7CBalance%7CHat%7C%3F%7C%3F%7C",
+      "filename": "Astute Hardback Helmet 160 Statistics.png",
+      "path": "assets/equipment-management/astute-helmet-160-statistics.png",
+      "sha": "2870de4f7e6192de22f606dbfa867c79576e2380",
+      "filenameLevel": 160,
+      "visibleLevel": 160,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Hat",
+      "identityBasis": "filename plus visible school, slot, level and pack; name cropped",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 1015,
+          "unit": null,
+          "raw": "+1015 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Power Pip Chance",
+          "value": 8,
+          "unit": "percent",
+          "raw": "+8% Power Pip Chance (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Accuracy",
+          "value": 6,
+          "unit": "percent",
+          "raw": "+6% Balance Accuracy (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Critical Rating",
+          "value": 149,
+          "unit": null,
+          "raw": "+149 Balance Critical Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Critical Block Rating",
+          "value": 97,
+          "unit": null,
+          "raw": "+97 Universal Critical Block Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 30,
+          "unit": null,
+          "raw": "+30 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 12,
+          "unit": null,
+          "raw": "+12 Universal Resistance (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Pierce",
+          "value": 6,
+          "unit": null,
+          "raw": "+6 Balance Pierce (visible icon/text interpretation)"
+        }
+      ],
+      "card": {
+        "name": "Unbalance",
+        "pipCost": 2,
+        "accuracy": 100,
+        "effect": "Dispel next Balance spell",
+        "copies": null
+      },
+      "sockets": [
+        "Shield",
+        "Sword",
+        "Sword"
+      ],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "No drop sources known",
+      "recipeNamed": false,
+      "raw": "Original filename: Astute Hardback Helmet 160 Statistics.png. Visible Balance school and Hat icons; Level Required: 160+. Item name omitted from crop; association uses filename and visible slot, school and pack. Bonuses: +1015 Max Health (visible icon/text interpretation); +8% Power Pip Chance (visible icon/text interpretation); +6% Balance Accuracy (visible icon/text interpretation); +149 Balance Critical Rating (visible icon/text interpretation); +97 Universal Critical Block Rating (visible icon/text interpretation); +30 Balance Damage (visible icon/text interpretation); +12 Universal Resistance (visible icon/text interpretation); +6 Balance Pierce (visible icon/text interpretation). Item card shown: Unbalance, 2 pips, 100% accuracy, Dispel next Balance spell; displayed card icon not verified copy count. Sockets shown: Shield, Sword, Sword; lock status not established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20hardback%20helmet%7CBalance%7CHat%7C%3F%7C%3F%7C",
+      "filename": "Astute Hardback Helmet 170 Statistics.png",
+      "path": "assets/equipment-management/astute-helmet-170-statistics.png",
+      "sha": "ccfae688db776493f2d396eb9fe9a74a1b1209fb",
+      "filenameLevel": 170,
+      "visibleLevel": 170,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Hat",
+      "identityBasis": "visible recipe name, school, slot and level",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 1092,
+          "unit": null,
+          "raw": "+1092 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Power Pip Chance",
+          "value": 8,
+          "unit": "percent",
+          "raw": "+8% Power Pip Chance (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Accuracy",
+          "value": 6,
+          "unit": "percent",
+          "raw": "+6% Balance Accuracy (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Critical Rating",
+          "value": 161,
+          "unit": null,
+          "raw": "+161 Balance Critical Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Critical Block Rating",
+          "value": 109,
+          "unit": null,
+          "raw": "+109 Universal Critical Block Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 31,
+          "unit": null,
+          "raw": "+31 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 13,
+          "unit": null,
+          "raw": "+13 Universal Resistance (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Pierce",
+          "value": 7,
+          "unit": null,
+          "raw": "+7 Balance Pierce (visible icon/text interpretation)"
+        }
+      ],
+      "card": {
+        "name": "Unbalance",
+        "pipCost": 2,
+        "accuracy": 100,
+        "effect": "Dispel next Balance spell",
+        "copies": null
+      },
+      "sockets": [
+        "Shield",
+        "Sword",
+        "Sword"
+      ],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "Bodleian Harrow (Tier 3)",
+      "recipeNamed": true,
+      "raw": "Original filename: Astute Hardback Helmet 170 Statistics.png. Visible Balance school and Hat icons; Level Required: 170+. Recipe link names Astute Hardback Helmet (Level 170+). Bonuses: +1092 Max Health (visible icon/text interpretation); +8% Power Pip Chance (visible icon/text interpretation); +6% Balance Accuracy (visible icon/text interpretation); +161 Balance Critical Rating (visible icon/text interpretation); +109 Universal Critical Block Rating (visible icon/text interpretation); +31 Balance Damage (visible icon/text interpretation); +13 Universal Resistance (visible icon/text interpretation); +7 Balance Pierce (visible icon/text interpretation). Item card shown: Unbalance, 2 pips, 100% accuracy, Dispel next Balance spell; displayed card icon not verified copy count. Sockets shown: Shield, Sword, Sword; lock status not established. Tradeable; No Auction. Dropped By: Bodleian Harrow (Tier 3). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    },
+    {
+      "kind": "appearance",
+      "familyId": "gear-astute%20plot%20armor%7CBalance%7CRobe%7C%3F%7C%3F%7C",
+      "filename": "Astute Plot Armor Male.png",
+      "path": "assets/equipment-management/astute-armor-male.png",
+      "sha": "b446448500389323a9e24914afdcc16658c1e62a",
+      "gender": "male",
+      "level": null,
+      "status": "qualified family-level preview"
+    },
+    {
+      "kind": "appearance",
+      "familyId": "gear-astute%20plot%20armor%7CBalance%7CRobe%7C%3F%7C%3F%7C",
+      "filename": "Astute Plot Armor Female.png",
+      "path": "assets/equipment-management/astute-armor-female.png",
+      "sha": "bb7f7b009c933dd09cee75a8f80c5a3f43d5339c",
+      "gender": "female",
+      "level": null,
+      "status": "qualified family-level preview"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20plot%20armor%7CBalance%7CRobe%7C%3F%7C%3F%7C",
+      "filename": "Astute Plot Armor 10 Statistics.png",
+      "path": "assets/equipment-management/astute-armor-10-statistics.png",
+      "sha": "f15c8950782b890e34239740051b787c657e753a",
+      "filenameLevel": 10,
+      "visibleLevel": 10,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Robe",
+      "identityBasis": "filename plus visible school, slot, level and pack; name cropped",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 58,
+          "unit": null,
+          "raw": "+58 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Accuracy",
+          "value": 3,
+          "unit": "percent",
+          "raw": "+3% Balance Accuracy (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 1,
+          "unit": null,
+          "raw": "+1 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 2,
+          "unit": null,
+          "raw": "+2 Universal Resistance (visible icon/text interpretation)"
+        }
+      ],
+      "card": null,
+      "sockets": [],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "No drop sources known",
+      "recipeNamed": false,
+      "raw": "Original filename: Astute Plot Armor 10 Statistics.png. Visible Balance school and Robe icons; Level Required: 10+. Item name omitted from crop; association uses filename and visible slot, school and pack. Bonuses: +58 Max Health (visible icon/text interpretation); +3% Balance Accuracy (visible icon/text interpretation); +1 Balance Damage (visible icon/text interpretation); +2 Universal Resistance (visible icon/text interpretation). No item card section visible; absence not independently established. No socket section visible; absence not independently established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20plot%20armor%7CBalance%7CRobe%7C%3F%7C%3F%7C",
+      "filename": "Astute Plot Armor 20 Statistics.png",
+      "path": "assets/equipment-management/astute-armor-20-statistics.png",
+      "sha": "bb3eb8d02d163b53b5a59318fac722dc2359cf7f",
+      "filenameLevel": 20,
+      "visibleLevel": 20,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Robe",
+      "identityBasis": "filename plus visible school, slot, level and pack; name cropped",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 116,
+          "unit": null,
+          "raw": "+116 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Accuracy",
+          "value": 3,
+          "unit": "percent",
+          "raw": "+3% Balance Accuracy (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 6,
+          "unit": null,
+          "raw": "+6 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 2,
+          "unit": null,
+          "raw": "+2 Universal Resistance (visible icon/text interpretation)"
+        }
+      ],
+      "card": null,
+      "sockets": [],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "No drop sources known",
+      "recipeNamed": false,
+      "raw": "Original filename: Astute Plot Armor 20 Statistics.png. Visible Balance school and Robe icons; Level Required: 20+. Item name omitted from crop; association uses filename and visible slot, school and pack. Bonuses: +116 Max Health (visible icon/text interpretation); +3% Balance Accuracy (visible icon/text interpretation); +6 Balance Damage (visible icon/text interpretation); +2 Universal Resistance (visible icon/text interpretation). No item card section visible; absence not independently established. No socket section visible; absence not independently established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20plot%20armor%7CBalance%7CRobe%7C%3F%7C%3F%7C",
+      "filename": "Astute Plot Armor 30 Statistics.png",
+      "path": "assets/equipment-management/astute-armor-30-statistics.png",
+      "sha": "b7b691df3a574f8d8c4aeeb9225da9df8cacc75c",
+      "filenameLevel": 30,
+      "visibleLevel": 30,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Robe",
+      "identityBasis": "filename plus visible school, slot, level and pack; name cropped",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 231,
+          "unit": null,
+          "raw": "+231 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Accuracy",
+          "value": 4,
+          "unit": "percent",
+          "raw": "+4% Balance Accuracy (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 9,
+          "unit": null,
+          "raw": "+9 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 2,
+          "unit": null,
+          "raw": "+2 Universal Resistance (visible icon/text interpretation)"
+        }
+      ],
+      "card": {
+        "name": "Elemental Defuse",
+        "pipCost": 5,
+        "accuracy": 100,
+        "effect": "Dispel next Fire, Ice and Storm spells",
+        "copies": null
+      },
+      "sockets": [],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "No drop sources known",
+      "recipeNamed": false,
+      "raw": "Original filename: Astute Plot Armor 30 Statistics.png. Visible Balance school and Robe icons; Level Required: 30+. Item name omitted from crop; association uses filename and visible slot, school and pack. Bonuses: +231 Max Health (visible icon/text interpretation); +4% Balance Accuracy (visible icon/text interpretation); +9 Balance Damage (visible icon/text interpretation); +2 Universal Resistance (visible icon/text interpretation). Item card shown: Elemental Defuse, 5 pips, 100% accuracy, Dispel next Fire, Ice and Storm spells; displayed card icon not verified copy count. No socket section visible; absence not independently established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20plot%20armor%7CBalance%7CRobe%7C%3F%7C%3F%7C",
+      "filename": "Astute Plot Armor 60 Statistics.png",
+      "path": "assets/equipment-management/astute-armor-60-statistics.png",
+      "sha": "fdf0f38351e888e055e59472b5ef7f3a830e944f",
+      "filenameLevel": 60,
+      "visibleLevel": 60,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Robe",
+      "identityBasis": "filename plus visible school, slot, level and pack; name cropped",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 326,
+          "unit": null,
+          "raw": "+326 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Power Pip Chance",
+          "value": 8,
+          "unit": "percent",
+          "raw": "+8% Power Pip Chance (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Critical Rating",
+          "value": 31,
+          "unit": null,
+          "raw": "+31 Balance Critical Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Critical Block Rating",
+          "value": 46,
+          "unit": null,
+          "raw": "+46 Universal Critical Block Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 19,
+          "unit": null,
+          "raw": "+19 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 8,
+          "unit": null,
+          "raw": "+8 Universal Resistance (visible icon/text interpretation)"
+        }
+      ],
+      "card": {
+        "name": "Elemental Defuse",
+        "pipCost": 5,
+        "accuracy": 100,
+        "effect": "Dispel next Fire, Ice and Storm spells",
+        "copies": null
+      },
+      "sockets": [],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "No drop sources known",
+      "recipeNamed": false,
+      "raw": "Original filename: Astute Plot Armor 60 Statistics.png. Visible Balance school and Robe icons; Level Required: 60+. Item name omitted from crop; association uses filename and visible slot, school and pack. Bonuses: +326 Max Health (visible icon/text interpretation); +8% Power Pip Chance (visible icon/text interpretation); +31 Balance Critical Rating (visible icon/text interpretation); +46 Universal Critical Block Rating (visible icon/text interpretation); +19 Balance Damage (visible icon/text interpretation); +8 Universal Resistance (visible icon/text interpretation). Item card shown: Elemental Defuse, 5 pips, 100% accuracy, Dispel next Fire, Ice and Storm spells; displayed card icon not verified copy count. No socket section visible; absence not independently established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown.  Two distinct robe panels state level 60+ with different values; unresolved; do not treat either as definitive current profile.",
+      "status": "level-consistent, conflicting other panel"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20plot%20armor%7CBalance%7CRobe%7C%3F%7C%3F%7C",
+      "filename": "Astute Plot Armor 80 Statistics.png",
+      "path": "assets/equipment-management/astute-armor-80-statistics.png",
+      "sha": "344a52c2033bd7f36c5dbe6f243dcb5d0dadd024",
+      "filenameLevel": 80,
+      "visibleLevel": 60,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Robe",
+      "identityBasis": "filename plus visible school, slot, level and pack; name cropped",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 412,
+          "unit": null,
+          "raw": "+412 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Power Pip Chance",
+          "value": 8,
+          "unit": "percent",
+          "raw": "+8% Power Pip Chance (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Critical Rating",
+          "value": 45,
+          "unit": null,
+          "raw": "+45 Balance Critical Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Critical Block Rating",
+          "value": 68,
+          "unit": null,
+          "raw": "+68 Universal Critical Block Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 21,
+          "unit": null,
+          "raw": "+21 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 10,
+          "unit": null,
+          "raw": "+10 Universal Resistance (visible icon/text interpretation)"
+        }
+      ],
+      "card": {
+        "name": "Elemental Defuse",
+        "pipCost": 5,
+        "accuracy": 100,
+        "effect": "Dispel next Fire, Ice and Storm spells",
+        "copies": null
+      },
+      "sockets": [],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "No drop sources known",
+      "recipeNamed": false,
+      "raw": "Original filename: Astute Plot Armor 80 Statistics.png. Visible Balance school and Robe icons; Level Required: 60+. Item name omitted from crop; association uses filename and visible slot, school and pack. Bonuses: +412 Max Health (visible icon/text interpretation); +8% Power Pip Chance (visible icon/text interpretation); +45 Balance Critical Rating (visible icon/text interpretation); +68 Universal Critical Block Rating (visible icon/text interpretation); +21 Balance Damage (visible icon/text interpretation); +10 Universal Resistance (visible icon/text interpretation). Item card shown: Elemental Defuse, 5 pips, 100% accuracy, Dispel next Fire, Ice and Storm spells; displayed card icon not verified copy count. No socket section visible; absence not independently established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown. CONFLICT: filename 80, screenshot 60+; do not use as filename-level profile. Two distinct robe panels state level 60+ with different values; unresolved; do not treat either as definitive current profile.",
+      "status": "filename/visible-level conflict"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20plot%20armor%7CBalance%7CRobe%7C%3F%7C%3F%7C",
+      "filename": "Astute Plot Armor 90 Statistics.png",
+      "path": "assets/equipment-management/astute-armor-90-statistics.png",
+      "sha": "73fe97fc38904f3f9212444e813ee756393b63be",
+      "filenameLevel": 90,
+      "visibleLevel": 90,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Robe",
+      "identityBasis": "filename plus visible school, slot, level and pack; name cropped",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 456,
+          "unit": null,
+          "raw": "+456 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Power Pip Chance",
+          "value": 8,
+          "unit": "percent",
+          "raw": "+8% Power Pip Chance (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Critical Rating",
+          "value": 59,
+          "unit": null,
+          "raw": "+59 Balance Critical Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Critical Block Rating",
+          "value": 80,
+          "unit": null,
+          "raw": "+80 Universal Critical Block Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 21,
+          "unit": null,
+          "raw": "+21 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 12,
+          "unit": null,
+          "raw": "+12 Universal Resistance (visible icon/text interpretation)"
+        }
+      ],
+      "card": {
+        "name": "Elemental Defuse",
+        "pipCost": 5,
+        "accuracy": 100,
+        "effect": "Dispel next Fire, Ice and Storm spells",
+        "copies": null
+      },
+      "sockets": [],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": 1609,
+      "dropText": "No drop sources known",
+      "recipeNamed": false,
+      "raw": "Original filename: Astute Plot Armor 90 Statistics.png. Visible Balance school and Robe icons; Level Required: 90+. Item name omitted from crop; association uses filename and visible slot, school and pack. Bonuses: +456 Max Health (visible icon/text interpretation); +8% Power Pip Chance (visible icon/text interpretation); +59 Balance Critical Rating (visible icon/text interpretation); +80 Universal Critical Block Rating (visible icon/text interpretation); +21 Balance Damage (visible icon/text interpretation); +12 Universal Resistance (visible icon/text interpretation). Item card shown: Elemental Defuse, 5 pips, 100% accuracy, Dispel next Fire, Ice and Storm spells; displayed card icon not verified copy count. No socket section visible; absence not independently established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price: 1609 Gold.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20plot%20armor%7CBalance%7CRobe%7C%3F%7C%3F%7C",
+      "filename": "Astute Plot Armor 100 Statistics.png",
+      "path": "assets/equipment-management/astute-armor-100-statistics.png",
+      "sha": "584f2ed78f876f86252f5200fff5b3fe7b7b5888",
+      "filenameLevel": 100,
+      "visibleLevel": 100,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Robe",
+      "identityBasis": "visible recipe name, school, slot and level",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 499,
+          "unit": null,
+          "raw": "+499 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Power Pip Chance",
+          "value": 9,
+          "unit": "percent",
+          "raw": "+9% Power Pip Chance (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Critical Rating",
+          "value": 68,
+          "unit": null,
+          "raw": "+68 Balance Critical Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Critical Block Rating",
+          "value": 85,
+          "unit": null,
+          "raw": "+85 Universal Critical Block Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 22,
+          "unit": null,
+          "raw": "+22 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 13,
+          "unit": null,
+          "raw": "+13 Universal Resistance (visible icon/text interpretation)"
+        }
+      ],
+      "card": {
+        "name": "Elemental Defuse",
+        "pipCost": 5,
+        "accuracy": 100,
+        "effect": "Dispel next Fire, Ice and Storm spells",
+        "copies": null
+      },
+      "sockets": [],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "No drop sources known",
+      "recipeNamed": true,
+      "raw": "Original filename: Astute Plot Armor 100 Statistics.png. Visible Balance school and Robe icons; Level Required: 100+. Recipe link names Astute Plot Armor (Level 100+). Bonuses: +499 Max Health (visible icon/text interpretation); +9% Power Pip Chance (visible icon/text interpretation); +68 Balance Critical Rating (visible icon/text interpretation); +85 Universal Critical Block Rating (visible icon/text interpretation); +22 Balance Damage (visible icon/text interpretation); +13 Universal Resistance (visible icon/text interpretation). Item card shown: Elemental Defuse, 5 pips, 100% accuracy, Dispel next Fire, Ice and Storm spells; displayed card icon not verified copy count. No socket section visible; absence not independently established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20plot%20armor%7CBalance%7CRobe%7C%3F%7C%3F%7C",
+      "filename": "Astute Plot Armor 110 Statistics.png",
+      "path": "assets/equipment-management/astute-armor-110-statistics.png",
+      "sha": "d724e8248daaf0a0cb23fe548097606deeaf9fce",
+      "filenameLevel": 110,
+      "visibleLevel": 110,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Robe",
+      "identityBasis": "filename plus visible school, slot, level and pack; name cropped",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 669,
+          "unit": null,
+          "raw": "+669 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Power Pip Chance",
+          "value": 9,
+          "unit": "percent",
+          "raw": "+9% Power Pip Chance (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Accuracy",
+          "value": 5,
+          "unit": "percent",
+          "raw": "+5% Balance Accuracy (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Critical Rating",
+          "value": 70,
+          "unit": null,
+          "raw": "+70 Balance Critical Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Critical Block Rating",
+          "value": 93,
+          "unit": null,
+          "raw": "+93 Universal Critical Block Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 23,
+          "unit": null,
+          "raw": "+23 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 13,
+          "unit": null,
+          "raw": "+13 Universal Resistance (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Pierce",
+          "value": 4,
+          "unit": null,
+          "raw": "+4 Balance Pierce (visible icon/text interpretation)"
+        }
+      ],
+      "card": {
+        "name": "Elemental Defuse",
+        "pipCost": 5,
+        "accuracy": 100,
+        "effect": "Dispel next Fire, Ice and Storm spells",
+        "copies": null
+      },
+      "sockets": [
+        "Sword",
+        "Power",
+        "Sword"
+      ],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "No drop sources known",
+      "recipeNamed": false,
+      "raw": "Original filename: Astute Plot Armor 110 Statistics.png. Visible Balance school and Robe icons; Level Required: 110+. Item name omitted from crop; association uses filename and visible slot, school and pack. Bonuses: +669 Max Health (visible icon/text interpretation); +9% Power Pip Chance (visible icon/text interpretation); +5% Balance Accuracy (visible icon/text interpretation); +70 Balance Critical Rating (visible icon/text interpretation); +93 Universal Critical Block Rating (visible icon/text interpretation); +23 Balance Damage (visible icon/text interpretation); +13 Universal Resistance (visible icon/text interpretation); +4 Balance Pierce (visible icon/text interpretation). Item card shown: Elemental Defuse, 5 pips, 100% accuracy, Dispel next Fire, Ice and Storm spells; displayed card icon not verified copy count. Sockets shown: Sword, Power, Sword; lock status not established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20plot%20armor%7CBalance%7CRobe%7C%3F%7C%3F%7C",
+      "filename": "Astute Plot Armor 140 Statistics.png",
+      "path": "assets/equipment-management/astute-armor-140-statistics.png",
+      "sha": "6992d4c41cda4bcbd2a6321c66a9bcf042227af0",
+      "filenameLevel": 140,
+      "visibleLevel": 140,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Robe",
+      "identityBasis": "filename plus visible school, slot, level and pack; name cropped",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 1180,
+          "unit": null,
+          "raw": "+1180 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Power Pip Chance",
+          "value": 10,
+          "unit": "percent",
+          "raw": "+10% Power Pip Chance (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Accuracy",
+          "value": 5,
+          "unit": "percent",
+          "raw": "+5% Balance Accuracy (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Critical Rating",
+          "value": 84,
+          "unit": null,
+          "raw": "+84 Balance Critical Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Critical Block Rating",
+          "value": 114,
+          "unit": null,
+          "raw": "+114 Universal Critical Block Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 26,
+          "unit": null,
+          "raw": "+26 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 17,
+          "unit": null,
+          "raw": "+17 Universal Resistance (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Pierce",
+          "value": 4,
+          "unit": null,
+          "raw": "+4 Balance Pierce (visible icon/text interpretation)"
+        }
+      ],
+      "card": {
+        "name": "Elemental Defuse",
+        "pipCost": 5,
+        "accuracy": 100,
+        "effect": "Dispel next Fire, Ice and Storm spells",
+        "copies": null
+      },
+      "sockets": [
+        "Sword",
+        "Power",
+        "Sword"
+      ],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": true,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": 1743,
+      "dropText": "No drop sources known",
+      "recipeNamed": false,
+      "raw": "Original filename: Astute Plot Armor 140 Statistics.png. Visible Balance school and Robe icons; Level Required: 140+. Item name omitted from crop; association uses filename and visible slot, school and pack. Bonuses: +1180 Max Health (visible icon/text interpretation); +10% Power Pip Chance (visible icon/text interpretation); +5% Balance Accuracy (visible icon/text interpretation); +84 Balance Critical Rating (visible icon/text interpretation); +114 Universal Critical Block Rating (visible icon/text interpretation); +26 Balance Damage (visible icon/text interpretation); +17 Universal Resistance (visible icon/text interpretation); +4 Balance Pierce (visible icon/text interpretation). Item card shown: Elemental Defuse, 5 pips, 100% accuracy, Dispel next Fire, Ice and Storm spells; displayed card icon not verified copy count. Sockets shown: Sword, Power, Sword; lock status not established. Tradeable; No Auction; No Dyes. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price: 1743 Gold.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20plot%20armor%7CBalance%7CRobe%7C%3F%7C%3F%7C",
+      "filename": "Astute Plot Armor 150 Statistics.png",
+      "path": "assets/equipment-management/astute-armor-150-statistics.png",
+      "sha": "683e75310c7a41e7ce1dcfb8a0a6d968d6e9e27a",
+      "filenameLevel": 150,
+      "visibleLevel": 150,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Robe",
+      "identityBasis": "filename plus visible school, slot, level and pack; name cropped",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 1350,
+          "unit": null,
+          "raw": "+1350 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Power Pip Chance",
+          "value": 10,
+          "unit": "percent",
+          "raw": "+10% Power Pip Chance (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Accuracy",
+          "value": 5,
+          "unit": "percent",
+          "raw": "+5% Balance Accuracy (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Critical Rating",
+          "value": 86,
+          "unit": null,
+          "raw": "+86 Balance Critical Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Critical Block Rating",
+          "value": 117,
+          "unit": null,
+          "raw": "+117 Universal Critical Block Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 27,
+          "unit": null,
+          "raw": "+27 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 18,
+          "unit": null,
+          "raw": "+18 Universal Resistance (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Pierce",
+          "value": 4,
+          "unit": null,
+          "raw": "+4 Balance Pierce (visible icon/text interpretation)"
+        }
+      ],
+      "card": {
+        "name": "Elemental Defuse",
+        "pipCost": 5,
+        "accuracy": 100,
+        "effect": "Dispel next Fire, Ice and Storm spells",
+        "copies": null
+      },
+      "sockets": [
+        "Sword",
+        "Power",
+        "Sword"
+      ],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "No drop sources known",
+      "recipeNamed": false,
+      "raw": "Original filename: Astute Plot Armor 150 Statistics.png. Visible Balance school and Robe icons; Level Required: 150+. Item name omitted from crop; association uses filename and visible slot, school and pack. Bonuses: +1350 Max Health (visible icon/text interpretation); +10% Power Pip Chance (visible icon/text interpretation); +5% Balance Accuracy (visible icon/text interpretation); +86 Balance Critical Rating (visible icon/text interpretation); +117 Universal Critical Block Rating (visible icon/text interpretation); +27 Balance Damage (visible icon/text interpretation); +18 Universal Resistance (visible icon/text interpretation); +4 Balance Pierce (visible icon/text interpretation). Item card shown: Elemental Defuse, 5 pips, 100% accuracy, Dispel next Fire, Ice and Storm spells; displayed card icon not verified copy count. Sockets shown: Sword, Power, Sword; lock status not established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20plot%20armor%7CBalance%7CRobe%7C%3F%7C%3F%7C",
+      "filename": "Astute Plot Armor 160 Statistics.png",
+      "path": "assets/equipment-management/astute-armor-160-statistics.png",
+      "sha": "c6b00ff5b989f9d8b2df782e2a19e202f4e12510",
+      "filenameLevel": 160,
+      "visibleLevel": 160,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Robe",
+      "identityBasis": "filename plus visible school, slot, level and pack; name cropped",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 1517,
+          "unit": null,
+          "raw": "+1517 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Power Pip Chance",
+          "value": 10,
+          "unit": "percent",
+          "raw": "+10% Power Pip Chance (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Accuracy",
+          "value": 6,
+          "unit": "percent",
+          "raw": "+6% Balance Accuracy (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Critical Rating",
+          "value": 93,
+          "unit": null,
+          "raw": "+93 Balance Critical Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Critical Block Rating",
+          "value": 125,
+          "unit": null,
+          "raw": "+125 Universal Critical Block Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 27,
+          "unit": null,
+          "raw": "+27 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 18,
+          "unit": null,
+          "raw": "+18 Universal Resistance (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Pierce",
+          "value": 5,
+          "unit": null,
+          "raw": "+5 Balance Pierce (visible icon/text interpretation)"
+        }
+      ],
+      "card": {
+        "name": "Elemental Defuse",
+        "pipCost": 5,
+        "accuracy": 100,
+        "effect": "Dispel next Fire, Ice and Storm spells",
+        "copies": null
+      },
+      "sockets": [
+        "Sword",
+        "Power",
+        "Sword"
+      ],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "No drop sources known",
+      "recipeNamed": false,
+      "raw": "Original filename: Astute Plot Armor 160 Statistics.png. Visible Balance school and Robe icons; Level Required: 160+. Item name omitted from crop; association uses filename and visible slot, school and pack. Bonuses: +1517 Max Health (visible icon/text interpretation); +10% Power Pip Chance (visible icon/text interpretation); +6% Balance Accuracy (visible icon/text interpretation); +93 Balance Critical Rating (visible icon/text interpretation); +125 Universal Critical Block Rating (visible icon/text interpretation); +27 Balance Damage (visible icon/text interpretation); +18 Universal Resistance (visible icon/text interpretation); +5 Balance Pierce (visible icon/text interpretation). Item card shown: Elemental Defuse, 5 pips, 100% accuracy, Dispel next Fire, Ice and Storm spells; displayed card icon not verified copy count. Sockets shown: Sword, Power, Sword; lock status not established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20plot%20armor%7CBalance%7CRobe%7C%3F%7C%3F%7C",
+      "filename": "Astute Plot Armor 170 Statistics.png",
+      "path": "assets/equipment-management/astute-armor-170-statistics.png",
+      "sha": "07fbcd63b4d573c059410826f0266899ec049693",
+      "filenameLevel": 170,
+      "visibleLevel": 170,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Robe",
+      "identityBasis": "visible recipe name, school, slot and level",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 1526,
+          "unit": null,
+          "raw": "+1526 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Power Pip Chance",
+          "value": 10,
+          "unit": "percent",
+          "raw": "+10% Power Pip Chance (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Accuracy",
+          "value": 6,
+          "unit": "percent",
+          "raw": "+6% Balance Accuracy (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Critical Rating",
+          "value": 105,
+          "unit": null,
+          "raw": "+105 Balance Critical Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Critical Block Rating",
+          "value": 137,
+          "unit": null,
+          "raw": "+137 Universal Critical Block Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 28,
+          "unit": null,
+          "raw": "+28 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 19,
+          "unit": null,
+          "raw": "+19 Universal Resistance (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Pierce",
+          "value": 5,
+          "unit": null,
+          "raw": "+5 Balance Pierce (visible icon/text interpretation)"
+        }
+      ],
+      "card": {
+        "name": "Elemental Defuse",
+        "pipCost": 5,
+        "accuracy": 100,
+        "effect": "Dispel next Fire, Ice and Storm spells",
+        "copies": null
+      },
+      "sockets": [
+        "Sword",
+        "Power",
+        "Sword"
+      ],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "No drop sources known",
+      "recipeNamed": true,
+      "raw": "Original filename: Astute Plot Armor 170 Statistics.png. Visible Balance school and Robe icons; Level Required: 170+. Recipe link names Astute Plot Armor (Level 170+). Bonuses: +1526 Max Health (visible icon/text interpretation); +10% Power Pip Chance (visible icon/text interpretation); +6% Balance Accuracy (visible icon/text interpretation); +105 Balance Critical Rating (visible icon/text interpretation); +137 Universal Critical Block Rating (visible icon/text interpretation); +28 Balance Damage (visible icon/text interpretation); +19 Universal Resistance (visible icon/text interpretation); +5 Balance Pierce (visible icon/text interpretation). Item card shown: Elemental Defuse, 5 pips, 100% accuracy, Dispel next Fire, Ice and Storm spells; displayed card icon not verified copy count. Sockets shown: Sword, Power, Sword; lock status not established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    },
+    {
+      "kind": "appearance",
+      "familyId": "gear-astute%20page%20treaders%7CBalance%7CBoots%7C%3F%7C%3F%7C",
+      "filename": "Astute Page Treaders Male.png",
+      "path": "assets/equipment-management/astute-treaders-male.png",
+      "sha": "e88f3f5f9a65c5333a374d5c3aa279d8fa0c8f24",
+      "gender": "male",
+      "level": null,
+      "status": "qualified family-level preview"
+    },
+    {
+      "kind": "appearance",
+      "familyId": "gear-astute%20page%20treaders%7CBalance%7CBoots%7C%3F%7C%3F%7C",
+      "filename": "Astute Page Treaders Female.png",
+      "path": "assets/equipment-management/astute-treaders-female.png",
+      "sha": "972cfdeed68d82f74bbdc6444f97ce10750dc1f6",
+      "gender": "female",
+      "level": null,
+      "status": "qualified family-level preview"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20page%20treaders%7CBalance%7CBoots%7C%3F%7C%3F%7C",
+      "filename": "Astute Page Treaders 20 Statistics.png",
+      "path": "assets/equipment-management/astute-treaders-20-statistics.png",
+      "sha": "531a0987f3851659f7b3ae5679893a4c4ddf70b0",
+      "filenameLevel": 20,
+      "visibleLevel": 10,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Boots",
+      "identityBasis": "filename plus visible school, slot, level and pack; name cropped",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 48,
+          "unit": null,
+          "raw": "+48 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Accuracy",
+          "value": 2,
+          "unit": "percent",
+          "raw": "+2% Balance Accuracy (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 9,
+          "unit": null,
+          "raw": "+9 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 2,
+          "unit": null,
+          "raw": "+2 Universal Resistance (visible icon/text interpretation)"
+        }
+      ],
+      "card": null,
+      "sockets": [],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "No drop sources known",
+      "recipeNamed": false,
+      "raw": "Original filename: Astute Page Treaders 20 Statistics.png. Visible Balance school and Boots icons; Level Required: 10+. Item name omitted from crop; association uses filename and visible slot, school and pack. Bonuses: +48 Max Health (visible icon/text interpretation); +2% Balance Accuracy (visible icon/text interpretation); +9 Balance Damage (visible icon/text interpretation); +2 Universal Resistance (visible icon/text interpretation). No item card section visible; absence not independently established. No socket section visible; absence not independently established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown. CONFLICT: filename 20, screenshot 10+; do not use as filename-level profile. ",
+      "status": "filename/visible-level conflict"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20page%20treaders%7CBalance%7CBoots%7C%3F%7C%3F%7C",
+      "filename": "Astute Page Treaders 40 Statistics.png",
+      "path": "assets/equipment-management/astute-treaders-40-statistics.png",
+      "sha": "e56433a96c230f0dcaafeef1899a887553d6202b",
+      "filenameLevel": 40,
+      "visibleLevel": 40,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Boots",
+      "identityBasis": "filename plus visible school, slot, level and pack; name cropped",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 145,
+          "unit": null,
+          "raw": "+145 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Accuracy",
+          "value": 3,
+          "unit": "percent",
+          "raw": "+3% Balance Accuracy (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 12,
+          "unit": null,
+          "raw": "+12 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 3,
+          "unit": null,
+          "raw": "+3 Universal Resistance (visible icon/text interpretation)"
+        }
+      ],
+      "card": {
+        "name": "Spirit Defuse",
+        "pipCost": 5,
+        "accuracy": 100,
+        "effect": "Dispel next Life, Death and Myth spells",
+        "copies": null
+      },
+      "sockets": [],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "No drop sources known",
+      "recipeNamed": false,
+      "raw": "Original filename: Astute Page Treaders 40 Statistics.png. Visible Balance school and Boots icons; Level Required: 40+. Item name omitted from crop; association uses filename and visible slot, school and pack. Bonuses: +145 Max Health (visible icon/text interpretation); +3% Balance Accuracy (visible icon/text interpretation); +12 Balance Damage (visible icon/text interpretation); +3 Universal Resistance (visible icon/text interpretation). Item card shown: Spirit Defuse, 5 pips, 100% accuracy, Dispel next Life, Death and Myth spells; displayed card icon not verified copy count. No socket section visible; absence not independently established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20page%20treaders%7CBalance%7CBoots%7C%3F%7C%3F%7C",
+      "filename": "Astute Page Treaders 50 Statistics.png",
+      "path": "assets/equipment-management/astute-treaders-50-statistics.png",
+      "sha": "267ec9af6de8a387f9bddd9242bd7bc11e706d44",
+      "filenameLevel": 50,
+      "visibleLevel": 50,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Boots",
+      "identityBasis": "visible recipe name, school, slot and level",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 148,
+          "unit": null,
+          "raw": "+148 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Accuracy",
+          "value": 3,
+          "unit": "percent",
+          "raw": "+3% Balance Accuracy (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 15,
+          "unit": null,
+          "raw": "+15 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 5,
+          "unit": null,
+          "raw": "+5 Universal Resistance (visible icon/text interpretation)"
+        }
+      ],
+      "card": {
+        "name": "Spirit Defuse",
+        "pipCost": 5,
+        "accuracy": 100,
+        "effect": "Dispel next Life, Death and Myth spells",
+        "copies": null
+      },
+      "sockets": [],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "Bodleian Harrow (Tier 1)",
+      "recipeNamed": true,
+      "raw": "Original filename: Astute Page Treaders 50 Statistics.png. Visible Balance school and Boots icons; Level Required: 50+. Recipe link names Astute Page Treaders (Level 50+). Bonuses: +148 Max Health (visible icon/text interpretation); +3% Balance Accuracy (visible icon/text interpretation); +15 Balance Damage (visible icon/text interpretation); +5 Universal Resistance (visible icon/text interpretation). Item card shown: Spirit Defuse, 5 pips, 100% accuracy, Dispel next Life, Death and Myth spells; displayed card icon not verified copy count. No socket section visible; absence not independently established. Tradeable; No Auction. Dropped By: Bodleian Harrow (Tier 1). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20page%20treaders%7CBalance%7CBoots%7C%3F%7C%3F%7C",
+      "filename": "Astute Page Treaders 60 Statistics.png",
+      "path": "assets/equipment-management/astute-treaders-60-statistics.png",
+      "sha": "5dfb80e820ff2d3c572f4a0d42677e93c6b71561",
+      "filenameLevel": 60,
+      "visibleLevel": 60,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Boots",
+      "identityBasis": "filename plus visible school, slot, level and pack; name cropped",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 180,
+          "unit": null,
+          "raw": "+180 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Accuracy",
+          "value": 4,
+          "unit": "percent",
+          "raw": "+4% Balance Accuracy (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Critical Rating",
+          "value": 40,
+          "unit": null,
+          "raw": "+40 Balance Critical Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Critical Block Rating",
+          "value": 65,
+          "unit": null,
+          "raw": "+65 Universal Critical Block Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 16,
+          "unit": null,
+          "raw": "+16 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 6,
+          "unit": null,
+          "raw": "+6 Universal Resistance (visible icon/text interpretation)"
+        }
+      ],
+      "card": {
+        "name": "Spirit Defuse",
+        "pipCost": 5,
+        "accuracy": 100,
+        "effect": "Dispel next Life, Death and Myth spells",
+        "copies": null
+      },
+      "sockets": [],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "No drop sources known",
+      "recipeNamed": false,
+      "raw": "Original filename: Astute Page Treaders 60 Statistics.png. Visible Balance school and Boots icons; Level Required: 60+. Item name omitted from crop; association uses filename and visible slot, school and pack. Bonuses: +180 Max Health (visible icon/text interpretation); +4% Balance Accuracy (visible icon/text interpretation); +40 Balance Critical Rating (visible icon/text interpretation); +65 Universal Critical Block Rating (visible icon/text interpretation); +16 Balance Damage (visible icon/text interpretation); +6 Universal Resistance (visible icon/text interpretation). Item card shown: Spirit Defuse, 5 pips, 100% accuracy, Dispel next Life, Death and Myth spells; displayed card icon not verified copy count. No socket section visible; absence not independently established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20page%20treaders%7CBalance%7CBoots%7C%3F%7C%3F%7C",
+      "filename": "Astute Page Treaders 70 Statistics.png",
+      "path": "assets/equipment-management/astute-treaders-70-statistics.png",
+      "sha": "f15a06643bac909f994c4b40f6f4582a3d29062b",
+      "filenameLevel": 70,
+      "visibleLevel": 70,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Boots",
+      "identityBasis": "filename plus visible school, slot, level and pack; name cropped",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 234,
+          "unit": null,
+          "raw": "+234 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Accuracy",
+          "value": 4,
+          "unit": "percent",
+          "raw": "+4% Balance Accuracy (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Critical Rating",
+          "value": 47,
+          "unit": null,
+          "raw": "+47 Balance Critical Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Critical Block Rating",
+          "value": 82,
+          "unit": null,
+          "raw": "+82 Universal Critical Block Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 18,
+          "unit": null,
+          "raw": "+18 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 8,
+          "unit": null,
+          "raw": "+8 Universal Resistance (visible icon/text interpretation)"
+        }
+      ],
+      "card": {
+        "name": "Spirit Defuse",
+        "pipCost": 5,
+        "accuracy": 100,
+        "effect": "Dispel next Life, Death and Myth spells",
+        "copies": null
+      },
+      "sockets": [],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "No drop sources known",
+      "recipeNamed": false,
+      "raw": "Original filename: Astute Page Treaders 70 Statistics.png. Visible Balance school and Boots icons; Level Required: 70+. Item name omitted from crop; association uses filename and visible slot, school and pack. Bonuses: +234 Max Health (visible icon/text interpretation); +4% Balance Accuracy (visible icon/text interpretation); +47 Balance Critical Rating (visible icon/text interpretation); +82 Universal Critical Block Rating (visible icon/text interpretation); +18 Balance Damage (visible icon/text interpretation); +8 Universal Resistance (visible icon/text interpretation). Item card shown: Spirit Defuse, 5 pips, 100% accuracy, Dispel next Life, Death and Myth spells; displayed card icon not verified copy count. No socket section visible; absence not independently established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20page%20treaders%7CBalance%7CBoots%7C%3F%7C%3F%7C",
+      "filename": "Astute Page Treaders 80 Statistics.png",
+      "path": "assets/equipment-management/astute-treaders-80-statistics.png",
+      "sha": "545bed05a56348abf36ccd94c45257829140b64c",
+      "filenameLevel": 80,
+      "visibleLevel": 80,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Boots",
+      "identityBasis": "filename plus visible school, slot, level and pack; name cropped",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 288,
+          "unit": null,
+          "raw": "+288 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Accuracy",
+          "value": 4,
+          "unit": "percent",
+          "raw": "+4% Balance Accuracy (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Critical Rating",
+          "value": 56,
+          "unit": null,
+          "raw": "+56 Balance Critical Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Critical Block Rating",
+          "value": 100,
+          "unit": null,
+          "raw": "+100 Universal Critical Block Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 19,
+          "unit": null,
+          "raw": "+19 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 8,
+          "unit": null,
+          "raw": "+8 Universal Resistance (visible icon/text interpretation)"
+        }
+      ],
+      "card": {
+        "name": "Spirit Defuse",
+        "pipCost": 5,
+        "accuracy": 100,
+        "effect": "Dispel next Life, Death and Myth spells",
+        "copies": null
+      },
+      "sockets": [],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "No drop sources known",
+      "recipeNamed": false,
+      "raw": "Original filename: Astute Page Treaders 80 Statistics.png. Visible Balance school and Boots icons; Level Required: 80+. Item name omitted from crop; association uses filename and visible slot, school and pack. Bonuses: +288 Max Health (visible icon/text interpretation); +4% Balance Accuracy (visible icon/text interpretation); +56 Balance Critical Rating (visible icon/text interpretation); +100 Universal Critical Block Rating (visible icon/text interpretation); +19 Balance Damage (visible icon/text interpretation); +8 Universal Resistance (visible icon/text interpretation). Item card shown: Spirit Defuse, 5 pips, 100% accuracy, Dispel next Life, Death and Myth spells; displayed card icon not verified copy count. No socket section visible; absence not independently established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20page%20treaders%7CBalance%7CBoots%7C%3F%7C%3F%7C",
+      "filename": "Astute Page Treaders 100 Statistics.png",
+      "path": "assets/equipment-management/astute-treaders-100-statistics.png",
+      "sha": "7d048d372f9680e3217bf615c36bbad3fa1495ce",
+      "filenameLevel": 100,
+      "visibleLevel": 100,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Boots",
+      "identityBasis": "visible recipe name, school, slot and level",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 396,
+          "unit": null,
+          "raw": "+396 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Accuracy",
+          "value": 4,
+          "unit": "percent",
+          "raw": "+4% Balance Accuracy (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Critical Rating",
+          "value": 72,
+          "unit": null,
+          "raw": "+72 Balance Critical Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Critical Block Rating",
+          "value": 127,
+          "unit": null,
+          "raw": "+127 Universal Critical Block Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 22,
+          "unit": null,
+          "raw": "+22 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 10,
+          "unit": null,
+          "raw": "+10 Universal Resistance (visible icon/text interpretation)"
+        }
+      ],
+      "card": {
+        "name": "Spirit Defuse",
+        "pipCost": 5,
+        "accuracy": 100,
+        "effect": "Dispel next Life, Death and Myth spells",
+        "copies": null
+      },
+      "sockets": [],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "No drop sources known",
+      "recipeNamed": true,
+      "raw": "Original filename: Astute Page Treaders 100 Statistics.png. Visible Balance school and Boots icons; Level Required: 100+. Recipe link names Astute Page Treaders (Level 100+). Bonuses: +396 Max Health (visible icon/text interpretation); +4% Balance Accuracy (visible icon/text interpretation); +72 Balance Critical Rating (visible icon/text interpretation); +127 Universal Critical Block Rating (visible icon/text interpretation); +22 Balance Damage (visible icon/text interpretation); +10 Universal Resistance (visible icon/text interpretation). Item card shown: Spirit Defuse, 5 pips, 100% accuracy, Dispel next Life, Death and Myth spells; displayed card icon not verified copy count. No socket section visible; absence not independently established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20page%20treaders%7CBalance%7CBoots%7C%3F%7C%3F%7C",
+      "filename": "Astute Page Treaders 110 Statistics.png",
+      "path": "assets/equipment-management/astute-treaders-110-statistics.png",
+      "sha": "d5f6350d03a83e55aa1933b66ec1b68d96fa6bf8",
+      "filenameLevel": 110,
+      "visibleLevel": 110,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Boots",
+      "identityBasis": "filename plus visible school, slot, level and pack; name cropped",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 535,
+          "unit": null,
+          "raw": "+535 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Power Pip Chance",
+          "value": 5,
+          "unit": "percent",
+          "raw": "+5% Power Pip Chance (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Accuracy",
+          "value": 4,
+          "unit": "percent",
+          "raw": "+4% Balance Accuracy (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Critical Rating",
+          "value": 74,
+          "unit": null,
+          "raw": "+74 Balance Critical Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Critical Block Rating",
+          "value": 133,
+          "unit": null,
+          "raw": "+133 Universal Critical Block Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 25,
+          "unit": null,
+          "raw": "+25 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 11,
+          "unit": null,
+          "raw": "+11 Universal Resistance (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Pierce",
+          "value": 4,
+          "unit": null,
+          "raw": "+4 Balance Pierce (visible icon/text interpretation)"
+        }
+      ],
+      "card": {
+        "name": "Spirit Defuse",
+        "pipCost": 5,
+        "accuracy": 100,
+        "effect": "Dispel next Life, Death and Myth spells",
+        "copies": null
+      },
+      "sockets": [
+        "Shield",
+        "Power",
+        "Sword"
+      ],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "No drop sources known",
+      "recipeNamed": false,
+      "raw": "Original filename: Astute Page Treaders 110 Statistics.png. Visible Balance school and Boots icons; Level Required: 110+. Item name omitted from crop; association uses filename and visible slot, school and pack. Bonuses: +535 Max Health (visible icon/text interpretation); +5% Power Pip Chance (visible icon/text interpretation); +4% Balance Accuracy (visible icon/text interpretation); +74 Balance Critical Rating (visible icon/text interpretation); +133 Universal Critical Block Rating (visible icon/text interpretation); +25 Balance Damage (visible icon/text interpretation); +11 Universal Resistance (visible icon/text interpretation); +4 Balance Pierce (visible icon/text interpretation). Item card shown: Spirit Defuse, 5 pips, 100% accuracy, Dispel next Life, Death and Myth spells; displayed card icon not verified copy count. Sockets shown: Shield, Power, Sword; lock status not established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20page%20treaders%7CBalance%7CBoots%7C%3F%7C%3F%7C",
+      "filename": "Astute Page Treaders 120 Statistics.png",
+      "path": "assets/equipment-management/astute-treaders-120-statistics.png",
+      "sha": "ef9fe82bfd6398310ef225cce414b453c9999342",
+      "filenameLevel": 120,
+      "visibleLevel": 120,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Boots",
+      "identityBasis": "filename plus visible school, slot, level and pack; name cropped",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 674,
+          "unit": null,
+          "raw": "+674 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Power Pip Chance",
+          "value": 6,
+          "unit": "percent",
+          "raw": "+6% Power Pip Chance (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Accuracy",
+          "value": 4,
+          "unit": "percent",
+          "raw": "+4% Balance Accuracy (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Critical Rating",
+          "value": 74,
+          "unit": null,
+          "raw": "+74 Balance Critical Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Critical Block Rating",
+          "value": 136,
+          "unit": null,
+          "raw": "+136 Universal Critical Block Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 27,
+          "unit": null,
+          "raw": "+27 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 11,
+          "unit": null,
+          "raw": "+11 Universal Resistance (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Pierce",
+          "value": 5,
+          "unit": null,
+          "raw": "+5 Balance Pierce (visible icon/text interpretation)"
+        }
+      ],
+      "card": {
+        "name": "Spirit Defuse",
+        "pipCost": 5,
+        "accuracy": 100,
+        "effect": "Dispel next Life, Death and Myth spells",
+        "copies": null
+      },
+      "sockets": [
+        "Shield",
+        "Power",
+        "Sword"
+      ],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "No drop sources known",
+      "recipeNamed": false,
+      "raw": "Original filename: Astute Page Treaders 120 Statistics.png. Visible Balance school and Boots icons; Level Required: 120+. Item name omitted from crop; association uses filename and visible slot, school and pack. Bonuses: +674 Max Health (visible icon/text interpretation); +6% Power Pip Chance (visible icon/text interpretation); +4% Balance Accuracy (visible icon/text interpretation); +74 Balance Critical Rating (visible icon/text interpretation); +136 Universal Critical Block Rating (visible icon/text interpretation); +27 Balance Damage (visible icon/text interpretation); +11 Universal Resistance (visible icon/text interpretation); +5 Balance Pierce (visible icon/text interpretation). Item card shown: Spirit Defuse, 5 pips, 100% accuracy, Dispel next Life, Death and Myth spells; displayed card icon not verified copy count. Sockets shown: Shield, Power, Sword; lock status not established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    },
+    {
+      "kind": "statistics",
+      "familyId": "gear-astute%20page%20treaders%7CBalance%7CBoots%7C%3F%7C%3F%7C",
+      "filename": "Astute Page Treaders 170 Statistics.png",
+      "path": "assets/equipment-management/astute-treaders-170-statistics.png",
+      "sha": "efc2f5214e81f1ddcbbc0612d02de515e94254a1",
+      "filenameLevel": 170,
+      "visibleLevel": 170,
+      "visibleSchool": "Balance",
+      "visibleSlot": "Boots",
+      "identityBasis": "visible recipe name, school, slot and level",
+      "values": [
+        {
+          "label": "Max Health",
+          "value": 1413,
+          "unit": null,
+          "raw": "+1413 Max Health (visible icon/text interpretation)"
+        },
+        {
+          "label": "Power Pip Chance",
+          "value": 6,
+          "unit": "percent",
+          "raw": "+6% Power Pip Chance (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Accuracy",
+          "value": 4,
+          "unit": "percent",
+          "raw": "+4% Balance Accuracy (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Critical Rating",
+          "value": 119,
+          "unit": null,
+          "raw": "+119 Balance Critical Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Critical Block Rating",
+          "value": 172,
+          "unit": null,
+          "raw": "+172 Universal Critical Block Rating (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Damage",
+          "value": 36,
+          "unit": null,
+          "raw": "+36 Balance Damage (visible icon/text interpretation)"
+        },
+        {
+          "label": "Universal Resistance",
+          "value": 13,
+          "unit": null,
+          "raw": "+13 Universal Resistance (visible icon/text interpretation)"
+        },
+        {
+          "label": "Balance Pierce",
+          "value": 6,
+          "unit": null,
+          "raw": "+6 Balance Pierce (visible icon/text interpretation)"
+        }
+      ],
+      "card": {
+        "name": "Spirit Defuse",
+        "pipCost": 5,
+        "accuracy": 100,
+        "effect": "Dispel next Life, Death and Myth spells",
+        "copies": null
+      },
+      "sockets": [
+        "Shield",
+        "Power",
+        "Sword"
+      ],
+      "tradeable": true,
+      "auctionable": false,
+      "noDyes": null,
+      "pack": {
+        "name": "The Forbidden Library Hoard Pack",
+        "price": 399,
+        "currency": "Crowns"
+      },
+      "vendorSellPrice": null,
+      "dropText": "No drop sources known",
+      "recipeNamed": true,
+      "raw": "Original filename: Astute Page Treaders 170 Statistics.png. Visible Balance school and Boots icons; Level Required: 170+. Recipe link names Astute Page Treaders (Level 170+). Bonuses: +1413 Max Health (visible icon/text interpretation); +6% Power Pip Chance (visible icon/text interpretation); +4% Balance Accuracy (visible icon/text interpretation); +119 Balance Critical Rating (visible icon/text interpretation); +172 Universal Critical Block Rating (visible icon/text interpretation); +36 Balance Damage (visible icon/text interpretation); +13 Universal Resistance (visible icon/text interpretation); +6 Balance Pierce (visible icon/text interpretation). Item card shown: Spirit Defuse, 5 pips, 100% accuracy, Dispel next Life, Death and Myth spells; displayed card icon not verified copy count. Sockets shown: Shield, Power, Sword; lock status not established. Tradeable; No Auction. Dropped By: No drop sources known (not proof of absence). The Forbidden Library Hoard Pack (399 Crowns). Vendor Sell Price field blank; unknown.  ",
+      "status": "level-consistent, qualified screenshot evidence"
+    }
+  ]
+}
