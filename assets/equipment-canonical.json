@@ -2124,6 +2124,16 @@
           "complete": true
         },
         "properties": "No auction (published); tradeable (Management). Published jewel sockets locked; Legendary Socket Wrench or 200 Crowns to unlock. Published resale 13945 Gold. No may cast or item set bonus listed by published source. Management clarification and published profile confirm separate Universal and Death Pip Conversion 98 each; no deduplication. Card names Management-supplied; item-specific published page does not identify these names in readable text; no quantities inferred."
+      },
+      "crownsOnly": true,
+      "eligibilityEvidence": {
+        "crownsOnly": {
+          "value": true,
+          "source": "https://wizard404.com/gear/1653792",
+          "status": "published",
+          "asOf": "2026-12-05",
+          "note": "Item restriction; not an assertion of exclusive acquisition through Crown purchases."
+        }
       }
     },
     {
@@ -2661,6 +2671,16 @@
             }
           ]
         }
+      },
+      "crownsOnly": true,
+      "eligibilityEvidence": {
+        "crownsOnly": {
+          "value": true,
+          "source": "https://wizard404.com/gear/1653421",
+          "status": "published",
+          "asOf": "2026-12-05",
+          "note": "Item restriction; not an assertion of exclusive acquisition through Crown purchases."
+        }
       }
     },
     {
@@ -3177,6 +3197,16 @@
           "complete": true
         },
         "properties": "No auction (published); tradeable (Management). Published jewel sockets locked; Legendary Socket Wrench or 200 Crowns to unlock. Published resale 17435 Gold. No may cast or item set bonus listed by published source. Supervisor reported initial Amulet submission; refreshed response and independent published evidence say Ring. Original earlier value is supervisor-attributed, not a retrieved original cell."
+      },
+      "crownsOnly": true,
+      "eligibilityEvidence": {
+        "crownsOnly": {
+          "value": true,
+          "source": "https://wizard404.com/gear/1653799",
+          "status": "published",
+          "asOf": "2026-12-05",
+          "note": "Item restriction; not an assertion of exclusive acquisition through Crown purchases."
+        }
       }
     },
     {
@@ -3705,6 +3735,16 @@
           "complete": true
         },
         "properties": "No auction (published); tradeable (Management). Published jewel sockets locked; Legendary Socket Wrench or 200 Crowns to unlock. Published resale 17435 Gold. No may cast or item set bonus listed by published source. "
+      },
+      "crownsOnly": true,
+      "eligibilityEvidence": {
+        "crownsOnly": {
+          "value": true,
+          "source": "https://wizard404.com/gear/1653785",
+          "status": "published",
+          "asOf": "2026-12-05",
+          "note": "Item restriction; not an assertion of exclusive acquisition through Crown purchases."
+        }
       }
     },
     {
@@ -4290,6 +4330,16 @@
           "complete": true
         },
         "properties": "No auction (published); tradeable (Management). Published jewel sockets locked; Legendary Socket Wrench or 200 Crowns to unlock. Published resale 26150 Gold. Submitted resale 1,308 Gold. No may cast or item set bonus listed by published source. Submitted Universal Pip Conversion 1 not promoted; published Death Pip Conversion 182 and separately one starting Power Pip; historical 51 Universal Damage corrected in published profile to Universal Critical Rating. Submitted resale 1308 Gold versus published 26150 Gold remains unresolved. Wizard404 weapon subtype Sword; canonical slot Wand retained. Submitted no known drop sources; published named Bodleian Harrow route retained; drop tier not independently established. Card names Management-supplied; item-specific published page does not identify these names in readable text; no quantities inferred."
+      },
+      "crownsOnly": true,
+      "eligibilityEvidence": {
+        "crownsOnly": {
+          "value": true,
+          "source": "https://wizard404.com/gear/1653287",
+          "status": "published",
+          "asOf": "2026-12-05",
+          "note": "Item restriction; not an assertion of exclusive acquisition through Crown purchases."
+        }
       }
     },
     {
@@ -4416,21 +4466,42 @@
           "kind": "pin",
           "position": null,
           "state": null,
-          "source": "https://wizard404.com/gear/1654163"
+          "source": "https://wizard404.com/gear/1654163",
+          "unlockRequired": false,
+          "unlockEvidence": {
+            "source": "https://wizard404.com/gear/1654163",
+            "status": "published",
+            "asOf": "2026-12-05",
+            "note": "Pin section explicitly states no unlocking required."
+          }
         },
         {
           "shape": "Shield",
           "kind": "pin",
           "position": null,
           "state": null,
-          "source": "https://wizard404.com/gear/1654163"
+          "source": "https://wizard404.com/gear/1654163",
+          "unlockRequired": false,
+          "unlockEvidence": {
+            "source": "https://wizard404.com/gear/1654163",
+            "status": "published",
+            "asOf": "2026-12-05",
+            "note": "Pin section explicitly states no unlocking required."
+          }
         },
         {
           "shape": "Sword",
           "kind": "pin",
           "position": null,
           "state": null,
-          "source": "https://wizard404.com/gear/1654163"
+          "source": "https://wizard404.com/gear/1654163",
+          "unlockRequired": false,
+          "unlockEvidence": {
+            "source": "https://wizard404.com/gear/1654163",
+            "status": "published",
+            "asOf": "2026-12-05",
+            "note": "Pin section explicitly states no unlocking required."
+          }
         }
       ],
       "cards": [
@@ -4864,6 +4935,16 @@
           "complete": true
         },
         "properties": "No auction (published); tradeable (Management). Published pins require no unlocking. Published resale 29635 Gold. No may cast or item set bonus listed by published source. Card names Management-supplied; item-specific published page does not identify these names in readable text; no quantities inferred."
+      },
+      "crownsOnly": true,
+      "eligibilityEvidence": {
+        "crownsOnly": {
+          "value": true,
+          "source": "https://wizard404.com/gear/1654163",
+          "status": "published",
+          "asOf": "2026-12-05",
+          "note": "Item restriction; not an assertion of exclusive acquisition through Crown purchases."
+        }
       }
     },
     {
@@ -4990,21 +5071,42 @@
           "kind": "pin",
           "position": null,
           "state": null,
-          "source": "https://wizard404.com/gear/1654177"
+          "source": "https://wizard404.com/gear/1654177",
+          "unlockRequired": false,
+          "unlockEvidence": {
+            "source": "https://wizard404.com/gear/1654177",
+            "status": "published",
+            "asOf": "2026-12-05",
+            "note": "Pin section explicitly states no unlocking required."
+          }
         },
         {
           "shape": "Sword",
           "kind": "pin",
           "position": null,
           "state": null,
-          "source": "https://wizard404.com/gear/1654177"
+          "source": "https://wizard404.com/gear/1654177",
+          "unlockRequired": false,
+          "unlockEvidence": {
+            "source": "https://wizard404.com/gear/1654177",
+            "status": "published",
+            "asOf": "2026-12-05",
+            "note": "Pin section explicitly states no unlocking required."
+          }
         },
         {
           "shape": "Shield",
           "kind": "pin",
           "position": null,
           "state": null,
-          "source": "https://wizard404.com/gear/1654177"
+          "source": "https://wizard404.com/gear/1654177",
+          "unlockRequired": false,
+          "unlockEvidence": {
+            "source": "https://wizard404.com/gear/1654177",
+            "status": "published",
+            "asOf": "2026-12-05",
+            "note": "Pin section explicitly states no unlocking required."
+          }
         }
       ],
       "cards": [
@@ -5433,6 +5535,16 @@
           "complete": true
         },
         "properties": "No auction (published); tradeable (Management). Published pins require no unlocking. Published resale 29635 Gold. No may cast or item set bonus listed by published source. Submitted no known drop sources; published named Bodleian Harrow route retained; drop tier not independently established. Card names Management-supplied; item-specific published page does not identify these names in readable text; no quantities inferred."
+      },
+      "crownsOnly": true,
+      "eligibilityEvidence": {
+        "crownsOnly": {
+          "value": true,
+          "source": "https://wizard404.com/gear/1654177",
+          "status": "published",
+          "asOf": "2026-12-05",
+          "note": "Item restriction; not an assertion of exclusive acquisition through Crown purchases."
+        }
       }
     },
     {
@@ -5559,21 +5671,42 @@
           "kind": "pin",
           "position": null,
           "state": null,
-          "source": "https://wizard404.com/gear/1654170"
+          "source": "https://wizard404.com/gear/1654170",
+          "unlockRequired": false,
+          "unlockEvidence": {
+            "source": "https://wizard404.com/gear/1654170",
+            "status": "published",
+            "asOf": "2026-12-05",
+            "note": "Pin section explicitly states no unlocking required."
+          }
         },
         {
           "shape": "Sword",
           "kind": "pin",
           "position": null,
           "state": null,
-          "source": "https://wizard404.com/gear/1654170"
+          "source": "https://wizard404.com/gear/1654170",
+          "unlockRequired": false,
+          "unlockEvidence": {
+            "source": "https://wizard404.com/gear/1654170",
+            "status": "published",
+            "asOf": "2026-12-05",
+            "note": "Pin section explicitly states no unlocking required."
+          }
         },
         {
           "shape": "Sword",
           "kind": "pin",
           "position": null,
           "state": null,
-          "source": "https://wizard404.com/gear/1654170"
+          "source": "https://wizard404.com/gear/1654170",
+          "unlockRequired": false,
+          "unlockEvidence": {
+            "source": "https://wizard404.com/gear/1654170",
+            "status": "published",
+            "asOf": "2026-12-05",
+            "note": "Pin section explicitly states no unlocking required."
+          }
         }
       ],
       "cards": [
@@ -6008,6 +6141,16 @@
           "complete": true
         },
         "properties": "No auction (published); tradeable (Management). Published pins require no unlocking. Published resale 29635 Gold. No may cast or item set bonus listed by published source. Submitted no known drop sources; published named Bodleian Harrow route retained; drop tier not independently established. Card names Management-supplied; item-specific published page does not identify these names in readable text; no quantities inferred."
+      },
+      "crownsOnly": true,
+      "eligibilityEvidence": {
+        "crownsOnly": {
+          "value": true,
+          "source": "https://wizard404.com/gear/1654170",
+          "status": "published",
+          "asOf": "2026-12-05",
+          "note": "Item restriction; not an assertion of exclusive acquisition through Crown purchases."
+        }
       }
     },
     {
