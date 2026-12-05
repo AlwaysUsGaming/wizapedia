@@ -49689,8 +49689,55 @@
       "set": "Vanguard",
       "tier": null,
       "variant": null,
-      "stats": [],
-      "sockets": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489405",
+          "status": "published partial individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 946,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Balance Damage",
+              "value": 14,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Block",
+              "value": 133,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Incoming Healing",
+              "value": 5,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [
+        {
+          "shape": "Tear",
+          "position": 1,
+          "state": null
+        },
+        {
+          "shape": "Circle",
+          "position": 2,
+          "state": "locked"
+        },
+        {
+          "shape": "Circle",
+          "position": 3,
+          "state": "locked"
+        }
+      ],
       "cards": [],
       "acquisition": [
         {
@@ -49699,6 +49746,34 @@
           "detail": "Named boss drop listing; individual conditions pending.",
           "source": "https://www.wizard404.com/mob/1502509",
           "status": "published named boss drop list"
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn; Renegade Druid",
+          "source": "https://www.wizard404.com/gear/1489405",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Second Chance Chest",
+          "location": "Catacombs",
+          "detail": "Renegade Druid Chest",
+          "source": "https://www.wizard404.com/gear/1489405",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Individual recipe listed; quantities pending",
+          "source": "https://www.wizard404.com/gear/1489405",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Vendor",
+          "location": null,
+          "detail": "One vendor listed; identity unresolved",
+          "source": "https://www.wizard404.com/gear/1489405",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -49707,10 +49782,36 @@
           "page": "https://www.wizard404.com/mob/1502509",
           "raw": "Vanguard's Balanced Dagger",
           "status": "published named boss drop list"
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489405",
+          "raw": "Vanguard's Balanced Dagger",
+          "status": "individual published item reference"
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "status": "Partial published base-stat profile",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489405",
+        "sources": [
+          "https://www.wizard404.com/gear/1489405"
+        ],
+        "baseStats": [
+          "Max Health +946",
+          "Balance Damage +14%",
+          "Universal Block +133",
+          "Incoming Healing +5%"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": null,
+          "complete": false
+        },
+        "properties": "No item cards, May Cast or item set bonus. Resale 38822 gold. One tear and two locked circle sockets; unlock with Grandmaster Socket Wrench or 150 Crowns. Vendor identity and full combat-stat table unresolved."
+      }
     },
     {
       "id": "gear-vanguard's%20balanced%20charm%7CBalance%7CAmulet%7C130%7C%3F%7C",
@@ -50239,8 +50340,55 @@
       "set": "Vanguard",
       "tier": null,
       "variant": null,
-      "stats": [],
-      "sockets": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489404",
+          "status": "published partial individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 946,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Death Damage",
+              "value": 14,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Block",
+              "value": 133,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Incoming Healing",
+              "value": 4,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [
+        {
+          "shape": "Tear",
+          "position": 1,
+          "state": null
+        },
+        {
+          "shape": "Circle",
+          "position": 2,
+          "state": "locked"
+        },
+        {
+          "shape": "Circle",
+          "position": 3,
+          "state": "locked"
+        }
+      ],
       "cards": [],
       "acquisition": [
         {
@@ -50249,6 +50397,34 @@
           "detail": "Named boss drop listing; individual conditions pending.",
           "source": "https://www.wizard404.com/mob/1502509",
           "status": "published named boss drop list"
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn; Renegade Druid",
+          "source": "https://www.wizard404.com/gear/1489404",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Second Chance Chest",
+          "location": "Catacombs",
+          "detail": "Renegade Druid Chest",
+          "source": "https://www.wizard404.com/gear/1489404",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Individual recipe listed; quantities pending",
+          "source": "https://www.wizard404.com/gear/1489404",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Vendor",
+          "location": null,
+          "detail": "One vendor listed; identity unresolved",
+          "source": "https://www.wizard404.com/gear/1489404",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -50257,10 +50433,36 @@
           "page": "https://www.wizard404.com/mob/1502509",
           "raw": "Vanguard's Deadly Dagger",
           "status": "published named boss drop list"
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489404",
+          "raw": "Vanguard's Deadly Dagger",
+          "status": "individual published item reference"
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "status": "Partial published base-stat profile",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489404",
+        "sources": [
+          "https://www.wizard404.com/gear/1489404"
+        ],
+        "baseStats": [
+          "Max Health +946",
+          "Death Damage +14%",
+          "Universal Block +133",
+          "Incoming Healing +4%"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": null,
+          "complete": false
+        },
+        "properties": "No item cards, May Cast or item set bonus. Resale 38572 gold. One tear and two locked circle sockets; unlock with Grandmaster Socket Wrench or 150 Crowns. Vendor identity and full combat-stat table unresolved."
+      }
     },
     {
       "id": "gear-vanguard's%20deadly%20charm%7CDeath%7CAmulet%7C130%7C%3F%7C",
@@ -50679,8 +50881,55 @@
       "set": "Vanguard",
       "tier": null,
       "variant": null,
-      "stats": [],
-      "sockets": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489399",
+          "status": "published partial individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 925,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Fire Damage",
+              "value": 17,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Block",
+              "value": 127,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Incoming Healing",
+              "value": 5,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [
+        {
+          "shape": "Tear",
+          "position": 1,
+          "state": null
+        },
+        {
+          "shape": "Circle",
+          "position": 2,
+          "state": "locked"
+        },
+        {
+          "shape": "Circle",
+          "position": 3,
+          "state": "locked"
+        }
+      ],
       "cards": [],
       "acquisition": [
         {
@@ -50689,6 +50938,34 @@
           "detail": "Named boss drop listing; individual conditions pending.",
           "source": "https://www.wizard404.com/mob/1502509",
           "status": "published named boss drop list"
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn; Renegade Druid",
+          "source": "https://www.wizard404.com/gear/1489399",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Second Chance Chest",
+          "location": "Catacombs",
+          "detail": "Renegade Druid Chest",
+          "source": "https://www.wizard404.com/gear/1489399",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Individual recipe listed; quantities pending",
+          "source": "https://www.wizard404.com/gear/1489399",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Vendor",
+          "location": null,
+          "detail": "One vendor listed; identity unresolved",
+          "source": "https://www.wizard404.com/gear/1489399",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -50697,10 +50974,36 @@
           "page": "https://www.wizard404.com/mob/1502509",
           "raw": "Vanguard's Fiery Dagger",
           "status": "published named boss drop list"
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489399",
+          "raw": "Vanguard's Fiery Dagger",
+          "status": "individual published item reference"
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "status": "Partial published base-stat profile",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489399",
+        "sources": [
+          "https://www.wizard404.com/gear/1489399"
+        ],
+        "baseStats": [
+          "Max Health +925",
+          "Fire Damage +17%",
+          "Universal Block +127",
+          "Incoming Healing +5%"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": null,
+          "complete": false
+        },
+        "properties": "No item cards, May Cast or item set bonus. Resale 38998 gold. One tear and two locked circle sockets; unlock with Grandmaster Socket Wrench or 150 Crowns. Vendor identity and full combat-stat table unresolved."
+      }
     },
     {
       "id": "gear-vanguard's%20fiery%20ring%7CFire%7CRing%7C130%7C%3F%7C",
@@ -68916,8 +69219,55 @@
       "set": "Vanguard",
       "tier": null,
       "variant": null,
-      "stats": [],
-      "sockets": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489402",
+          "status": "published partial individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 925,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Myth Damage",
+              "value": 15,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Block",
+              "value": 129,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Incoming Healing",
+              "value": 5,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [
+        {
+          "shape": "Tear",
+          "position": 1,
+          "state": null
+        },
+        {
+          "shape": "Circle",
+          "position": 2,
+          "state": "locked"
+        },
+        {
+          "shape": "Circle",
+          "position": 3,
+          "state": "locked"
+        }
+      ],
       "cards": [],
       "acquisition": [
         {
@@ -68933,6 +69283,34 @@
           "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
           "source": "https://www.wizard404.com/reagent/1479460",
           "status": "published recipe usage listing"
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn; Renegade Druid",
+          "source": "https://www.wizard404.com/gear/1489402",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Second Chance Chest",
+          "location": "Catacombs",
+          "detail": "Renegade Druid Chest",
+          "source": "https://www.wizard404.com/gear/1489402",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Individual recipe listed; quantities pending",
+          "source": "https://www.wizard404.com/gear/1489402",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Vendor",
+          "location": null,
+          "detail": "One vendor listed; identity unresolved",
+          "source": "https://www.wizard404.com/gear/1489402",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -68946,10 +69324,36 @@
           "page": "https://www.wizard404.com/reagent/1479460",
           "raw": "Vanguard's Mythic Dagger",
           "status": "published recipe usage listing"
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489402",
+          "raw": "Vanguard's Mythic Dagger",
+          "status": "individual published item reference"
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "status": "Partial published base-stat profile",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489402",
+        "sources": [
+          "https://www.wizard404.com/gear/1489402"
+        ],
+        "baseStats": [
+          "Max Health +925",
+          "Myth Damage +15%",
+          "Universal Block +129",
+          "Incoming Healing +5%"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": null,
+          "complete": false
+        },
+        "properties": "No item cards, May Cast or item set bonus. Resale 38508 gold. One tear and two locked circle sockets; unlock with Grandmaster Socket Wrench or 150 Crowns. Vendor identity and full combat-stat table unresolved."
+      }
     },
     {
       "id": "gear-vanguard's%20mythic%20charm%7CMyth%7CAmulet%7C130%7C%3F%7C",
@@ -69428,8 +69832,55 @@
       "set": "Vanguard",
       "tier": null,
       "variant": null,
-      "stats": [],
-      "sockets": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489400",
+          "status": "published partial individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 1051,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Ice Damage",
+              "value": 13,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Block",
+              "value": 145,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Incoming Healing",
+              "value": 7,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [
+        {
+          "shape": "Tear",
+          "position": 1,
+          "state": null
+        },
+        {
+          "shape": "Circle",
+          "position": 2,
+          "state": "locked"
+        },
+        {
+          "shape": "Circle",
+          "position": 3,
+          "state": "locked"
+        }
+      ],
       "cards": [],
       "acquisition": [
         {
@@ -69445,6 +69896,34 @@
           "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
           "source": "https://www.wizard404.com/reagent/1479460",
           "status": "published recipe usage listing"
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn; Renegade Druid",
+          "source": "https://www.wizard404.com/gear/1489400",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Second Chance Chest",
+          "location": "Catacombs",
+          "detail": "Renegade Druid Chest",
+          "source": "https://www.wizard404.com/gear/1489400",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Individual recipe listed; quantities pending",
+          "source": "https://www.wizard404.com/gear/1489400",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Vendor",
+          "location": null,
+          "detail": "One vendor listed; identity unresolved",
+          "source": "https://www.wizard404.com/gear/1489400",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -69458,10 +69937,36 @@
           "page": "https://www.wizard404.com/reagent/1479460",
           "raw": "Vanguard's Icy Dagger",
           "status": "published recipe usage listing"
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489400",
+          "raw": "Vanguard's Icy Dagger",
+          "status": "individual published item reference"
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "status": "Partial published base-stat profile",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489400",
+        "sources": [
+          "https://www.wizard404.com/gear/1489400"
+        ],
+        "baseStats": [
+          "Max Health +1051",
+          "Ice Damage +13%",
+          "Universal Block +145",
+          "Incoming Healing +7%"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": null,
+          "complete": false
+        },
+        "properties": "No item cards, May Cast or item set bonus. Resale 41593 gold. One tear and two locked circle sockets; unlock with Grandmaster Socket Wrench or 150 Crowns. Vendor identity and full combat-stat table unresolved."
+      }
     },
     {
       "id": "gear-vanguard's%20icy%20charm%7CIce%7CAmulet%7C130%7C%3F%7C",
@@ -70062,8 +70567,55 @@
       "set": "Vanguard",
       "tier": null,
       "variant": null,
-      "stats": [],
-      "sockets": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489403",
+          "status": "published partial individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 978,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Life Damage",
+              "value": 13,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Block",
+              "value": 145,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Outgoing Healing",
+              "value": 10,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [
+        {
+          "shape": "Tear",
+          "position": 1,
+          "state": null
+        },
+        {
+          "shape": "Circle",
+          "position": 2,
+          "state": "locked"
+        },
+        {
+          "shape": "Circle",
+          "position": 3,
+          "state": "locked"
+        }
+      ],
       "cards": [],
       "acquisition": [
         {
@@ -70079,6 +70631,34 @@
           "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
           "source": "https://www.wizard404.com/reagent/1479460",
           "status": "published recipe usage listing"
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn; Renegade Druid",
+          "source": "https://www.wizard404.com/gear/1489403",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Second Chance Chest",
+          "location": "Catacombs",
+          "detail": "Renegade Druid Chest",
+          "source": "https://www.wizard404.com/gear/1489403",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Individual recipe listed; quantities pending",
+          "source": "https://www.wizard404.com/gear/1489403",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Vendor",
+          "location": null,
+          "detail": "One vendor listed; identity unresolved",
+          "source": "https://www.wizard404.com/gear/1489403",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -70092,10 +70672,36 @@
           "page": "https://www.wizard404.com/reagent/1479460",
           "raw": "Vanguard's Vibrant Dagger",
           "status": "published recipe usage listing"
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489403",
+          "raw": "Vanguard's Vibrant Dagger",
+          "status": "individual published item reference"
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "status": "Partial published base-stat profile",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489403",
+        "sources": [
+          "https://www.wizard404.com/gear/1489403"
+        ],
+        "baseStats": [
+          "Max Health +978",
+          "Life Damage +13%",
+          "Universal Block +145",
+          "Outgoing Healing +10%"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": null,
+          "complete": false
+        },
+        "properties": "No item cards, May Cast or item set bonus. Resale 40192 gold. One tear and two locked circle sockets; unlock with Grandmaster Socket Wrench or 150 Crowns. Vendor identity and full combat-stat table unresolved."
+      }
     },
     {
       "id": "gear-vanguard's%20vibrant%20charm%7CLife%7CAmulet%7C130%7C%3F%7C",
@@ -70696,8 +71302,55 @@
       "set": "Vanguard",
       "tier": null,
       "variant": null,
-      "stats": [],
-      "sockets": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489401",
+          "status": "published partial individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 893,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Storm Damage",
+              "value": 16,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Block",
+              "value": 124,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Incoming Healing",
+              "value": 5,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [
+        {
+          "shape": "Tear",
+          "position": 1,
+          "state": null
+        },
+        {
+          "shape": "Circle",
+          "position": 2,
+          "state": "locked"
+        },
+        {
+          "shape": "Circle",
+          "position": 3,
+          "state": "locked"
+        }
+      ],
       "cards": [],
       "acquisition": [
         {
@@ -70713,6 +71366,34 @@
           "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
           "source": "https://www.wizard404.com/reagent/1479460",
           "status": "published recipe usage listing"
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn; Renegade Druid",
+          "source": "https://www.wizard404.com/gear/1489401",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Second Chance Chest",
+          "location": "Catacombs",
+          "detail": "Renegade Druid Chest",
+          "source": "https://www.wizard404.com/gear/1489401",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Individual recipe listed; quantities pending",
+          "source": "https://www.wizard404.com/gear/1489401",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Vendor",
+          "location": null,
+          "detail": "One vendor listed; identity unresolved",
+          "source": "https://www.wizard404.com/gear/1489401",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -70726,10 +71407,36 @@
           "page": "https://www.wizard404.com/reagent/1479460",
           "raw": "Vanguard's Shocking Dagger",
           "status": "published recipe usage listing"
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489401",
+          "raw": "Vanguard's Shocking Dagger",
+          "status": "individual published item reference"
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "status": "Partial published base-stat profile",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489401",
+        "sources": [
+          "https://www.wizard404.com/gear/1489401"
+        ],
+        "baseStats": [
+          "Max Health +893",
+          "Storm Damage +16%",
+          "Universal Block +124",
+          "Incoming Healing +5%"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": null,
+          "complete": false
+        },
+        "properties": "No item cards, May Cast or item set bonus. Resale 37941 gold. One tear and two locked circle sockets; unlock with Grandmaster Socket Wrench or 150 Crowns. Vendor identity and full combat-stat table unresolved."
+      }
     },
     {
       "id": "gear-vanguard's%20shocking%20charm%7CStorm%7CAmulet%7C130%7C%3F%7C",
@@ -71330,8 +72037,55 @@
       "set": "Vanguard",
       "tier": null,
       "variant": null,
-      "stats": [],
-      "sockets": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489406",
+          "status": "published partial individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 952,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Universal Damage",
+              "value": 6,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Block",
+              "value": 107,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Incoming Healing",
+              "value": 4,
+              "unit": "percent",
+              "raw": ""
+            }
+          ]
+        }
+      ],
+      "sockets": [
+        {
+          "shape": "Tear",
+          "position": 1,
+          "state": null
+        },
+        {
+          "shape": "Circle",
+          "position": 2,
+          "state": "locked"
+        },
+        {
+          "shape": "Circle",
+          "position": 3,
+          "state": "locked"
+        }
+      ],
       "cards": [],
       "acquisition": [
         {
@@ -71347,6 +72101,34 @@
           "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
           "source": "https://www.wizard404.com/reagent/1479460",
           "status": "published recipe usage listing"
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn; Renegade Druid",
+          "source": "https://www.wizard404.com/gear/1489406",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Second Chance Chest",
+          "location": "Catacombs",
+          "detail": "Renegade Druid Chest",
+          "source": "https://www.wizard404.com/gear/1489406",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Individual recipe listed; quantities pending",
+          "source": "https://www.wizard404.com/gear/1489406",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Vendor",
+          "location": null,
+          "detail": "One vendor listed; identity unresolved",
+          "source": "https://www.wizard404.com/gear/1489406",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -71360,10 +72142,36 @@
           "page": "https://www.wizard404.com/reagent/1479460",
           "raw": "Dragonspyre Vanguard's Dagger",
           "status": "published recipe usage listing"
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489406",
+          "raw": "Dragonspyre Vanguard's Dagger",
+          "status": "individual published item reference"
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "status": "Partial published base-stat profile",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489406",
+        "sources": [
+          "https://www.wizard404.com/gear/1489406"
+        ],
+        "baseStats": [
+          "Max Health +952",
+          "Universal Damage +6%",
+          "Universal Block +107",
+          "Incoming Healing +4%"
+        ],
+        "statCoverage": {
+          "shown": 4,
+          "omitted": null,
+          "complete": false
+        },
+        "properties": "No item cards, May Cast or item set bonus. Resale 34692 gold. One tear and two locked circle sockets; unlock with Grandmaster Socket Wrench or 150 Crowns. Vendor identity and full combat-stat table unresolved."
+      }
     },
     {
       "id": "gear-dragonspyre%20vanguard's%20charm%7CUniversal%7CAmulet%7C130%7C%3F%7C",
