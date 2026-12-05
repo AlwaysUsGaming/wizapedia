@@ -1,5 +1,5 @@
 """Actual Chromium regression against the full checkout, not a synthetic DOM."""
-import json, pathlib, functools, threading, http.server, contextlib
+import json, pathlib, functools, threading, http.server, os
 from playwright.sync_api import sync_playwright, expect
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 data=json.loads((ROOT/"assets/equipment-canonical.json").read_text())
@@ -53,7 +53,9 @@ def test_view(browser,width,theme):
     assert not errors,errors
     for response in [{"status":503,"body":"unavailable"},{"status":200,"body":"invalid JSON"},{"status":200,"body":'{"records":[{}]}' }]:
         route="**/equipment-canonical.json*"
-        page.route(route,lambda req,res=response:req.fulfill(status=res["status"],content_type="application/json",body=res["body"]))
+        def unavailable(route_obj):
+            route_obj.fulfill(status=response["status"],content_type="application/json",body=response["body"])
+        page.route(route,unavailable)
         page.reload(wait_until="domcontentloaded");expect(page.locator("#count")).to_contain_text("Equipment could not load")
         expect(page.locator("#q")).to_be_disabled()
         page.unroute(route)
@@ -61,7 +63,8 @@ def test_view(browser,width,theme):
     ctx.close();print(f"PASS {width}px {theme}: eight items, all filters/details, layout, pagination and three error paths",flush=True)
 try:
     with sync_playwright() as pw:
-        browser=pw.chromium.launch()
+        browser=pw.chromium.launch(**({"executable_path":os.environ["WIZAPEDIA_CHROMIUM"]} if os.environ.get("WIZAPEDIA_CHROMIUM") else {}))
+        print("Chromium version:",browser.version,flush=True)
         for width in [1280,768,390,320]:
             for theme in ["light","dark"]:test_view(browser,width,theme)
         browser.close()
