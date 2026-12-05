@@ -68658,7 +68658,44 @@
       "set": "Vanguard",
       "tier": null,
       "variant": null,
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489347",
+          "status": "published partial individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 1028,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 7,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Shadow Pip Rating",
+              "value": 12,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Myth Damage",
+              "value": 31,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Myth Critical",
+              "value": 131,
+              "unit": "rating",
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [],
       "acquisition": [
@@ -68675,6 +68712,27 @@
           "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
           "source": "https://www.wizard404.com/reagent/1479460",
           "status": "published recipe usage listing"
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn; Prince Viggor (Viggor's Tomb)",
+          "source": "https://www.wizard404.com/gear/1489347",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Individual recipe listed; quantities pending",
+          "source": "https://www.wizard404.com/gear/1489347",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Vendor",
+          "location": null,
+          "detail": "One vendor listed; identity unresolved",
+          "source": "https://www.wizard404.com/gear/1489347",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -68688,10 +68746,37 @@
           "page": "https://www.wizard404.com/reagent/1479460",
           "raw": "Vanguard's Mythic Boots",
           "status": "published recipe usage listing"
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489347",
+          "raw": "Vanguard's Mythic Boots",
+          "status": "individual published item reference"
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "status": "Partial published base-stat profile",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489347",
+        "sources": [
+          "https://www.wizard404.com/gear/1489347"
+        ],
+        "baseStats": [
+          "Max Health +1028",
+          "Power Pip Chance +7%",
+          "Shadow Pip Rating +12",
+          "Myth Damage +31%",
+          "Myth Critical +131"
+        ],
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 2,
+          "complete": false
+        },
+        "properties": "No pins, May Cast or item set bonus. Resale 64932 gold. Card details, vendor identity and two numerical fields unresolved."
+      }
     },
     {
       "id": "gear-vanguard's%20mythic%20sword%7CMyth%7CWand%7C130%7C%3F%7C",
@@ -69085,7 +69170,44 @@
       "set": "Vanguard",
       "tier": null,
       "variant": null,
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489345",
+          "status": "published partial individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 1168,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 7,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Shadow Pip Rating",
+              "value": 12,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Ice Damage",
+              "value": 29,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Ice Critical",
+              "value": 126,
+              "unit": "rating",
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [],
       "acquisition": [
@@ -69102,6 +69224,27 @@
           "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
           "source": "https://www.wizard404.com/reagent/1479460",
           "status": "published recipe usage listing"
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn; Prince Viggor (Viggor's Tomb)",
+          "source": "https://www.wizard404.com/gear/1489345",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Individual recipe listed; quantities pending",
+          "source": "https://www.wizard404.com/gear/1489345",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Vendor",
+          "location": null,
+          "detail": "One vendor listed; identity unresolved",
+          "source": "https://www.wizard404.com/gear/1489345",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -69115,10 +69258,37 @@
           "page": "https://www.wizard404.com/reagent/1479460",
           "raw": "Vanguard's Icy Boots",
           "status": "published recipe usage listing"
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489345",
+          "raw": "Vanguard's Icy Boots",
+          "status": "individual published item reference"
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "status": "Partial published base-stat profile",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489345",
+        "sources": [
+          "https://www.wizard404.com/gear/1489345"
+        ],
+        "baseStats": [
+          "Max Health +1168",
+          "Power Pip Chance +7%",
+          "Shadow Pip Rating +12",
+          "Ice Damage +29%",
+          "Ice Critical +126"
+        ],
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 2,
+          "complete": false
+        },
+        "properties": "No pins, May Cast or item set bonus. Resale 67842 gold. Card details, vendor identity and two numerical fields unresolved."
+      }
     },
     {
       "id": "gear-vanguard's%20icy%20sword%7CIce%7CWand%7C130%7C%3F%7C",
@@ -69634,7 +69804,44 @@
       "set": "Vanguard",
       "tier": null,
       "variant": null,
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489348",
+          "status": "published partial individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 1086,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 8,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Shadow Pip Rating",
+              "value": 12,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Life Damage",
+              "value": 29,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Life Critical",
+              "value": 126,
+              "unit": "rating",
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [],
       "acquisition": [
@@ -69651,6 +69858,27 @@
           "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
           "source": "https://www.wizard404.com/reagent/1479460",
           "status": "published recipe usage listing"
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn; Prince Viggor (Viggor's Tomb)",
+          "source": "https://www.wizard404.com/gear/1489348",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Individual recipe listed; quantities pending",
+          "source": "https://www.wizard404.com/gear/1489348",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Vendor",
+          "location": null,
+          "detail": "One vendor listed; identity unresolved",
+          "source": "https://www.wizard404.com/gear/1489348",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -69664,10 +69892,37 @@
           "page": "https://www.wizard404.com/reagent/1479460",
           "raw": "Vanguard's Vibrant Boots",
           "status": "published recipe usage listing"
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489348",
+          "raw": "Vanguard's Vibrant Boots",
+          "status": "individual published item reference"
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "status": "Partial published base-stat profile",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489348",
+        "sources": [
+          "https://www.wizard404.com/gear/1489348"
+        ],
+        "baseStats": [
+          "Max Health +1086",
+          "Power Pip Chance +8%",
+          "Shadow Pip Rating +12",
+          "Life Damage +29%",
+          "Life Critical +126"
+        ],
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 2,
+          "complete": false
+        },
+        "properties": "No pins, May Cast or item set bonus. Resale 67260 gold. Card details, vendor identity and two numerical fields unresolved."
+      }
     },
     {
       "id": "gear-vanguard's%20vibrant%20sword%7CLife%7CWand%7C130%7C%3F%7C",
@@ -70183,7 +70438,44 @@
       "set": "Vanguard",
       "tier": null,
       "variant": null,
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489346",
+          "status": "published partial individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 993,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 7,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Shadow Pip Rating",
+              "value": 12,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Storm Damage",
+              "value": 32,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Storm Critical",
+              "value": 147,
+              "unit": "rating",
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [],
       "acquisition": [
@@ -70200,6 +70492,27 @@
           "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
           "source": "https://www.wizard404.com/reagent/1479460",
           "status": "published recipe usage listing"
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn; Prince Viggor (Viggor's Tomb)",
+          "source": "https://www.wizard404.com/gear/1489346",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Individual recipe listed; quantities pending",
+          "source": "https://www.wizard404.com/gear/1489346",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Vendor",
+          "location": null,
+          "detail": "One vendor listed; identity unresolved",
+          "source": "https://www.wizard404.com/gear/1489346",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -70213,10 +70526,37 @@
           "page": "https://www.wizard404.com/reagent/1479460",
           "raw": "Vanguard's Shocking Boots",
           "status": "published recipe usage listing"
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489346",
+          "raw": "Vanguard's Shocking Boots",
+          "status": "individual published item reference"
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "status": "Partial published base-stat profile",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489346",
+        "sources": [
+          "https://www.wizard404.com/gear/1489346"
+        ],
+        "baseStats": [
+          "Max Health +993",
+          "Power Pip Chance +7%",
+          "Shadow Pip Rating +12",
+          "Storm Damage +32%",
+          "Storm Critical +147"
+        ],
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 2,
+          "complete": false
+        },
+        "properties": "No pins, May Cast or item set bonus. Resale 65004 gold. Card details, vendor identity and two numerical fields unresolved."
+      }
     },
     {
       "id": "gear-vanguard's%20shocking%20sword%7CStorm%7CWand%7C130%7C%3F%7C",
@@ -70732,7 +71072,44 @@
       "set": "Vanguard",
       "tier": null,
       "variant": null,
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://www.wizard404.com/gear/1489351",
+          "status": "published partial individual statistics",
+          "values": [
+            {
+              "label": "Max Health",
+              "value": 1058,
+              "unit": null,
+              "raw": ""
+            },
+            {
+              "label": "Power Pip Chance",
+              "value": 7,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Shadow Pip Rating",
+              "value": 12,
+              "unit": "rating",
+              "raw": ""
+            },
+            {
+              "label": "Universal Damage",
+              "value": 14,
+              "unit": "percent",
+              "raw": ""
+            },
+            {
+              "label": "Universal Critical",
+              "value": 106,
+              "unit": "rating",
+              "raw": ""
+            }
+          ]
+        }
+      ],
       "sockets": [],
       "cards": [],
       "acquisition": [
@@ -70749,6 +71126,27 @@
           "detail": "Listed in alchemical reagent recipe usage; quantities not individually verified.",
           "source": "https://www.wizard404.com/reagent/1479460",
           "status": "published recipe usage listing"
+        },
+        {
+          "method": "Drop",
+          "location": "Catacombs",
+          "detail": "Fellspawn; Prince Viggor (Viggor's Tomb)",
+          "source": "https://www.wizard404.com/gear/1489351",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Crafting",
+          "location": "Catacombs",
+          "detail": "Individual recipe listed; quantities pending",
+          "source": "https://www.wizard404.com/gear/1489351",
+          "status": "published individual item reference"
+        },
+        {
+          "method": "Vendor",
+          "location": null,
+          "detail": "One vendor listed; identity unresolved",
+          "source": "https://www.wizard404.com/gear/1489351",
+          "status": "published individual item reference"
         }
       ],
       "artwork": [],
@@ -70762,10 +71160,37 @@
           "page": "https://www.wizard404.com/reagent/1479460",
           "raw": "Dragonspyre Vanguard's Boots",
           "status": "published recipe usage listing"
+        },
+        {
+          "page": "https://www.wizard404.com/gear/1489351",
+          "raw": "Dragonspyre Vanguard's Boots",
+          "status": "individual published item reference"
         }
       ],
       "aliases": [],
-      "availability": null
+      "availability": null,
+      "auctionable": false,
+      "verification": {
+        "status": "Partial published base-stat profile",
+        "asOf": "2026-12-04",
+        "itemSource": "https://www.wizard404.com/gear/1489351",
+        "sources": [
+          "https://www.wizard404.com/gear/1489351"
+        ],
+        "baseStats": [
+          "Max Health +1058",
+          "Power Pip Chance +7%",
+          "Shadow Pip Rating +12",
+          "Universal Damage +14%",
+          "Universal Critical +106"
+        ],
+        "statCoverage": {
+          "shown": 5,
+          "omitted": 2,
+          "complete": false
+        },
+        "properties": "No pins, May Cast or item set bonus. Resale 63501 gold. Card details, vendor identity and two numerical fields unresolved."
+      }
     },
     {
       "id": "gear-dragonspyre%20vanguard%20sword%7CUniversal%7CWand%7C130%7C%3F%7C",
