@@ -83,6 +83,11 @@ MANAGEMENT QUICK CHECKLIST
 See assets/combat-management-checklist.txt for N0–N4, exact predictions,
 no-purchase prerequisites and short observation requirements.
 
+OPTIONAL ROUNDING ORDER RESEARCH
+See combat-systems.html#rounding-order-history for M0–M4 historical/hypothetical comparisons.
+Record actual modifier activation order, floating number and isolated HP delta separately.
+No required Management tests; skip unavailable configurations and continue ordinary gameplay.
+
 SESSION SUMMARY
 Valid / invalid trials by case:
 Candidate models compatible with all valid observations:
