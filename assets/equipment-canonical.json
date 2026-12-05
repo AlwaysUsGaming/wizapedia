@@ -8773,6 +8773,24 @@
               "raw": ""
             }
           ]
+        },
+        {
+          "source": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-best-max-fire-gear/",
+          "status": "published historical third-party build excerpt; cross-checks archival values, not current-game verification",
+          "values": [
+            {
+              "label": "Fire Critical",
+              "value": 162,
+              "unit": "rating",
+              "raw": "162"
+            },
+            {
+              "label": "Fire Damage",
+              "value": 30,
+              "unit": "percent",
+              "raw": "30"
+            }
+          ]
         }
       ],
       "sockets": [],
@@ -8821,6 +8839,11 @@
           "page": "https://www.wizard404.com/mob/1502509",
           "raw": "Dragoon's Fiery Helm",
           "status": "published named boss drop list"
+        },
+        {
+          "page": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/wizard101-best-max-fire-gear/",
+          "raw": "Dragoon's Fiery Helm: 162 Fire Critical; 30% Fire Damage",
+          "status": "published historical independent corroboration; no current-stat claim"
         }
       ],
       "aliases": [],
@@ -10752,6 +10775,24 @@
               "raw": ""
             }
           ]
+        },
+        {
+          "source": "https://finalbastion.com/wizard101-guides/wizard101-best-max-storm-gear/",
+          "status": "published historical third-party build excerpt; cross-checks archival values, not current-game verification",
+          "values": [
+            {
+              "label": "Storm Critical",
+              "value": 176,
+              "unit": "rating",
+              "raw": "176"
+            },
+            {
+              "label": "Storm Damage",
+              "value": 28,
+              "unit": "percent",
+              "raw": "28"
+            }
+          ]
         }
       ],
       "sockets": [],
@@ -10807,6 +10848,11 @@
           "page": "https://www.wizard404.com/mob/1502509",
           "raw": "Dragoon's Shocking Helm",
           "status": "published named boss drop list"
+        },
+        {
+          "page": "https://finalbastion.com/wizard101-guides/wizard101-best-max-storm-gear/",
+          "raw": "Dragoon's Shocking Helm: 176 Storm Critical; 28% Storm Damage",
+          "status": "published historical independent corroboration; no current-stat claim"
         }
       ],
       "aliases": [],
