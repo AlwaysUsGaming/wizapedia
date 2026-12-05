@@ -6873,7 +6873,13 @@
       "sockets": [],
       "cards": [
         {
-          "name": "Mass Hex"
+          "name": "Mass Hex",
+          "school": "Balance",
+          "accuracy": 100,
+          "effect": "Applies a +35% damage jinx to all enemies",
+          "copies": null,
+          "source": "https://www.wizard404.com/spell/788570766",
+          "status": "published spell effect and gear association; copy count unknown"
         }
       ],
       "acquisition": [
@@ -7356,7 +7362,13 @@
       "sockets": [],
       "cards": [
         {
-          "name": "Mass Hex"
+          "name": "Mass Hex",
+          "school": "Balance",
+          "accuracy": 100,
+          "effect": "Applies a +35% damage jinx to all enemies",
+          "copies": null,
+          "source": "https://www.wizard404.com/spell/788570766",
+          "status": "published spell effect and gear association; copy count unknown"
         }
       ],
       "acquisition": [
@@ -10798,7 +10810,13 @@
       "sockets": [],
       "cards": [
         {
-          "name": "Mass Storm Trap"
+          "name": "Mass Storm Trap",
+          "school": "Storm",
+          "accuracy": 100,
+          "effect": "Applies a +30% Storm damage jinx to all enemies",
+          "copies": null,
+          "source": "https://wizard404.com/spell/1520303505",
+          "status": "published spell effect and gear association; copy count unknown"
         }
       ],
       "acquisition": [
@@ -11338,10 +11356,42 @@
               "raw": "18 Out"
             }
           ]
+        },
+        {
+          "source": "https://aquilanpalace101.blogspot.com/2021/08/cosmic-life-pvp-guide-140.html",
+          "status": "historical published partial numerical profile; current values unverified; conflicting archived values retained",
+          "values": [
+            {
+              "label": "Life Pierce",
+              "value": 2,
+              "unit": "percent",
+              "raw": "2"
+            },
+            {
+              "label": "Outgoing Healing",
+              "value": 15,
+              "unit": "percent",
+              "raw": "15"
+            },
+            {
+              "label": "Accuracy",
+              "value": 3,
+              "unit": "percent",
+              "raw": "3"
+            }
+          ]
         }
       ],
       "sockets": [],
-      "cards": [],
+      "cards": [
+        {
+          "name": "Renew",
+          "copies": 2,
+          "effect": "+30% outgoing healing for 4 rounds",
+          "source": "https://aquilanpalace101.blogspot.com/2021/08/cosmic-life-pvp-guide-140.html",
+          "status": "historical published item-specific card and copy count; current values unverified"
+        }
+      ],
       "acquisition": [
         {
           "method": "Drop",
@@ -11381,6 +11431,11 @@
           "page": "https://www.wizard404.com/mob/1502509",
           "raw": "Dragoon's Vibrant Armor",
           "status": "published named boss drop list"
+        },
+        {
+          "page": "https://aquilanpalace101.blogspot.com/2021/08/cosmic-life-pvp-guide-140.html",
+          "raw": "Dragoon's Vibrant Armor",
+          "status": "historical item-specific guide, August 2021"
         }
       ],
       "aliases": [],
@@ -11395,9 +11450,47 @@
       "set": "Dragoon",
       "tier": null,
       "variant": null,
-      "stats": [],
+      "stats": [
+        {
+          "source": "https://aquilanpalace101.blogspot.com/2021/08/cosmic-life-pvp-guide-140.html",
+          "status": "historical published partial numerical profile; current values unverified; conflicting archived values retained",
+          "values": [
+            {
+              "label": "Life Damage",
+              "value": 30,
+              "unit": "percent",
+              "raw": "30"
+            },
+            {
+              "label": "Universal Resist",
+              "value": 14,
+              "unit": "percent",
+              "raw": "14"
+            },
+            {
+              "label": "Outgoing Healing",
+              "value": 6,
+              "unit": "percent",
+              "raw": "6"
+            }
+          ]
+        }
+      ],
       "sockets": [],
-      "cards": [],
+      "cards": [
+        {
+          "name": "Sharpened Blade",
+          "copies": 1,
+          "source": "https://aquilanpalace101.blogspot.com/2021/08/cosmic-life-pvp-guide-140.html",
+          "status": "historical published item-specific card and copy count; current values unverified"
+        },
+        {
+          "name": "Potent Trap",
+          "copies": 1,
+          "source": "https://aquilanpalace101.blogspot.com/2021/08/cosmic-life-pvp-guide-140.html",
+          "status": "historical published item-specific card and copy count; current values unverified"
+        }
+      ],
       "acquisition": [
         {
           "method": "Drop",
@@ -11439,6 +11532,11 @@
           "page": "https://www.wizard404.com/mob/1502509",
           "raw": "Dragoon's Vibrant Boots",
           "status": "published named boss drop list"
+        },
+        {
+          "page": "https://aquilanpalace101.blogspot.com/2021/08/cosmic-life-pvp-guide-140.html",
+          "raw": "Dragoon's Vibrant Boots",
+          "status": "historical item-specific guide, August 2021"
         }
       ],
       "aliases": [
@@ -72888,7 +72986,17 @@
         }
       ],
       "sockets": [],
-      "cards": [],
+      "cards": [
+        {
+          "name": "Mass Hex",
+          "school": "Balance",
+          "accuracy": 100,
+          "effect": "Applies a +35% damage jinx to all enemies",
+          "copies": null,
+          "source": "https://www.wizard404.com/spell/788570766",
+          "status": "published spell effect and gear association; copy count unknown"
+        }
+      ],
       "acquisition": [
         {
           "method": "Drop",
