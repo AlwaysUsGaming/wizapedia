@@ -1,0 +1,27 @@
+WIZAPEDIA — MANAGEMENT QUICK COMBAT CHECKLIST (COMBAT-01)
+December 4, 2026 | Hypothetical predictions, no casts recorded.
+NO PURCHASES, TRAINING POINTS OR SCHOOL SWITCHING FOR RESEARCH.
+
+1. Find an OWNED fixed 50 Fire wand attack and already learned +35% Fireblade.
+   Verify exact card values. Inspect owned Fire gear for total applicable +5%
+   (example Feline's Fiery Robe) and +3% (example Krokenkahmen's Cloak or
+   Smogger's Affected Boots). Examples are indexed gear, not ownership claims.
+   If any required value is unavailable, skip that case and send actual values.
+2. Use existing accessible duel circle and cooperative neutral defender.
+   Record mode, level/scaling, gear and both stat pages. Zero other damage,
+   flat damage/resist, piercing, critical, boosts, shields, traps, auras,
+   enchants, pet/mount/set effects and cheats. No overkill. No random-range card.
+3. Test the following configurations; repeat each valid cast three times.
+   Column order: final half-up / half-even / floor | stage half-up / half-even / floor.
+   N0: base 50, gear +0%, blade +0%; exact 50; 50/50/50 | 50/50/50
+   N1: base 50, gear +0%, blade +35%; exact 67.5; 68/68/67 | 68/68/67
+   N2: base 50, gear +5%, blade +0%; exact 52.5; 53/52/52 | 53/52/52
+   N3: base 50, gear +5%, blade +35%; exact 70.875; 71/71/70 | 72/70/70
+   N4: base 50, gear +3%, blade +35%; exact 69.525; 70/70/69 | 70/70/68
+4. Record floating damage, target HP before/after, card/gear tooltips,
+   effects consumed and any fizzle, critical, block or mode restriction.
+   Reject confounded casts, but preserve the reason. Do not infer current
+   formula until repeated valid observations are reconciled.
+5. If time allows, use an already learned Tower Shield or Minor Blessing
+   for isolated resistance/healing controls; see full fieldwork worksheet.
+   No need to farm gear solely for testing. Send actual stats even if no tests run.

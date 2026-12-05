@@ -79,6 +79,10 @@ For healing use an existing fixed Minor Blessing if the card confirms 120 HP;
 substitute actual healing stats and ensure sufficient missing HP.
 Record mode and scaling. Do not purchase gear, jewels, cards or training for testing.
 
+MANAGEMENT QUICK CHECKLIST
+See assets/combat-management-checklist.txt for N0–N4, exact predictions,
+no-purchase prerequisites and short observation requirements.
+
 SESSION SUMMARY
 Valid / invalid trials by case:
 Candidate models compatible with all valid observations:
