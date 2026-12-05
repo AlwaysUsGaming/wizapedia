@@ -60,6 +60,16 @@ PRIORITY SEQUENCE
 9. Decks: item identity, total/main/sideboard/school-copy limits, family/path
    limits, available cards, mode restrictions, starting hand and draw observations.
 
+NO-PURCHASE STARTER ROUTE
+Use only existing learned cards and owned gear. If an owned Fire wand card shows
+50 fixed damage and a learned Fireblade shows +35%, try baseline 50, blade 67.5
+before rounding, then an already-trained 50% Tower Shield control (25).
+Only if actual gear is +5% with no other relevant modifier: 50 x 1.05 x 1.35;
+final half-up/even 71, floor 70; stage half-up 72, half-even/floor 70.
+For healing use an existing fixed Minor Blessing if the card confirms 120 HP;
+substitute actual healing stats and ensure sufficient missing HP.
+Record mode and scaling. Do not purchase gear, jewels, cards or training for testing.
+
 SESSION SUMMARY
 Valid / invalid trials by case:
 Candidate models compatible with all valid observations:
