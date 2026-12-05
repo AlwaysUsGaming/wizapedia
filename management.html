@@ -8,7 +8,7 @@ body{font:15px/1.4 system-ui,Arial,sans-serif}main{width:min(calc(100% - 24px),1
  if(!rows.length||rows.some(r=>r.length!==5||!groups.includes(r[0])||!r[1]||!r[2]||(r[3]&&!/^[a-zA-Z0-9_/-]+\.html(?:#[a-zA-Z0-9_-]+)?$/.test(r[3]))))throw Error("Invalid assignment index");
  return rows;
 }
-function countPortraits(d){if(!Array.isArray(d.creatures)||!d.creatures.length||d.creatures.some(c=>!Array.isArray(c)||c.length<6))throw Error("Missing creature data");const total=d.creatures.length,done=d.creatures.filter(c=>c[4]).length;return {total,done,left:total-done}}
+function countPortraits(d){if(!Array.isArray(d.creatures)||!d.creatures.length||d.creatures.some(c=>!Array.isArray(c)||c.length<6))throw Error("Missing creature data");const slots=d.creatures.flatMap(c=>c[6]?.length?c[6].map(v=>!!v.artwork):[!!c[4]]),total=slots.length,done=slots.filter(Boolean).length;return {total,done,left:total-done,identities:d.creatures.length,variants:d.creatures.reduce((n,c)=>n+(c[6]?.length||0),0)}}
 (function start(){
  const $=id=>document.getElementById(id),el=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(cls)n.className=cls;return n};
  const labels={management:"🟣 Management assignments",jr:"🔵 Jr’s research assignments",website:"🟡 Website improvements",completed:"🟢 Recently completed",blocked:"⚪ Blocked / needs attention"};
@@ -44,7 +44,7 @@ function countPortraits(d){if(!Array.isArray(d.creatures)||!d.creatures.length||
  getRegister().then(render).catch(()=>{$("load-status").textContent="Current assignments could not be loaded. Refresh or open the Research Register; no stale task list is displayed."});
  fetch("guides/monstrology.html",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("Portrait data unavailable");return r.text()}).then(html=>{
   const n=new DOMParser().parseFromString(html,"text/html").getElementById("creature-data"),p=countPortraits(JSON.parse(n.textContent));
-  $("portrait-text").textContent="Monstrology: "+p.done.toLocaleString()+" incorporated · "+p.left.toLocaleString()+" outstanding / "+p.total.toLocaleString()+"; all category progress is in the checklist.";
+  $("portrait-text").textContent="Monstrology: "+p.done.toLocaleString()+" incorporated · "+p.left.toLocaleString()+" outstanding / "+p.total.toLocaleString()+" individual artwork requirements · "+p.identities.toLocaleString()+" primary identities · "+p.variants.toLocaleString()+" documented visual variants; all category progress is in the checklist.";
   $("portrait-bar").max=p.total;$("portrait-bar").value=p.done;
  }).catch(()=>{$("portrait-text").textContent="Current portrait progress unavailable.";});
 })();</script></body></html>
