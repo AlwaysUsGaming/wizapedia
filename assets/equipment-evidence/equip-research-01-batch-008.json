@@ -1,0 +1,1228 @@
+{
+  "format": "Wizapedia independent equipment field review v1",
+  "assignment": "EQUIP-RESEARCH-01",
+  "batch": "008",
+  "date": "2026-12-05",
+  "mode": "review-only",
+  "baseline": {
+    "main": "65314848cde9c5cf6158d9276ab127a8f757df44",
+    "canonicalBlob": "ce50d0f3487742e8da1cf634e5e0583beec24550",
+    "priorIndex": "ef003f7855fd013950dfd52ad635f5f8aca407df"
+  },
+  "supervisorAccepted": {
+    "batch": "007",
+    "corrections": "EQUIP-R-C02 through C04 at implemented scope",
+    "build": 663
+  },
+  "method": "Four full indexed item bodies and six individual recipe bodies; two inaccessible item bodies retained as unresolved. Vendor and standard/advanced drop inventories inspected; latter truncate after twelve of fourteen wands. No screenshot inspection or production change.",
+  "discovery": {
+    "vendor": "https://wizard404.com/npc/1206001",
+    "standard": "https://www.wizard404.com/mob/808317",
+    "advanced": "https://wizard404.com/mob/1692635",
+    "armor": 21,
+    "weapons": 7,
+    "newCanonicalIdentities": 0
+  },
+  "records": [
+    {
+      "canonicalId": "gear-poseidon's%20waterbane%7CFire%7CWand%7C70%7C%3F%7C",
+      "name": "Poseidon's Waterbane",
+      "school": "Fire",
+      "level": 70,
+      "slot": "Wand",
+      "family": "Poseidon / Atlantea",
+      "variant": null,
+      "identityResolution": "exact canonical identity in accepted cumulative index",
+      "historicalEvidence": {
+        "preservation": "Canonical equipment and prior evidence unchanged; historical stat profile not re-transcribed in this batch."
+      },
+      "published": {
+        "source": {
+          "url": "https://wizard404.com/gear/819708",
+          "itemId": "819708",
+          "method": "full indexed item body",
+          "retrieved": "2026-12-05",
+          "displayedStatCount": 2
+        },
+        "stats": [
+          {
+            "label": "Starting Power Pip",
+            "value": 1,
+            "unit": "points",
+            "source": "https://wizard404.com/gear/819708",
+            "status": "published indexed full body"
+          },
+          {
+            "label": "Universal Critical",
+            "value": 52,
+            "unit": "rating",
+            "source": "https://wizard404.com/gear/819708",
+            "status": "published indexed full body"
+          }
+        ],
+        "completeDisplayedNumericalProfile": true,
+        "fields": {
+          "schoolOnly": {
+            "value": "Fire",
+            "source": "https://wizard404.com/gear/819708",
+            "status": "published indexed full item body"
+          },
+          "minimumLevel": {
+            "value": 70,
+            "source": "https://wizard404.com/gear/819708",
+            "status": "published indexed full item body"
+          },
+          "publishedSlot": {
+            "value": "Spear",
+            "source": "https://wizard404.com/gear/819708",
+            "status": "published indexed full item body"
+          },
+          "auctionable": {
+            "value": false,
+            "source": "https://wizard404.com/gear/819708",
+            "status": "published indexed full item body"
+          },
+          "vendorResale": {
+            "value": {
+              "amount": 23550,
+              "currency": "Gold"
+            },
+            "source": "https://wizard404.com/gear/819708",
+            "status": "published indexed full item body"
+          },
+          "dropMob": {
+            "value": "Poseidon Earth Shaker (two entries)",
+            "source": "https://wizard404.com/gear/819708",
+            "status": "published indexed full item body"
+          },
+          "craftRecipe": {
+            "value": "https://www.wizard404.com/recipe/4611686018612768170",
+            "source": "https://wizard404.com/gear/819708",
+            "status": "published indexed full item body"
+          },
+          "itemCardQuantity": {
+            "value": 5,
+            "source": "https://wizard404.com/gear/819708",
+            "status": "published indexed full item body"
+          },
+          "recipeDisplayCondition": {
+            "value": "AQ-Chronicle enabled",
+            "source": "https://www.wizard404.com/recipe/4611686018612768170",
+            "status": "published indexed individual recipe body"
+          },
+          "recipePurchaseBadge": {
+            "value": "Defeat Poseidon in Atlantea 20 times",
+            "source": "https://www.wizard404.com/recipe/4611686018612768170",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeMinimumLevel": {
+            "value": 70,
+            "source": "https://www.wizard404.com/recipe/4611686018612768170",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeCooldown": {
+            "value": "Instant",
+            "source": "https://www.wizard404.com/recipe/4611686018612768170",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeStation": {
+            "value": "NPC Crafter",
+            "source": "https://www.wizard404.com/recipe/4611686018612768170",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeCrafter": {
+            "value": "Khalkos Coppersmith",
+            "source": "https://www.wizard404.com/recipe/4611686018612768170",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeIngredient": {
+            "value": "Olympian Dust",
+            "source": "https://www.wizard404.com/recipe/4611686018612768170",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeQuantity": {
+            "value": 140,
+            "source": "https://www.wizard404.com/recipe/4611686018612768170",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeOutput": {
+            "value": "Poseidon's Waterbane",
+            "source": "https://www.wizard404.com/recipe/4611686018612768170",
+            "status": "published indexed individual recipe body"
+          }
+        },
+        "confirmedAbsences": [
+          {
+            "property": "jewel sockets",
+            "value": false,
+            "source": "https://wizard404.com/gear/819708",
+            "status": "explicit published absence"
+          },
+          {
+            "property": "May Cast",
+            "value": false,
+            "source": "https://wizard404.com/gear/819708",
+            "status": "explicit published absence"
+          },
+          {
+            "property": "item set bonus",
+            "value": false,
+            "source": "https://wizard404.com/gear/819708",
+            "status": "explicit published absence"
+          }
+        ]
+      },
+      "comparison": {
+        "historicalVsPublished": "not compared to original canonical numerical profile in this batch",
+        "publishedVsScreenshot": "not inspected"
+      },
+      "acquisition": {
+        "publishedDrop": {
+          "value": "Poseidon Earth Shaker (two entries)",
+          "source": "https://wizard404.com/gear/819708",
+          "status": "published indexed full item body"
+        },
+        "dropReferences": [
+          {
+            "url": "https://www.wizard404.com/mob/808317",
+            "mode": "standard",
+            "scope": "named in retrieved drop list"
+          },
+          {
+            "url": "https://wizard404.com/mob/1692635",
+            "mode": "advanced",
+            "scope": "named in retrieved drop list"
+          }
+        ],
+        "vendorInventory": "https://wizard404.com/npc/1206001",
+        "recipe": {
+          "url": "https://www.wizard404.com/recipe/4611686018612768170",
+          "output": {
+            "name": "Poseidon's Waterbane",
+            "source": "https://www.wizard404.com/recipe/4611686018612768170",
+            "section": "Items Created",
+            "status": "independently retrieved published recipe output name; no output template ID exposed"
+          },
+          "condition": "AQ-Chronicle enabled",
+          "purchaseBadge": "Defeat Poseidon in Atlantea 20 times",
+          "level": 70,
+          "cooldown": "Instant",
+          "station": "NPC Crafter",
+          "crafter": "Khalkos Coppersmith",
+          "ingredients": [
+            {
+              "name": "Olympian Dust",
+              "quantity": 140
+            }
+          ]
+        },
+        "complete": false
+      },
+      "unresolved": [
+        "live recipe accessibility",
+        "current tradeability",
+        "Crowns Only eligibility",
+        "exhaustive acquisition coverage",
+        "appearance permissions",
+        "item card names and exact per-card properties not exposed"
+      ],
+      "artwork": {
+        "fullCardRecorded": false,
+        "replacementCardRequest": false,
+        "appearanceRecorded": false
+      }
+    },
+    {
+      "canonicalId": "gear-poseidon's%20polar%20trident%7CIce%7CWand%7C70%7C%3F%7C",
+      "name": "Poseidon's Polar Trident",
+      "school": "Ice",
+      "level": 70,
+      "slot": "Wand",
+      "family": "Poseidon / Atlantea",
+      "variant": null,
+      "identityResolution": "exact canonical identity in accepted cumulative index",
+      "historicalEvidence": {
+        "preservation": "Canonical equipment and prior evidence unchanged; historical stat profile not re-transcribed in this batch."
+      },
+      "published": {
+        "source": {
+          "url": "https://wizard404.com/gear/819709",
+          "itemId": "819709",
+          "method": "full indexed item body",
+          "retrieved": "2026-12-05",
+          "displayedStatCount": 3
+        },
+        "stats": [
+          {
+            "label": "Starting Power Pip",
+            "value": 1,
+            "unit": "points",
+            "source": "https://wizard404.com/gear/819709",
+            "status": "published indexed full body"
+          },
+          {
+            "label": "Universal Critical",
+            "value": 22,
+            "unit": "rating",
+            "source": "https://wizard404.com/gear/819709",
+            "status": "published indexed full body"
+          },
+          {
+            "label": "Universal Block",
+            "value": 60,
+            "unit": "rating",
+            "source": "https://wizard404.com/gear/819709",
+            "status": "published indexed full body"
+          }
+        ],
+        "completeDisplayedNumericalProfile": true,
+        "fields": {
+          "schoolOnly": {
+            "value": "Ice",
+            "source": "https://wizard404.com/gear/819709",
+            "status": "published indexed full item body"
+          },
+          "minimumLevel": {
+            "value": 70,
+            "source": "https://wizard404.com/gear/819709",
+            "status": "published indexed full item body"
+          },
+          "publishedSlot": {
+            "value": "Spear",
+            "source": "https://wizard404.com/gear/819709",
+            "status": "published indexed full item body"
+          },
+          "auctionable": {
+            "value": false,
+            "source": "https://wizard404.com/gear/819709",
+            "status": "published indexed full item body"
+          },
+          "vendorResale": {
+            "value": {
+              "amount": 24338,
+              "currency": "Gold"
+            },
+            "source": "https://wizard404.com/gear/819709",
+            "status": "published indexed full item body"
+          },
+          "dropMob": {
+            "value": "Poseidon Earth Shaker (two entries)",
+            "source": "https://wizard404.com/gear/819709",
+            "status": "published indexed full item body"
+          },
+          "craftRecipe": {
+            "value": "https://www.wizard404.com/recipe/4611686018612751786",
+            "source": "https://wizard404.com/gear/819709",
+            "status": "published indexed full item body"
+          },
+          "itemCardQuantity": {
+            "value": 5,
+            "source": "https://wizard404.com/gear/819709",
+            "status": "published indexed full item body"
+          },
+          "recipeDisplayCondition": {
+            "value": "AQ-Chronicle enabled",
+            "source": "https://www.wizard404.com/recipe/4611686018612751786",
+            "status": "published indexed individual recipe body"
+          },
+          "recipePurchaseBadge": {
+            "value": "Defeat Poseidon in Atlantea 20 times",
+            "source": "https://www.wizard404.com/recipe/4611686018612751786",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeMinimumLevel": {
+            "value": 70,
+            "source": "https://www.wizard404.com/recipe/4611686018612751786",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeCooldown": {
+            "value": "Instant",
+            "source": "https://www.wizard404.com/recipe/4611686018612751786",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeStation": {
+            "value": "NPC Crafter",
+            "source": "https://www.wizard404.com/recipe/4611686018612751786",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeCrafter": {
+            "value": "Khalkos Coppersmith",
+            "source": "https://www.wizard404.com/recipe/4611686018612751786",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeIngredient": {
+            "value": "Olympian Dust",
+            "source": "https://www.wizard404.com/recipe/4611686018612751786",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeQuantity": {
+            "value": 140,
+            "source": "https://www.wizard404.com/recipe/4611686018612751786",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeOutput": {
+            "value": "Poseidon's Polar Trident",
+            "source": "https://www.wizard404.com/recipe/4611686018612751786",
+            "status": "published indexed individual recipe body"
+          }
+        },
+        "confirmedAbsences": [
+          {
+            "property": "jewel sockets",
+            "value": false,
+            "source": "https://wizard404.com/gear/819709",
+            "status": "explicit published absence"
+          },
+          {
+            "property": "May Cast",
+            "value": false,
+            "source": "https://wizard404.com/gear/819709",
+            "status": "explicit published absence"
+          },
+          {
+            "property": "item set bonus",
+            "value": false,
+            "source": "https://wizard404.com/gear/819709",
+            "status": "explicit published absence"
+          }
+        ]
+      },
+      "comparison": {
+        "historicalVsPublished": "not compared to original canonical numerical profile in this batch",
+        "publishedVsScreenshot": "not inspected"
+      },
+      "acquisition": {
+        "publishedDrop": {
+          "value": "Poseidon Earth Shaker (two entries)",
+          "source": "https://wizard404.com/gear/819709",
+          "status": "published indexed full item body"
+        },
+        "dropReferences": [
+          {
+            "url": "https://www.wizard404.com/mob/808317",
+            "mode": "standard",
+            "scope": "named in retrieved drop list"
+          },
+          {
+            "url": "https://wizard404.com/mob/1692635",
+            "mode": "advanced",
+            "scope": "named in retrieved drop list"
+          }
+        ],
+        "vendorInventory": "https://wizard404.com/npc/1206001",
+        "recipe": {
+          "url": "https://www.wizard404.com/recipe/4611686018612751786",
+          "output": {
+            "name": "Poseidon's Polar Trident",
+            "source": "https://www.wizard404.com/recipe/4611686018612751786",
+            "section": "Items Created",
+            "status": "independently retrieved published recipe output name; no output template ID exposed"
+          },
+          "condition": "AQ-Chronicle enabled",
+          "purchaseBadge": "Defeat Poseidon in Atlantea 20 times",
+          "level": 70,
+          "cooldown": "Instant",
+          "station": "NPC Crafter",
+          "crafter": "Khalkos Coppersmith",
+          "ingredients": [
+            {
+              "name": "Olympian Dust",
+              "quantity": 140
+            }
+          ]
+        },
+        "complete": false
+      },
+      "unresolved": [
+        "live recipe accessibility",
+        "current tradeability",
+        "Crowns Only eligibility",
+        "exhaustive acquisition coverage",
+        "appearance permissions",
+        "item card names and exact per-card properties not exposed"
+      ],
+      "artwork": {
+        "fullCardRecorded": false,
+        "replacementCardRequest": false,
+        "appearanceRecorded": false
+      }
+    },
+    {
+      "canonicalId": "gear-poseidon's%20squalls%20trident%7CStorm%7CWand%7C70%7C%3F%7C",
+      "name": "Poseidon's Squalls Trident",
+      "school": "Storm",
+      "level": 70,
+      "slot": "Wand",
+      "family": "Poseidon / Atlantea",
+      "variant": null,
+      "identityResolution": "exact canonical identity in accepted cumulative index",
+      "historicalEvidence": {
+        "preservation": "Canonical equipment and prior evidence unchanged; historical stat profile not re-transcribed in this batch."
+      },
+      "published": {
+        "source": {
+          "url": "https://wizard404.com/gear/819710",
+          "itemId": "819710",
+          "method": "full indexed item body",
+          "retrieved": "2026-12-05",
+          "displayedStatCount": 2
+        },
+        "stats": [
+          {
+            "label": "Starting Power Pip",
+            "value": 1,
+            "unit": "points",
+            "source": "https://wizard404.com/gear/819710",
+            "status": "published indexed full body"
+          },
+          {
+            "label": "Universal Critical",
+            "value": 54,
+            "unit": "rating",
+            "source": "https://wizard404.com/gear/819710",
+            "status": "published indexed full body"
+          }
+        ],
+        "completeDisplayedNumericalProfile": true,
+        "fields": {
+          "schoolOnly": {
+            "value": "Storm",
+            "source": "https://wizard404.com/gear/819710",
+            "status": "published indexed full item body"
+          },
+          "minimumLevel": {
+            "value": 70,
+            "source": "https://wizard404.com/gear/819710",
+            "status": "published indexed full item body"
+          },
+          "publishedSlot": {
+            "value": "Spear",
+            "source": "https://wizard404.com/gear/819710",
+            "status": "published indexed full item body"
+          },
+          "auctionable": {
+            "value": false,
+            "source": "https://wizard404.com/gear/819710",
+            "status": "published indexed full item body"
+          },
+          "vendorResale": {
+            "value": {
+              "amount": 23708,
+              "currency": "Gold"
+            },
+            "source": "https://wizard404.com/gear/819710",
+            "status": "published indexed full item body"
+          },
+          "dropMob": {
+            "value": "Poseidon Earth Shaker (two entries)",
+            "source": "https://wizard404.com/gear/819710",
+            "status": "published indexed full item body"
+          },
+          "craftRecipe": {
+            "value": "https://www.wizard404.com/recipe/4611686018612735402",
+            "source": "https://wizard404.com/gear/819710",
+            "status": "published indexed full item body"
+          },
+          "itemCardQuantity": {
+            "value": 5,
+            "source": "https://wizard404.com/gear/819710",
+            "status": "published indexed full item body"
+          },
+          "recipeDisplayCondition": {
+            "value": "AQ-Chronicle enabled",
+            "source": "https://www.wizard404.com/recipe/4611686018612735402",
+            "status": "published indexed individual recipe body"
+          },
+          "recipePurchaseBadge": {
+            "value": "Defeat Poseidon in Atlantea 20 times",
+            "source": "https://www.wizard404.com/recipe/4611686018612735402",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeMinimumLevel": {
+            "value": 70,
+            "source": "https://www.wizard404.com/recipe/4611686018612735402",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeCooldown": {
+            "value": "Instant",
+            "source": "https://www.wizard404.com/recipe/4611686018612735402",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeStation": {
+            "value": "NPC Crafter",
+            "source": "https://www.wizard404.com/recipe/4611686018612735402",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeCrafter": {
+            "value": "Khalkos Coppersmith",
+            "source": "https://www.wizard404.com/recipe/4611686018612735402",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeIngredient": {
+            "value": "Olympian Dust",
+            "source": "https://www.wizard404.com/recipe/4611686018612735402",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeQuantity": {
+            "value": 140,
+            "source": "https://www.wizard404.com/recipe/4611686018612735402",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeOutput": {
+            "value": "Poseidon's Squalls Trident",
+            "source": "https://www.wizard404.com/recipe/4611686018612735402",
+            "status": "published indexed individual recipe body"
+          }
+        },
+        "confirmedAbsences": [
+          {
+            "property": "jewel sockets",
+            "value": false,
+            "source": "https://wizard404.com/gear/819710",
+            "status": "explicit published absence"
+          },
+          {
+            "property": "May Cast",
+            "value": false,
+            "source": "https://wizard404.com/gear/819710",
+            "status": "explicit published absence"
+          },
+          {
+            "property": "item set bonus",
+            "value": false,
+            "source": "https://wizard404.com/gear/819710",
+            "status": "explicit published absence"
+          }
+        ]
+      },
+      "comparison": {
+        "historicalVsPublished": "not compared to original canonical numerical profile in this batch",
+        "publishedVsScreenshot": "not inspected"
+      },
+      "acquisition": {
+        "publishedDrop": {
+          "value": "Poseidon Earth Shaker (two entries)",
+          "source": "https://wizard404.com/gear/819710",
+          "status": "published indexed full item body"
+        },
+        "dropReferences": [
+          {
+            "url": "https://www.wizard404.com/mob/808317",
+            "mode": "standard",
+            "scope": "named in retrieved drop list"
+          },
+          {
+            "url": "https://wizard404.com/mob/1692635",
+            "mode": "advanced",
+            "scope": "named in retrieved drop list"
+          }
+        ],
+        "vendorInventory": "https://wizard404.com/npc/1206001",
+        "recipe": {
+          "url": "https://www.wizard404.com/recipe/4611686018612735402",
+          "output": {
+            "name": "Poseidon's Squalls Trident",
+            "source": "https://www.wizard404.com/recipe/4611686018612735402",
+            "section": "Items Created",
+            "status": "independently retrieved published recipe output name; no output template ID exposed"
+          },
+          "condition": "AQ-Chronicle enabled",
+          "purchaseBadge": "Defeat Poseidon in Atlantea 20 times",
+          "level": 70,
+          "cooldown": "Instant",
+          "station": "NPC Crafter",
+          "crafter": "Khalkos Coppersmith",
+          "ingredients": [
+            {
+              "name": "Olympian Dust",
+              "quantity": 140
+            }
+          ]
+        },
+        "complete": false
+      },
+      "unresolved": [
+        "live recipe accessibility",
+        "current tradeability",
+        "Crowns Only eligibility",
+        "exhaustive acquisition coverage",
+        "appearance permissions",
+        "item card names and exact per-card properties not exposed"
+      ],
+      "artwork": {
+        "fullCardRecorded": false,
+        "replacementCardRequest": false,
+        "appearanceRecorded": false
+      }
+    },
+    {
+      "canonicalId": "gear-poseidon's%20wavemaker%20staff%7CLife%7CWand%7C70%7C%3F%7C",
+      "name": "Poseidon's Wavemaker Staff",
+      "school": "Life",
+      "level": 70,
+      "slot": "Wand",
+      "family": "Poseidon / Atlantea",
+      "variant": null,
+      "identityResolution": "exact canonical identity in accepted cumulative index",
+      "historicalEvidence": {
+        "preservation": "Canonical equipment and prior evidence unchanged; historical stat profile not re-transcribed in this batch."
+      },
+      "published": {
+        "retrieval": {
+          "method": "item body inaccessible; vendor and individual recipe retrieved",
+          "attemptedCandidateURL": "https://wizard404.com/gear/819712",
+          "candidateIdentityUnverified": true,
+          "retrieved": "2026-12-05"
+        },
+        "stats": [],
+        "completeDisplayedNumericalProfile": false,
+        "fields": {
+          "vendorSchool": {
+            "value": "Life",
+            "source": "https://wizard404.com/npc/1206001",
+            "status": "published vendor inventory grouping; not item-page restriction"
+          },
+          "vendorSlot": {
+            "value": "Wand",
+            "source": "https://wizard404.com/npc/1206001",
+            "status": "published vendor inventory grouping"
+          },
+          "craftRecipe": {
+            "value": "https://www.wizard404.com/recipe/4611686018612833706",
+            "source": "https://www.wizard404.com/recipe/4611686018612833706",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeDisplayCondition": {
+            "value": "AQ-Chronicle enabled",
+            "source": "https://www.wizard404.com/recipe/4611686018612833706",
+            "status": "published indexed individual recipe body"
+          },
+          "recipePurchaseBadge": {
+            "value": "Defeat Poseidon in Atlantea 20 times",
+            "source": "https://www.wizard404.com/recipe/4611686018612833706",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeMinimumLevel": {
+            "value": 70,
+            "source": "https://www.wizard404.com/recipe/4611686018612833706",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeCooldown": {
+            "value": "Instant",
+            "source": "https://www.wizard404.com/recipe/4611686018612833706",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeStation": {
+            "value": "NPC Crafter",
+            "source": "https://www.wizard404.com/recipe/4611686018612833706",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeCrafter": {
+            "value": "Khalkos Coppersmith",
+            "source": "https://www.wizard404.com/recipe/4611686018612833706",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeIngredient": {
+            "value": "Olympian Dust",
+            "source": "https://www.wizard404.com/recipe/4611686018612833706",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeQuantity": {
+            "value": 140,
+            "source": "https://www.wizard404.com/recipe/4611686018612833706",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeOutput": {
+            "value": "Poseidon's Wavemaker Staff",
+            "source": "https://www.wizard404.com/recipe/4611686018612833706",
+            "status": "published indexed individual recipe body"
+          }
+        },
+        "confirmedAbsences": []
+      },
+      "comparison": {
+        "historicalVsPublished": "not compared to original canonical numerical profile in this batch",
+        "publishedVsScreenshot": "not inspected"
+      },
+      "acquisition": {
+        "dropInventoryLimitation": "Both drop inventories expose only first 12 of 14 wand names; this item not visible, no absence inferred.",
+        "vendorInventory": "https://wizard404.com/npc/1206001",
+        "recipe": {
+          "url": "https://www.wizard404.com/recipe/4611686018612833706",
+          "output": {
+            "name": "Poseidon's Wavemaker Staff",
+            "source": "https://www.wizard404.com/recipe/4611686018612833706",
+            "section": "Items Created",
+            "status": "independently retrieved published recipe output name; no output template ID exposed"
+          },
+          "condition": "AQ-Chronicle enabled",
+          "purchaseBadge": "Defeat Poseidon in Atlantea 20 times",
+          "level": 70,
+          "cooldown": "Instant",
+          "station": "NPC Crafter",
+          "crafter": "Khalkos Coppersmith",
+          "ingredients": [
+            {
+              "name": "Olympian Dust",
+              "quantity": 140
+            }
+          ]
+        },
+        "complete": false
+      },
+      "unresolved": [
+        "live recipe accessibility",
+        "current tradeability",
+        "Crowns Only eligibility",
+        "exhaustive acquisition coverage",
+        "appearance permissions",
+        "item card names and exact per-card properties not exposed",
+        "all displayed item stats, card quantity, sockets, item eligibility, auctionability, resale and fresh item-specific drop routes unresolved"
+      ],
+      "artwork": {
+        "fullCardRecorded": false,
+        "replacementCardRequest": false,
+        "appearanceRecorded": false
+      }
+    },
+    {
+      "canonicalId": "gear-trident%20of%20poseidon's%20fury%7CDeath%7CWand%7C70%7C%3F%7C",
+      "name": "Trident of Poseidon's Fury",
+      "school": "Death",
+      "level": 70,
+      "slot": "Wand",
+      "family": "Poseidon / Atlantea",
+      "variant": null,
+      "identityResolution": "exact canonical identity in accepted cumulative index",
+      "historicalEvidence": {
+        "preservation": "Canonical equipment and prior evidence unchanged; historical stat profile not re-transcribed in this batch."
+      },
+      "published": {
+        "retrieval": {
+          "method": "item body inaccessible; vendor and individual recipe retrieved",
+          "attemptedCandidateURL": "https://wizard404.com/gear/819713",
+          "candidateIdentityUnverified": true,
+          "retrieved": "2026-12-05"
+        },
+        "stats": [],
+        "completeDisplayedNumericalProfile": false,
+        "fields": {
+          "vendorSchool": {
+            "value": "Death",
+            "source": "https://wizard404.com/npc/1206001",
+            "status": "published vendor inventory grouping; not item-page restriction"
+          },
+          "vendorSlot": {
+            "value": "Wand",
+            "source": "https://wizard404.com/npc/1206001",
+            "status": "published vendor inventory grouping"
+          },
+          "craftRecipe": {
+            "value": "https://www.wizard404.com/recipe/4611686018612817322",
+            "source": "https://www.wizard404.com/recipe/4611686018612817322",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeDisplayCondition": {
+            "value": "AQ-Chronicle enabled",
+            "source": "https://www.wizard404.com/recipe/4611686018612817322",
+            "status": "published indexed individual recipe body"
+          },
+          "recipePurchaseBadge": {
+            "value": "Defeat Poseidon in Atlantea 20 times",
+            "source": "https://www.wizard404.com/recipe/4611686018612817322",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeMinimumLevel": {
+            "value": 70,
+            "source": "https://www.wizard404.com/recipe/4611686018612817322",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeCooldown": {
+            "value": "Instant",
+            "source": "https://www.wizard404.com/recipe/4611686018612817322",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeStation": {
+            "value": "NPC Crafter",
+            "source": "https://www.wizard404.com/recipe/4611686018612817322",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeCrafter": {
+            "value": "Khalkos Coppersmith",
+            "source": "https://www.wizard404.com/recipe/4611686018612817322",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeIngredient": {
+            "value": "Olympian Dust",
+            "source": "https://www.wizard404.com/recipe/4611686018612817322",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeQuantity": {
+            "value": 140,
+            "source": "https://www.wizard404.com/recipe/4611686018612817322",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeOutput": {
+            "value": "Trident of Poseidon's Fury",
+            "source": "https://www.wizard404.com/recipe/4611686018612817322",
+            "status": "published indexed individual recipe body"
+          }
+        },
+        "confirmedAbsences": []
+      },
+      "comparison": {
+        "historicalVsPublished": "not compared to original canonical numerical profile in this batch",
+        "publishedVsScreenshot": "not inspected"
+      },
+      "acquisition": {
+        "dropInventoryLimitation": "Both drop inventories expose only first 12 of 14 wand names; this item not visible, no absence inferred.",
+        "vendorInventory": "https://wizard404.com/npc/1206001",
+        "recipe": {
+          "url": "https://www.wizard404.com/recipe/4611686018612817322",
+          "output": {
+            "name": "Trident of Poseidon's Fury",
+            "source": "https://www.wizard404.com/recipe/4611686018612817322",
+            "section": "Items Created",
+            "status": "independently retrieved published recipe output name; no output template ID exposed"
+          },
+          "condition": "AQ-Chronicle enabled",
+          "purchaseBadge": "Defeat Poseidon in Atlantea 20 times",
+          "level": 70,
+          "cooldown": "Instant",
+          "station": "NPC Crafter",
+          "crafter": "Khalkos Coppersmith",
+          "ingredients": [
+            {
+              "name": "Olympian Dust",
+              "quantity": 140
+            }
+          ]
+        },
+        "complete": false
+      },
+      "unresolved": [
+        "live recipe accessibility",
+        "current tradeability",
+        "Crowns Only eligibility",
+        "exhaustive acquisition coverage",
+        "appearance permissions",
+        "item card names and exact per-card properties not exposed",
+        "all displayed item stats, card quantity, sockets, item eligibility, auctionability, resale and fresh item-specific drop routes unresolved"
+      ],
+      "artwork": {
+        "fullCardRecorded": false,
+        "replacementCardRequest": false,
+        "appearanceRecorded": false
+      }
+    },
+    {
+      "canonicalId": "gear-poseidon's%20staff%20of%20tides%7CBalance%7CWand%7C70%7C%3F%7C",
+      "name": "Poseidon's Staff of Tides",
+      "school": "Balance",
+      "level": 70,
+      "slot": "Wand",
+      "family": "Poseidon / Atlantea",
+      "variant": null,
+      "identityResolution": "exact canonical identity in accepted cumulative index",
+      "historicalEvidence": {
+        "preservation": "Canonical equipment and prior evidence unchanged; historical stat profile not re-transcribed in this batch."
+      },
+      "published": {
+        "source": {
+          "url": "https://wizard404.com/gear/819714",
+          "itemId": "819714",
+          "method": "full indexed item body",
+          "retrieved": "2026-12-05",
+          "displayedStatCount": 2
+        },
+        "stats": [
+          {
+            "label": "Starting Power Pip",
+            "value": 1,
+            "unit": "points",
+            "source": "https://wizard404.com/gear/819714",
+            "status": "published indexed full body"
+          },
+          {
+            "label": "Universal Critical",
+            "value": 32,
+            "unit": "rating",
+            "source": "https://wizard404.com/gear/819714",
+            "status": "published indexed full body"
+          }
+        ],
+        "completeDisplayedNumericalProfile": true,
+        "fields": {
+          "schoolOnly": {
+            "value": "Balance",
+            "source": "https://wizard404.com/gear/819714",
+            "status": "published indexed full item body"
+          },
+          "minimumLevel": {
+            "value": 70,
+            "source": "https://wizard404.com/gear/819714",
+            "status": "published indexed full item body"
+          },
+          "publishedSlot": {
+            "value": "Spear",
+            "source": "https://wizard404.com/gear/819714",
+            "status": "published indexed full item body"
+          },
+          "auctionable": {
+            "value": false,
+            "source": "https://wizard404.com/gear/819714",
+            "status": "published indexed full item body"
+          },
+          "vendorResale": {
+            "value": {
+              "amount": 21975,
+              "currency": "Gold"
+            },
+            "source": "https://wizard404.com/gear/819714",
+            "status": "published indexed full item body"
+          },
+          "dropMob": {
+            "value": "Poseidon Earth Shaker (two entries)",
+            "source": "https://wizard404.com/gear/819714",
+            "status": "published indexed full item body"
+          },
+          "craftRecipe": {
+            "value": "https://www.wizard404.com/recipe/4611686018612800938",
+            "source": "https://wizard404.com/gear/819714",
+            "status": "published indexed full item body"
+          },
+          "itemCardQuantity": {
+            "value": 5,
+            "source": "https://wizard404.com/gear/819714",
+            "status": "published indexed full item body"
+          },
+          "recipeDisplayCondition": {
+            "value": "AQ-Chronicle enabled",
+            "source": "https://www.wizard404.com/recipe/4611686018612800938",
+            "status": "published indexed individual recipe body"
+          },
+          "recipePurchaseBadge": {
+            "value": "Defeat Poseidon in Atlantea 20 times",
+            "source": "https://www.wizard404.com/recipe/4611686018612800938",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeMinimumLevel": {
+            "value": 70,
+            "source": "https://www.wizard404.com/recipe/4611686018612800938",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeCooldown": {
+            "value": "Instant",
+            "source": "https://www.wizard404.com/recipe/4611686018612800938",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeStation": {
+            "value": "NPC Crafter",
+            "source": "https://www.wizard404.com/recipe/4611686018612800938",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeCrafter": {
+            "value": "Khalkos Coppersmith",
+            "source": "https://www.wizard404.com/recipe/4611686018612800938",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeIngredient": {
+            "value": "Olympian Dust",
+            "source": "https://www.wizard404.com/recipe/4611686018612800938",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeQuantity": {
+            "value": 140,
+            "source": "https://www.wizard404.com/recipe/4611686018612800938",
+            "status": "published indexed individual recipe body"
+          },
+          "recipeOutput": {
+            "value": "Poseidon's Staff of Tides",
+            "source": "https://www.wizard404.com/recipe/4611686018612800938",
+            "status": "published indexed individual recipe body"
+          }
+        },
+        "confirmedAbsences": [
+          {
+            "property": "jewel sockets",
+            "value": false,
+            "source": "https://wizard404.com/gear/819714",
+            "status": "explicit published absence"
+          },
+          {
+            "property": "May Cast",
+            "value": false,
+            "source": "https://wizard404.com/gear/819714",
+            "status": "explicit published absence"
+          },
+          {
+            "property": "item set bonus",
+            "value": false,
+            "source": "https://wizard404.com/gear/819714",
+            "status": "explicit published absence"
+          }
+        ]
+      },
+      "comparison": {
+        "historicalVsPublished": "not compared to original canonical numerical profile in this batch",
+        "publishedVsScreenshot": "not inspected"
+      },
+      "acquisition": {
+        "publishedDrop": {
+          "value": "Poseidon Earth Shaker (two entries)",
+          "source": "https://wizard404.com/gear/819714",
+          "status": "published indexed full item body"
+        },
+        "dropReferences": [
+          {
+            "url": "https://www.wizard404.com/mob/808317",
+            "mode": "standard",
+            "scope": "named in retrieved drop list"
+          },
+          {
+            "url": "https://wizard404.com/mob/1692635",
+            "mode": "advanced",
+            "scope": "named in retrieved drop list"
+          }
+        ],
+        "vendorInventory": "https://wizard404.com/npc/1206001",
+        "recipe": {
+          "url": "https://www.wizard404.com/recipe/4611686018612800938",
+          "output": {
+            "name": "Poseidon's Staff of Tides",
+            "source": "https://www.wizard404.com/recipe/4611686018612800938",
+            "section": "Items Created",
+            "status": "independently retrieved published recipe output name; no output template ID exposed"
+          },
+          "condition": "AQ-Chronicle enabled",
+          "purchaseBadge": "Defeat Poseidon in Atlantea 20 times",
+          "level": 70,
+          "cooldown": "Instant",
+          "station": "NPC Crafter",
+          "crafter": "Khalkos Coppersmith",
+          "ingredients": [
+            {
+              "name": "Olympian Dust",
+              "quantity": 140
+            }
+          ]
+        },
+        "complete": false
+      },
+      "unresolved": [
+        "live recipe accessibility",
+        "current tradeability",
+        "Crowns Only eligibility",
+        "exhaustive acquisition coverage",
+        "appearance permissions",
+        "item card names and exact per-card properties not exposed"
+      ],
+      "artwork": {
+        "fullCardRecorded": false,
+        "replacementCardRequest": false,
+        "appearanceRecorded": false
+      }
+    }
+  ],
+  "metrics": {
+    "independentPublishedReviewed": 6,
+    "independentPartial": 2,
+    "independentPublishedDisplayedComplete": 4,
+    "screenshotDisplayedComplete": 0,
+    "screenshotCardsFreshlyInspected": 0,
+    "independentPublishedNumericalObservations": 9,
+    "independentPublishedOtherFields": 92,
+    "independentPublishedAbsences": 12,
+    "screenshotNumericalObservations": 0,
+    "newCanonicalIdentities": 0,
+    "newRecipeOutputEvidence": 6,
+    "completeAcquisitionProfiles": 0,
+    "productionChanges": 0
+  },
+  "cumulativeCompleteness": {
+    "before": {
+      "inventory": 1415,
+      "uniqueIds": 1415,
+      "independentPartial": 16,
+      "independentHolds": 0,
+      "priorAcceptedPilot": 8,
+      "priorReviewExactOrUnique": 16,
+      "priorReviewCandidateOnly": 20,
+      "canonicalItemSourceLeads": 171,
+      "fullCards": 58,
+      "independentPublishedDisplayedComplete": 46,
+      "independentPublishedReviewed": 62,
+      "historicalSourceOnlyHolds": 2,
+      "screenshotDisplayedComplete": 45,
+      "screenshotCardsFreshlyInspected": 45,
+      "independentPublishedNumericalObservations": 406,
+      "independentPublishedOtherFields": 802,
+      "independentPublishedAbsences": 213,
+      "independentPublishedLockedSockets": 43,
+      "screenshotNumericalObservations": 317,
+      "completeDisplayedBothEvidenceOverlap": 41,
+      "uniqueCombinedCompleteDisplayedProfiles": 50
+    },
+    "after": {
+      "inventory": 1415,
+      "uniqueIds": 1415,
+      "independentPartial": 18,
+      "independentHolds": 0,
+      "priorAcceptedPilot": 8,
+      "priorReviewExactOrUnique": 16,
+      "priorReviewCandidateOnly": 20,
+      "canonicalItemSourceLeads": 171,
+      "fullCards": 58,
+      "independentPublishedDisplayedComplete": 50,
+      "independentPublishedReviewed": 68,
+      "historicalSourceOnlyHolds": 2,
+      "screenshotDisplayedComplete": 45,
+      "screenshotCardsFreshlyInspected": 45,
+      "independentPublishedNumericalObservations": 415,
+      "independentPublishedOtherFields": 894,
+      "independentPublishedAbsences": 225,
+      "independentPublishedLockedSockets": 43,
+      "screenshotNumericalObservations": 317,
+      "completeDisplayedBothEvidenceOverlap": 41,
+      "uniqueCombinedCompleteDisplayedProfiles": 54
+    }
+  },
+  "collectionReview": {
+    "waterworks": "21/21",
+    "poseidon": "21/21",
+    "level170": "3/16",
+    "total": "45/58"
+  },
+  "armorFollowup": {
+    "name": "Tunic of Poseidon's Mercy",
+    "priorEvidence": "Batch 007 eight screenshot stats, five historical published observations, individual recipe preserved",
+    "alternativeSources": [
+      {
+        "url": "https://finalbastion.com/wizard101-guides/w101-gear-jewels-mounts/aquila-l70-poseidon-gear-vs-waterworks/",
+        "status": "Historical named robe image and set-level aggregate; no independently extracted individual numerical text from this source in this batch."
+      },
+      {
+        "url": "https://toyhou.se/7316455.sophia-magicleaf",
+        "status": "Historical fan character profile lists all eight matching values; origin and independence from existing artwork not established; excluded from published item-profile metrics."
+      }
+    ],
+    "status": "No promotion to complete independently published item profile."
+  },
+  "next": [
+    "remaining Life and Death weapon item bodies",
+    "13 remaining level-170 cards",
+    "nine older recipe output names",
+    "actual full manifest Node CLI execution",
+    "broader 171 leads"
+  ],
+  "validator": {
+    "libraryBlob": "2b032f9398d5149cef15410a9fe015631a9f9e47",
+    "results": {
+      "errors": [],
+      "warnings": [],
+      "applicable": 6,
+      "outputEvidence": 6
+    },
+    "qualification": "Exact committed pure function evaluated in JS environment; not standalone Node CLI or independent external verification."
+  }
+}
