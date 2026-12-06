@@ -18,7 +18,7 @@
   },
   "policy": {
     "blank": "not applicable or unknown, never zero",
-    "history": "Compare latest raw rows against responseHistory with planner, applying Management correction overlay only when original values match. Unchanged rows reuse this research; revisions preserve previous evidence and only revisit affected fields. Prior eight pilot rows remain separately accepted.",
+    "history": "Compare latest raw rows against responseHistory with planner, applying Management correction overlay only when original values match. Unchanged rows reuse this research; revisions preserve previous evidence and only revisit affected fields. Prior eight pilot rows remain separately accepted. For the Band correction, preserve the original numeric cell 16 and use a numeric 12 review overlay only while the raw response still matches; distinguish the Management-confirmed value from published evidence.",
     "evidence": "Prior published corroboration carried forward from committed review; Band and Quill resale rechecked in this checkpoint. No new independent validation of all previously reviewed sources.",
     "publication": "No private links or credentials; no production data or artwork authorized."
   },
@@ -16407,7 +16407,17 @@
         "Archmastery": null,
         "School Pip Conversion": null
       },
-      "managementCorrections": [],
+      "managementCorrections": [
+        {
+          "field": "Outgoing Health",
+          "original": "16",
+          "confirmed": "12",
+          "unit": "percent",
+          "authority": "Management",
+          "date": "2026-12-05",
+          "note": "Correct bonus +12%; original +16% retained as historical evidence; no resubmission required; independent published value remains unavailable."
+        }
+      ],
       "normalizedReview": {
         "name": "Vibrant Archival Band",
         "level": 170,
@@ -16439,9 +16449,9 @@
           },
           {
             "label": "Outgoing Healing",
-            "value": 16,
+            "value": 12,
             "unit": "percent",
-            "raw": "16"
+            "raw": "12"
           },
           {
             "label": "Life Critical Rating",
@@ -16832,10 +16842,18 @@
             "raw": "16"
           },
           "published": null,
-          "status": "submitted-only; published sixth stat not exposed",
+          "status": "Management-confirmed correction; published sixth stat not exposed",
           "proposal": {
-            "action": "retain as submitted-only, do not verify",
-            "value": 16
+            "action": "retain original submission; propose Management-confirmed corrected value for review only; do not mark independently verified",
+            "value": 12,
+            "unit": "percent"
+          },
+          "managementConfirmed": {
+            "value": 12,
+            "unit": "percent",
+            "authority": "Management",
+            "date": "2026-12-05",
+            "supersedesSubmittedValue": 16
           }
         },
         {
@@ -16894,7 +16912,7 @@
         "tradeable: independent tradeability evidence",
         "packPrice: independent pack price and item-specific pack eligibility",
         "acquisition: confirm individual recipes/materials, named mobs and tier; preserve submitted drop/source text",
-        "Outgoing Healing 16% not independently verified"
+        "Outgoing Healing +12% Management-confirmed; independent published value remains unresolved; original +16% superseded for review"
       ]
     },
     {
@@ -17850,7 +17868,7 @@
     }
   ],
   "researchLimitations": {
-    "band": "Page summary exposes five of six stats; www host, Central item page and documented API item detail/preview inaccessible. Do not infer +16% Outgoing Healing.",
+    "band": "Page summary exposes five of six stats; www host, Central item page and documented API item detail/preview inaccessible. Management correction +12% Outgoing Healing supersedes original +16% for review; neither value independently corroborated by the published page. No resubmission required.",
     "resale": "Same discrepancy repeated in two separate submitted items. 26150/20=1307.5, which rounds to 1308; arithmetic only, no evidence establishes an applicable conversion or actual vendor payout. Both no-auction; ordinary Bazaar pricing not an explanation established by evidence.",
     "unresolvedCardIdentities": "No independent confirmation beyond explicit Band absence and previous evidence; wand published x4 count not mapped to identities."
   },
@@ -17863,6 +17881,9 @@
     "unresolved": 1,
     "sockets": 38,
     "shared": 6,
-    "images": 36
+    "images": 36,
+    "managementConfirmedCorrections": 3,
+    "managementConfirmedNumericalCorrections": 2,
+    "managementConfirmedNumericalValuesAwaitingIndependentCorroboration": 1
   }
 }
