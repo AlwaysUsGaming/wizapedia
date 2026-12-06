@@ -393,7 +393,7 @@
           "status": "published indexed item body"
         },
         "recipe": {
-          "url": "https://wizard404.com/gear/819529",
+          "url": "https://www.wizard404.com/recipe/4611686020432854061",
           "condition": "AQ-Chronicle enabled",
           "purchaseBadge": "Defeat Poseidon in Atlantea 20 times",
           "level": 70,
@@ -784,7 +784,7 @@
           "status": "published indexed item body"
         },
         "recipe": {
-          "url": "https://wizard404.com/gear/819536",
+          "url": "https://www.wizard404.com/recipe/4611686019015452712",
           "condition": "AQ-Chronicle enabled",
           "purchaseBadge": "Defeat Poseidon in Atlantea 20 times",
           "level": 70,
@@ -1175,7 +1175,7 @@
           "status": "published indexed item body"
         },
         "recipe": {
-          "url": "https://wizard404.com/gear/1203020",
+          "url": "https://www.wizard404.com/recipe/4611686019295393047",
           "condition": "AQ-Chronicle enabled",
           "purchaseBadge": "Defeat Poseidon in Atlantea 20 times",
           "level": 70,
@@ -1290,5 +1290,38 @@
     "remaining six Poseidon school families",
     "remaining 13 level-170 cards",
     "independent research expansion"
+  ],
+  "corrections": [
+    {
+      "id": "EQUIP-R-C01",
+      "date": "2026-12-05",
+      "authority": "Supervisor Chatty",
+      "originalBlob": "11eda2ba7a5d025351d6d2b83da399f27bd4cd7f",
+      "originalCommit": "7ced375bc09713f8961901238cf2f8f2f2044a88",
+      "changes": [
+        {
+          "canonicalId": "gear-poseidon's%20wave%20crest%20helm%7CBalance%7CHat%7C70%7C%3F%7C",
+          "field": "acquisition.recipe.url",
+          "previous": "https://wizard404.com/gear/819529",
+          "corrected": "https://www.wizard404.com/recipe/4611686020432854061",
+          "source": "https://www.wizard404.com/recipe/4611686020432854061"
+        },
+        {
+          "canonicalId": "gear-poseidon's%20calm%20seas%20cloak%7CBalance%7CRobe%7C70%7C%3F%7C",
+          "field": "acquisition.recipe.url",
+          "previous": "https://wizard404.com/gear/819536",
+          "corrected": "https://www.wizard404.com/recipe/4611686019015452712",
+          "source": "https://www.wizard404.com/recipe/4611686019015452712"
+        },
+        {
+          "canonicalId": "gear-poseidon's%20wave%20walkers%7CBalance%7CBoots%7C70%7C%3F%7C",
+          "field": "acquisition.recipe.url",
+          "previous": "https://wizard404.com/gear/1203020",
+          "corrected": "https://www.wizard404.com/recipe/4611686019295393047",
+          "source": "https://www.wizard404.com/recipe/4611686019295393047"
+        }
+      ],
+      "note": "Normalized links only; original evidence preserved, previous erroneous URLs retained here and in Git history."
+    }
   ]
 }
