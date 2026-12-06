@@ -43,15 +43,15 @@
     "independentPublishedDisplayedComplete": 50,
     "independentPublishedReviewed": 68,
     "historicalSourceOnlyHolds": 2,
-    "screenshotDisplayedComplete": 45,
-    "screenshotCardsFreshlyInspected": 45,
-    "independentPublishedNumericalObservations": 415,
-    "independentPublishedOtherFields": 894,
-    "independentPublishedAbsences": 225,
+    "screenshotDisplayedComplete": 58,
+    "screenshotCardsFreshlyInspected": 58,
+    "independentPublishedNumericalObservations": 419,
+    "independentPublishedOtherFields": 917,
+    "independentPublishedAbsences": 231,
     "independentPublishedLockedSockets": 43,
-    "screenshotNumericalObservations": 317,
+    "screenshotNumericalObservations": 415,
     "completeDisplayedBothEvidenceOverlap": 41,
-    "uniqueCombinedCompleteDisplayedProfiles": 54
+    "uniqueCombinedCompleteDisplayedProfiles": 67
   },
   "records": [
     {
@@ -3769,6 +3769,12 @@
           "manifest": "assets/equipment-evidence/equip-research-01-batch-008.json",
           "status": "partial published review",
           "level": 70
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-009.json",
+          "status": "partial published review; Supervisor summary corroborated",
+          "level": 70,
+          "itemId": "819713"
         }
       ]
     },
@@ -12265,6 +12271,12 @@
           "manifest": "assets/equipment-evidence/equip-research-01-batch-008.json",
           "status": "partial published review",
           "level": 70
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-009.json",
+          "status": "partial published review; Supervisor summary corroborated",
+          "level": 70,
+          "itemId": "819712"
         }
       ]
     },
@@ -16513,7 +16525,15 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-009.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 170,
+          "source": "assets/reference/wallaru-gear/image4.png",
+          "gitBlobSha": "cfed5a7291eb911df55f4a6213f26b21c1319c0b"
+        }
+      ]
     },
     {
       "id": "gear-fabled%20dream%20stalker%20amulet%7CMyth%7CAmulet%7C170%7C%3F%7C",
@@ -16555,7 +16575,15 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-009.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 170,
+          "source": "assets/reference/wallaru-gear/image3.png",
+          "gitBlobSha": "e8cedef5319cc415165e022959dc031f3699908a"
+        }
+      ]
     },
     {
       "id": "gear-fabled%20dream%20stalker%20knife%7CMyth%7CAthame%7C170%7C%3F%7C",
@@ -16597,7 +16625,15 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-009.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 170,
+          "source": "assets/reference/wallaru-gear/image7.png",
+          "gitBlobSha": "4183aeec6cd4732dbb87eaae8a978d2095072bd6"
+        }
+      ]
     },
     {
       "id": "gear-fabled%20dream%20stalker%20boots%7CMyth%7CBoots%7C170%7C%3F%7C",
@@ -16709,7 +16745,15 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-009.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 170,
+          "source": "assets/reference/wallaru-gear/image1.png",
+          "gitBlobSha": "c260c9f8faa39492b6229024635a73f8d5148213"
+        }
+      ]
     },
     {
       "id": "gear-fabled%20dream%20stalker%20hood%7CMyth%7CHat%7C170%7C%3F%7C",
@@ -16751,7 +16795,15 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-009.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 170,
+          "source": "assets/reference/wallaru-gear/image12.png",
+          "gitBlobSha": "81f2379bed2b5ae6a5b03a760ae44977adb9be84"
+        }
+      ]
     },
     {
       "id": "gear-fabled%20dream%20stalker%20ring%7CMyth%7CRing%7C170%7C%3F%7C",
@@ -16807,7 +16859,15 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 2,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-009.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 170,
+          "source": "assets/reference/wallaru-gear/image11.png",
+          "gitBlobSha": "b7f9ee63cffa4bb8f25fb29ec68aaaf65744d771"
+        }
+      ]
     },
     {
       "id": "gear-avatar%E2%80%99s%20chakram%20of%20bad%20blood%7CMyth%7CWand%7C170%7C%3F%7C",
@@ -16835,7 +16895,15 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-009.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 170,
+          "source": "assets/reference/wallaru-gear/image10.png",
+          "gitBlobSha": "e1dbe11aa580c1234f960774d39895db431a2cfb"
+        }
+      ]
     },
     {
       "id": "gear-fabled%20dream%20stalker%20boomerang%7CMyth%7CWand%7C170%7C%3F%7C",
@@ -20544,7 +20612,15 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-009.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 170,
+          "source": "assets/reference/wallaru-gear/image5.png",
+          "gitBlobSha": "2fb9be2cdaa2990bd987c53836955b41ce6e233d"
+        }
+      ]
     },
     {
       "id": "gear-fierce%20dream%20stalker%20boots%7CStorm%7CBoots%7C170%7C%3F%7C",
@@ -20586,7 +20662,15 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-009.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 170,
+          "source": "assets/reference/wallaru-gear/image9.png",
+          "gitBlobSha": "13da542998d3c5df0c96ff95d62112f8afa4c286"
+        }
+      ]
     },
     {
       "id": "gear-fierce%20dream%20stalker%20deck%7CStorm%7CDeck%7C170%7C%3F%7C",
@@ -20628,7 +20712,15 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-009.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 170,
+          "source": "assets/reference/wallaru-gear/image2.png",
+          "gitBlobSha": "b028f5ff7a82204527564301ab2e07850f698049"
+        }
+      ]
     },
     {
       "id": "gear-fierce%20dream%20stalker%20hood%7CStorm%7CHat%7C170%7C%3F%7C",
@@ -20670,7 +20762,15 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-009.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 170,
+          "source": "assets/reference/wallaru-gear/image8.png",
+          "gitBlobSha": "313a40272a91896ecaf0ce029b310e0fe7beb7cd"
+        }
+      ]
     },
     {
       "id": "gear-fierce%20dream%20stalker%20ring%7CStorm%7CRing%7C170%7C%3F%7C",
@@ -20745,7 +20845,15 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 2,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-009.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 170,
+          "source": "assets/reference/wallaru-gear/image14.png",
+          "gitBlobSha": "6b467e2118cfd05b090d97b96639c2321b23fae2"
+        }
+      ]
     },
     {
       "id": "gear-avatar%E2%80%99s%20chakram%20of%20vengeance%7CStorm%7CWand%7C170%7C%3F%7C",
@@ -20773,7 +20881,15 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-009.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 170,
+          "source": "assets/reference/wallaru-gear/image6.png",
+          "gitBlobSha": "2b1d4492742b711dcec64ab73fffb82665e1fbfe"
+        }
+      ]
     },
     {
       "id": "gear-fierce%20dream%20stalker%20boomerang%7CStorm%7CWand%7C170%7C%3F%7C",
@@ -21888,7 +22004,9 @@
       "paths": [
         "assets/reference/wallaru-gear/image11.png"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 009",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-009.json",
+      "gitBlobSha": "b7f9ee63cffa4bb8f25fb29ec68aaaf65744d771"
     },
     {
       "id": "gear-fabled%20dream%20reaver%20amulet%7CMyth%7CAmulet%7C170%7C%3F%7C",
@@ -21899,7 +22017,9 @@
       "paths": [
         "assets/reference/wallaru-gear/image4.png"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 009",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-009.json",
+      "gitBlobSha": "cfed5a7291eb911df55f4a6213f26b21c1319c0b"
     },
     {
       "id": "gear-fabled%20dream%20reaver%20boomerang%7CMyth%7CWand%7C170%7C%3F%7C",
@@ -21910,7 +22030,9 @@
       "paths": [
         "assets/reference/wallaru-gear/image10.png"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 009",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-009.json",
+      "gitBlobSha": "e1dbe11aa580c1234f960774d39895db431a2cfb"
     },
     {
       "id": "gear-fabled%20dream%20reaver%20boots%7CMyth%7CBoots%7C170%7C%3F%7C",
@@ -21921,7 +22043,9 @@
       "paths": [
         "assets/reference/wallaru-gear/image7.png"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 009",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-009.json",
+      "gitBlobSha": "4183aeec6cd4732dbb87eaae8a978d2095072bd6"
     },
     {
       "id": "gear-fabled%20dream%20reaver%20hood%7CMyth%7CHat%7C170%7C%3F%7C",
@@ -21932,7 +22056,9 @@
       "paths": [
         "assets/reference/wallaru-gear/image1.png"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 009",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-009.json",
+      "gitBlobSha": "c260c9f8faa39492b6229024635a73f8d5148213"
     },
     {
       "id": "gear-fabled%20dream%20reaver%20knife%7CMyth%7CAthame%7C170%7C%3F%7C",
@@ -21943,7 +22069,9 @@
       "paths": [
         "assets/reference/wallaru-gear/image3.png"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 009",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-009.json",
+      "gitBlobSha": "e8cedef5319cc415165e022959dc031f3699908a"
     },
     {
       "id": "gear-fabled%20dream%20reaver%20ring%7CMyth%7CRing%7C170%7C%3F%7C",
@@ -21954,7 +22082,9 @@
       "paths": [
         "assets/reference/wallaru-gear/image12.png"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 009",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-009.json",
+      "gitBlobSha": "81f2379bed2b5ae6a5b03a760ae44977adb9be84"
     },
     {
       "id": "gear-fierce%20dream%20reaver%20boomerang%7CStorm%7CWand%7C170%7C%3F%7C",
@@ -21965,7 +22095,9 @@
       "paths": [
         "assets/reference/wallaru-gear/image6.png"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 009",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-009.json",
+      "gitBlobSha": "2b1d4492742b711dcec64ab73fffb82665e1fbfe"
     },
     {
       "id": "gear-fierce%20dream%20reaver%20boots%7CStorm%7CBoots%7C170%7C%3F%7C",
@@ -21976,7 +22108,9 @@
       "paths": [
         "assets/reference/wallaru-gear/image5.png"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 009",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-009.json",
+      "gitBlobSha": "2fb9be2cdaa2990bd987c53836955b41ce6e233d"
     },
     {
       "id": "gear-fierce%20dream%20reaver%20deck%7CStorm%7CDeck%7C170%7C%3F%7C",
@@ -21987,7 +22121,9 @@
       "paths": [
         "assets/reference/wallaru-gear/image9.png"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 009",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-009.json",
+      "gitBlobSha": "13da542998d3c5df0c96ff95d62112f8afa4c286"
     },
     {
       "id": "gear-fierce%20dream%20reaver%20hood%7CStorm%7CHat%7C170%7C%3F%7C",
@@ -21998,7 +22134,9 @@
       "paths": [
         "assets/reference/wallaru-gear/image2.png"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 009",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-009.json",
+      "gitBlobSha": "b028f5ff7a82204527564301ab2e07850f698049"
     },
     {
       "id": "gear-fierce%20dream%20reaver%20ring%7CStorm%7CRing%7C170%7C%3F%7C",
@@ -22009,7 +22147,9 @@
       "paths": [
         "assets/reference/wallaru-gear/image8.png"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 009",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-009.json",
+      "gitBlobSha": "313a40272a91896ecaf0ce029b310e0fe7beb7cd"
     },
     {
       "id": "gear-firestarter's%20boots%7CFire%7CBoots%7C60%7C%3F%7C",
@@ -22075,7 +22215,9 @@
       "paths": [
         "assets/reference/wallaru-gear/image14.png"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 009",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-009.json",
+      "gitBlobSha": "6b467e2118cfd05b090d97b96639c2321b23fae2"
     },
     {
       "id": "gear-frostbit%20boots%7CIce%7CBoots%7C60%7C%3F%7C",

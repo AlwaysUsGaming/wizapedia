@@ -288,6 +288,11 @@
             "value": 160,
             "source": "https://www.wizard404.com/recipe/4611686020432854573",
             "status": "published individual recipe body"
+          },
+          "recipeOutput": {
+            "value": "Poseidon's Raging Sea Helm",
+            "source": "https://www.wizard404.com/recipe/4611686020432854573",
+            "status": "independently retrieved Items Created exact name and followed destination, 2026-12-05; Batch 009 supplemental evidence"
           }
         },
         "confirmedAbsences": [
@@ -435,7 +440,14 @@
               "name": "Olympian Dust",
               "quantity": 160
             }
-          ]
+          ],
+          "output": {
+            "name": "Poseidon's Raging Sea Helm",
+            "source": "https://www.wizard404.com/recipe/4611686020432854573",
+            "section": "Items Created",
+            "destinationUrl": "https://www.wizard404.com/gear/819528",
+            "status": "independently retrieved Items Created exact name and followed destination, 2026-12-05; Batch 009 supplemental evidence"
+          }
         },
         "complete": false
       },
@@ -691,6 +703,11 @@
             "value": 160,
             "source": "https://www.wizard404.com/recipe/4611686019015469096",
             "status": "published individual recipe body"
+          },
+          "recipeOutput": {
+            "value": "Poseidon's Undertow Robe",
+            "source": "https://www.wizard404.com/recipe/4611686019015469096",
+            "status": "independently retrieved Items Created exact name and followed destination, 2026-12-05; Batch 009 supplemental evidence"
           }
         },
         "confirmedAbsences": [
@@ -838,7 +855,14 @@
               "name": "Olympian Dust",
               "quantity": 160
             }
-          ]
+          ],
+          "output": {
+            "name": "Poseidon's Undertow Robe",
+            "source": "https://www.wizard404.com/recipe/4611686019015469096",
+            "section": "Items Created",
+            "destinationUrl": "https://www.wizard404.com/gear/819535",
+            "status": "independently retrieved Items Created exact name and followed destination, 2026-12-05; Batch 009 supplemental evidence"
+          }
         },
         "complete": false
       },
@@ -1094,6 +1118,11 @@
             "value": 160,
             "source": "https://www.wizard404.com/recipe/4611686019294868759",
             "status": "published individual recipe body"
+          },
+          "recipeOutput": {
+            "value": "Poseidon's Whirlpool Boots",
+            "source": "https://www.wizard404.com/recipe/4611686019294868759",
+            "status": "independently retrieved Items Created exact name and followed destination, 2026-12-05; Batch 009 supplemental evidence"
           }
         },
         "confirmedAbsences": [
@@ -1242,7 +1271,14 @@
               "name": "Olympian Dust",
               "quantity": 160
             }
-          ]
+          ],
+          "output": {
+            "name": "Poseidon's Whirlpool Boots",
+            "source": "https://www.wizard404.com/recipe/4611686019294868759",
+            "section": "Items Created",
+            "destinationUrl": "https://www.wizard404.com/gear/1203019",
+            "status": "independently retrieved Items Created exact name and followed destination, 2026-12-05; Batch 009 supplemental evidence"
+          }
         },
         "complete": false
       },
@@ -1498,6 +1534,11 @@
             "value": 160,
             "source": "https://www.wizard404.com/recipe/4611686020432850989",
             "status": "published individual recipe body"
+          },
+          "recipeOutput": {
+            "value": "Poseidon's Backdraft Helm",
+            "source": "https://www.wizard404.com/recipe/4611686020432850989",
+            "status": "independently retrieved Items Created exact name and followed destination, 2026-12-05; Batch 009 supplemental evidence"
           }
         },
         "confirmedAbsences": [
@@ -1646,7 +1687,14 @@
               "name": "Olympian Dust",
               "quantity": 160
             }
-          ]
+          ],
+          "output": {
+            "name": "Poseidon's Backdraft Helm",
+            "source": "https://www.wizard404.com/recipe/4611686020432850989",
+            "section": "Items Created",
+            "destinationUrl": "https://www.wizard404.com/gear/819523",
+            "status": "independently retrieved Items Created exact name and followed destination, 2026-12-05; Batch 009 supplemental evidence"
+          }
         },
         "complete": false
       },
@@ -1905,6 +1953,11 @@
             "value": 160,
             "source": "https://www.wizard404.com/recipe/4611686019015419944",
             "status": "published individual recipe body"
+          },
+          "recipeOutput": {
+            "value": "Poseidon's Sizzling Garb",
+            "source": "https://www.wizard404.com/recipe/4611686019015419944",
+            "status": "independently retrieved Items Created exact name and followed destination, 2026-12-05; Batch 009 supplemental evidence"
           }
         },
         "confirmedAbsences": [
@@ -2052,7 +2105,14 @@
               "name": "Olympian Dust",
               "quantity": 160
             }
-          ]
+          ],
+          "output": {
+            "name": "Poseidon's Sizzling Garb",
+            "source": "https://www.wizard404.com/recipe/4611686019015419944",
+            "section": "Items Created",
+            "destinationUrl": "https://www.wizard404.com/gear/819530",
+            "status": "independently retrieved Items Created exact name and followed destination, 2026-12-05; Batch 009 supplemental evidence"
+          }
         },
         "complete": false
       },
@@ -2308,6 +2368,11 @@
             "value": 160,
             "source": "https://www.wizard404.com/recipe/4611686019292247319",
             "status": "published individual recipe body"
+          },
+          "recipeOutput": {
+            "value": "Poseidon's Steamwalkers",
+            "source": "https://www.wizard404.com/recipe/4611686019292247319",
+            "status": "independently retrieved Items Created exact name and followed destination, 2026-12-05; Batch 009 supplemental evidence"
           }
         },
         "confirmedAbsences": [
@@ -2455,7 +2520,14 @@
               "name": "Olympian Dust",
               "quantity": 160
             }
-          ]
+          ],
+          "output": {
+            "name": "Poseidon's Steamwalkers",
+            "source": "https://www.wizard404.com/recipe/4611686019292247319",
+            "section": "Items Created",
+            "destinationUrl": "https://www.wizard404.com/gear/1203014",
+            "status": "independently retrieved Items Created exact name and followed destination, 2026-12-05; Batch 009 supplemental evidence"
+          }
         },
         "complete": false
       },
@@ -2559,5 +2631,12 @@
     "Ice, Life, Myth, Storm Poseidon families",
     "13 level-170 original cards",
     "171 retained leads"
-  ]
+  ],
+  "supplementalRecipeOutputRecovery": {
+    "batch": "009",
+    "priorManifestBlob": "180515dc3a375a5620c9b213467cd10b4feaeeaf",
+    "additiveOnly": true,
+    "outputNames": 6,
+    "qualification": "Original metrics and historical snapshots retained as originally reported; nine cumulative added output-name observations counted in Batch 009. No other original field changed."
+  }
 }

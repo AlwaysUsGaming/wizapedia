@@ -270,6 +270,11 @@
             "value": 160,
             "source": "https://www.wizard404.com/recipe/4611686020432854061",
             "status": "published indexed individual recipe body"
+          },
+          "recipeOutput": {
+            "value": "Poseidon's Wave Crest Helm",
+            "source": "https://www.wizard404.com/recipe/4611686020432854061",
+            "status": "independently retrieved Items Created exact name and followed destination, 2026-12-05; Batch 009 supplemental evidence"
           }
         },
         "confirmedAbsences": [
@@ -405,7 +410,14 @@
               "name": "Olympian Dust",
               "quantity": 160
             }
-          ]
+          ],
+          "output": {
+            "name": "Poseidon's Wave Crest Helm",
+            "source": "https://www.wizard404.com/recipe/4611686020432854061",
+            "section": "Items Created",
+            "destinationUrl": "https://www.wizard404.com/gear/819529",
+            "status": "independently retrieved Items Created exact name and followed destination, 2026-12-05; Batch 009 supplemental evidence"
+          }
         },
         "complete": false
       },
@@ -661,6 +673,11 @@
             "value": 160,
             "source": "https://www.wizard404.com/recipe/4611686019015452712",
             "status": "published indexed individual recipe body"
+          },
+          "recipeOutput": {
+            "value": "Poseidon's Calm Seas Cloak",
+            "source": "https://www.wizard404.com/recipe/4611686019015452712",
+            "status": "independently retrieved Items Created exact name and followed destination, 2026-12-05; Batch 009 supplemental evidence"
           }
         },
         "confirmedAbsences": [
@@ -796,7 +813,14 @@
               "name": "Olympian Dust",
               "quantity": 160
             }
-          ]
+          ],
+          "output": {
+            "name": "Poseidon's Calm Seas Cloak",
+            "source": "https://www.wizard404.com/recipe/4611686019015452712",
+            "section": "Items Created",
+            "destinationUrl": "https://www.wizard404.com/gear/819536",
+            "status": "independently retrieved Items Created exact name and followed destination, 2026-12-05; Batch 009 supplemental evidence"
+          }
         },
         "complete": false
       },
@@ -1052,6 +1076,11 @@
             "value": 160,
             "source": "https://www.wizard404.com/recipe/4611686019295393047",
             "status": "published indexed individual recipe body"
+          },
+          "recipeOutput": {
+            "value": "Poseidon's Wave Walkers",
+            "source": "https://www.wizard404.com/recipe/4611686019295393047",
+            "status": "independently retrieved Items Created exact name and followed destination, 2026-12-05; Batch 009 supplemental evidence"
           }
         },
         "confirmedAbsences": [
@@ -1187,7 +1216,14 @@
               "name": "Olympian Dust",
               "quantity": 160
             }
-          ]
+          ],
+          "output": {
+            "name": "Poseidon's Wave Walkers",
+            "source": "https://www.wizard404.com/recipe/4611686019295393047",
+            "section": "Items Created",
+            "destinationUrl": "https://www.wizard404.com/gear/1203020",
+            "status": "independently retrieved Items Created exact name and followed destination, 2026-12-05; Batch 009 supplemental evidence"
+          }
         },
         "complete": false
       },
@@ -1323,5 +1359,12 @@
       ],
       "note": "Normalized links only; original evidence preserved, previous erroneous URLs retained here and in Git history."
     }
-  ]
+  ],
+  "supplementalRecipeOutputRecovery": {
+    "batch": "009",
+    "priorManifestBlob": "97649d93413890f7c066bfec00685e22baf94d4c",
+    "additiveOnly": true,
+    "outputNames": 3,
+    "qualification": "Original metrics and historical snapshots retained as originally reported; nine cumulative added output-name observations counted in Batch 009. No other original field changed."
+  }
 }

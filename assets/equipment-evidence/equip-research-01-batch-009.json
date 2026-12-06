@@ -1,0 +1,3121 @@
+{
+  "format": "Wizapedia independent equipment field review v1",
+  "assignment": "EQUIP-RESEARCH-01",
+  "batch": "009",
+  "date": "2026-12-05",
+  "mode": "review-only",
+  "baseline": {
+    "main": "cd80013dda2b5b6f2a274c8e5609f02e391063f5",
+    "canonicalBlob": "ce50d0f3487742e8da1cf634e5e0583beec24550",
+    "priorIndex": "13195d34f6b606e2d4cd81bdc0013fbe94ad7efa"
+  },
+  "supervisorAccepted": {
+    "batch": "008",
+    "build": 663
+  },
+  "method": "All 13 remaining original PNGs retrieved and visually inspected. Two existing weapon profiles supplemented with Supervisor-attributed and independently corroborated recipe-output-link item details and page summary stats, not full body. Nine older recipe output names and exact links recovered, additive amendments only.",
+  "records": [
+    {
+      "canonicalId": "gear-fabled%20dream%20reaver%20hood%7CMyth%7CHat%7C170%7C%3F%7C",
+      "name": "Fabled Dream Reaver Hood",
+      "school": "Myth",
+      "level": 170,
+      "slot": "Hat",
+      "family": "Dream Reaver",
+      "variant": null,
+      "identityResolution": "exact stable canonical ID and original artwork association",
+      "historicalEvidence": {
+        "stats": [
+          {
+            "source": "../assets/reference/wallaru-gear/image1.png",
+            "status": "historical artwork transcription",
+            "values": [
+              {
+                "label": "Max Health",
+                "value": 846,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Power Pip Chance",
+                "value": 9,
+                "unit": "percent",
+                "raw": ""
+              },
+              {
+                "label": "Critical Block",
+                "value": 87,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Myth Accuracy",
+                "value": 6,
+                "unit": "percent",
+                "raw": ""
+              },
+              {
+                "label": "Myth Pierce",
+                "value": 8,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Myth Critical",
+                "value": 191,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Myth Damage",
+                "value": 35,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Universal Resistance",
+                "value": 12,
+                "unit": null,
+                "raw": ""
+              }
+            ]
+          }
+        ],
+        "artwork": [
+          {
+            "path": "../assets/reference/wallaru-gear/image1.png",
+            "kind": "item-card"
+          }
+        ],
+        "availability": null,
+        "socketSnapshots": [
+          {
+            "source": "../assets/reference/wallaru-gear/image1.png",
+            "shapes": [
+              "Shield",
+              "Sword",
+              "Sword"
+            ]
+          }
+        ],
+        "itemCardIconCount": 1
+      },
+      "screenshot": {
+        "source": {
+          "path": "assets/reference/wallaru-gear/image1.png",
+          "gitBlobSha": "c260c9f8faa39492b6229024635a73f8d5148213",
+          "ref": "cd80013dda2b5b6f2a274c8e5609f02e391063f5",
+          "method": "original repository PNG visually inspected",
+          "retrieved": "2026-12-05",
+          "historicalNotLive": true
+        },
+        "stats": [
+          {
+            "label": "Max Health",
+            "value": 846,
+            "unit": "points",
+            "source": "assets/reference/wallaru-gear/image1.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Power Pip Chance",
+            "value": 9,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image1.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Critical Block",
+            "value": 87,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image1.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Myth Accuracy",
+            "value": 6,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image1.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Myth Pierce",
+            "value": 8,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image1.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Myth Critical",
+            "value": 191,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image1.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Myth Damage",
+            "value": 35,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image1.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Universal Resistance",
+            "value": 12,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image1.png",
+            "status": "independent historical visual reinspection"
+          }
+        ],
+        "completeDisplayedNumericalProfile": true,
+        "fields": {
+          "schoolOnly": "Myth",
+          "minimumLevel": 170,
+          "socketDisplay": [
+            {
+              "shape": "Shield",
+              "kind": "pin",
+              "appearance": "empty gray slot; unlock state not established"
+            },
+            {
+              "shape": "Sword",
+              "kind": "pin",
+              "appearance": "empty gray slot; unlock state not established"
+            },
+            {
+              "shape": "Sword",
+              "kind": "pin",
+              "appearance": "empty gray slot; unlock state not established"
+            }
+          ],
+          "spellIconsDisplayed": 1,
+          "restrictionIcon": "crossed red/gold gavel-like icon; no auction interpretation consistent with historical game icon; current auction/tradeability not certified"
+        },
+        "notDisplayed": [
+          "spell names or quantities per icon",
+          "current tradeability",
+          "Crowns Only eligibility",
+          "live acquisition"
+        ]
+      },
+      "comparison": {
+        "numericalMatches": 8,
+        "historicalVsScreenshot": "all numerical observations match original artwork transcription; legacy robe text mislabeled universal resistance as Universal Block; preserved",
+        "socketShapesMatch": true,
+        "iconCountMatches": true
+      },
+      "unresolved": [
+        "exact spell identity and quantity per icon",
+        "current restrictions and acquisition",
+        "live statistical validity"
+      ],
+      "artwork": {
+        "fullCardRecorded": true,
+        "replacementCardRequest": false,
+        "originalPreserved": true
+      }
+    },
+    {
+      "canonicalId": "gear-fierce%20dream%20reaver%20hood%7CStorm%7CHat%7C170%7C%3F%7C",
+      "name": "Fierce Dream Reaver Hood",
+      "school": "Storm",
+      "level": 170,
+      "slot": "Hat",
+      "family": "Dream Reaver",
+      "variant": null,
+      "identityResolution": "exact stable canonical ID and original artwork association",
+      "historicalEvidence": {
+        "stats": [
+          {
+            "source": "../assets/reference/wallaru-gear/image2.png",
+            "status": "historical artwork transcription",
+            "values": [
+              {
+                "label": "Max Health",
+                "value": 831,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Power Pip Chance",
+                "value": 9,
+                "unit": "percent",
+                "raw": ""
+              },
+              {
+                "label": "Critical Block",
+                "value": 77,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Storm Accuracy",
+                "value": 6,
+                "unit": "percent",
+                "raw": ""
+              },
+              {
+                "label": "Storm Pierce",
+                "value": 7,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Storm Critical",
+                "value": 209,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Storm Damage",
+                "value": 37,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Universal Resistance",
+                "value": 7,
+                "unit": null,
+                "raw": ""
+              }
+            ]
+          }
+        ],
+        "artwork": [
+          {
+            "path": "../assets/reference/wallaru-gear/image2.png",
+            "kind": "item-card"
+          }
+        ],
+        "availability": null,
+        "socketSnapshots": [
+          {
+            "source": "../assets/reference/wallaru-gear/image2.png",
+            "shapes": [
+              "Shield",
+              "Sword",
+              "Sword"
+            ]
+          }
+        ],
+        "itemCardIconCount": 1
+      },
+      "screenshot": {
+        "source": {
+          "path": "assets/reference/wallaru-gear/image2.png",
+          "gitBlobSha": "b028f5ff7a82204527564301ab2e07850f698049",
+          "ref": "cd80013dda2b5b6f2a274c8e5609f02e391063f5",
+          "method": "original repository PNG visually inspected",
+          "retrieved": "2026-12-05",
+          "historicalNotLive": true
+        },
+        "stats": [
+          {
+            "label": "Max Health",
+            "value": 831,
+            "unit": "points",
+            "source": "assets/reference/wallaru-gear/image2.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Power Pip Chance",
+            "value": 9,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image2.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Critical Block",
+            "value": 77,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image2.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Storm Accuracy",
+            "value": 6,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image2.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Storm Pierce",
+            "value": 7,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image2.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Storm Critical",
+            "value": 209,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image2.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Storm Damage",
+            "value": 37,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image2.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Universal Resistance",
+            "value": 7,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image2.png",
+            "status": "independent historical visual reinspection"
+          }
+        ],
+        "completeDisplayedNumericalProfile": true,
+        "fields": {
+          "schoolOnly": "Storm",
+          "minimumLevel": 170,
+          "socketDisplay": [
+            {
+              "shape": "Shield",
+              "kind": "pin",
+              "appearance": "empty gray slot; unlock state not established"
+            },
+            {
+              "shape": "Sword",
+              "kind": "pin",
+              "appearance": "empty gray slot; unlock state not established"
+            },
+            {
+              "shape": "Sword",
+              "kind": "pin",
+              "appearance": "empty gray slot; unlock state not established"
+            }
+          ],
+          "spellIconsDisplayed": 1,
+          "restrictionIcon": "crossed red/gold gavel-like icon; no auction interpretation consistent with historical game icon; current auction/tradeability not certified"
+        },
+        "notDisplayed": [
+          "spell names or quantities per icon",
+          "current tradeability",
+          "Crowns Only eligibility",
+          "live acquisition"
+        ]
+      },
+      "comparison": {
+        "numericalMatches": 8,
+        "historicalVsScreenshot": "all numerical observations match original artwork transcription; legacy robe text mislabeled universal resistance as Universal Block; preserved",
+        "socketShapesMatch": true,
+        "iconCountMatches": true
+      },
+      "unresolved": [
+        "exact spell identity and quantity per icon",
+        "current restrictions and acquisition",
+        "live statistical validity"
+      ],
+      "artwork": {
+        "fullCardRecorded": true,
+        "replacementCardRequest": false,
+        "originalPreserved": true
+      }
+    },
+    {
+      "canonicalId": "gear-fabled%20dream%20reaver%20knife%7CMyth%7CAthame%7C170%7C%3F%7C",
+      "name": "Fabled Dream Reaver Knife",
+      "school": "Myth",
+      "level": 170,
+      "slot": "Athame",
+      "family": "Dream Reaver",
+      "variant": null,
+      "identityResolution": "exact stable canonical ID and original artwork association",
+      "historicalEvidence": {
+        "stats": [
+          {
+            "source": "../assets/reference/wallaru-gear/image3.png",
+            "status": "historical artwork transcription",
+            "values": [
+              {
+                "label": "Max Health",
+                "value": 1091,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Max Mana",
+                "value": 174,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Power Pip Chance",
+                "value": 16,
+                "unit": "percent",
+                "raw": ""
+              },
+              {
+                "label": "Critical Block",
+                "value": 84,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Universal Damage",
+                "value": 15,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Myth Damage",
+                "value": 10,
+                "unit": null,
+                "raw": ""
+              }
+            ]
+          }
+        ],
+        "artwork": [
+          {
+            "path": "../assets/reference/wallaru-gear/image3.png",
+            "kind": "item-card"
+          }
+        ],
+        "availability": null,
+        "socketSnapshots": [
+          {
+            "source": "../assets/reference/wallaru-gear/image3.png",
+            "shapes": [
+              "Tear",
+              "Circle",
+              "Circle",
+              "Square"
+            ]
+          }
+        ],
+        "itemCardIconCount": 0
+      },
+      "screenshot": {
+        "source": {
+          "path": "assets/reference/wallaru-gear/image3.png",
+          "gitBlobSha": "e8cedef5319cc415165e022959dc031f3699908a",
+          "ref": "cd80013dda2b5b6f2a274c8e5609f02e391063f5",
+          "method": "original repository PNG visually inspected",
+          "retrieved": "2026-12-05",
+          "historicalNotLive": true
+        },
+        "stats": [
+          {
+            "label": "Max Health",
+            "value": 1091,
+            "unit": "points",
+            "source": "assets/reference/wallaru-gear/image3.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Max Mana",
+            "value": 174,
+            "unit": "points",
+            "source": "assets/reference/wallaru-gear/image3.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Power Pip Chance",
+            "value": 16,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image3.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Critical Block",
+            "value": 84,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image3.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Universal Damage",
+            "value": 15,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image3.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Myth Damage",
+            "value": 10,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image3.png",
+            "status": "independent historical visual reinspection"
+          }
+        ],
+        "completeDisplayedNumericalProfile": true,
+        "fields": {
+          "schoolOnly": "Myth",
+          "minimumLevel": 170,
+          "socketDisplay": [
+            {
+              "shape": "Tear",
+              "kind": "jewel",
+              "appearance": "visible padlock",
+              "locked": true
+            },
+            {
+              "shape": "Circle",
+              "kind": "jewel",
+              "appearance": "visible padlock",
+              "locked": true
+            },
+            {
+              "shape": "Circle",
+              "kind": "jewel",
+              "appearance": "visible padlock",
+              "locked": true
+            },
+            {
+              "shape": "Square",
+              "kind": "jewel",
+              "appearance": "visible padlock",
+              "locked": true
+            }
+          ],
+          "spellIconsDisplayed": 0,
+          "restrictionIcon": "crossed red/gold gavel-like icon; no auction interpretation consistent with historical game icon; current auction/tradeability not certified"
+        },
+        "notDisplayed": [
+          "spell names or quantities per icon",
+          "current tradeability",
+          "Crowns Only eligibility",
+          "live acquisition"
+        ]
+      },
+      "comparison": {
+        "numericalMatches": 6,
+        "historicalVsScreenshot": "all numerical observations match original artwork transcription; legacy robe text mislabeled universal resistance as Universal Block; preserved",
+        "socketShapesMatch": true,
+        "iconCountMatches": true
+      },
+      "unresolved": [
+        "exact spell identity and quantity per icon",
+        "current restrictions and acquisition",
+        "live statistical validity"
+      ],
+      "artwork": {
+        "fullCardRecorded": true,
+        "replacementCardRequest": false,
+        "originalPreserved": true
+      }
+    },
+    {
+      "canonicalId": "gear-fabled%20dream%20reaver%20amulet%7CMyth%7CAmulet%7C170%7C%3F%7C",
+      "name": "Fabled Dream Reaver Amulet",
+      "school": "Myth",
+      "level": 170,
+      "slot": "Amulet",
+      "family": "Dream Reaver",
+      "variant": null,
+      "identityResolution": "exact stable canonical ID and original artwork association",
+      "historicalEvidence": {
+        "stats": [
+          {
+            "source": "../assets/reference/wallaru-gear/image4.png",
+            "status": "historical artwork transcription",
+            "values": [
+              {
+                "label": "Critical Block",
+                "value": 75,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Universal Resistance",
+                "value": 8,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Myth Pip Conversion",
+                "value": 98,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Max Health",
+                "value": 476,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Universal Pip Conversion",
+                "value": 98,
+                "unit": "rating",
+                "raw": ""
+              }
+            ]
+          }
+        ],
+        "artwork": [
+          {
+            "path": "../assets/reference/wallaru-gear/image4.png",
+            "kind": "item-card"
+          }
+        ],
+        "availability": null,
+        "socketSnapshots": [
+          {
+            "source": "../assets/reference/wallaru-gear/image4.png",
+            "shapes": [
+              "Circle",
+              "Triangle"
+            ]
+          }
+        ],
+        "itemCardIconCount": 2
+      },
+      "screenshot": {
+        "source": {
+          "path": "assets/reference/wallaru-gear/image4.png",
+          "gitBlobSha": "cfed5a7291eb911df55f4a6213f26b21c1319c0b",
+          "ref": "cd80013dda2b5b6f2a274c8e5609f02e391063f5",
+          "method": "original repository PNG visually inspected",
+          "retrieved": "2026-12-05",
+          "historicalNotLive": true
+        },
+        "stats": [
+          {
+            "label": "Critical Block",
+            "value": 75,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image4.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Universal Resistance",
+            "value": 8,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image4.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Myth Pip Conversion",
+            "value": 98,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image4.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Max Health",
+            "value": 476,
+            "unit": "points",
+            "source": "assets/reference/wallaru-gear/image4.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Universal Pip Conversion",
+            "value": 98,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image4.png",
+            "status": "independent historical visual reinspection"
+          }
+        ],
+        "completeDisplayedNumericalProfile": true,
+        "fields": {
+          "schoolOnly": "Myth",
+          "minimumLevel": 170,
+          "socketDisplay": [
+            {
+              "shape": "Circle",
+              "kind": "jewel",
+              "appearance": "visible padlock",
+              "locked": true
+            },
+            {
+              "shape": "Triangle",
+              "kind": "jewel",
+              "appearance": "visible padlock",
+              "locked": true
+            }
+          ],
+          "spellIconsDisplayed": 2,
+          "restrictionIcon": "crossed red/gold gavel-like icon; no auction interpretation consistent with historical game icon; current auction/tradeability not certified"
+        },
+        "notDisplayed": [
+          "spell names or quantities per icon",
+          "current tradeability",
+          "Crowns Only eligibility",
+          "live acquisition"
+        ]
+      },
+      "comparison": {
+        "numericalMatches": 5,
+        "historicalVsScreenshot": "all numerical observations match original artwork transcription; legacy robe text mislabeled universal resistance as Universal Block; preserved",
+        "socketShapesMatch": true,
+        "iconCountMatches": true
+      },
+      "unresolved": [
+        "exact spell identity and quantity per icon",
+        "current restrictions and acquisition",
+        "live statistical validity"
+      ],
+      "artwork": {
+        "fullCardRecorded": true,
+        "replacementCardRequest": false,
+        "originalPreserved": true
+      }
+    },
+    {
+      "canonicalId": "gear-fierce%20dream%20reaver%20boots%7CStorm%7CBoots%7C170%7C%3F%7C",
+      "name": "Fierce Dream Reaver Boots",
+      "school": "Storm",
+      "level": 170,
+      "slot": "Boots",
+      "family": "Dream Reaver",
+      "variant": null,
+      "identityResolution": "exact stable canonical ID and original artwork association",
+      "historicalEvidence": {
+        "stats": [
+          {
+            "source": "../assets/reference/wallaru-gear/image5.png",
+            "status": "historical artwork transcription",
+            "values": [
+              {
+                "label": "Max Health",
+                "value": 1035,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Power Pip Chance",
+                "value": 8,
+                "unit": "percent",
+                "raw": ""
+              },
+              {
+                "label": "Critical Block",
+                "value": 124,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Storm Accuracy",
+                "value": 5,
+                "unit": "percent",
+                "raw": ""
+              },
+              {
+                "label": "Storm Pierce",
+                "value": 7,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Storm Critical",
+                "value": 164,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Storm Damage",
+                "value": 43,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Universal Resistance",
+                "value": 8,
+                "unit": null,
+                "raw": ""
+              }
+            ]
+          }
+        ],
+        "artwork": [
+          {
+            "path": "../assets/reference/wallaru-gear/image5.png",
+            "kind": "item-card"
+          }
+        ],
+        "availability": null,
+        "socketSnapshots": [
+          {
+            "source": "../assets/reference/wallaru-gear/image5.png",
+            "shapes": [
+              "Sword",
+              "Power",
+              "Sword"
+            ]
+          }
+        ],
+        "itemCardIconCount": 1
+      },
+      "screenshot": {
+        "source": {
+          "path": "assets/reference/wallaru-gear/image5.png",
+          "gitBlobSha": "2fb9be2cdaa2990bd987c53836955b41ce6e233d",
+          "ref": "cd80013dda2b5b6f2a274c8e5609f02e391063f5",
+          "method": "original repository PNG visually inspected",
+          "retrieved": "2026-12-05",
+          "historicalNotLive": true
+        },
+        "stats": [
+          {
+            "label": "Max Health",
+            "value": 1035,
+            "unit": "points",
+            "source": "assets/reference/wallaru-gear/image5.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Power Pip Chance",
+            "value": 8,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image5.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Critical Block",
+            "value": 124,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image5.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Storm Accuracy",
+            "value": 5,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image5.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Storm Pierce",
+            "value": 7,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image5.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Storm Critical",
+            "value": 164,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image5.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Storm Damage",
+            "value": 43,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image5.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Universal Resistance",
+            "value": 8,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image5.png",
+            "status": "independent historical visual reinspection"
+          }
+        ],
+        "completeDisplayedNumericalProfile": true,
+        "fields": {
+          "schoolOnly": "Storm",
+          "minimumLevel": 170,
+          "socketDisplay": [
+            {
+              "shape": "Sword",
+              "kind": "pin",
+              "appearance": "empty gray slot; unlock state not established"
+            },
+            {
+              "shape": "Power",
+              "kind": "pin",
+              "appearance": "empty gray slot; unlock state not established"
+            },
+            {
+              "shape": "Sword",
+              "kind": "pin",
+              "appearance": "empty gray slot; unlock state not established"
+            }
+          ],
+          "spellIconsDisplayed": 1,
+          "restrictionIcon": "crossed red/gold gavel-like icon; no auction interpretation consistent with historical game icon; current auction/tradeability not certified"
+        },
+        "notDisplayed": [
+          "spell names or quantities per icon",
+          "current tradeability",
+          "Crowns Only eligibility",
+          "live acquisition"
+        ]
+      },
+      "comparison": {
+        "numericalMatches": 8,
+        "historicalVsScreenshot": "all numerical observations match original artwork transcription; legacy robe text mislabeled universal resistance as Universal Block; preserved",
+        "socketShapesMatch": true,
+        "iconCountMatches": true
+      },
+      "unresolved": [
+        "exact spell identity and quantity per icon",
+        "current restrictions and acquisition",
+        "live statistical validity"
+      ],
+      "artwork": {
+        "fullCardRecorded": true,
+        "replacementCardRequest": false,
+        "originalPreserved": true
+      }
+    },
+    {
+      "canonicalId": "gear-fierce%20dream%20reaver%20boomerang%7CStorm%7CWand%7C170%7C%3F%7C",
+      "name": "Fierce Dream Reaver Boomerang",
+      "school": "Storm",
+      "level": 170,
+      "slot": "Wand",
+      "family": "Dream Reaver",
+      "variant": null,
+      "identityResolution": "exact stable canonical ID and original artwork association",
+      "historicalEvidence": {
+        "stats": [
+          {
+            "source": "../assets/reference/wallaru-gear/image6.png",
+            "status": "historical artwork transcription",
+            "values": [
+              {
+                "label": "Critical Block",
+                "value": 74,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Storm Critical",
+                "value": 78,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Storm Damage",
+                "value": 12,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Starting Power Pip",
+                "value": 1,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Universal Damage",
+                "value": 18,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Storm Pierce",
+                "value": 9,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Storm Pip Conversion",
+                "value": 243,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Universal Critical",
+                "value": 78,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Storm Accuracy",
+                "value": 4,
+                "unit": "percent",
+                "raw": ""
+              }
+            ]
+          }
+        ],
+        "artwork": [
+          {
+            "path": "../assets/reference/wallaru-gear/image6.png",
+            "kind": "item-card"
+          }
+        ],
+        "availability": null,
+        "socketSnapshots": [
+          {
+            "source": "../assets/reference/wallaru-gear/image6.png",
+            "shapes": [
+              "Tear"
+            ]
+          }
+        ],
+        "itemCardIconCount": 3
+      },
+      "screenshot": {
+        "source": {
+          "path": "assets/reference/wallaru-gear/image6.png",
+          "gitBlobSha": "2b1d4492742b711dcec64ab73fffb82665e1fbfe",
+          "ref": "cd80013dda2b5b6f2a274c8e5609f02e391063f5",
+          "method": "original repository PNG visually inspected",
+          "retrieved": "2026-12-05",
+          "historicalNotLive": true
+        },
+        "stats": [
+          {
+            "label": "Critical Block",
+            "value": 74,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image6.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Storm Critical",
+            "value": 78,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image6.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Storm Damage",
+            "value": 12,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image6.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Starting Power Pip",
+            "value": 1,
+            "unit": "points",
+            "source": "assets/reference/wallaru-gear/image6.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Universal Damage",
+            "value": 18,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image6.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Storm Pierce",
+            "value": 9,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image6.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Storm Pip Conversion",
+            "value": 243,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image6.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Universal Critical",
+            "value": 78,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image6.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Storm Accuracy",
+            "value": 4,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image6.png",
+            "status": "independent historical visual reinspection"
+          }
+        ],
+        "completeDisplayedNumericalProfile": true,
+        "fields": {
+          "schoolOnly": "Storm",
+          "minimumLevel": 170,
+          "socketDisplay": [
+            {
+              "shape": "Tear",
+              "kind": "jewel",
+              "appearance": "visible padlock",
+              "locked": true
+            }
+          ],
+          "spellIconsDisplayed": 3,
+          "restrictionIcon": "crossed red/gold gavel-like icon; no auction interpretation consistent with historical game icon; current auction/tradeability not certified"
+        },
+        "notDisplayed": [
+          "spell names or quantities per icon",
+          "current tradeability",
+          "Crowns Only eligibility",
+          "live acquisition"
+        ]
+      },
+      "comparison": {
+        "numericalMatches": 9,
+        "historicalVsScreenshot": "all numerical observations match original artwork transcription; legacy robe text mislabeled universal resistance as Universal Block; preserved",
+        "socketShapesMatch": true,
+        "iconCountMatches": true
+      },
+      "unresolved": [
+        "exact spell identity and quantity per icon",
+        "current restrictions and acquisition",
+        "live statistical validity"
+      ],
+      "artwork": {
+        "fullCardRecorded": true,
+        "replacementCardRequest": false,
+        "originalPreserved": true
+      }
+    },
+    {
+      "canonicalId": "gear-fabled%20dream%20reaver%20boots%7CMyth%7CBoots%7C170%7C%3F%7C",
+      "name": "Fabled Dream Reaver Boots",
+      "school": "Myth",
+      "level": 170,
+      "slot": "Boots",
+      "family": "Dream Reaver",
+      "variant": null,
+      "identityResolution": "exact stable canonical ID and original artwork association",
+      "historicalEvidence": {
+        "stats": [
+          {
+            "source": "../assets/reference/wallaru-gear/image7.png",
+            "status": "historical artwork transcription",
+            "values": [
+              {
+                "label": "Max Health",
+                "value": 1098,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Power Pip Chance",
+                "value": 8,
+                "unit": "percent",
+                "raw": ""
+              },
+              {
+                "label": "Critical Block",
+                "value": 137,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Myth Accuracy",
+                "value": 5,
+                "unit": "percent",
+                "raw": ""
+              },
+              {
+                "label": "Myth Pierce",
+                "value": 8,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Myth Critical",
+                "value": 147,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Myth Damage",
+                "value": 42,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Universal Resistance",
+                "value": 10,
+                "unit": null,
+                "raw": ""
+              }
+            ]
+          }
+        ],
+        "artwork": [
+          {
+            "path": "../assets/reference/wallaru-gear/image7.png",
+            "kind": "item-card"
+          }
+        ],
+        "availability": null,
+        "socketSnapshots": [
+          {
+            "source": "../assets/reference/wallaru-gear/image7.png",
+            "shapes": [
+              "Sword",
+              "Power",
+              "Sword"
+            ]
+          }
+        ],
+        "itemCardIconCount": 1
+      },
+      "screenshot": {
+        "source": {
+          "path": "assets/reference/wallaru-gear/image7.png",
+          "gitBlobSha": "4183aeec6cd4732dbb87eaae8a978d2095072bd6",
+          "ref": "cd80013dda2b5b6f2a274c8e5609f02e391063f5",
+          "method": "original repository PNG visually inspected",
+          "retrieved": "2026-12-05",
+          "historicalNotLive": true
+        },
+        "stats": [
+          {
+            "label": "Max Health",
+            "value": 1098,
+            "unit": "points",
+            "source": "assets/reference/wallaru-gear/image7.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Power Pip Chance",
+            "value": 8,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image7.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Critical Block",
+            "value": 137,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image7.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Myth Accuracy",
+            "value": 5,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image7.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Myth Pierce",
+            "value": 8,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image7.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Myth Critical",
+            "value": 147,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image7.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Myth Damage",
+            "value": 42,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image7.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Universal Resistance",
+            "value": 10,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image7.png",
+            "status": "independent historical visual reinspection"
+          }
+        ],
+        "completeDisplayedNumericalProfile": true,
+        "fields": {
+          "schoolOnly": "Myth",
+          "minimumLevel": 170,
+          "socketDisplay": [
+            {
+              "shape": "Sword",
+              "kind": "pin",
+              "appearance": "empty gray slot; unlock state not established"
+            },
+            {
+              "shape": "Power",
+              "kind": "pin",
+              "appearance": "empty gray slot; unlock state not established"
+            },
+            {
+              "shape": "Sword",
+              "kind": "pin",
+              "appearance": "empty gray slot; unlock state not established"
+            }
+          ],
+          "spellIconsDisplayed": 1,
+          "restrictionIcon": "crossed red/gold gavel-like icon; no auction interpretation consistent with historical game icon; current auction/tradeability not certified"
+        },
+        "notDisplayed": [
+          "spell names or quantities per icon",
+          "current tradeability",
+          "Crowns Only eligibility",
+          "live acquisition"
+        ]
+      },
+      "comparison": {
+        "numericalMatches": 8,
+        "historicalVsScreenshot": "all numerical observations match original artwork transcription; legacy robe text mislabeled universal resistance as Universal Block; preserved",
+        "socketShapesMatch": true,
+        "iconCountMatches": true
+      },
+      "unresolved": [
+        "exact spell identity and quantity per icon",
+        "current restrictions and acquisition",
+        "live statistical validity"
+      ],
+      "artwork": {
+        "fullCardRecorded": true,
+        "replacementCardRequest": false,
+        "originalPreserved": true
+      }
+    },
+    {
+      "canonicalId": "gear-fierce%20dream%20reaver%20ring%7CStorm%7CRing%7C170%7C%3F%7C",
+      "name": "Fierce Dream Reaver Ring",
+      "school": "Storm",
+      "level": 170,
+      "slot": "Ring",
+      "family": "Dream Reaver",
+      "variant": null,
+      "identityResolution": "exact stable canonical ID and original artwork association",
+      "historicalEvidence": {
+        "stats": [
+          {
+            "source": "../assets/reference/wallaru-gear/image8.png",
+            "status": "historical artwork transcription",
+            "values": [
+              {
+                "label": "Max Health",
+                "value": 462,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Max Mana",
+                "value": 144,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Power Pip Chance",
+                "value": 18,
+                "unit": "percent",
+                "raw": ""
+              },
+              {
+                "label": "Universal Damage",
+                "value": 12,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Storm Critical",
+                "value": 123,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Storm Damage",
+                "value": 8,
+                "unit": null,
+                "raw": ""
+              }
+            ]
+          }
+        ],
+        "artwork": [
+          {
+            "path": "../assets/reference/wallaru-gear/image8.png",
+            "kind": "item-card"
+          }
+        ],
+        "availability": null,
+        "socketSnapshots": [
+          {
+            "source": "../assets/reference/wallaru-gear/image8.png",
+            "shapes": [
+              "Tear",
+              "Circle",
+              "Square"
+            ]
+          }
+        ],
+        "itemCardIconCount": 0
+      },
+      "screenshot": {
+        "source": {
+          "path": "assets/reference/wallaru-gear/image8.png",
+          "gitBlobSha": "313a40272a91896ecaf0ce029b310e0fe7beb7cd",
+          "ref": "cd80013dda2b5b6f2a274c8e5609f02e391063f5",
+          "method": "original repository PNG visually inspected",
+          "retrieved": "2026-12-05",
+          "historicalNotLive": true
+        },
+        "stats": [
+          {
+            "label": "Max Health",
+            "value": 462,
+            "unit": "points",
+            "source": "assets/reference/wallaru-gear/image8.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Max Mana",
+            "value": 144,
+            "unit": "points",
+            "source": "assets/reference/wallaru-gear/image8.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Power Pip Chance",
+            "value": 18,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image8.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Universal Damage",
+            "value": 12,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image8.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Storm Critical",
+            "value": 123,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image8.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Storm Damage",
+            "value": 8,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image8.png",
+            "status": "independent historical visual reinspection"
+          }
+        ],
+        "completeDisplayedNumericalProfile": true,
+        "fields": {
+          "schoolOnly": "Storm",
+          "minimumLevel": 170,
+          "socketDisplay": [
+            {
+              "shape": "Tear",
+              "kind": "jewel",
+              "appearance": "visible padlock",
+              "locked": true
+            },
+            {
+              "shape": "Circle",
+              "kind": "jewel",
+              "appearance": "visible padlock",
+              "locked": true
+            },
+            {
+              "shape": "Square",
+              "kind": "jewel",
+              "appearance": "visible padlock",
+              "locked": true
+            }
+          ],
+          "spellIconsDisplayed": 0,
+          "restrictionIcon": "crossed red/gold gavel-like icon; no auction interpretation consistent with historical game icon; current auction/tradeability not certified"
+        },
+        "notDisplayed": [
+          "spell names or quantities per icon",
+          "current tradeability",
+          "Crowns Only eligibility",
+          "live acquisition"
+        ]
+      },
+      "comparison": {
+        "numericalMatches": 6,
+        "historicalVsScreenshot": "all numerical observations match original artwork transcription; legacy robe text mislabeled universal resistance as Universal Block; preserved",
+        "socketShapesMatch": true,
+        "iconCountMatches": true
+      },
+      "unresolved": [
+        "exact spell identity and quantity per icon",
+        "current restrictions and acquisition",
+        "live statistical validity"
+      ],
+      "artwork": {
+        "fullCardRecorded": true,
+        "replacementCardRequest": false,
+        "originalPreserved": true
+      }
+    },
+    {
+      "canonicalId": "gear-fierce%20dream%20reaver%20deck%7CStorm%7CDeck%7C170%7C%3F%7C",
+      "name": "Fierce Dream Reaver Deck",
+      "school": "Storm",
+      "level": 170,
+      "slot": "Deck",
+      "family": "Dream Reaver",
+      "variant": null,
+      "identityResolution": "exact stable canonical ID and original artwork association",
+      "historicalEvidence": {
+        "stats": [
+          {
+            "source": "../assets/reference/wallaru-gear/image9.png",
+            "status": "historical artwork transcription",
+            "values": [
+              {
+                "label": "Max Spells",
+                "value": 64,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Max Copies",
+                "value": 4,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Max Storm Copies",
+                "value": 6,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Sideboard",
+                "value": 36,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Max Health",
+                "value": 117,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Critical Block",
+                "value": 67,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Storm Critical",
+                "value": 99,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Starting Pip",
+                "value": 1,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Archmastery",
+                "value": 55,
+                "unit": "rating",
+                "raw": ""
+              }
+            ]
+          }
+        ],
+        "artwork": [
+          {
+            "path": "../assets/reference/wallaru-gear/image9.png",
+            "kind": "item-card"
+          }
+        ],
+        "availability": null,
+        "socketSnapshots": [
+          {
+            "source": "../assets/reference/wallaru-gear/image9.png",
+            "shapes": [
+              "Circle"
+            ]
+          }
+        ],
+        "itemCardIconCount": 1
+      },
+      "screenshot": {
+        "source": {
+          "path": "assets/reference/wallaru-gear/image9.png",
+          "gitBlobSha": "13da542998d3c5df0c96ff95d62112f8afa4c286",
+          "ref": "cd80013dda2b5b6f2a274c8e5609f02e391063f5",
+          "method": "original repository PNG visually inspected",
+          "retrieved": "2026-12-05",
+          "historicalNotLive": true
+        },
+        "stats": [
+          {
+            "label": "Max Spells",
+            "value": 64,
+            "unit": "points",
+            "source": "assets/reference/wallaru-gear/image9.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Max Copies",
+            "value": 4,
+            "unit": "points",
+            "source": "assets/reference/wallaru-gear/image9.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Max Storm Copies",
+            "value": 6,
+            "unit": "points",
+            "source": "assets/reference/wallaru-gear/image9.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Sideboard",
+            "value": 36,
+            "unit": "points",
+            "source": "assets/reference/wallaru-gear/image9.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Max Health",
+            "value": 117,
+            "unit": "points",
+            "source": "assets/reference/wallaru-gear/image9.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Critical Block",
+            "value": 67,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image9.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Storm Critical",
+            "value": 99,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image9.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Starting Pip",
+            "value": 1,
+            "unit": "points",
+            "source": "assets/reference/wallaru-gear/image9.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Archmastery",
+            "value": 55,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image9.png",
+            "status": "independent historical visual reinspection"
+          }
+        ],
+        "completeDisplayedNumericalProfile": true,
+        "fields": {
+          "schoolOnly": "Storm",
+          "minimumLevel": 170,
+          "socketDisplay": [
+            {
+              "shape": "Circle",
+              "kind": "jewel",
+              "appearance": "visible padlock",
+              "locked": true
+            }
+          ],
+          "spellIconsDisplayed": 1,
+          "restrictionIcon": "crossed red/gold gavel-like icon; no auction interpretation consistent with historical game icon; current auction/tradeability not certified",
+          "deckConfiguration": {
+            "maxSpells": 64,
+            "maxCopies": 4,
+            "maxStormCopies": 6,
+            "sideboard": 36
+          }
+        },
+        "notDisplayed": [
+          "spell names or quantities per icon",
+          "current tradeability",
+          "Crowns Only eligibility",
+          "live acquisition"
+        ]
+      },
+      "comparison": {
+        "numericalMatches": 9,
+        "historicalVsScreenshot": "all numerical observations match original artwork transcription; legacy robe text mislabeled universal resistance as Universal Block; preserved",
+        "socketShapesMatch": true,
+        "iconCountMatches": true
+      },
+      "unresolved": [
+        "exact spell identity and quantity per icon",
+        "current restrictions and acquisition",
+        "live statistical validity"
+      ],
+      "artwork": {
+        "fullCardRecorded": true,
+        "replacementCardRequest": false,
+        "originalPreserved": true
+      }
+    },
+    {
+      "canonicalId": "gear-fabled%20dream%20reaver%20boomerang%7CMyth%7CWand%7C170%7C%3F%7C",
+      "name": "Fabled Dream Reaver Boomerang",
+      "school": "Myth",
+      "level": 170,
+      "slot": "Wand",
+      "family": "Dream Reaver",
+      "variant": null,
+      "identityResolution": "exact stable canonical ID and original artwork association",
+      "historicalEvidence": {
+        "stats": [
+          {
+            "source": "../assets/reference/wallaru-gear/image10.png",
+            "status": "historical artwork transcription",
+            "values": [
+              {
+                "label": "Critical Block",
+                "value": 83,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Myth Critical",
+                "value": 76,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Myth Damage",
+                "value": 11,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Starting Power Pip",
+                "value": 1,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Universal Damage",
+                "value": 17,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Myth Pierce",
+                "value": 10,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Myth Pip Conversion",
+                "value": 243,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Universal Critical",
+                "value": 76,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Myth Accuracy",
+                "value": 3,
+                "unit": "percent",
+                "raw": ""
+              }
+            ]
+          }
+        ],
+        "artwork": [
+          {
+            "path": "../assets/reference/wallaru-gear/image10.png",
+            "kind": "item-card"
+          }
+        ],
+        "availability": null,
+        "socketSnapshots": [
+          {
+            "source": "../assets/reference/wallaru-gear/image10.png",
+            "shapes": [
+              "Tear"
+            ]
+          }
+        ],
+        "itemCardIconCount": 3
+      },
+      "screenshot": {
+        "source": {
+          "path": "assets/reference/wallaru-gear/image10.png",
+          "gitBlobSha": "e1dbe11aa580c1234f960774d39895db431a2cfb",
+          "ref": "cd80013dda2b5b6f2a274c8e5609f02e391063f5",
+          "method": "original repository PNG visually inspected",
+          "retrieved": "2026-12-05",
+          "historicalNotLive": true
+        },
+        "stats": [
+          {
+            "label": "Critical Block",
+            "value": 83,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image10.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Myth Critical",
+            "value": 76,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image10.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Myth Damage",
+            "value": 11,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image10.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Starting Power Pip",
+            "value": 1,
+            "unit": "points",
+            "source": "assets/reference/wallaru-gear/image10.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Universal Damage",
+            "value": 17,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image10.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Myth Pierce",
+            "value": 10,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image10.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Myth Pip Conversion",
+            "value": 243,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image10.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Universal Critical",
+            "value": 76,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image10.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Myth Accuracy",
+            "value": 3,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image10.png",
+            "status": "independent historical visual reinspection"
+          }
+        ],
+        "completeDisplayedNumericalProfile": true,
+        "fields": {
+          "schoolOnly": "Myth",
+          "minimumLevel": 170,
+          "socketDisplay": [
+            {
+              "shape": "Tear",
+              "kind": "jewel",
+              "appearance": "visible padlock",
+              "locked": true
+            }
+          ],
+          "spellIconsDisplayed": 3,
+          "restrictionIcon": "crossed red/gold gavel-like icon; no auction interpretation consistent with historical game icon; current auction/tradeability not certified"
+        },
+        "notDisplayed": [
+          "spell names or quantities per icon",
+          "current tradeability",
+          "Crowns Only eligibility",
+          "live acquisition"
+        ]
+      },
+      "comparison": {
+        "numericalMatches": 9,
+        "historicalVsScreenshot": "all numerical observations match original artwork transcription; legacy robe text mislabeled universal resistance as Universal Block; preserved",
+        "socketShapesMatch": true,
+        "iconCountMatches": true
+      },
+      "unresolved": [
+        "exact spell identity and quantity per icon",
+        "current restrictions and acquisition",
+        "live statistical validity"
+      ],
+      "artwork": {
+        "fullCardRecorded": true,
+        "replacementCardRequest": false,
+        "originalPreserved": true
+      }
+    },
+    {
+      "canonicalId": "gear-epic%20plot%20armor%7CMyth%7CRobe%7C%3F%7C%3F%7C",
+      "name": "Epic Plot Armor",
+      "school": "Myth",
+      "level": 170,
+      "slot": "Robe",
+      "family": "Forbidden Library",
+      "variant": null,
+      "identityResolution": "exact stable canonical ID and original artwork association",
+      "historicalEvidence": {
+        "stats": [
+          {
+            "source": "historical-equipment#library",
+            "values": [
+              {
+                "label": "Max Health",
+                "value": 1424,
+                "unit": null,
+                "raw": "+1424 Max Health"
+              },
+              {
+                "label": "Power Pip",
+                "value": 9,
+                "unit": "percent",
+                "raw": "+9% Power Pip"
+              },
+              {
+                "label": "Crit Block",
+                "value": 128,
+                "unit": null,
+                "raw": "+128 Crit Block"
+              },
+              {
+                "label": "Universal Block",
+                "value": 19,
+                "unit": null,
+                "raw": "+19 Universal Block"
+              },
+              {
+                "label": "Myth Accuracy",
+                "value": 7,
+                "unit": "percent",
+                "raw": "+7% Myth Accuracy"
+              },
+              {
+                "label": "Myth Crit",
+                "value": 110,
+                "unit": null,
+                "raw": "+110 Myth Crit"
+              },
+              {
+                "label": "Myth Damage",
+                "value": 29,
+                "unit": null,
+                "raw": "+29 Myth Damage"
+              },
+              {
+                "label": "Myth Peirce",
+                "value": 8,
+                "unit": null,
+                "raw": "+8 Myth Peirce"
+              }
+            ]
+          },
+          {
+            "source": "../assets/reference/wallaru-gear/image11.png",
+            "status": "historical artwork transcription",
+            "values": [
+              {
+                "label": "Max Health",
+                "value": 1424,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Power Pip Chance",
+                "value": 9,
+                "unit": "percent",
+                "raw": ""
+              },
+              {
+                "label": "Critical Block",
+                "value": 128,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Universal Resistance",
+                "value": 19,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Myth Accuracy",
+                "value": 7,
+                "unit": "percent",
+                "raw": ""
+              },
+              {
+                "label": "Myth Critical",
+                "value": 110,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Myth Damage",
+                "value": 29,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Myth Pierce",
+                "value": 8,
+                "unit": null,
+                "raw": ""
+              }
+            ]
+          }
+        ],
+        "artwork": [
+          {
+            "path": "../assets/reference/wallaru-gear/image11.png",
+            "kind": "item-card"
+          }
+        ],
+        "availability": null,
+        "socketSnapshots": [
+          {
+            "source": "../assets/reference/wallaru-gear/image11.png",
+            "shapes": [
+              "Sword",
+              "Power",
+              "Sword"
+            ]
+          }
+        ],
+        "itemCardIconCount": 1
+      },
+      "screenshot": {
+        "source": {
+          "path": "assets/reference/wallaru-gear/image11.png",
+          "gitBlobSha": "b7f9ee63cffa4bb8f25fb29ec68aaaf65744d771",
+          "ref": "cd80013dda2b5b6f2a274c8e5609f02e391063f5",
+          "method": "original repository PNG visually inspected",
+          "retrieved": "2026-12-05",
+          "historicalNotLive": true
+        },
+        "stats": [
+          {
+            "label": "Max Health",
+            "value": 1424,
+            "unit": "points",
+            "source": "assets/reference/wallaru-gear/image11.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Power Pip Chance",
+            "value": 9,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image11.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Critical Block",
+            "value": 128,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image11.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Universal Resistance",
+            "value": 19,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image11.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Myth Accuracy",
+            "value": 7,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image11.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Myth Critical",
+            "value": 110,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image11.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Myth Damage",
+            "value": 29,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image11.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Myth Pierce",
+            "value": 8,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image11.png",
+            "status": "independent historical visual reinspection"
+          }
+        ],
+        "completeDisplayedNumericalProfile": true,
+        "fields": {
+          "schoolOnly": "Myth",
+          "minimumLevel": 170,
+          "socketDisplay": [
+            {
+              "shape": "Sword",
+              "kind": "pin",
+              "appearance": "empty gray slot; unlock state not established"
+            },
+            {
+              "shape": "Power",
+              "kind": "pin",
+              "appearance": "empty gray slot; unlock state not established"
+            },
+            {
+              "shape": "Sword",
+              "kind": "pin",
+              "appearance": "empty gray slot; unlock state not established"
+            }
+          ],
+          "spellIconsDisplayed": 1,
+          "restrictionIcon": "crossed red/gold gavel-like icon; no auction interpretation consistent with historical game icon; current auction/tradeability not certified"
+        },
+        "notDisplayed": [
+          "spell names or quantities per icon",
+          "current tradeability",
+          "Crowns Only eligibility",
+          "live acquisition"
+        ]
+      },
+      "comparison": {
+        "numericalMatches": 8,
+        "historicalVsScreenshot": "all numerical observations match original artwork transcription; legacy robe text mislabeled universal resistance as Universal Block; preserved",
+        "socketShapesMatch": true,
+        "iconCountMatches": true
+      },
+      "unresolved": [
+        "exact spell identity and quantity per icon",
+        "current restrictions and acquisition",
+        "live statistical validity"
+      ],
+      "artwork": {
+        "fullCardRecorded": true,
+        "replacementCardRequest": false,
+        "originalPreserved": true
+      }
+    },
+    {
+      "canonicalId": "gear-fabled%20dream%20reaver%20ring%7CMyth%7CRing%7C170%7C%3F%7C",
+      "name": "Fabled Dream Reaver Ring",
+      "school": "Myth",
+      "level": 170,
+      "slot": "Ring",
+      "family": "Dream Reaver",
+      "variant": null,
+      "identityResolution": "exact stable canonical ID and original artwork association",
+      "historicalEvidence": {
+        "stats": [
+          {
+            "source": "../assets/reference/wallaru-gear/image12.png",
+            "status": "historical artwork transcription",
+            "values": [
+              {
+                "label": "Max Health",
+                "value": 498,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Max Mana",
+                "value": 144,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Power Pip Chance",
+                "value": 19,
+                "unit": "percent",
+                "raw": ""
+              },
+              {
+                "label": "Universal Damage",
+                "value": 12,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Myth Critical",
+                "value": 105,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Myth Damage",
+                "value": 8,
+                "unit": null,
+                "raw": ""
+              }
+            ]
+          }
+        ],
+        "artwork": [
+          {
+            "path": "../assets/reference/wallaru-gear/image12.png",
+            "kind": "item-card"
+          }
+        ],
+        "availability": null,
+        "socketSnapshots": [
+          {
+            "source": "../assets/reference/wallaru-gear/image12.png",
+            "shapes": [
+              "Tear",
+              "Circle",
+              "Square"
+            ]
+          }
+        ],
+        "itemCardIconCount": 0
+      },
+      "screenshot": {
+        "source": {
+          "path": "assets/reference/wallaru-gear/image12.png",
+          "gitBlobSha": "81f2379bed2b5ae6a5b03a760ae44977adb9be84",
+          "ref": "cd80013dda2b5b6f2a274c8e5609f02e391063f5",
+          "method": "original repository PNG visually inspected",
+          "retrieved": "2026-12-05",
+          "historicalNotLive": true
+        },
+        "stats": [
+          {
+            "label": "Max Health",
+            "value": 498,
+            "unit": "points",
+            "source": "assets/reference/wallaru-gear/image12.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Max Mana",
+            "value": 144,
+            "unit": "points",
+            "source": "assets/reference/wallaru-gear/image12.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Power Pip Chance",
+            "value": 19,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image12.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Universal Damage",
+            "value": 12,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image12.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Myth Critical",
+            "value": 105,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image12.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Myth Damage",
+            "value": 8,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image12.png",
+            "status": "independent historical visual reinspection"
+          }
+        ],
+        "completeDisplayedNumericalProfile": true,
+        "fields": {
+          "schoolOnly": "Myth",
+          "minimumLevel": 170,
+          "socketDisplay": [
+            {
+              "shape": "Tear",
+              "kind": "jewel",
+              "appearance": "visible padlock",
+              "locked": true
+            },
+            {
+              "shape": "Circle",
+              "kind": "jewel",
+              "appearance": "visible padlock",
+              "locked": true
+            },
+            {
+              "shape": "Square",
+              "kind": "jewel",
+              "appearance": "visible padlock",
+              "locked": true
+            }
+          ],
+          "spellIconsDisplayed": 0,
+          "restrictionIcon": "crossed red/gold gavel-like icon; no auction interpretation consistent with historical game icon; current auction/tradeability not certified"
+        },
+        "notDisplayed": [
+          "spell names or quantities per icon",
+          "current tradeability",
+          "Crowns Only eligibility",
+          "live acquisition"
+        ]
+      },
+      "comparison": {
+        "numericalMatches": 6,
+        "historicalVsScreenshot": "all numerical observations match original artwork transcription; legacy robe text mislabeled universal resistance as Universal Block; preserved",
+        "socketShapesMatch": true,
+        "iconCountMatches": true
+      },
+      "unresolved": [
+        "exact spell identity and quantity per icon",
+        "current restrictions and acquisition",
+        "live statistical validity"
+      ],
+      "artwork": {
+        "fullCardRecorded": true,
+        "replacementCardRequest": false,
+        "originalPreserved": true
+      }
+    },
+    {
+      "canonicalId": "gear-fraught%20plot%20armor%7CStorm%7CRobe%7C%3F%7C%3F%7C",
+      "name": "Fraught Plot Armor",
+      "school": "Storm",
+      "level": 170,
+      "slot": "Robe",
+      "family": "Forbidden Library",
+      "variant": null,
+      "identityResolution": "exact stable canonical ID and original artwork association",
+      "historicalEvidence": {
+        "stats": [
+          {
+            "source": "historical-equipment#library",
+            "values": [
+              {
+                "label": "Max Health",
+                "value": 1333,
+                "unit": null,
+                "raw": "+1333 Max Health"
+              },
+              {
+                "label": "Power Pip",
+                "value": 9,
+                "unit": "percent",
+                "raw": "+9% Power Pip"
+              },
+              {
+                "label": "Crit Block",
+                "value": 115,
+                "unit": null,
+                "raw": "+115 Crit Block"
+              },
+              {
+                "label": "Universal Block",
+                "value": 13,
+                "unit": null,
+                "raw": "+13 Universal Block"
+              },
+              {
+                "label": "Storm Accuracy",
+                "value": 8,
+                "unit": "percent",
+                "raw": "+8% Storm Accuracy"
+              },
+              {
+                "label": "Storm Crit",
+                "value": 124,
+                "unit": null,
+                "raw": "+124 Storm Crit"
+              },
+              {
+                "label": "Storm Damage",
+                "value": 32,
+                "unit": null,
+                "raw": "+32 Storm Damage"
+              },
+              {
+                "label": "Storm Peirce",
+                "value": 7,
+                "unit": null,
+                "raw": "+7 Storm Peirce"
+              }
+            ]
+          },
+          {
+            "source": "../assets/reference/wallaru-gear/image14.png",
+            "status": "historical artwork transcription",
+            "values": [
+              {
+                "label": "Max Health",
+                "value": 1333,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Power Pip Chance",
+                "value": 9,
+                "unit": "percent",
+                "raw": ""
+              },
+              {
+                "label": "Critical Block",
+                "value": 115,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Universal Resistance",
+                "value": 13,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Storm Accuracy",
+                "value": 8,
+                "unit": "percent",
+                "raw": ""
+              },
+              {
+                "label": "Storm Critical",
+                "value": 124,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Storm Damage",
+                "value": 32,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Storm Pierce",
+                "value": 7,
+                "unit": null,
+                "raw": ""
+              }
+            ]
+          }
+        ],
+        "artwork": [
+          {
+            "path": "../assets/reference/wallaru-gear/image14.png",
+            "kind": "item-card"
+          }
+        ],
+        "availability": null,
+        "socketSnapshots": [
+          {
+            "source": "../assets/reference/wallaru-gear/image14.png",
+            "shapes": [
+              "Sword",
+              "Power",
+              "Sword"
+            ]
+          }
+        ],
+        "itemCardIconCount": 1
+      },
+      "screenshot": {
+        "source": {
+          "path": "assets/reference/wallaru-gear/image14.png",
+          "gitBlobSha": "6b467e2118cfd05b090d97b96639c2321b23fae2",
+          "ref": "cd80013dda2b5b6f2a274c8e5609f02e391063f5",
+          "method": "original repository PNG visually inspected",
+          "retrieved": "2026-12-05",
+          "historicalNotLive": true
+        },
+        "stats": [
+          {
+            "label": "Max Health",
+            "value": 1333,
+            "unit": "points",
+            "source": "assets/reference/wallaru-gear/image14.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Power Pip Chance",
+            "value": 9,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image14.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Critical Block",
+            "value": 115,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image14.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Universal Resistance",
+            "value": 13,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image14.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Storm Accuracy",
+            "value": 8,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image14.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Storm Critical",
+            "value": 124,
+            "unit": "rating",
+            "source": "assets/reference/wallaru-gear/image14.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Storm Damage",
+            "value": 32,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image14.png",
+            "status": "independent historical visual reinspection"
+          },
+          {
+            "label": "Storm Pierce",
+            "value": 7,
+            "unit": "percent",
+            "source": "assets/reference/wallaru-gear/image14.png",
+            "status": "independent historical visual reinspection"
+          }
+        ],
+        "completeDisplayedNumericalProfile": true,
+        "fields": {
+          "schoolOnly": "Storm",
+          "minimumLevel": 170,
+          "socketDisplay": [
+            {
+              "shape": "Sword",
+              "kind": "pin",
+              "appearance": "empty gray slot; unlock state not established"
+            },
+            {
+              "shape": "Power",
+              "kind": "pin",
+              "appearance": "empty gray slot; unlock state not established"
+            },
+            {
+              "shape": "Sword",
+              "kind": "pin",
+              "appearance": "empty gray slot; unlock state not established"
+            }
+          ],
+          "spellIconsDisplayed": 1,
+          "restrictionIcon": "crossed red/gold gavel-like icon; no auction interpretation consistent with historical game icon; current auction/tradeability not certified"
+        },
+        "notDisplayed": [
+          "spell names or quantities per icon",
+          "current tradeability",
+          "Crowns Only eligibility",
+          "live acquisition"
+        ]
+      },
+      "comparison": {
+        "numericalMatches": 8,
+        "historicalVsScreenshot": "all numerical observations match original artwork transcription; legacy robe text mislabeled universal resistance as Universal Block; preserved",
+        "socketShapesMatch": true,
+        "iconCountMatches": true
+      },
+      "unresolved": [
+        "exact spell identity and quantity per icon",
+        "current restrictions and acquisition",
+        "live statistical validity"
+      ],
+      "artwork": {
+        "fullCardRecorded": true,
+        "replacementCardRequest": false,
+        "originalPreserved": true
+      }
+    },
+    {
+      "canonicalId": "gear-poseidon's%20wavemaker%20staff%7CLife%7CWand%7C70%7C%3F%7C",
+      "name": "Poseidon's Wavemaker Staff",
+      "school": "Life",
+      "level": 70,
+      "slot": "Wand",
+      "family": "Poseidon / Atlantea",
+      "variant": null,
+      "identityResolution": "exact recipe Items Created hyperlink followed; Supervisor and developer corroboration",
+      "priorEvidence": "assets/equipment-evidence/equip-research-01-batch-008.json",
+      "published": {
+        "source": {
+          "url": "https://www.wizard404.com/gear/819712",
+          "itemId": "819712",
+          "method": "recipe output hyperlink; page details and summary, no full Stats body",
+          "retrieved": "2026-12-05",
+          "revision": "815541"
+        },
+        "stats": [
+          {
+            "label": "Starting Power Pip",
+            "value": 1,
+            "unit": "points",
+            "source": "https://www.wizard404.com/gear/819712",
+            "status": "Supervisor-recovered published page summary; independently corroborated summary; complete Stats section not rendered"
+          },
+          {
+            "label": "Universal Critical",
+            "value": 25,
+            "unit": "rating",
+            "source": "https://www.wizard404.com/gear/819712",
+            "status": "Supervisor-recovered published page summary; independently corroborated summary; complete Stats section not rendered"
+          }
+        ],
+        "completeDisplayedNumericalProfile": false,
+        "fields": {
+          "schoolOnly": {
+            "value": "Life",
+            "source": "https://www.wizard404.com/gear/819712",
+            "status": "Supervisor-recovered; independently corroborated by direct recipe-output hyperlink retrieval; item body or summary as marked"
+          },
+          "minimumLevel": {
+            "value": 70,
+            "source": "https://www.wizard404.com/gear/819712",
+            "status": "Supervisor-recovered; independently corroborated by direct recipe-output hyperlink retrieval; item body or summary as marked"
+          },
+          "publishedSlot": {
+            "value": "Spear",
+            "source": "https://www.wizard404.com/gear/819712",
+            "status": "Supervisor-recovered; independently corroborated by direct recipe-output hyperlink retrieval; item body or summary as marked"
+          },
+          "auctionable": {
+            "value": false,
+            "source": "https://www.wizard404.com/gear/819712",
+            "status": "Supervisor-recovered; independently corroborated by direct recipe-output hyperlink retrieval; item body or summary as marked"
+          },
+          "vendorResale": {
+            "value": {
+              "amount": 21420,
+              "currency": "Gold"
+            },
+            "source": "https://www.wizard404.com/gear/819712",
+            "status": "Supervisor-recovered; independently corroborated by direct recipe-output hyperlink retrieval; item body or summary as marked"
+          },
+          "itemCardQuantity": {
+            "value": 5,
+            "source": "https://www.wizard404.com/gear/819712",
+            "status": "Supervisor-recovered; independently corroborated by direct recipe-output hyperlink retrieval; item body or summary as marked"
+          },
+          "dropMob": {
+            "value": "Poseidon Earth Shaker (two entries)",
+            "source": "https://www.wizard404.com/gear/819712",
+            "status": "Supervisor-recovered; independently corroborated by direct recipe-output hyperlink retrieval; item body or summary as marked"
+          },
+          "craftRecipe": {
+            "value": "https://www.wizard404.com/recipe/4611686018612833706",
+            "source": "https://www.wizard404.com/gear/819712",
+            "status": "Supervisor-recovered; independently corroborated by direct recipe-output hyperlink retrieval; item body or summary as marked"
+          },
+          "recipeOutput": {
+            "value": "Poseidon's Wavemaker Staff",
+            "source": "https://www.wizard404.com/recipe/4611686018612833706",
+            "status": "Supervisor-recovered; independently corroborated by direct recipe-output hyperlink retrieval; item body or summary as marked"
+          }
+        },
+        "confirmedAbsences": [
+          {
+            "property": "jewel sockets",
+            "value": false,
+            "source": "https://www.wizard404.com/gear/819712",
+            "status": "Supervisor-recovered; independently corroborated by direct recipe-output hyperlink retrieval; item body or summary as marked"
+          },
+          {
+            "property": "May Cast",
+            "value": false,
+            "source": "https://www.wizard404.com/gear/819712",
+            "status": "Supervisor-recovered; independently corroborated by direct recipe-output hyperlink retrieval; item body or summary as marked"
+          },
+          {
+            "property": "item set bonus",
+            "value": false,
+            "source": "https://www.wizard404.com/gear/819712",
+            "status": "Supervisor-recovered; independently corroborated by direct recipe-output hyperlink retrieval; item body or summary as marked"
+          }
+        ]
+      },
+      "acquisition": {
+        "publishedDrop": {
+          "value": "Poseidon Earth Shaker (two entries)",
+          "source": "https://www.wizard404.com/gear/819712",
+          "status": "Supervisor-recovered; independently corroborated by direct recipe-output hyperlink retrieval; item body or summary as marked"
+        },
+        "recipe": {
+          "url": "https://www.wizard404.com/recipe/4611686018612833706",
+          "output": {
+            "name": "Poseidon's Wavemaker Staff",
+            "source": "https://www.wizard404.com/recipe/4611686018612833706",
+            "section": "Items Created",
+            "status": "exact Items Created destination followed and item identity confirmed",
+            "destinationUrl": "https://www.wizard404.com/gear/819712"
+          },
+          "condition": "AQ-Chronicle enabled",
+          "purchaseBadge": "Defeat Poseidon in Atlantea 20 times",
+          "level": 70,
+          "cooldown": "Instant",
+          "station": "NPC Crafter",
+          "crafter": "Khalkos Coppersmith",
+          "ingredients": [
+            {
+              "name": "Olympian Dust",
+              "quantity": 140
+            }
+          ]
+        },
+        "complete": false
+      },
+      "unresolved": [
+        "complete Stats section",
+        "exact item card identity and properties",
+        "tradeability",
+        "Crowns Only eligibility",
+        "exhaustive acquisition",
+        "live crafting"
+      ],
+      "artwork": {
+        "fullCardRecorded": false,
+        "replacementCardRequest": false
+      }
+    },
+    {
+      "canonicalId": "gear-trident%20of%20poseidon's%20fury%7CDeath%7CWand%7C70%7C%3F%7C",
+      "name": "Trident of Poseidon's Fury",
+      "school": "Death",
+      "level": 70,
+      "slot": "Wand",
+      "family": "Poseidon / Atlantea",
+      "variant": null,
+      "identityResolution": "exact recipe Items Created hyperlink followed; Supervisor and developer corroboration",
+      "priorEvidence": "assets/equipment-evidence/equip-research-01-batch-008.json",
+      "published": {
+        "source": {
+          "url": "https://www.wizard404.com/gear/819713",
+          "itemId": "819713",
+          "method": "recipe output hyperlink; page details and summary, no full Stats body",
+          "retrieved": "2026-12-05",
+          "revision": "815541"
+        },
+        "stats": [
+          {
+            "label": "Starting Power Pip",
+            "value": 1,
+            "unit": "points",
+            "source": "https://www.wizard404.com/gear/819713",
+            "status": "Supervisor-recovered published page summary; independently corroborated summary; complete Stats section not rendered"
+          },
+          {
+            "label": "Universal Critical",
+            "value": 29,
+            "unit": "rating",
+            "source": "https://www.wizard404.com/gear/819713",
+            "status": "Supervisor-recovered published page summary; independently corroborated summary; complete Stats section not rendered"
+          }
+        ],
+        "completeDisplayedNumericalProfile": false,
+        "fields": {
+          "schoolOnly": {
+            "value": "Death",
+            "source": "https://www.wizard404.com/gear/819713",
+            "status": "Supervisor-recovered; independently corroborated by direct recipe-output hyperlink retrieval; item body or summary as marked"
+          },
+          "minimumLevel": {
+            "value": 70,
+            "source": "https://www.wizard404.com/gear/819713",
+            "status": "Supervisor-recovered; independently corroborated by direct recipe-output hyperlink retrieval; item body or summary as marked"
+          },
+          "publishedSlot": {
+            "value": "Spear",
+            "source": "https://www.wizard404.com/gear/819713",
+            "status": "Supervisor-recovered; independently corroborated by direct recipe-output hyperlink retrieval; item body or summary as marked"
+          },
+          "auctionable": {
+            "value": false,
+            "source": "https://www.wizard404.com/gear/819713",
+            "status": "Supervisor-recovered; independently corroborated by direct recipe-output hyperlink retrieval; item body or summary as marked"
+          },
+          "vendorResale": {
+            "value": {
+              "amount": 21735,
+              "currency": "Gold"
+            },
+            "source": "https://www.wizard404.com/gear/819713",
+            "status": "Supervisor-recovered; independently corroborated by direct recipe-output hyperlink retrieval; item body or summary as marked"
+          },
+          "itemCardQuantity": {
+            "value": 5,
+            "source": "https://www.wizard404.com/gear/819713",
+            "status": "Supervisor-recovered; independently corroborated by direct recipe-output hyperlink retrieval; item body or summary as marked"
+          },
+          "dropMob": {
+            "value": "Poseidon Earth Shaker (two entries)",
+            "source": "https://www.wizard404.com/gear/819713",
+            "status": "Supervisor-recovered; independently corroborated by direct recipe-output hyperlink retrieval; item body or summary as marked"
+          },
+          "craftRecipe": {
+            "value": "https://www.wizard404.com/recipe/4611686018612817322",
+            "source": "https://www.wizard404.com/gear/819713",
+            "status": "Supervisor-recovered; independently corroborated by direct recipe-output hyperlink retrieval; item body or summary as marked"
+          },
+          "recipeOutput": {
+            "value": "Trident of Poseidon's Fury",
+            "source": "https://www.wizard404.com/recipe/4611686018612817322",
+            "status": "Supervisor-recovered; independently corroborated by direct recipe-output hyperlink retrieval; item body or summary as marked"
+          }
+        },
+        "confirmedAbsences": [
+          {
+            "property": "jewel sockets",
+            "value": false,
+            "source": "https://www.wizard404.com/gear/819713",
+            "status": "Supervisor-recovered; independently corroborated by direct recipe-output hyperlink retrieval; item body or summary as marked"
+          },
+          {
+            "property": "May Cast",
+            "value": false,
+            "source": "https://www.wizard404.com/gear/819713",
+            "status": "Supervisor-recovered; independently corroborated by direct recipe-output hyperlink retrieval; item body or summary as marked"
+          },
+          {
+            "property": "item set bonus",
+            "value": false,
+            "source": "https://www.wizard404.com/gear/819713",
+            "status": "Supervisor-recovered; independently corroborated by direct recipe-output hyperlink retrieval; item body or summary as marked"
+          }
+        ]
+      },
+      "acquisition": {
+        "publishedDrop": {
+          "value": "Poseidon Earth Shaker (two entries)",
+          "source": "https://www.wizard404.com/gear/819713",
+          "status": "Supervisor-recovered; independently corroborated by direct recipe-output hyperlink retrieval; item body or summary as marked"
+        },
+        "recipe": {
+          "url": "https://www.wizard404.com/recipe/4611686018612817322",
+          "output": {
+            "name": "Trident of Poseidon's Fury",
+            "source": "https://www.wizard404.com/recipe/4611686018612817322",
+            "section": "Items Created",
+            "status": "exact Items Created destination followed and item identity confirmed",
+            "destinationUrl": "https://www.wizard404.com/gear/819713"
+          },
+          "condition": "AQ-Chronicle enabled",
+          "purchaseBadge": "Defeat Poseidon in Atlantea 20 times",
+          "level": 70,
+          "cooldown": "Instant",
+          "station": "NPC Crafter",
+          "crafter": "Khalkos Coppersmith",
+          "ingredients": [
+            {
+              "name": "Olympian Dust",
+              "quantity": 140
+            }
+          ]
+        },
+        "complete": false
+      },
+      "unresolved": [
+        "complete Stats section",
+        "exact item card identity and properties",
+        "tradeability",
+        "Crowns Only eligibility",
+        "exhaustive acquisition",
+        "live crafting"
+      ],
+      "artwork": {
+        "fullCardRecorded": false,
+        "replacementCardRequest": false
+      }
+    }
+  ],
+  "recipeOutputRecovery": [
+    {
+      "batch": "005",
+      "canonicalId": "gear-poseidon's%20wave%20crest%20helm%7CBalance%7CHat%7C70%7C%3F%7C",
+      "name": "Poseidon's Wave Crest Helm",
+      "recipe": "https://www.wizard404.com/recipe/4611686020432854061",
+      "destinationUrl": "https://www.wizard404.com/gear/819529",
+      "priorManifestBlob": "97649d93413890f7c066bfec00685e22baf94d4c"
+    },
+    {
+      "batch": "005",
+      "canonicalId": "gear-poseidon's%20calm%20seas%20cloak%7CBalance%7CRobe%7C70%7C%3F%7C",
+      "name": "Poseidon's Calm Seas Cloak",
+      "recipe": "https://www.wizard404.com/recipe/4611686019015452712",
+      "destinationUrl": "https://www.wizard404.com/gear/819536",
+      "priorManifestBlob": "97649d93413890f7c066bfec00685e22baf94d4c"
+    },
+    {
+      "batch": "005",
+      "canonicalId": "gear-poseidon's%20wave%20walkers%7CBalance%7CBoots%7C70%7C%3F%7C",
+      "name": "Poseidon's Wave Walkers",
+      "recipe": "https://www.wizard404.com/recipe/4611686019295393047",
+      "destinationUrl": "https://www.wizard404.com/gear/1203020",
+      "priorManifestBlob": "97649d93413890f7c066bfec00685e22baf94d4c"
+    },
+    {
+      "batch": "006",
+      "canonicalId": "gear-poseidon's%20raging%20sea%20helm%7CDeath%7CHat%7C70%7C%3F%7C",
+      "name": "Poseidon's Raging Sea Helm",
+      "recipe": "https://www.wizard404.com/recipe/4611686020432854573",
+      "destinationUrl": "https://www.wizard404.com/gear/819528",
+      "priorManifestBlob": "180515dc3a375a5620c9b213467cd10b4feaeeaf"
+    },
+    {
+      "batch": "006",
+      "canonicalId": "gear-poseidon's%20undertow%20robe%7CDeath%7CRobe%7C70%7C%3F%7C",
+      "name": "Poseidon's Undertow Robe",
+      "recipe": "https://www.wizard404.com/recipe/4611686019015469096",
+      "destinationUrl": "https://www.wizard404.com/gear/819535",
+      "priorManifestBlob": "180515dc3a375a5620c9b213467cd10b4feaeeaf"
+    },
+    {
+      "batch": "006",
+      "canonicalId": "gear-poseidon's%20whirlpool%20boots%7CDeath%7CBoots%7C70%7C%3F%7C",
+      "name": "Poseidon's Whirlpool Boots",
+      "recipe": "https://www.wizard404.com/recipe/4611686019294868759",
+      "destinationUrl": "https://www.wizard404.com/gear/1203019",
+      "priorManifestBlob": "180515dc3a375a5620c9b213467cd10b4feaeeaf"
+    },
+    {
+      "batch": "006",
+      "canonicalId": "gear-poseidon's%20backdraft%20helm%7CFire%7CHat%7C70%7C%3F%7C",
+      "name": "Poseidon's Backdraft Helm",
+      "recipe": "https://www.wizard404.com/recipe/4611686020432850989",
+      "destinationUrl": "https://www.wizard404.com/gear/819523",
+      "priorManifestBlob": "180515dc3a375a5620c9b213467cd10b4feaeeaf"
+    },
+    {
+      "batch": "006",
+      "canonicalId": "gear-poseidon's%20sizz%20ling%20garb%7CFire%7CRobe%7C70%7C%3F%7C",
+      "name": "Poseidon's Sizzling Garb",
+      "recipe": "https://www.wizard404.com/recipe/4611686019015419944",
+      "destinationUrl": "https://www.wizard404.com/gear/819530",
+      "priorManifestBlob": "180515dc3a375a5620c9b213467cd10b4feaeeaf"
+    },
+    {
+      "batch": "006",
+      "canonicalId": "gear-poseidon's%20steamwalkers%7CFire%7CBoots%7C70%7C%3F%7C",
+      "name": "Poseidon's Steamwalkers",
+      "recipe": "https://www.wizard404.com/recipe/4611686019292247319",
+      "destinationUrl": "https://www.wizard404.com/gear/1203014",
+      "priorManifestBlob": "180515dc3a375a5620c9b213467cd10b4feaeeaf"
+    }
+  ],
+  "metrics": {
+    "independentPublishedReviewed": 0,
+    "existingPartialProfilesSupplemented": 2,
+    "independentPublishedDisplayedComplete": 0,
+    "independentPublishedNumericalObservations": 4,
+    "independentPublishedOtherFields": 23,
+    "independentPublishedAbsences": 6,
+    "screenshotDisplayedComplete": 13,
+    "screenshotCardsFreshlyInspected": 13,
+    "screenshotNumericalObservations": 98,
+    "newRecipeOutputEvidence": 9,
+    "newRecipeDestinationLinks": 11,
+    "newCanonicalIdentities": 0,
+    "completeAcquisitionProfiles": 0,
+    "productionChanges": 0
+  },
+  "cumulativeCompleteness": {
+    "before": {
+      "inventory": 1415,
+      "uniqueIds": 1415,
+      "independentPartial": 18,
+      "independentHolds": 0,
+      "priorAcceptedPilot": 8,
+      "priorReviewExactOrUnique": 16,
+      "priorReviewCandidateOnly": 20,
+      "canonicalItemSourceLeads": 171,
+      "fullCards": 58,
+      "independentPublishedDisplayedComplete": 50,
+      "independentPublishedReviewed": 68,
+      "historicalSourceOnlyHolds": 2,
+      "screenshotDisplayedComplete": 45,
+      "screenshotCardsFreshlyInspected": 45,
+      "independentPublishedNumericalObservations": 415,
+      "independentPublishedOtherFields": 894,
+      "independentPublishedAbsences": 225,
+      "independentPublishedLockedSockets": 43,
+      "screenshotNumericalObservations": 317,
+      "completeDisplayedBothEvidenceOverlap": 41,
+      "uniqueCombinedCompleteDisplayedProfiles": 54
+    },
+    "after": {
+      "inventory": 1415,
+      "uniqueIds": 1415,
+      "independentPartial": 18,
+      "independentHolds": 0,
+      "priorAcceptedPilot": 8,
+      "priorReviewExactOrUnique": 16,
+      "priorReviewCandidateOnly": 20,
+      "canonicalItemSourceLeads": 171,
+      "fullCards": 58,
+      "independentPublishedDisplayedComplete": 50,
+      "independentPublishedReviewed": 68,
+      "historicalSourceOnlyHolds": 2,
+      "screenshotDisplayedComplete": 58,
+      "screenshotCardsFreshlyInspected": 58,
+      "independentPublishedNumericalObservations": 419,
+      "independentPublishedOtherFields": 917,
+      "independentPublishedAbsences": 231,
+      "independentPublishedLockedSockets": 43,
+      "screenshotNumericalObservations": 415,
+      "completeDisplayedBothEvidenceOverlap": 41,
+      "uniqueCombinedCompleteDisplayedProfiles": 67
+    }
+  },
+  "collectionReview": {
+    "waterworks": "21/21",
+    "poseidon": "21/21",
+    "level170": "16/16",
+    "total": "58/58"
+  },
+  "next": [
+    "full-manifest standalone Node CLI",
+    "full indexed Life/Death weapon and Life robe stats",
+    "exact spell cards",
+    "171 broader leads"
+  ],
+  "validator": {
+    "libraryBlob": "2b032f9398d5149cef15410a9fe015631a9f9e47",
+    "actualManifestFunctionChecks": [
+      {
+        "batch": "005",
+        "errors": [],
+        "warnings": [],
+        "applicable": 3,
+        "outputEvidence": 3
+      },
+      {
+        "batch": "006",
+        "errors": [],
+        "warnings": [],
+        "applicable": 6,
+        "outputEvidence": 6
+      },
+      {
+        "batch": "007",
+        "errors": [],
+        "warnings": [],
+        "applicable": 13,
+        "outputEvidence": 13
+      },
+      {
+        "batch": "008",
+        "errors": [],
+        "warnings": [],
+        "applicable": 6,
+        "outputEvidence": 6
+      },
+      {
+        "batch": "009",
+        "errors": [],
+        "warnings": [],
+        "applicable": 2,
+        "outputEvidence": 2
+      }
+    ],
+    "qualification": "Exact committed reusable function on actual manifests (005/006 amended, 009 candidate); no standalone CLI run. Node 22.16.0 available; raw.githubusercontent.com DNS failed on retry. Prior fixture testing separate. No independent external validation by function."
+  }
+}
