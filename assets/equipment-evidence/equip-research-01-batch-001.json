@@ -1,0 +1,1134 @@
+{
+  "format": "Wizapedia independent equipment field review v1",
+  "assignment": "EQUIP-RESEARCH-01",
+  "batch": "001",
+  "date": "2026-12-05",
+  "mode": "review only; no production incorporation",
+  "baseline": {
+    "main": "8a00c3f33df0fd6f73d85247c0ab8ce8df61deab",
+    "canonicalBlob": "ce50d0f3487742e8da1cf634e5e0583beec24550",
+    "canonicalIdentities": 1415,
+    "uniqueCanonicalIds": 1415,
+    "priorEquipmentBoxManifest": "8b5fd479b44a92b24212e2fa78a821e659f2b134",
+    "priorPilotEvidence": "084b62fddba9e8db6abaddc742b3848196426072"
+  },
+  "method": "Batch discover from Imogen Nightgrove rank 23 drop inventory; follow four distinct ring links and each exact recipe/output association; compare historical stable IDs; unknown is not zero; source omissions not absence; no images copied.",
+  "priorEvidence": [
+    "assets/equipment-evidence/baleful-form-pilot-2026-12-05.json",
+    "assets/equipment-evidence/equipment-box-review-2026-12-05.json"
+  ],
+  "familyContext": [
+    {
+      "source": "https://eu.wizard101.com/game/forbidden-library-pack",
+      "observation": "Official pack announcement names Plot Armor and Archival Quill families, not individual ring eligibility or current price."
+    },
+    {
+      "source": "https://wizard404.com/mob/1616689",
+      "observation": "Rank 23 Imogen Nightgrove lists all seven school rings and 21 other accessories; no game-wide coverage claim."
+    }
+  ],
+  "records": [
+    {
+      "canonicalId": "gear-chilling%20archival%20band%7CIce%7CRing%7C%3F%7C%3F%7C",
+      "identityResolution": "unique existing unlevelled family; proposed level 170 minimum, stable ID retained; no cross-level inference",
+      "name": "Chilling Archival Band",
+      "school": "Ice",
+      "itemId": "1653801",
+      "recipeId": "4611686018944462443",
+      "sources": [
+        "https://wizard404.com/gear/1653801",
+        "https://wizard404.com/recipe/4611686018944462443",
+        "https://wizard404.com/mob/1616689"
+      ],
+      "retrieved": "2026-12-05",
+      "sourceRevision": "815541",
+      "historicalEvidence": {
+        "level": null,
+        "stats": [
+          {
+            "source": "historical-equipment#library",
+            "values": [
+              {
+                "label": "Max Health",
+                "value": 676,
+                "unit": null,
+                "raw": "+676 Max Health"
+              },
+              {
+                "label": "Max Mana",
+                "value": 192,
+                "unit": null,
+                "raw": "+192 Max Mana"
+              },
+              {
+                "label": "Universal Crit",
+                "value": 51,
+                "unit": null,
+                "raw": "+51 Universal Crit"
+              },
+              {
+                "label": "Balance Crit",
+                "value": 41,
+                "unit": null,
+                "raw": "+41 Balance Crit"
+              },
+              {
+                "label": "Balance Hit",
+                "value": 12,
+                "unit": null,
+                "raw": "+12 Balance Hit"
+              },
+              {
+                "label": "Outgoing Healing",
+                "value": 10,
+                "unit": null,
+                "raw": "+10 Outgoing Healing"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "page": "guides/historical-equipment.html#library-ice",
+            "raw": "+676 Max Health\n+192 Max Mana\n+51 Universal Crit\n+41 Balance Crit\n+12 Balance Hit\n+10 Outgoing Healing\n(Tear)\n(Tear)\n(Square)",
+            "status": "historical",
+            "original": "100+ Level Gear / Forbidden Library"
+          }
+        ]
+      },
+      "fields": {
+        "name": {
+          "value": "Chilling Archival Band",
+          "source": "https://wizard404.com/gear/1653801",
+          "status": "published"
+        },
+        "schoolOnly": {
+          "value": "Ice",
+          "source": "https://wizard404.com/gear/1653801",
+          "status": "published"
+        },
+        "minimumLevel": {
+          "value": 170,
+          "source": "https://wizard404.com/gear/1653801",
+          "status": "published"
+        },
+        "slot": {
+          "value": "Ring",
+          "source": "https://wizard404.com/gear/1653801",
+          "status": "published"
+        },
+        "auctionable": {
+          "value": false,
+          "source": "https://wizard404.com/gear/1653801",
+          "status": "published"
+        },
+        "crownsOnly": {
+          "value": true,
+          "source": "https://wizard404.com/gear/1653801",
+          "status": "published"
+        },
+        "vendorResale": {
+          "value": {
+            "amount": 17435,
+            "currency": "Gold"
+          },
+          "source": "https://wizard404.com/gear/1653801",
+          "status": "published"
+        },
+        "socketShapes": {
+          "value": [
+            "Tear",
+            "Tear",
+            "Square"
+          ],
+          "source": "https://wizard404.com/gear/1653801",
+          "status": "published"
+        },
+        "socketState": {
+          "value": "locked",
+          "source": "https://wizard404.com/gear/1653801",
+          "status": "published"
+        },
+        "unlockWrench": {
+          "value": "Legendary Socket Wrench",
+          "source": "https://wizard404.com/gear/1653801",
+          "status": "published"
+        },
+        "unlockCrowns": {
+          "value": 200,
+          "source": "https://wizard404.com/gear/1653801",
+          "status": "published"
+        },
+        "dropMob": {
+          "value": "Imogen Nightgrove",
+          "source": "https://wizard404.com/gear/1653801",
+          "status": "published"
+        },
+        "recipeOutput": {
+          "value": "Chilling Archival Band",
+          "source": "https://wizard404.com/recipe/4611686018944462443",
+          "status": "published"
+        },
+        "recipeCategory": {
+          "value": "Archival Gear Set (170)",
+          "source": "https://wizard404.com/recipe/4611686018944462443",
+          "status": "published"
+        },
+        "recipePurchaseMinimumLevel": {
+          "value": 170,
+          "source": "https://wizard404.com/recipe/4611686018944462443",
+          "status": "published"
+        },
+        "craftingStation": {
+          "value": "NPC only",
+          "source": "https://wizard404.com/recipe/4611686018944462443",
+          "status": "published"
+        },
+        "npcCrafter": {
+          "value": "Wordsmith Archivist",
+          "source": "https://wizard404.com/recipe/4611686018944462443",
+          "status": "published"
+        },
+        "ingredient": {
+          "value": "Unreadable Ink",
+          "source": "https://wizard404.com/recipe/4611686018944462443",
+          "status": "published"
+        },
+        "ingredientQuantity": {
+          "value": 25,
+          "source": "https://wizard404.com/recipe/4611686018944462443",
+          "status": "published"
+        },
+        "cooldownMinutes": {
+          "value": 30,
+          "source": "https://wizard404.com/recipe/4611686018944462443",
+          "status": "published"
+        },
+        "memberCooldownMinutes": {
+          "value": 15,
+          "source": "https://wizard404.com/recipe/4611686018944462443",
+          "status": "published"
+        }
+      },
+      "stats": [
+        {
+          "label": "Max Health",
+          "value": 676,
+          "unit": "points",
+          "source": "https://wizard404.com/gear/1653801",
+          "status": "published summary"
+        },
+        {
+          "label": "Max Mana",
+          "value": 192,
+          "unit": "points",
+          "source": "https://wizard404.com/gear/1653801",
+          "status": "published summary"
+        },
+        {
+          "label": "Ice Damage",
+          "value": 12,
+          "unit": "percent",
+          "source": "https://wizard404.com/gear/1653801",
+          "status": "published summary"
+        },
+        {
+          "label": "Ice Critical Rating",
+          "value": 41,
+          "unit": "rating",
+          "source": "https://wizard404.com/gear/1653801",
+          "status": "published summary"
+        },
+        {
+          "label": "Universal Critical Rating",
+          "value": 51,
+          "unit": "rating",
+          "source": "https://wizard404.com/gear/1653801",
+          "status": "published summary"
+        }
+      ],
+      "numericalProfile": {
+        "complete": false,
+        "sourceExpectedCount": 6,
+        "observedCount": 5,
+        "missing": [
+          {
+            "label": "sixth statistic (historical record suggests Outgoing Healing)",
+            "value": null,
+            "status": "not independently published in accessible summary"
+          }
+        ]
+      },
+      "confirmedAbsences": [
+        {
+          "property": "item cards",
+          "value": [],
+          "source": "https://wizard404.com/gear/1653801"
+        },
+        {
+          "property": "May Cast",
+          "value": false,
+          "source": "https://wizard404.com/gear/1653801"
+        },
+        {
+          "property": "item set bonus",
+          "value": false,
+          "source": "https://wizard404.com/gear/1653801"
+        }
+      ],
+      "unresolved": [
+        "sixth statistic and unit",
+        "tradeability",
+        "exact pack eligibility and price",
+        "recipe purchase price if applicable",
+        "other vendor acquisition and price",
+        "exhaustiveness of drops and acquisition",
+        "physical socket positions",
+        "additional restrictions not exposed",
+        "accessory appearance availability/permissions"
+      ],
+      "notApplicable": [
+        "deck configuration",
+        "male/female clothing appearance",
+        "weapon appearance"
+      ],
+      "artwork": {
+        "canonical": [],
+        "authorizedNewArt": [],
+        "sourcePreview": "3D viewer available but no visible geometry message; not proof of in-game absence, no download or reuse",
+        "collectionStatus": "full item card missing; consolidate after further independent checks; accessory appearance eligibility unresolved"
+      }
+    },
+    {
+      "canonicalId": "gear-epic%20archival%20band%7CMyth%7CRing%7C%3F%7C%3F%7C",
+      "identityResolution": "unique existing unlevelled family; proposed level 170 minimum, stable ID retained; no cross-level inference",
+      "name": "Epic Archival Band",
+      "school": "Myth",
+      "itemId": "1653803",
+      "recipeId": "4611686018944462459",
+      "sources": [
+        "https://wizard404.com/gear/1653803",
+        "https://wizard404.com/recipe/4611686018944462459",
+        "https://wizard404.com/mob/1616689"
+      ],
+      "retrieved": "2026-12-05",
+      "sourceRevision": "815541",
+      "historicalEvidence": {
+        "level": null,
+        "stats": [
+          {
+            "source": "historical-equipment#library",
+            "values": [
+              {
+                "label": "Max Health",
+                "value": 553,
+                "unit": null,
+                "raw": "+553 Max Health"
+              },
+              {
+                "label": "Max Mana",
+                "value": 192,
+                "unit": null,
+                "raw": "+192 Max Mana"
+              },
+              {
+                "label": "Universal Crit",
+                "value": 66,
+                "unit": null,
+                "raw": "+66 Universal Crit"
+              },
+              {
+                "label": "Balance Crit",
+                "value": 53,
+                "unit": null,
+                "raw": "+53 Balance Crit"
+              },
+              {
+                "label": "Balance Hit",
+                "value": 14,
+                "unit": null,
+                "raw": "+14 Balance Hit"
+              },
+              {
+                "label": "Outgoing Healing",
+                "value": 10,
+                "unit": null,
+                "raw": "+10 Outgoing Healing"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "page": "guides/historical-equipment.html#library-myth",
+            "raw": "+553 Max Health\n+192 Max Mana\n+66 Universal Crit\n+53 Balance Crit\n+14 Balance Hit\n+10 Outgoing Healing\n(Tear)\n(Tear)\n(Square)",
+            "status": "historical",
+            "original": "100+ Level Gear / Forbidden Library"
+          }
+        ]
+      },
+      "fields": {
+        "name": {
+          "value": "Epic Archival Band",
+          "source": "https://wizard404.com/gear/1653803",
+          "status": "published"
+        },
+        "schoolOnly": {
+          "value": "Myth",
+          "source": "https://wizard404.com/gear/1653803",
+          "status": "published"
+        },
+        "minimumLevel": {
+          "value": 170,
+          "source": "https://wizard404.com/gear/1653803",
+          "status": "published"
+        },
+        "slot": {
+          "value": "Ring",
+          "source": "https://wizard404.com/gear/1653803",
+          "status": "published"
+        },
+        "auctionable": {
+          "value": false,
+          "source": "https://wizard404.com/gear/1653803",
+          "status": "published"
+        },
+        "crownsOnly": {
+          "value": true,
+          "source": "https://wizard404.com/gear/1653803",
+          "status": "published"
+        },
+        "vendorResale": {
+          "value": {
+            "amount": 17435,
+            "currency": "Gold"
+          },
+          "source": "https://wizard404.com/gear/1653803",
+          "status": "published"
+        },
+        "socketShapes": {
+          "value": [
+            "Tear",
+            "Tear",
+            "Square"
+          ],
+          "source": "https://wizard404.com/gear/1653803",
+          "status": "published"
+        },
+        "socketState": {
+          "value": "locked",
+          "source": "https://wizard404.com/gear/1653803",
+          "status": "published"
+        },
+        "unlockWrench": {
+          "value": "Legendary Socket Wrench",
+          "source": "https://wizard404.com/gear/1653803",
+          "status": "published"
+        },
+        "unlockCrowns": {
+          "value": 200,
+          "source": "https://wizard404.com/gear/1653803",
+          "status": "published"
+        },
+        "dropMob": {
+          "value": "Imogen Nightgrove",
+          "source": "https://wizard404.com/gear/1653803",
+          "status": "published"
+        },
+        "recipeOutput": {
+          "value": "Epic Archival Band",
+          "source": "https://wizard404.com/recipe/4611686018944462459",
+          "status": "published"
+        },
+        "recipeCategory": {
+          "value": "Archival Gear Set (170)",
+          "source": "https://wizard404.com/recipe/4611686018944462459",
+          "status": "published"
+        },
+        "recipePurchaseMinimumLevel": {
+          "value": 170,
+          "source": "https://wizard404.com/recipe/4611686018944462459",
+          "status": "published"
+        },
+        "craftingStation": {
+          "value": "NPC only",
+          "source": "https://wizard404.com/recipe/4611686018944462459",
+          "status": "published"
+        },
+        "npcCrafter": {
+          "value": "Wordsmith Archivist",
+          "source": "https://wizard404.com/recipe/4611686018944462459",
+          "status": "published"
+        },
+        "ingredient": {
+          "value": "Unreadable Ink",
+          "source": "https://wizard404.com/recipe/4611686018944462459",
+          "status": "published"
+        },
+        "ingredientQuantity": {
+          "value": 25,
+          "source": "https://wizard404.com/recipe/4611686018944462459",
+          "status": "published"
+        },
+        "cooldownMinutes": {
+          "value": 30,
+          "source": "https://wizard404.com/recipe/4611686018944462459",
+          "status": "published"
+        },
+        "memberCooldownMinutes": {
+          "value": 15,
+          "source": "https://wizard404.com/recipe/4611686018944462459",
+          "status": "published"
+        }
+      },
+      "stats": [
+        {
+          "label": "Max Health",
+          "value": 553,
+          "unit": "points",
+          "source": "https://wizard404.com/gear/1653803",
+          "status": "published summary"
+        },
+        {
+          "label": "Max Mana",
+          "value": 192,
+          "unit": "points",
+          "source": "https://wizard404.com/gear/1653803",
+          "status": "published summary"
+        },
+        {
+          "label": "Myth Damage",
+          "value": 14,
+          "unit": "percent",
+          "source": "https://wizard404.com/gear/1653803",
+          "status": "published summary"
+        },
+        {
+          "label": "Myth Critical Rating",
+          "value": 53,
+          "unit": "rating",
+          "source": "https://wizard404.com/gear/1653803",
+          "status": "published summary"
+        },
+        {
+          "label": "Universal Critical Rating",
+          "value": 66,
+          "unit": "rating",
+          "source": "https://wizard404.com/gear/1653803",
+          "status": "published summary"
+        }
+      ],
+      "numericalProfile": {
+        "complete": false,
+        "sourceExpectedCount": 6,
+        "observedCount": 5,
+        "missing": [
+          {
+            "label": "sixth statistic (historical record suggests Outgoing Healing)",
+            "value": null,
+            "status": "not independently published in accessible summary"
+          }
+        ]
+      },
+      "confirmedAbsences": [
+        {
+          "property": "item cards",
+          "value": [],
+          "source": "https://wizard404.com/gear/1653803"
+        },
+        {
+          "property": "May Cast",
+          "value": false,
+          "source": "https://wizard404.com/gear/1653803"
+        },
+        {
+          "property": "item set bonus",
+          "value": false,
+          "source": "https://wizard404.com/gear/1653803"
+        }
+      ],
+      "unresolved": [
+        "sixth statistic and unit",
+        "tradeability",
+        "exact pack eligibility and price",
+        "recipe purchase price if applicable",
+        "other vendor acquisition and price",
+        "exhaustiveness of drops and acquisition",
+        "physical socket positions",
+        "additional restrictions not exposed",
+        "accessory appearance availability/permissions"
+      ],
+      "notApplicable": [
+        "deck configuration",
+        "male/female clothing appearance",
+        "weapon appearance"
+      ],
+      "artwork": {
+        "canonical": [],
+        "authorizedNewArt": [],
+        "sourcePreview": "3D viewer available but no visible geometry message; not proof of in-game absence, no download or reuse",
+        "collectionStatus": "full item card missing; consolidate after further independent checks; accessory appearance eligibility unresolved"
+      }
+    },
+    {
+      "canonicalId": "gear-fraught%20archival%20band%7CStorm%7CRing%7C%3F%7C%3F%7C",
+      "identityResolution": "unique existing unlevelled family; proposed level 170 minimum, stable ID retained; no cross-level inference",
+      "name": "Fraught Archival Band",
+      "school": "Storm",
+      "itemId": "1653804",
+      "recipeId": "4611686018944462339",
+      "sources": [
+        "https://wizard404.com/gear/1653804",
+        "https://wizard404.com/recipe/4611686018944462339",
+        "https://wizard404.com/mob/1616689"
+      ],
+      "retrieved": "2026-12-05",
+      "sourceRevision": "815541",
+      "historicalEvidence": {
+        "level": null,
+        "stats": [
+          {
+            "source": "historical-equipment#library",
+            "values": [
+              {
+                "label": "Max Health",
+                "value": 513,
+                "unit": null,
+                "raw": "+513 Max Health"
+              },
+              {
+                "label": "Max Mana",
+                "value": 192,
+                "unit": null,
+                "raw": "+192 Max Mana"
+              },
+              {
+                "label": "Storm Crit",
+                "value": 62,
+                "unit": null,
+                "raw": "+62 Storm Crit"
+              },
+              {
+                "label": "Universal Crit",
+                "value": 77,
+                "unit": null,
+                "raw": "+77 Universal Crit"
+              },
+              {
+                "label": "Storm Damage",
+                "value": 14,
+                "unit": null,
+                "raw": "+14 Storm Damage"
+              },
+              {
+                "label": "Outgoing Healing",
+                "value": 12,
+                "unit": "percent",
+                "raw": "+12% Outgoing Healing"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "page": "guides/historical-equipment.html#library-storm",
+            "raw": "+513 Max Health\n+192 Max Mana\n+62 Storm Crit\n+77 Universal Crit\n+14 Storm Damage\n+12% Outgoing Healing\n(Tear)\n(Tear)\n(Square)",
+            "status": "historical",
+            "original": "100+ Level Gear / Forbidden Library"
+          }
+        ]
+      },
+      "fields": {
+        "name": {
+          "value": "Fraught Archival Band",
+          "source": "https://wizard404.com/gear/1653804",
+          "status": "published"
+        },
+        "schoolOnly": {
+          "value": "Storm",
+          "source": "https://wizard404.com/gear/1653804",
+          "status": "published"
+        },
+        "minimumLevel": {
+          "value": 170,
+          "source": "https://wizard404.com/gear/1653804",
+          "status": "published"
+        },
+        "slot": {
+          "value": "Ring",
+          "source": "https://wizard404.com/gear/1653804",
+          "status": "published"
+        },
+        "auctionable": {
+          "value": false,
+          "source": "https://wizard404.com/gear/1653804",
+          "status": "published"
+        },
+        "crownsOnly": {
+          "value": true,
+          "source": "https://wizard404.com/gear/1653804",
+          "status": "published"
+        },
+        "vendorResale": {
+          "value": {
+            "amount": 17435,
+            "currency": "Gold"
+          },
+          "source": "https://wizard404.com/gear/1653804",
+          "status": "published"
+        },
+        "socketShapes": {
+          "value": [
+            "Tear",
+            "Tear",
+            "Square"
+          ],
+          "source": "https://wizard404.com/gear/1653804",
+          "status": "published"
+        },
+        "socketState": {
+          "value": "locked",
+          "source": "https://wizard404.com/gear/1653804",
+          "status": "published"
+        },
+        "unlockWrench": {
+          "value": "Legendary Socket Wrench",
+          "source": "https://wizard404.com/gear/1653804",
+          "status": "published"
+        },
+        "unlockCrowns": {
+          "value": 200,
+          "source": "https://wizard404.com/gear/1653804",
+          "status": "published"
+        },
+        "dropMob": {
+          "value": "Imogen Nightgrove",
+          "source": "https://wizard404.com/gear/1653804",
+          "status": "published"
+        },
+        "recipeOutput": {
+          "value": "Fraught Archival Band",
+          "source": "https://wizard404.com/recipe/4611686018944462339",
+          "status": "published"
+        },
+        "recipeCategory": {
+          "value": "Archival Gear Set (170)",
+          "source": "https://wizard404.com/recipe/4611686018944462339",
+          "status": "published"
+        },
+        "recipePurchaseMinimumLevel": {
+          "value": 170,
+          "source": "https://wizard404.com/recipe/4611686018944462339",
+          "status": "published"
+        },
+        "craftingStation": {
+          "value": "NPC only",
+          "source": "https://wizard404.com/recipe/4611686018944462339",
+          "status": "published"
+        },
+        "npcCrafter": {
+          "value": "Wordsmith Archivist",
+          "source": "https://wizard404.com/recipe/4611686018944462339",
+          "status": "published"
+        },
+        "ingredient": {
+          "value": "Unreadable Ink",
+          "source": "https://wizard404.com/recipe/4611686018944462339",
+          "status": "published"
+        },
+        "ingredientQuantity": {
+          "value": 25,
+          "source": "https://wizard404.com/recipe/4611686018944462339",
+          "status": "published"
+        },
+        "cooldownMinutes": {
+          "value": 30,
+          "source": "https://wizard404.com/recipe/4611686018944462339",
+          "status": "published"
+        },
+        "memberCooldownMinutes": {
+          "value": 15,
+          "source": "https://wizard404.com/recipe/4611686018944462339",
+          "status": "published"
+        }
+      },
+      "stats": [
+        {
+          "label": "Max Health",
+          "value": 513,
+          "unit": "points",
+          "source": "https://wizard404.com/gear/1653804",
+          "status": "published summary"
+        },
+        {
+          "label": "Max Mana",
+          "value": 192,
+          "unit": "points",
+          "source": "https://wizard404.com/gear/1653804",
+          "status": "published summary"
+        },
+        {
+          "label": "Storm Damage",
+          "value": 14,
+          "unit": "percent",
+          "source": "https://wizard404.com/gear/1653804",
+          "status": "published summary"
+        },
+        {
+          "label": "Storm Critical Rating",
+          "value": 62,
+          "unit": "rating",
+          "source": "https://wizard404.com/gear/1653804",
+          "status": "published summary"
+        },
+        {
+          "label": "Universal Critical Rating",
+          "value": 77,
+          "unit": "rating",
+          "source": "https://wizard404.com/gear/1653804",
+          "status": "published summary"
+        }
+      ],
+      "numericalProfile": {
+        "complete": false,
+        "sourceExpectedCount": 6,
+        "observedCount": 5,
+        "missing": [
+          {
+            "label": "sixth statistic (historical record suggests Outgoing Healing)",
+            "value": null,
+            "status": "not independently published in accessible summary"
+          }
+        ]
+      },
+      "confirmedAbsences": [
+        {
+          "property": "item cards",
+          "value": [],
+          "source": "https://wizard404.com/gear/1653804"
+        },
+        {
+          "property": "May Cast",
+          "value": false,
+          "source": "https://wizard404.com/gear/1653804"
+        },
+        {
+          "property": "item set bonus",
+          "value": false,
+          "source": "https://wizard404.com/gear/1653804"
+        }
+      ],
+      "unresolved": [
+        "sixth statistic and unit",
+        "tradeability",
+        "exact pack eligibility and price",
+        "recipe purchase price if applicable",
+        "other vendor acquisition and price",
+        "exhaustiveness of drops and acquisition",
+        "physical socket positions",
+        "additional restrictions not exposed",
+        "accessory appearance availability/permissions"
+      ],
+      "notApplicable": [
+        "deck configuration",
+        "male/female clothing appearance",
+        "weapon appearance"
+      ],
+      "artwork": {
+        "canonical": [],
+        "authorizedNewArt": [],
+        "sourcePreview": "3D viewer available but no visible geometry message; not proof of in-game absence, no download or reuse",
+        "collectionStatus": "full item card missing; consolidate after further independent checks; accessory appearance eligibility unresolved"
+      }
+    },
+    {
+      "canonicalId": "gear-illuminated%20archival%20band%7CFire%7CRing%7C%3F%7C%3F%7C",
+      "identityResolution": "unique existing unlevelled family; proposed level 170 minimum, stable ID retained; no cross-level inference",
+      "name": "Illuminated Archival Band",
+      "school": "Fire",
+      "itemId": "1653800",
+      "recipeId": "4611686018944462423",
+      "sources": [
+        "https://wizard404.com/gear/1653800",
+        "https://wizard404.com/recipe/4611686018944462423",
+        "https://wizard404.com/mob/1616689"
+      ],
+      "retrieved": "2026-12-05",
+      "sourceRevision": "815541",
+      "historicalEvidence": {
+        "level": null,
+        "stats": [
+          {
+            "source": "historical-equipment#library",
+            "values": [
+              {
+                "label": "Max Health",
+                "value": 569,
+                "unit": null,
+                "raw": "+569 Max Health"
+              },
+              {
+                "label": "Max Mana",
+                "value": 192,
+                "unit": null,
+                "raw": "+192 Max Mana"
+              },
+              {
+                "label": "Universal Crit",
+                "value": 72,
+                "unit": null,
+                "raw": "+72 Universal Crit"
+              },
+              {
+                "label": "Fire Crit",
+                "value": 58,
+                "unit": null,
+                "raw": "+58 Fire Crit"
+              },
+              {
+                "label": "Fire Hit",
+                "value": 12,
+                "unit": null,
+                "raw": "+12 Fire Hit"
+              },
+              {
+                "label": "Outgoing Healing",
+                "value": 12,
+                "unit": null,
+                "raw": "+12 Outgoing Healing"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "page": "guides/historical-equipment.html#library-fire",
+            "raw": "+569 Max Health\n+192 Max Mana\n+72 Universal Crit\n+58 Fire Crit\n+12 Fire Hit\n+12 Outgoing Healing\n(Tear)\n(Tear)\n(Square)",
+            "status": "historical",
+            "original": "100+ Level Gear / Forbidden Library"
+          }
+        ]
+      },
+      "fields": {
+        "name": {
+          "value": "Illuminated Archival Band",
+          "source": "https://wizard404.com/gear/1653800",
+          "status": "published"
+        },
+        "schoolOnly": {
+          "value": "Fire",
+          "source": "https://wizard404.com/gear/1653800",
+          "status": "published"
+        },
+        "minimumLevel": {
+          "value": 170,
+          "source": "https://wizard404.com/gear/1653800",
+          "status": "published"
+        },
+        "slot": {
+          "value": "Ring",
+          "source": "https://wizard404.com/gear/1653800",
+          "status": "published"
+        },
+        "auctionable": {
+          "value": false,
+          "source": "https://wizard404.com/gear/1653800",
+          "status": "published"
+        },
+        "crownsOnly": {
+          "value": true,
+          "source": "https://wizard404.com/gear/1653800",
+          "status": "published"
+        },
+        "vendorResale": {
+          "value": {
+            "amount": 17435,
+            "currency": "Gold"
+          },
+          "source": "https://wizard404.com/gear/1653800",
+          "status": "published"
+        },
+        "socketShapes": {
+          "value": [
+            "Tear",
+            "Tear",
+            "Square"
+          ],
+          "source": "https://wizard404.com/gear/1653800",
+          "status": "published"
+        },
+        "socketState": {
+          "value": "locked",
+          "source": "https://wizard404.com/gear/1653800",
+          "status": "published"
+        },
+        "unlockWrench": {
+          "value": "Legendary Socket Wrench",
+          "source": "https://wizard404.com/gear/1653800",
+          "status": "published"
+        },
+        "unlockCrowns": {
+          "value": 200,
+          "source": "https://wizard404.com/gear/1653800",
+          "status": "published"
+        },
+        "dropMob": {
+          "value": "Imogen Nightgrove",
+          "source": "https://wizard404.com/gear/1653800",
+          "status": "published"
+        },
+        "recipeOutput": {
+          "value": "Illuminated Archival Band",
+          "source": "https://wizard404.com/recipe/4611686018944462423",
+          "status": "published"
+        },
+        "recipeCategory": {
+          "value": "Archival Gear Set (170)",
+          "source": "https://wizard404.com/recipe/4611686018944462423",
+          "status": "published"
+        },
+        "recipePurchaseMinimumLevel": {
+          "value": 170,
+          "source": "https://wizard404.com/recipe/4611686018944462423",
+          "status": "published"
+        },
+        "craftingStation": {
+          "value": "NPC only",
+          "source": "https://wizard404.com/recipe/4611686018944462423",
+          "status": "published"
+        },
+        "npcCrafter": {
+          "value": "Wordsmith Archivist",
+          "source": "https://wizard404.com/recipe/4611686018944462423",
+          "status": "published"
+        },
+        "ingredient": {
+          "value": "Unreadable Ink",
+          "source": "https://wizard404.com/recipe/4611686018944462423",
+          "status": "published"
+        },
+        "ingredientQuantity": {
+          "value": 25,
+          "source": "https://wizard404.com/recipe/4611686018944462423",
+          "status": "published"
+        },
+        "cooldownMinutes": {
+          "value": 30,
+          "source": "https://wizard404.com/recipe/4611686018944462423",
+          "status": "published"
+        },
+        "memberCooldownMinutes": {
+          "value": 15,
+          "source": "https://wizard404.com/recipe/4611686018944462423",
+          "status": "published"
+        }
+      },
+      "stats": [
+        {
+          "label": "Max Health",
+          "value": 569,
+          "unit": "points",
+          "source": "https://wizard404.com/gear/1653800",
+          "status": "published summary"
+        },
+        {
+          "label": "Max Mana",
+          "value": 192,
+          "unit": "points",
+          "source": "https://wizard404.com/gear/1653800",
+          "status": "published summary"
+        },
+        {
+          "label": "Fire Damage",
+          "value": 12,
+          "unit": "percent",
+          "source": "https://wizard404.com/gear/1653800",
+          "status": "published summary"
+        },
+        {
+          "label": "Fire Critical Rating",
+          "value": 58,
+          "unit": "rating",
+          "source": "https://wizard404.com/gear/1653800",
+          "status": "published summary"
+        },
+        {
+          "label": "Universal Critical Rating",
+          "value": 72,
+          "unit": "rating",
+          "source": "https://wizard404.com/gear/1653800",
+          "status": "published summary"
+        }
+      ],
+      "numericalProfile": {
+        "complete": false,
+        "sourceExpectedCount": 6,
+        "observedCount": 5,
+        "missing": [
+          {
+            "label": "sixth statistic (historical record suggests Outgoing Healing)",
+            "value": null,
+            "status": "not independently published in accessible summary"
+          }
+        ]
+      },
+      "confirmedAbsences": [
+        {
+          "property": "item cards",
+          "value": [],
+          "source": "https://wizard404.com/gear/1653800"
+        },
+        {
+          "property": "May Cast",
+          "value": false,
+          "source": "https://wizard404.com/gear/1653800"
+        },
+        {
+          "property": "item set bonus",
+          "value": false,
+          "source": "https://wizard404.com/gear/1653800"
+        }
+      ],
+      "unresolved": [
+        "sixth statistic and unit",
+        "tradeability",
+        "exact pack eligibility and price",
+        "recipe purchase price if applicable",
+        "other vendor acquisition and price",
+        "exhaustiveness of drops and acquisition",
+        "physical socket positions",
+        "additional restrictions not exposed",
+        "accessory appearance availability/permissions"
+      ],
+      "notApplicable": [
+        "deck configuration",
+        "male/female clothing appearance",
+        "weapon appearance"
+      ],
+      "artwork": {
+        "canonical": [],
+        "authorizedNewArt": [],
+        "sourcePreview": "3D viewer available but no visible geometry message; not proof of in-game absence, no download or reuse",
+        "collectionStatus": "full item card missing; consolidate after further independent checks; accessory appearance eligibility unresolved"
+      }
+    }
+  ],
+  "metrics": {
+    "newCanonicalFamiliesReviewed": 4,
+    "itemSpecificEquipmentSources": 4,
+    "itemSpecificRecipeSources": 4,
+    "completePublishedNumericalProfiles": 0,
+    "publishedNumericalObservations": 20,
+    "publishedNonStatFieldObservations": 84,
+    "confirmedAbsenceObservations": 12,
+    "unresolvedFieldGroups": 36,
+    "missingStatObservations": 4,
+    "lockedSockets": 12,
+    "completeAcquisitionProfiles": 0,
+    "authorizedNewArtwork": 0,
+    "fullCardsMissing": 4,
+    "managementRequestsIssued": 0,
+    "productionChanges": 0
+  },
+  "managementCollection": "No new requests yet; four full cards are missing from canonical artwork but independent alternate-source checks not exhausted. No unauthorized image transfer. Preserve existing 2 shared groups; do not infer new shared appearances."
+}
