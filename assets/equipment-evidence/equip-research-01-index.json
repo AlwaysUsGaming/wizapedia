@@ -27,18 +27,29 @@
       "preview": "120/minute"
     },
     "fallback": "Public mob inventories, equipment index, named item pages, recipe pages; source summaries can omit stats and dynamic cards/deck data; no bypass. Existing canonical full cards can be inspected later before Management requests.",
-    "alternatives": "Wizard101 Central wrapper project reports restrictions; no working alternative verified in this checkpoint."
+    "alternatives": "Wizard101 Central wrapper project reports restrictions; no working alternative verified in this checkpoint.",
+    "indexedFallback": "Batch 003 indexed item results recovered both earlier direct-open holds and additional detailed pages; distinguish indexed text from live direct retrieval. No new API attempts."
   },
   "metrics": {
     "inventory": 1415,
     "uniqueIds": 1415,
-    "independentPartial": 13,
-    "independentHolds": 2,
+    "independentPartial": 15,
+    "independentHolds": 0,
     "priorAcceptedPilot": 8,
     "priorReviewExactOrUnique": 16,
     "priorReviewCandidateOnly": 20,
     "canonicalItemSourceLeads": 171,
-    "fullCards": 58
+    "fullCards": 58,
+    "independentPublishedDisplayedComplete": 7,
+    "independentPublishedReviewed": 22,
+    "historicalSourceOnlyHolds": 2,
+    "screenshotDisplayedComplete": 6,
+    "screenshotCardsFreshlyInspected": 6,
+    "independentPublishedNumericalObservations": 130,
+    "independentPublishedOtherFields": 338,
+    "independentPublishedAbsences": 58,
+    "independentPublishedLockedSockets": 43,
+    "screenshotNumericalObservations": 35
   },
   "records": [
     {
@@ -6287,7 +6298,14 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": false,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-003.json",
+          "status": "published displayed numerical profile",
+          "level": 170,
+          "itemId": "1653288"
+        }
+      ]
     },
     {
       "id": "gear-senator's%20radiant%20sandals%7CFire%7CBoots%7C30%7C%3F%7C",
@@ -6418,7 +6436,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-003.json",
+          "status": "published displayed numerical profile",
+          "level": 60,
+          "itemId": "455370"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-003.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 60,
+          "source": "assets/reference/waterworks/0b0cbe177a2b8551495ec848d9020c16.jpg",
+          "gitBlobSha": "4e8c516382d894245fbe9f32c0ddbbfcb16bd804"
+        }
+      ]
     },
     {
       "id": "gear-firestarter's%20hood%7CFire%7CHat%7C60%7C%3F%7C",
@@ -6432,7 +6464,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-003.json",
+          "status": "published displayed numerical profile",
+          "level": 60,
+          "itemId": "455356"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-003.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 60,
+          "source": "assets/reference/waterworks/5bb2e88426065c103ee3fac57cd26a31.jpg",
+          "gitBlobSha": "2404cfbe11be9301c13ac5038230f794155a30b7"
+        }
+      ]
     },
     {
       "id": "gear-firestarter's%20cape%7CFire%7CRobe%7C60%7C%3F%7C",
@@ -6446,7 +6492,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-003.json",
+          "status": "published displayed numerical profile",
+          "level": 60,
+          "itemId": "455363"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-003.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 60,
+          "source": "assets/reference/waterworks/5d671e514063081688ae011a0b8ae54e.jpg",
+          "gitBlobSha": "68114170303951bfdbd821bcbfac1a1c86254c7b"
+        }
+      ]
     },
     {
       "id": "gear-poseidon's%20steamwalkers%7CFire%7CBoots%7C70%7C%3F%7C",
@@ -8762,6 +8822,12 @@
           "manifest": "assets/equipment-evidence/equip-research-01-batch-002.json",
           "status": "source link only; inaccessible detail",
           "itemId": "1653794"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-003.json",
+          "status": "partial published review",
+          "level": 170,
+          "itemId": "1653794"
         }
       ]
     },
@@ -8882,7 +8948,14 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": false,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-003.json",
+          "status": "published displayed numerical profile",
+          "level": 170,
+          "itemId": "1653289"
+        }
+      ]
     },
     {
       "id": "gear-senator's%20wintry%20sandals%7CIce%7CBoots%7C30%7C%3F%7C",
@@ -14201,7 +14274,14 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": false,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-003.json",
+          "status": "published displayed numerical profile",
+          "level": 170,
+          "itemId": "1653291"
+        }
+      ]
     },
     {
       "id": "gear-boots%20of%20zeus'%20lore%7CMyth%7CBoots%7C30%7C%3F%7C",
@@ -16089,6 +16169,13 @@
           "status": "partial published review",
           "level": 170,
           "itemId": "1653425"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-003.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 170,
+          "source": "assets/reference/wallaru-gear/image15.png",
+          "gitBlobSha": "448c163cf481f43d3f070999f4c4a9434c5eaa63"
         }
       ]
     },
@@ -17855,6 +17942,12 @@
           "manifest": "assets/equipment-evidence/equip-research-01-batch-002.json",
           "status": "source link only; inaccessible detail",
           "itemId": "1653426"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-003.json",
+          "status": "partial published review",
+          "level": 170,
+          "itemId": "1653426"
         }
       ]
     },
@@ -17905,7 +17998,14 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": false,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-003.json",
+          "status": "published displayed numerical profile",
+          "level": 170,
+          "itemId": "1653292"
+        }
+      ]
     },
     {
       "id": "gear-senator's%20raincloud%20shoes%7CStorm%7CBoots%7C30%7C%3F%7C",
@@ -19743,6 +19843,13 @@
           "status": "partial published review",
           "level": 170,
           "itemId": "1653797"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-003.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 170,
+          "source": "assets/reference/wallaru-gear/image13.png",
+          "gitBlobSha": "a08b4b5645e9348e86958a85e058479c0c13f173"
         }
       ]
     },
@@ -19806,6 +19913,13 @@
           "status": "partial published review",
           "level": 170,
           "itemId": "1653790"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-003.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 170,
+          "source": "assets/reference/wallaru-gear/image16.png",
+          "gitBlobSha": "791fe009a07f05899103c6149857847008dcb881"
         }
       ]
     },
@@ -21105,5 +21219,646 @@
       "fullCard": false,
       "evidence": []
     }
-  ]
+  ],
+  "artworkInspectionQueue": [
+    {
+      "id": "gear-boots%20of%20esprit%7CLife%7CBoots%7C60%7C%3F%7C",
+      "name": "Boots of Esprit",
+      "school": "Life",
+      "level": 60,
+      "slot": "Boots",
+      "paths": [
+        "assets/reference/waterworks/97381532f306a4191f02c8765d1b0036.jpg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-boots%20of%20judgment%7CBalance%7CBoots%7C60%7C%3F%7C",
+      "name": "Boots of Judgment",
+      "school": "Balance",
+      "level": 60,
+      "slot": "Boots",
+      "paths": [
+        "assets/reference/waterworks/bff39ce81f937e4ab2008a4eed9c7786.jpg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-cape%20of%20esprit%7CLife%7CRobe%7C60%7C%3F%7C",
+      "name": "Cape of Esprit",
+      "school": "Life",
+      "level": 60,
+      "slot": "Robe",
+      "paths": [
+        "assets/reference/waterworks/6cc6452cb4ada342aeb1b954ee50bc36.jpg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-cape%20of%20judgment%7CBalance%7CRobe%7C60%7C%3F%7C",
+      "name": "Cape of Judgment",
+      "school": "Balance",
+      "level": 60,
+      "slot": "Robe",
+      "paths": [
+        "assets/reference/waterworks/447584f0a2b670149ad8e798a39a147a.jpg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-epic%20archival%20array%7CMyth%7CDeck%7C%3F%7C%3F%7C",
+      "name": "Epic Archival Array",
+      "school": "Myth",
+      "level": 170,
+      "slot": "Deck",
+      "paths": [
+        "assets/reference/wallaru-gear/image15.png"
+      ],
+      "status": "original inspected batch 003"
+    },
+    {
+      "id": "gear-epic%20plot%20armor%7CMyth%7CRobe%7C%3F%7C%3F%7C",
+      "name": "Epic Plot Armor",
+      "school": "Myth",
+      "level": 170,
+      "slot": "Robe",
+      "paths": [
+        "assets/reference/wallaru-gear/image11.png"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-fabled%20dream%20reaver%20amulet%7CMyth%7CAmulet%7C170%7C%3F%7C",
+      "name": "Fabled Dream Reaver Amulet",
+      "school": "Myth",
+      "level": 170,
+      "slot": "Amulet",
+      "paths": [
+        "assets/reference/wallaru-gear/image4.png"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-fabled%20dream%20reaver%20boomerang%7CMyth%7CWand%7C170%7C%3F%7C",
+      "name": "Fabled Dream Reaver Boomerang",
+      "school": "Myth",
+      "level": 170,
+      "slot": "Wand",
+      "paths": [
+        "assets/reference/wallaru-gear/image10.png"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-fabled%20dream%20reaver%20boots%7CMyth%7CBoots%7C170%7C%3F%7C",
+      "name": "Fabled Dream Reaver Boots",
+      "school": "Myth",
+      "level": 170,
+      "slot": "Boots",
+      "paths": [
+        "assets/reference/wallaru-gear/image7.png"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-fabled%20dream%20reaver%20hood%7CMyth%7CHat%7C170%7C%3F%7C",
+      "name": "Fabled Dream Reaver Hood",
+      "school": "Myth",
+      "level": 170,
+      "slot": "Hat",
+      "paths": [
+        "assets/reference/wallaru-gear/image1.png"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-fabled%20dream%20reaver%20knife%7CMyth%7CAthame%7C170%7C%3F%7C",
+      "name": "Fabled Dream Reaver Knife",
+      "school": "Myth",
+      "level": 170,
+      "slot": "Athame",
+      "paths": [
+        "assets/reference/wallaru-gear/image3.png"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-fabled%20dream%20reaver%20ring%7CMyth%7CRing%7C170%7C%3F%7C",
+      "name": "Fabled Dream Reaver Ring",
+      "school": "Myth",
+      "level": 170,
+      "slot": "Ring",
+      "paths": [
+        "assets/reference/wallaru-gear/image12.png"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-fierce%20dream%20reaver%20boomerang%7CStorm%7CWand%7C170%7C%3F%7C",
+      "name": "Fierce Dream Reaver Boomerang",
+      "school": "Storm",
+      "level": 170,
+      "slot": "Wand",
+      "paths": [
+        "assets/reference/wallaru-gear/image6.png"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-fierce%20dream%20reaver%20boots%7CStorm%7CBoots%7C170%7C%3F%7C",
+      "name": "Fierce Dream Reaver Boots",
+      "school": "Storm",
+      "level": 170,
+      "slot": "Boots",
+      "paths": [
+        "assets/reference/wallaru-gear/image5.png"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-fierce%20dream%20reaver%20deck%7CStorm%7CDeck%7C170%7C%3F%7C",
+      "name": "Fierce Dream Reaver Deck",
+      "school": "Storm",
+      "level": 170,
+      "slot": "Deck",
+      "paths": [
+        "assets/reference/wallaru-gear/image9.png"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-fierce%20dream%20reaver%20hood%7CStorm%7CHat%7C170%7C%3F%7C",
+      "name": "Fierce Dream Reaver Hood",
+      "school": "Storm",
+      "level": 170,
+      "slot": "Hat",
+      "paths": [
+        "assets/reference/wallaru-gear/image2.png"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-fierce%20dream%20reaver%20ring%7CStorm%7CRing%7C170%7C%3F%7C",
+      "name": "Fierce Dream Reaver Ring",
+      "school": "Storm",
+      "level": 170,
+      "slot": "Ring",
+      "paths": [
+        "assets/reference/wallaru-gear/image8.png"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-firestarter's%20boots%7CFire%7CBoots%7C60%7C%3F%7C",
+      "name": "Firestarter's Boots",
+      "school": "Fire",
+      "level": 60,
+      "slot": "Boots",
+      "paths": [
+        "assets/reference/waterworks/0b0cbe177a2b8551495ec848d9020c16.jpg"
+      ],
+      "status": "original inspected batch 003"
+    },
+    {
+      "id": "gear-firestarter's%20cape%7CFire%7CRobe%7C60%7C%3F%7C",
+      "name": "Firestarter's Cape",
+      "school": "Fire",
+      "level": 60,
+      "slot": "Robe",
+      "paths": [
+        "assets/reference/waterworks/5d671e514063081688ae011a0b8ae54e.jpg"
+      ],
+      "status": "original inspected batch 003"
+    },
+    {
+      "id": "gear-firestarter's%20hood%7CFire%7CHat%7C60%7C%3F%7C",
+      "name": "Firestarter's Hood",
+      "school": "Fire",
+      "level": 60,
+      "slot": "Hat",
+      "paths": [
+        "assets/reference/waterworks/5bb2e88426065c103ee3fac57cd26a31.jpg"
+      ],
+      "status": "original inspected batch 003"
+    },
+    {
+      "id": "gear-fraught%20archival%20ampul%7CStorm%7CAmulet%7C%3F%7C%3F%7C",
+      "name": "Fraught Archival Ampul",
+      "school": "Storm",
+      "level": 170,
+      "slot": "Amulet",
+      "paths": [
+        "assets/reference/wallaru-gear/image13.png"
+      ],
+      "status": "original inspected batch 003"
+    },
+    {
+      "id": "gear-fraught%20archival%20dirk%7CStorm%7CAthame%7C%3F%7C%3F%7C",
+      "name": "Fraught Archival Dirk",
+      "school": "Storm",
+      "level": 170,
+      "slot": "Athame",
+      "paths": [
+        "assets/reference/wallaru-gear/image16.png"
+      ],
+      "status": "original inspected batch 003"
+    },
+    {
+      "id": "gear-fraught%20plot%20armor%7CStorm%7CRobe%7C%3F%7C%3F%7C",
+      "name": "Fraught Plot Armor",
+      "school": "Storm",
+      "level": 170,
+      "slot": "Robe",
+      "paths": [
+        "assets/reference/wallaru-gear/image14.png"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-frostbit%20boots%7CIce%7CBoots%7C60%7C%3F%7C",
+      "name": "Frostbit Boots",
+      "school": "Ice",
+      "level": 60,
+      "slot": "Boots",
+      "paths": [
+        "assets/reference/waterworks/179173707565a0eb26b5e72e2e65dd2d.jpg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-frostbit%20cape%7CIce%7CRobe%7C60%7C%3F%7C",
+      "name": "Frostbit Cape",
+      "school": "Ice",
+      "level": 60,
+      "slot": "Robe",
+      "paths": [
+        "assets/reference/waterworks/7dfb07a7420ec1f5acf8ceccfe8872dc.jpg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-frostbit%20hood%7CIce%7CHat%7C60%7C%3F%7C",
+      "name": "Frostbit Hood",
+      "school": "Ice",
+      "level": 60,
+      "slot": "Hat",
+      "paths": [
+        "assets/reference/waterworks/007aa915955c19a65bacc5def995b5bd.jpg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-hangman's%20boots%7CDeath%7CBoots%7C60%7C%3F%7C",
+      "name": "Hangman's Boots",
+      "school": "Death",
+      "level": 60,
+      "slot": "Boots",
+      "paths": [
+        "assets/reference/waterworks/40b3fd910d427efb110dd78325f42805.jpg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-hangman's%20cape%7CDeath%7CRobe%7C60%7C%3F%7C",
+      "name": "Hangman's Cape",
+      "school": "Death",
+      "level": 60,
+      "slot": "Robe",
+      "paths": [
+        "assets/reference/waterworks/0189a49df236985a6479ec146134b258.jpg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-hangman's%20hood%7CDeath%7CHat%7C60%7C%3F%7C",
+      "name": "Hangman's Hood",
+      "school": "Death",
+      "level": 60,
+      "slot": "Hat",
+      "paths": [
+        "assets/reference/waterworks/67bd8162d6cf0e6bb3fb3cd240c19452.jpg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-helm%20of%20poseidon's%20acumen%7CMyth%7CHat%7C70%7C%3F%7C",
+      "name": "Helm of Poseidon's Acumen",
+      "school": "Myth",
+      "level": 70,
+      "slot": "Hat",
+      "paths": [
+        "assets/reference/poseidon/52c21db49061d8e72fa66c5683ae49ed.svg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-hood%20of%20esprit%7CLife%7CHat%7C60%7C%3F%7C",
+      "name": "Hood of Esprit",
+      "school": "Life",
+      "level": 60,
+      "slot": "Hat",
+      "paths": [
+        "assets/reference/waterworks/28ac442127921130d100f504c834954d.jpg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-hood%20of%20judgment%7CBalance%7CHat%7C60%7C%3F%7C",
+      "name": "Hood of Judgment",
+      "school": "Balance",
+      "level": 60,
+      "slot": "Hat",
+      "paths": [
+        "assets/reference/waterworks/c0584316121ab7ba2f51dda73efe79d6.jpg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-poseidon's%20backdraft%20helm%7CFire%7CHat%7C70%7C%3F%7C",
+      "name": "Poseidon's Backdraft Helm",
+      "school": "Fire",
+      "level": 70,
+      "slot": "Hat",
+      "paths": [
+        "assets/reference/poseidon/8e0502060a3a70c1f76b456f63f75780.svg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-poseidon's%20calm%20seas%20cloak%7CBalance%7CRobe%7C70%7C%3F%7C",
+      "name": "Poseidon's Calm Seas Cloak",
+      "school": "Balance",
+      "level": 70,
+      "slot": "Robe",
+      "paths": [
+        "assets/reference/poseidon/f6b8d05b517a6da1afba5e23e76b5c12.svg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-poseidon's%20cover%20of%20vim%7CLife%7CHat%7C70%7C%3F%7C",
+      "name": "Poseidon's Cover of Vim",
+      "school": "Life",
+      "level": 70,
+      "slot": "Hat",
+      "paths": [
+        "assets/reference/poseidon/e8f0ce67aa27b6fcfa5a8d332154a0a1.svg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-poseidon's%20fabled%20raiment%7CMyth%7CRobe%7C70%7C%3F%7C",
+      "name": "Poseidon's Fabled Raiment",
+      "school": "Myth",
+      "level": 70,
+      "slot": "Robe",
+      "paths": [
+        "assets/reference/poseidon/15f82397bdd61c0cae275734e2631ba7.svg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-poseidon's%20floodskimmers%7CStorm%7CBoots%7C70%7C%3F%7C",
+      "name": "Poseidon's Floodskimmers",
+      "school": "Storm",
+      "level": 70,
+      "slot": "Boots",
+      "paths": [
+        "assets/reference/poseidon/e495a331245091fba53157a06a253d48.svg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-poseidon's%20frost%20runners%7CIce%7CBoots%7C70%7C%3F%7C",
+      "name": "Poseidon's Frost Runners",
+      "school": "Ice",
+      "level": 70,
+      "slot": "Boots",
+      "paths": [
+        "assets/reference/poseidon/7586f70d00b0c1c93441fe79e1051fdc.svg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-poseidon's%20iceberg%20helm%7CIce%7CHat%7C70%7C%3F%7C",
+      "name": "Poseidon's Iceberg Helm",
+      "school": "Ice",
+      "level": 70,
+      "slot": "Hat",
+      "paths": [
+        "assets/reference/poseidon/9dc8404c37fdb9a4aff053f8ef1a48e5.svg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-poseidon's%20icy%20seas%20armor%7CIce%7CRobe%7C70%7C%3F%7C",
+      "name": "Poseidon's Icy Seas Armor",
+      "school": "Ice",
+      "level": 70,
+      "slot": "Robe",
+      "paths": [
+        "assets/reference/poseidon/013a2d72be79ad3abe8cbfd684a846da.svg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-poseidon's%20maritime%20boots%7CMyth%7CBoots%7C70%7C%3F%7C",
+      "name": "Poseidon's Maritime Boots",
+      "school": "Myth",
+      "level": 70,
+      "slot": "Boots",
+      "paths": [
+        "assets/reference/poseidon/9a004edfdd4b0771f9afb4322ba9722c.svg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-poseidon's%20raging%20sea%20helm%7CDeath%7CHat%7C70%7C%3F%7C",
+      "name": "Poseidon's Raging Sea Helm",
+      "school": "Death",
+      "level": 70,
+      "slot": "Hat",
+      "paths": [
+        "assets/reference/poseidon/84f0545ab6feda04980901918f819358.svg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-poseidon's%20sizz%20ling%20garb%7CFire%7CRobe%7C70%7C%3F%7C",
+      "name": "Poseidon's Sizzling Garb",
+      "school": "Fire",
+      "level": 70,
+      "slot": "Robe",
+      "paths": [
+        "assets/reference/poseidon/b7c1026c2ab7964ce9d33016deca50fd.svg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-poseidon's%20steamwalkers%7CFire%7CBoots%7C70%7C%3F%7C",
+      "name": "Poseidon's Steamwalkers",
+      "school": "Fire",
+      "level": 70,
+      "slot": "Boots",
+      "paths": [
+        "assets/reference/poseidon/6173220ff79b9570640caefd5c5ec600.svg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-poseidon's%20tsunami%20garb%7CStorm%7CRobe%7C70%7C%3F%7C",
+      "name": "Poseidon's Tsunami Garb",
+      "school": "Storm",
+      "level": 70,
+      "slot": "Robe",
+      "paths": [
+        "assets/reference/poseidon/ac03209d1e3ef959c2421b9cc4afe039.svg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-poseidon's%20typhoon%20helmet%7CStorm%7CHat%7C70%7C%3F%7C",
+      "name": "Poseidon's Typhoon Helmet",
+      "school": "Storm",
+      "level": 70,
+      "slot": "Hat",
+      "paths": [
+        "assets/reference/poseidon/3eea8280feb1d4db6ef52a7e45c9e9e0.svg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-poseidon's%20undertow%20robe%7CDeath%7CRobe%7C70%7C%3F%7C",
+      "name": "Poseidon's Undertow Robe",
+      "school": "Death",
+      "level": 70,
+      "slot": "Robe",
+      "paths": [
+        "assets/reference/poseidon/4a69a831ae6057207d473c1d8e24eccb.svg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-poseidon's%20waterwalkers%7CLife%7CBoots%7C70%7C%3F%7C",
+      "name": "Poseidon's Waterwalkers",
+      "school": "Life",
+      "level": 70,
+      "slot": "Boots",
+      "paths": [
+        "assets/reference/poseidon/fe97a5d76ee9b35c4f3869e870653586.svg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-poseidon's%20wave%20crest%20helm%7CBalance%7CHat%7C70%7C%3F%7C",
+      "name": "Poseidon's Wave Crest Helm",
+      "school": "Balance",
+      "level": 70,
+      "slot": "Hat",
+      "paths": [
+        "assets/reference/poseidon/e7d845a1976135623c5dbff06294b4f5.svg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-poseidon's%20wave%20walkers%7CBalance%7CBoots%7C70%7C%3F%7C",
+      "name": "Poseidon's Wave Walkers",
+      "school": "Balance",
+      "level": 70,
+      "slot": "Boots",
+      "paths": [
+        "assets/reference/poseidon/11e918d1bb6e10b7bbd12461a44a4c57.svg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-poseidon's%20whirlpool%20boots%7CDeath%7CBoots%7C70%7C%3F%7C",
+      "name": "Poseidon's Whirlpool Boots",
+      "school": "Death",
+      "level": 70,
+      "slot": "Boots",
+      "paths": [
+        "assets/reference/poseidon/bdcad3e6004ac1fe353fe640507dc19f.svg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-skyscream%20boots%7CStorm%7CBoots%7C60%7C%3F%7C",
+      "name": "Skyscream Boots",
+      "school": "Storm",
+      "level": 60,
+      "slot": "Boots",
+      "paths": [
+        "assets/reference/waterworks/c96d897c2228ea70c31d860d904813e9.jpg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-skyscream%20cape%7CStorm%7CRobe%7C60%7C%3F%7C",
+      "name": "Skyscream Cape",
+      "school": "Storm",
+      "level": 60,
+      "slot": "Robe",
+      "paths": [
+        "assets/reference/waterworks/c2b91c16ace9b5795308b869d69b778b.jpg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-skyscream%20hood%7CStorm%7CHat%7C60%7C%3F%7C",
+      "name": "Skyscream Hood",
+      "school": "Storm",
+      "level": 60,
+      "slot": "Hat",
+      "paths": [
+        "assets/reference/waterworks/bf0f0d5ca3d4592d2d72ca9a16c4921f.jpg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-tricksy%20boots%7CMyth%7CBoots%7C60%7C%3F%7C",
+      "name": "Tricksy Boots",
+      "school": "Myth",
+      "level": 60,
+      "slot": "Boots",
+      "paths": [
+        "assets/reference/waterworks/a5a76eeb92165ada4b881d2683e66119.jpg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-tricksy%20cape%7CMyth%7CRobe%7C60%7C%3F%7C",
+      "name": "Tricksy Cape",
+      "school": "Myth",
+      "level": 60,
+      "slot": "Robe",
+      "paths": [
+        "assets/reference/waterworks/81784684ce04e102bce2d5f5b63330d6.jpg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-tricksy%20hood%7CMyth%7CHat%7C60%7C%3F%7C",
+      "name": "Tricksy Hood",
+      "school": "Myth",
+      "level": 60,
+      "slot": "Hat",
+      "paths": [
+        "assets/reference/waterworks/ded21eb485ab10d6609cc3738a9f1f6a.jpg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    },
+    {
+      "id": "gear-tunic%20of%20poseidon's%20mercy%7CLife%7CRobe%7C70%7C%3F%7C",
+      "name": "Tunic of Poseidon's Mercy",
+      "school": "Life",
+      "level": 70,
+      "slot": "Robe",
+      "paths": [
+        "assets/reference/poseidon/7b301c15639f2b06cc39f29a0f2d3693.svg"
+      ],
+      "status": "existing recorded card; visual audit pending; no replacement request"
+    }
+  ],
+  "collectionPolicy": "Existing or previously supplied artwork first; no new Management request until sources reasonably exhausted. Missing canonical full-card status is not proof of unavailable artwork. Preserve protected restrictions and shared appearances."
 }

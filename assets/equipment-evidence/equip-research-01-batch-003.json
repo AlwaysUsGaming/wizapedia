@@ -1,0 +1,1675 @@
+{
+  "format": "Wizapedia independent equipment field review v1",
+  "assignment": "EQUIP-RESEARCH-01",
+  "batch": "003",
+  "date": "2026-12-05",
+  "mode": "review-only; no production incorporation",
+  "baseline": {
+    "main": "c60b1b8d7885d4aa6d23bf26b087f302b483b64d",
+    "canonicalBlob": "ce50d0f3487742e8da1cf634e5e0583beec24550",
+    "priorBatch002": "f067f27792e182a05505f18b2be3c148b2e72498",
+    "priorIndex": "3d66b6a36e9b0a4c4dd9e31b929bcaa4075fc405"
+  },
+  "supervisorAccepted": {
+    "batch": "002",
+    "buildsSuccessful": [
+      656,
+      657
+    ],
+    "cancelled": [
+      655
+    ],
+    "authority": "Supervisor Chatty; no redundant inspection"
+  },
+  "method": "Visually inspect six repository card binaries retrieved by exact paths; indexed item results, not direct fetch where inaccessible; Waterworks Chest inventory as lower-level batch lead; reuse prior historical evidence. Completeness denotes displayed numerical profile, not all underlying game data or current live verification.",
+  "supplements": {
+    "batch002": "assets/equipment-evidence/equip-research-01-batch-002.json",
+    "policy": "original manifest unchanged; supplement resolves screenshot-side gaps and two source holds; published counts unchanged for three prior profiles"
+  },
+  "screenshotReviews": [
+    {
+      "canonicalId": "gear-fraught%20archival%20dirk%7CStorm%7CAthame%7C%3F%7C%3F%7C",
+      "name": "Fraught Archival Dirk",
+      "school": "Storm",
+      "level": 170,
+      "slot": "Athame",
+      "source": {
+        "path": "assets/reference/wallaru-gear/image16.png",
+        "gitBlobSha": "791fe009a07f05899103c6149857847008dcb881",
+        "ref": "1184660990e475b8d02b94a20859a4d930f47deb",
+        "status": "original binary retrieved and visually inspected 2026-12-05; historical screenshot, not new live game observation"
+      },
+      "stats": [
+        {
+          "label": "Max Health",
+          "value": 912,
+          "unit": "points"
+        },
+        {
+          "label": "Max Mana",
+          "value": 232,
+          "unit": "points"
+        },
+        {
+          "label": "Universal Critical Block",
+          "value": 107,
+          "unit": "rating"
+        },
+        {
+          "label": "Universal Damage",
+          "value": 13,
+          "unit": "percent"
+        },
+        {
+          "label": "Outgoing Healing",
+          "value": 8,
+          "unit": "percent"
+        },
+        {
+          "label": "Storm Damage",
+          "value": 11,
+          "unit": "percent"
+        }
+      ],
+      "completeScreenshotDisplayedNumericalProfile": true,
+      "fields": {
+        "schoolOnly": "Storm",
+        "minimumLevel": 170,
+        "socketShapesInDisplayedOrder": [
+          "Tear",
+          "Circle",
+          "Circle",
+          "Square"
+        ],
+        "socketState": "locked"
+      },
+      "comparison": {
+        "priorManifest": "assets/equipment-evidence/equip-research-01-batch-002.json",
+        "publishedMatches": 5,
+        "additionalScreenshotOnlyStats": 1,
+        "historicalSchoolLabelCorrection": null
+      },
+      "unresolved": [
+        "live currency of historical screenshot",
+        "properties not displayed"
+      ],
+      "replacementCardRequest": false
+    },
+    {
+      "canonicalId": "gear-fraught%20archival%20ampul%7CStorm%7CAmulet%7C%3F%7C%3F%7C",
+      "name": "Fraught Archival Ampul",
+      "school": "Storm",
+      "level": 170,
+      "slot": "Amulet",
+      "source": {
+        "path": "assets/reference/wallaru-gear/image13.png",
+        "gitBlobSha": "a08b4b5645e9348e86958a85e058479c0c13f173",
+        "ref": "1184660990e475b8d02b94a20859a4d930f47deb",
+        "status": "original binary retrieved and visually inspected 2026-12-05; historical screenshot, not new live game observation"
+      },
+      "stats": [
+        {
+          "label": "Max Health",
+          "value": 539,
+          "unit": "points"
+        },
+        {
+          "label": "Universal Resist",
+          "value": 7,
+          "unit": "percent"
+        },
+        {
+          "label": "Storm Pip Conversion",
+          "value": 98,
+          "unit": "rating"
+        },
+        {
+          "label": "Universal Critical Block",
+          "value": 59,
+          "unit": "rating"
+        },
+        {
+          "label": "Universal Pip Conversion",
+          "value": 98,
+          "unit": "rating"
+        }
+      ],
+      "completeScreenshotDisplayedNumericalProfile": true,
+      "fields": {
+        "schoolOnly": "Storm",
+        "minimumLevel": 170,
+        "socketShapesInDisplayedOrder": [
+          "Square",
+          "Triangle"
+        ],
+        "socketState": "locked",
+        "displayedSpellIcons": 2,
+        "cardIdentityQuantityEffects": null
+      },
+      "comparison": {
+        "priorManifest": "assets/equipment-evidence/equip-research-01-batch-002.json",
+        "publishedMatches": 5,
+        "additionalScreenshotOnlyStats": 0,
+        "historicalSchoolLabelCorrection": null
+      },
+      "unresolved": [
+        "live currency of historical screenshot",
+        "properties not displayed",
+        "individual spell identity, quantities and effects"
+      ],
+      "replacementCardRequest": false
+    },
+    {
+      "canonicalId": "gear-epic%20archival%20array%7CMyth%7CDeck%7C%3F%7C%3F%7C",
+      "name": "Epic Archival Array",
+      "school": "Myth",
+      "level": 170,
+      "slot": "Deck",
+      "source": {
+        "path": "assets/reference/wallaru-gear/image15.png",
+        "gitBlobSha": "448c163cf481f43d3f070999f4c4a9434c5eaa63",
+        "ref": "1184660990e475b8d02b94a20859a4d930f47deb",
+        "status": "original binary retrieved and visually inspected 2026-12-05; historical screenshot, not new live game observation"
+      },
+      "stats": [
+        {
+          "label": "Max Health",
+          "value": 198,
+          "unit": "points"
+        },
+        {
+          "label": "Universal Critical Block",
+          "value": 71,
+          "unit": "rating"
+        },
+        {
+          "label": "Myth Critical",
+          "value": 78,
+          "unit": "rating"
+        },
+        {
+          "label": "Starting Pip",
+          "value": 1,
+          "unit": "count"
+        },
+        {
+          "label": "Archmastery",
+          "value": 55,
+          "unit": "rating"
+        }
+      ],
+      "completeScreenshotDisplayedNumericalProfile": true,
+      "fields": {
+        "schoolOnly": "Myth",
+        "minimumLevel": 170,
+        "socketShapesInDisplayedOrder": [
+          "Square"
+        ],
+        "socketState": "locked",
+        "displayedSpellIcons": 1,
+        "cardIdentityQuantityEffects": null,
+        "deck": {
+          "maxSpells": 64,
+          "maxCopies": 4,
+          "maxMythCopies": 6,
+          "sideboard": 36
+        }
+      },
+      "comparison": {
+        "priorManifest": "assets/equipment-evidence/equip-research-01-batch-002.json",
+        "publishedMatches": 5,
+        "additionalScreenshotOnlyStats": 0,
+        "historicalSchoolLabelCorrection": "Myth rather than Balance in historical text"
+      },
+      "unresolved": [
+        "live currency of historical screenshot",
+        "properties not displayed",
+        "individual spell identity, quantities and effects"
+      ],
+      "replacementCardRequest": false
+    },
+    {
+      "canonicalId": "gear-firestarter's%20hood%7CFire%7CHat%7C60%7C%3F%7C",
+      "name": "Firestarter's Hood",
+      "school": "Fire",
+      "level": 60,
+      "slot": "Hat",
+      "source": {
+        "path": "assets/reference/waterworks/5bb2e88426065c103ee3fac57cd26a31.jpg",
+        "gitBlobSha": "2404cfbe11be9301c13ac5038230f794155a30b7",
+        "ref": "1184660990e475b8d02b94a20859a4d930f47deb",
+        "status": "original binary retrieved and visually inspected 2026-12-05; historical screenshot, not new live game observation"
+      },
+      "stats": [
+        {
+          "label": "Max Health",
+          "value": 240,
+          "unit": "points"
+        },
+        {
+          "label": "Universal Accuracy",
+          "value": 6,
+          "unit": "percent"
+        },
+        {
+          "label": "Universal Resist",
+          "value": 9,
+          "unit": "percent"
+        },
+        {
+          "label": "Fire Critical",
+          "value": 77,
+          "unit": "rating"
+        },
+        {
+          "label": "Fire Damage",
+          "value": 16,
+          "unit": "percent"
+        },
+        {
+          "label": "Incoming Healing",
+          "value": 5,
+          "unit": "percent"
+        }
+      ],
+      "completeScreenshotDisplayedNumericalProfile": true,
+      "fields": {
+        "schoolOnly": "Fire",
+        "minimumLevel": 60,
+        "auctionable": false
+      },
+      "comparison": {
+        "historicalTranscription": "all numerical values agree; source card is not current live observation"
+      },
+      "unresolved": [
+        "live currency of historical screenshot",
+        "properties not displayed"
+      ],
+      "replacementCardRequest": false
+    },
+    {
+      "canonicalId": "gear-firestarter's%20cape%7CFire%7CRobe%7C60%7C%3F%7C",
+      "name": "Firestarter's Cape",
+      "school": "Fire",
+      "level": 60,
+      "slot": "Robe",
+      "source": {
+        "path": "assets/reference/waterworks/5d671e514063081688ae011a0b8ae54e.jpg",
+        "gitBlobSha": "68114170303951bfdbd821bcbfac1a1c86254c7b",
+        "ref": "1184660990e475b8d02b94a20859a4d930f47deb",
+        "status": "original binary retrieved and visually inspected 2026-12-05; historical screenshot, not new live game observation"
+      },
+      "stats": [
+        {
+          "label": "Max Health",
+          "value": 340,
+          "unit": "points"
+        },
+        {
+          "label": "Universal Accuracy",
+          "value": 8,
+          "unit": "percent"
+        },
+        {
+          "label": "Universal Critical Block",
+          "value": 13,
+          "unit": "rating"
+        },
+        {
+          "label": "Universal Resist",
+          "value": 12,
+          "unit": "percent"
+        },
+        {
+          "label": "Fire Critical",
+          "value": 37,
+          "unit": "rating"
+        },
+        {
+          "label": "Fire Damage",
+          "value": 18,
+          "unit": "percent"
+        },
+        {
+          "label": "Incoming Healing",
+          "value": 5,
+          "unit": "percent"
+        }
+      ],
+      "completeScreenshotDisplayedNumericalProfile": true,
+      "fields": {
+        "schoolOnly": "Fire",
+        "minimumLevel": 60,
+        "auctionable": false
+      },
+      "comparison": {
+        "historicalTranscription": "all numerical values agree; source card is not current live observation"
+      },
+      "unresolved": [
+        "live currency of historical screenshot",
+        "properties not displayed"
+      ],
+      "replacementCardRequest": false
+    },
+    {
+      "canonicalId": "gear-firestarter's%20boots%7CFire%7CBoots%7C60%7C%3F%7C",
+      "name": "Firestarter's Boots",
+      "school": "Fire",
+      "level": 60,
+      "slot": "Boots",
+      "source": {
+        "path": "assets/reference/waterworks/0b0cbe177a2b8551495ec848d9020c16.jpg",
+        "gitBlobSha": "4e8c516382d894245fbe9f32c0ddbbfcb16bd804",
+        "ref": "1184660990e475b8d02b94a20859a4d930f47deb",
+        "status": "original binary retrieved and visually inspected 2026-12-05; historical screenshot, not new live game observation"
+      },
+      "stats": [
+        {
+          "label": "Max Health",
+          "value": 120,
+          "unit": "points"
+        },
+        {
+          "label": "Universal Accuracy",
+          "value": 5,
+          "unit": "percent"
+        },
+        {
+          "label": "Universal Critical Block",
+          "value": 27,
+          "unit": "rating"
+        },
+        {
+          "label": "Universal Resist",
+          "value": 8,
+          "unit": "percent"
+        },
+        {
+          "label": "Fire Damage",
+          "value": 14,
+          "unit": "percent"
+        },
+        {
+          "label": "Incoming Healing",
+          "value": 5,
+          "unit": "percent"
+        }
+      ],
+      "completeScreenshotDisplayedNumericalProfile": true,
+      "fields": {
+        "schoolOnly": "Fire",
+        "minimumLevel": 60,
+        "auctionable": false
+      },
+      "comparison": {
+        "historicalTranscription": "all numerical values agree; source card is not current live observation"
+      },
+      "unresolved": [
+        "live currency of historical screenshot",
+        "properties not displayed"
+      ],
+      "replacementCardRequest": false
+    }
+  ],
+  "publishedReviews": [
+    {
+      "canonicalId": "gear-chilling%20archival%20quill%7CIce%7CWand%7C%3F%7C%3F%7C",
+      "name": "Chilling Archival Quill",
+      "school": "Ice",
+      "slot": "Wand",
+      "level": 170,
+      "itemId": "1653289",
+      "source": "https://wizard404.com/gear/1653289",
+      "retrieval": "indexed item page text; alternate www direct open inaccessible",
+      "priorCanonicalLevel": null,
+      "identityResolution": "unique existing family; level proposal only",
+      "stats": [
+        {
+          "label": "Starting Power Pip",
+          "value": 1,
+          "unit": "count"
+        },
+        {
+          "label": "Ice Damage",
+          "value": 11,
+          "unit": "percent"
+        },
+        {
+          "label": "Universal Damage",
+          "value": 13,
+          "unit": "percent"
+        },
+        {
+          "label": "Ice Pierce",
+          "value": 6,
+          "unit": "percent"
+        },
+        {
+          "label": "Ice Critical",
+          "value": 62,
+          "unit": "rating"
+        },
+        {
+          "label": "Universal Critical",
+          "value": 47,
+          "unit": "rating"
+        },
+        {
+          "label": "Ice Accuracy",
+          "value": 4,
+          "unit": "percent"
+        },
+        {
+          "label": "Universal Critical Block",
+          "value": 115,
+          "unit": "rating"
+        },
+        {
+          "label": "Ice Pip Conversion",
+          "value": 182,
+          "unit": "rating"
+        }
+      ],
+      "completePublishedDisplayedNumericalProfile": true,
+      "fields": {
+        "schoolOnly": {
+          "value": "Ice",
+          "source": "https://wizard404.com/gear/1653289",
+          "status": "published indexed item page"
+        },
+        "minimumLevel": {
+          "value": 170,
+          "source": "https://wizard404.com/gear/1653289",
+          "status": "published indexed item page"
+        },
+        "publishedType": {
+          "value": "Sword",
+          "source": "https://wizard404.com/gear/1653289",
+          "status": "published indexed item page"
+        },
+        "canonicalSlotProposal": {
+          "value": "Wand",
+          "source": "https://wizard404.com/gear/1653289",
+          "status": "published indexed item page"
+        },
+        "auctionable": {
+          "value": false,
+          "source": "https://wizard404.com/gear/1653289",
+          "status": "published indexed item page"
+        },
+        "crownsOnly": {
+          "value": true,
+          "source": "https://wizard404.com/gear/1653289",
+          "status": "published indexed item page"
+        },
+        "vendorResale": {
+          "value": {
+            "amount": 26150,
+            "currency": "Gold"
+          },
+          "source": "https://wizard404.com/gear/1653289",
+          "status": "published indexed item page"
+        },
+        "socketShapes": {
+          "value": [
+            "Square"
+          ],
+          "source": "https://wizard404.com/gear/1653289",
+          "status": "published indexed item page"
+        },
+        "socketState": {
+          "value": "locked",
+          "source": "https://wizard404.com/gear/1653289",
+          "status": "published indexed item page"
+        },
+        "unlockWrench": {
+          "value": "Legendary Socket Wrench",
+          "source": "https://wizard404.com/gear/1653289",
+          "status": "published indexed item page"
+        },
+        "unlockCrowns": {
+          "value": 200,
+          "source": "https://wizard404.com/gear/1653289",
+          "status": "published indexed item page"
+        },
+        "displayedItemCardCount": {
+          "value": 4,
+          "source": "https://wizard404.com/gear/1653289",
+          "status": "published indexed item page"
+        },
+        "dropMob": {
+          "value": "Bodleian Harrow",
+          "source": "https://wizard404.com/gear/1653289",
+          "status": "published indexed item page"
+        },
+        "craftingAssociation": {
+          "value": "Chilling Archival Quill Archival Gear Set (170)",
+          "source": "https://wizard404.com/gear/1653289",
+          "status": "published indexed item page"
+        }
+      },
+      "confirmedAbsences": [
+        "May Cast",
+        "item set bonus"
+      ],
+      "unresolved": [
+        "item card identities and effects",
+        "tradeability",
+        "exact recipe details and cost",
+        "pack eligibility and price",
+        "other acquisition routes",
+        "raw underlying stat completeness beyond displayed profile",
+        "appearance and permissions"
+      ]
+    },
+    {
+      "canonicalId": "gear-epic%20archival%20quill%7CMyth%7CWand%7C%3F%7C%3F%7C",
+      "name": "Epic Archival Quill",
+      "school": "Myth",
+      "slot": "Wand",
+      "level": 170,
+      "itemId": "1653291",
+      "source": "https://wizard404.com/gear/1653291",
+      "retrieval": "indexed item page text; alternate www direct open inaccessible",
+      "priorCanonicalLevel": null,
+      "identityResolution": "unique existing family; level proposal only",
+      "stats": [
+        {
+          "label": "Starting Power Pip",
+          "value": 1,
+          "unit": "count"
+        },
+        {
+          "label": "Myth Damage",
+          "value": 11,
+          "unit": "percent"
+        },
+        {
+          "label": "Universal Damage",
+          "value": 14,
+          "unit": "percent"
+        },
+        {
+          "label": "Myth Pierce",
+          "value": 9,
+          "unit": "percent"
+        },
+        {
+          "label": "Myth Critical",
+          "value": 76,
+          "unit": "rating"
+        },
+        {
+          "label": "Universal Critical",
+          "value": 57,
+          "unit": "rating"
+        },
+        {
+          "label": "Myth Accuracy",
+          "value": 4,
+          "unit": "percent"
+        },
+        {
+          "label": "Universal Critical Block",
+          "value": 92,
+          "unit": "rating"
+        },
+        {
+          "label": "Myth Pip Conversion",
+          "value": 182,
+          "unit": "rating"
+        }
+      ],
+      "completePublishedDisplayedNumericalProfile": true,
+      "fields": {
+        "schoolOnly": {
+          "value": "Myth",
+          "source": "https://wizard404.com/gear/1653291",
+          "status": "published indexed item page"
+        },
+        "minimumLevel": {
+          "value": 170,
+          "source": "https://wizard404.com/gear/1653291",
+          "status": "published indexed item page"
+        },
+        "publishedType": {
+          "value": "Sword",
+          "source": "https://wizard404.com/gear/1653291",
+          "status": "published indexed item page"
+        },
+        "canonicalSlotProposal": {
+          "value": "Wand",
+          "source": "https://wizard404.com/gear/1653291",
+          "status": "published indexed item page"
+        },
+        "auctionable": {
+          "value": false,
+          "source": "https://wizard404.com/gear/1653291",
+          "status": "published indexed item page"
+        },
+        "crownsOnly": {
+          "value": true,
+          "source": "https://wizard404.com/gear/1653291",
+          "status": "published indexed item page"
+        },
+        "vendorResale": {
+          "value": {
+            "amount": 26150,
+            "currency": "Gold"
+          },
+          "source": "https://wizard404.com/gear/1653291",
+          "status": "published indexed item page"
+        },
+        "socketShapes": {
+          "value": [
+            "Square"
+          ],
+          "source": "https://wizard404.com/gear/1653291",
+          "status": "published indexed item page"
+        },
+        "socketState": {
+          "value": "locked",
+          "source": "https://wizard404.com/gear/1653291",
+          "status": "published indexed item page"
+        },
+        "unlockWrench": {
+          "value": "Legendary Socket Wrench",
+          "source": "https://wizard404.com/gear/1653291",
+          "status": "published indexed item page"
+        },
+        "unlockCrowns": {
+          "value": 200,
+          "source": "https://wizard404.com/gear/1653291",
+          "status": "published indexed item page"
+        },
+        "displayedItemCardCount": {
+          "value": 4,
+          "source": "https://wizard404.com/gear/1653291",
+          "status": "published indexed item page"
+        },
+        "dropMob": {
+          "value": "Bodleian Harrow",
+          "source": "https://wizard404.com/gear/1653291",
+          "status": "published indexed item page"
+        },
+        "craftingAssociation": {
+          "value": "Epic Archival Quill Archival Gear Set (170)",
+          "source": "https://wizard404.com/gear/1653291",
+          "status": "published indexed item page"
+        }
+      },
+      "confirmedAbsences": [
+        "May Cast",
+        "item set bonus"
+      ],
+      "unresolved": [
+        "item card identities and effects",
+        "tradeability",
+        "exact recipe details and cost",
+        "pack eligibility and price",
+        "other acquisition routes",
+        "raw underlying stat completeness beyond displayed profile",
+        "appearance and permissions"
+      ]
+    },
+    {
+      "canonicalId": "gear-fraught%20archival%20quill%7CStorm%7CWand%7C%3F%7C%3F%7C",
+      "name": "Fraught Archival Quill",
+      "school": "Storm",
+      "slot": "Wand",
+      "level": 170,
+      "itemId": "1653292",
+      "source": "https://wizard404.com/gear/1653292",
+      "retrieval": "indexed item page text; alternate www direct open inaccessible",
+      "priorCanonicalLevel": null,
+      "identityResolution": "unique existing family; level proposal only",
+      "stats": [
+        {
+          "label": "Starting Power Pip",
+          "value": 1,
+          "unit": "count"
+        },
+        {
+          "label": "Storm Damage",
+          "value": 12,
+          "unit": "percent"
+        },
+        {
+          "label": "Universal Damage",
+          "value": 15,
+          "unit": "percent"
+        },
+        {
+          "label": "Storm Pierce",
+          "value": 8,
+          "unit": "percent"
+        },
+        {
+          "label": "Storm Critical",
+          "value": 78,
+          "unit": "rating"
+        },
+        {
+          "label": "Universal Critical",
+          "value": 59,
+          "unit": "rating"
+        },
+        {
+          "label": "Storm Accuracy",
+          "value": 5,
+          "unit": "percent"
+        },
+        {
+          "label": "Universal Critical Block",
+          "value": 82,
+          "unit": "rating"
+        },
+        {
+          "label": "Storm Pip Conversion",
+          "value": 182,
+          "unit": "rating"
+        }
+      ],
+      "completePublishedDisplayedNumericalProfile": true,
+      "fields": {
+        "schoolOnly": {
+          "value": "Storm",
+          "source": "https://wizard404.com/gear/1653292",
+          "status": "published indexed item page"
+        },
+        "minimumLevel": {
+          "value": 170,
+          "source": "https://wizard404.com/gear/1653292",
+          "status": "published indexed item page"
+        },
+        "publishedType": {
+          "value": "Sword",
+          "source": "https://wizard404.com/gear/1653292",
+          "status": "published indexed item page"
+        },
+        "canonicalSlotProposal": {
+          "value": "Wand",
+          "source": "https://wizard404.com/gear/1653292",
+          "status": "published indexed item page"
+        },
+        "auctionable": {
+          "value": false,
+          "source": "https://wizard404.com/gear/1653292",
+          "status": "published indexed item page"
+        },
+        "crownsOnly": {
+          "value": true,
+          "source": "https://wizard404.com/gear/1653292",
+          "status": "published indexed item page"
+        },
+        "vendorResale": {
+          "value": {
+            "amount": 26150,
+            "currency": "Gold"
+          },
+          "source": "https://wizard404.com/gear/1653292",
+          "status": "published indexed item page"
+        },
+        "socketShapes": {
+          "value": [
+            "Square"
+          ],
+          "source": "https://wizard404.com/gear/1653292",
+          "status": "published indexed item page"
+        },
+        "socketState": {
+          "value": "locked",
+          "source": "https://wizard404.com/gear/1653292",
+          "status": "published indexed item page"
+        },
+        "unlockWrench": {
+          "value": "Legendary Socket Wrench",
+          "source": "https://wizard404.com/gear/1653292",
+          "status": "published indexed item page"
+        },
+        "unlockCrowns": {
+          "value": 200,
+          "source": "https://wizard404.com/gear/1653292",
+          "status": "published indexed item page"
+        },
+        "displayedItemCardCount": {
+          "value": 4,
+          "source": "https://wizard404.com/gear/1653292",
+          "status": "published indexed item page"
+        },
+        "dropMob": {
+          "value": "Bodleian Harrow",
+          "source": "https://wizard404.com/gear/1653292",
+          "status": "published indexed item page"
+        },
+        "craftingAssociation": {
+          "value": "Fraught Archival Quill Archival Gear Set (170)",
+          "source": "https://wizard404.com/gear/1653292",
+          "status": "published indexed item page"
+        }
+      },
+      "confirmedAbsences": [
+        "May Cast",
+        "item set bonus"
+      ],
+      "unresolved": [
+        "item card identities and effects",
+        "tradeability",
+        "exact recipe details and cost",
+        "pack eligibility and price",
+        "other acquisition routes",
+        "raw underlying stat completeness beyond displayed profile",
+        "appearance and permissions"
+      ]
+    },
+    {
+      "canonicalId": "gear-illuminated%20archival%20quill%7CFire%7CWand%7C%3F%7C%3F%7C",
+      "name": "Illuminated Archival Quill",
+      "school": "Fire",
+      "slot": "Wand",
+      "level": 170,
+      "itemId": "1653288",
+      "source": "https://wizard404.com/gear/1653288",
+      "retrieval": "indexed item page text; alternate www direct open inaccessible",
+      "priorCanonicalLevel": null,
+      "identityResolution": "unique existing family; level proposal only",
+      "stats": [
+        {
+          "label": "Starting Power Pip",
+          "value": 1,
+          "unit": "count"
+        },
+        {
+          "label": "Fire Damage",
+          "value": 12,
+          "unit": "percent"
+        },
+        {
+          "label": "Universal Damage",
+          "value": 15,
+          "unit": "percent"
+        },
+        {
+          "label": "Fire Pierce",
+          "value": 10,
+          "unit": "percent"
+        },
+        {
+          "label": "Fire Critical",
+          "value": 73,
+          "unit": "rating"
+        },
+        {
+          "label": "Universal Critical",
+          "value": 55,
+          "unit": "rating"
+        },
+        {
+          "label": "Fire Accuracy",
+          "value": 4,
+          "unit": "percent"
+        },
+        {
+          "label": "Universal Critical Block",
+          "value": 97,
+          "unit": "rating"
+        },
+        {
+          "label": "Fire Pip Conversion",
+          "value": 182,
+          "unit": "rating"
+        }
+      ],
+      "completePublishedDisplayedNumericalProfile": true,
+      "fields": {
+        "schoolOnly": {
+          "value": "Fire",
+          "source": "https://wizard404.com/gear/1653288",
+          "status": "published indexed item page"
+        },
+        "minimumLevel": {
+          "value": 170,
+          "source": "https://wizard404.com/gear/1653288",
+          "status": "published indexed item page"
+        },
+        "publishedType": {
+          "value": "Sword",
+          "source": "https://wizard404.com/gear/1653288",
+          "status": "published indexed item page"
+        },
+        "canonicalSlotProposal": {
+          "value": "Wand",
+          "source": "https://wizard404.com/gear/1653288",
+          "status": "published indexed item page"
+        },
+        "auctionable": {
+          "value": false,
+          "source": "https://wizard404.com/gear/1653288",
+          "status": "published indexed item page"
+        },
+        "crownsOnly": {
+          "value": true,
+          "source": "https://wizard404.com/gear/1653288",
+          "status": "published indexed item page"
+        },
+        "vendorResale": {
+          "value": {
+            "amount": 26150,
+            "currency": "Gold"
+          },
+          "source": "https://wizard404.com/gear/1653288",
+          "status": "published indexed item page"
+        },
+        "socketShapes": {
+          "value": [
+            "Square"
+          ],
+          "source": "https://wizard404.com/gear/1653288",
+          "status": "published indexed item page"
+        },
+        "socketState": {
+          "value": "locked",
+          "source": "https://wizard404.com/gear/1653288",
+          "status": "published indexed item page"
+        },
+        "unlockWrench": {
+          "value": "Legendary Socket Wrench",
+          "source": "https://wizard404.com/gear/1653288",
+          "status": "published indexed item page"
+        },
+        "unlockCrowns": {
+          "value": 200,
+          "source": "https://wizard404.com/gear/1653288",
+          "status": "published indexed item page"
+        },
+        "displayedItemCardCount": {
+          "value": 4,
+          "source": "https://wizard404.com/gear/1653288",
+          "status": "published indexed item page"
+        },
+        "dropMob": {
+          "value": "Bodleian Harrow",
+          "source": "https://wizard404.com/gear/1653288",
+          "status": "published indexed item page"
+        },
+        "craftingAssociation": {
+          "value": "Illuminated Archival Quill Archival Gear Set (170)",
+          "source": "https://wizard404.com/gear/1653288",
+          "status": "published indexed item page"
+        }
+      },
+      "confirmedAbsences": [
+        "May Cast",
+        "item set bonus"
+      ],
+      "unresolved": [
+        "item card identities and effects",
+        "tradeability",
+        "exact recipe details and cost",
+        "pack eligibility and price",
+        "other acquisition routes",
+        "raw underlying stat completeness beyond displayed profile",
+        "appearance and permissions"
+      ]
+    },
+    {
+      "canonicalId": "gear-chilling%20archival%20ampul%7CIce%7CAmulet%7C%3F%7C%3F%7C",
+      "name": "Chilling Archival Ampul",
+      "school": "Ice",
+      "slot": "Amulet",
+      "level": 170,
+      "itemId": "1653794",
+      "source": "https://wizard404.com/gear/1653794",
+      "retrieval": "indexed item page recovered after direct open inaccessible; supersedes source-only hold in Batch 002",
+      "priorCanonicalLevel": null,
+      "identityResolution": "unique existing family; level proposal only",
+      "stats": [
+        {
+          "label": "Max Health",
+          "value": 632,
+          "unit": "points"
+        },
+        {
+          "label": "Universal Critical Block",
+          "value": 80,
+          "unit": "rating"
+        },
+        {
+          "label": "Universal Resist",
+          "value": 12,
+          "unit": "percent"
+        },
+        {
+          "label": "Ice Pip Conversion",
+          "value": 98,
+          "unit": "rating"
+        },
+        {
+          "label": "Universal Pip Conversion",
+          "value": 98,
+          "unit": "rating"
+        }
+      ],
+      "completePublishedDisplayedNumericalProfile": false,
+      "fields": {
+        "schoolOnly": {
+          "value": "Ice",
+          "source": "https://wizard404.com/gear/1653794",
+          "status": "published indexed item page"
+        },
+        "minimumLevel": {
+          "value": 170,
+          "source": "https://wizard404.com/gear/1653794",
+          "status": "published indexed item page"
+        },
+        "publishedType": {
+          "value": "Amulet",
+          "source": "https://wizard404.com/gear/1653794",
+          "status": "published indexed item page"
+        },
+        "auctionable": {
+          "value": false,
+          "source": "https://wizard404.com/gear/1653794",
+          "status": "published indexed item page"
+        },
+        "crownsOnly": {
+          "value": true,
+          "source": "https://wizard404.com/gear/1653794",
+          "status": "published indexed item page"
+        },
+        "vendorResale": {
+          "value": {
+            "amount": 13945,
+            "currency": "Gold"
+          },
+          "source": "https://wizard404.com/gear/1653794",
+          "status": "published indexed item page"
+        },
+        "socketShapes": {
+          "value": [
+            "Square",
+            "Triangle"
+          ],
+          "source": "https://wizard404.com/gear/1653794",
+          "status": "published indexed item page"
+        },
+        "socketState": {
+          "value": "locked",
+          "source": "https://wizard404.com/gear/1653794",
+          "status": "published indexed item page"
+        },
+        "unlockWrench": {
+          "value": "Legendary Socket Wrench",
+          "source": "https://wizard404.com/gear/1653794",
+          "status": "published indexed item page"
+        },
+        "unlockCrowns": {
+          "value": 200,
+          "source": "https://wizard404.com/gear/1653794",
+          "status": "published indexed item page"
+        },
+        "dropMob": {
+          "value": "Imogen Nightgrove",
+          "source": "https://wizard404.com/gear/1653794",
+          "status": "published indexed item page"
+        },
+        "craftingAssociation": {
+          "value": "Chilling Archival Ampul Archival Gear Set (170)",
+          "source": "https://wizard404.com/gear/1653794",
+          "status": "published indexed item page"
+        }
+      },
+      "confirmedAbsences": [
+        "May Cast",
+        "item set bonus"
+      ],
+      "unresolved": [
+        "full numerical completeness not certified from five displayed stats",
+        "item card identities, quantities and effects",
+        "tradeability",
+        "recipe ingredients and cost",
+        "pack eligibility and price",
+        "other acquisition routes",
+        "appearance and permissions"
+      ]
+    },
+    {
+      "canonicalId": "gear-fraught%20archival%20array%7CStorm%7CDeck%7C%3F%7C%3F%7C",
+      "name": "Fraught Archival Array",
+      "school": "Storm",
+      "slot": "Deck",
+      "level": 170,
+      "itemId": "1653426",
+      "source": "https://wizard404.com/gear/1653426",
+      "retrieval": "indexed item page recovered after direct open inaccessible; supersedes source-only hold in Batch 002",
+      "priorCanonicalLevel": null,
+      "identityResolution": "unique existing family; level proposal only",
+      "stats": [
+        {
+          "label": "Max Health",
+          "value": 167,
+          "unit": "points"
+        },
+        {
+          "label": "Storm Critical",
+          "value": 90,
+          "unit": "rating"
+        },
+        {
+          "label": "Universal Critical Block",
+          "value": 60,
+          "unit": "rating"
+        },
+        {
+          "label": "Archmastery",
+          "value": 55,
+          "unit": "rating"
+        },
+        {
+          "label": "Starting Pip",
+          "value": 1,
+          "unit": "count"
+        }
+      ],
+      "completePublishedDisplayedNumericalProfile": false,
+      "fields": {
+        "schoolOnly": {
+          "value": "Storm",
+          "source": "https://wizard404.com/gear/1653426",
+          "status": "published indexed item page"
+        },
+        "minimumLevel": {
+          "value": 170,
+          "source": "https://wizard404.com/gear/1653426",
+          "status": "published indexed item page"
+        },
+        "publishedType": {
+          "value": "Deck",
+          "source": "https://wizard404.com/gear/1653426",
+          "status": "published indexed item page"
+        },
+        "auctionable": {
+          "value": false,
+          "source": "https://wizard404.com/gear/1653426",
+          "status": "published indexed item page"
+        },
+        "crownsOnly": {
+          "value": true,
+          "source": "https://wizard404.com/gear/1653426",
+          "status": "published indexed item page"
+        },
+        "vendorResale": {
+          "value": {
+            "amount": 10460,
+            "currency": "Gold"
+          },
+          "source": "https://wizard404.com/gear/1653426",
+          "status": "published indexed item page"
+        },
+        "socketShapes": {
+          "value": [
+            "Square"
+          ],
+          "source": "https://wizard404.com/gear/1653426",
+          "status": "published indexed item page"
+        },
+        "socketState": {
+          "value": "locked",
+          "source": "https://wizard404.com/gear/1653426",
+          "status": "published indexed item page"
+        },
+        "unlockWrench": {
+          "value": "Legendary Socket Wrench",
+          "source": "https://wizard404.com/gear/1653426",
+          "status": "published indexed item page"
+        },
+        "unlockCrowns": {
+          "value": 200,
+          "source": "https://wizard404.com/gear/1653426",
+          "status": "published indexed item page"
+        },
+        "dropMob": {
+          "value": "Imogen Nightgrove",
+          "source": "https://wizard404.com/gear/1653426",
+          "status": "published indexed item page"
+        },
+        "craftingAssociation": {
+          "value": "Fraught Archival Array Archival Gear Set (170)",
+          "source": "https://wizard404.com/gear/1653426",
+          "status": "published indexed item page"
+        },
+        "maxSpells": {
+          "value": 64,
+          "source": "https://wizard404.com/gear/1653426",
+          "status": "published indexed item page"
+        },
+        "maxCopies": {
+          "value": 4,
+          "source": "https://wizard404.com/gear/1653426",
+          "status": "published indexed item page"
+        },
+        "maxStormCopies": {
+          "value": 6,
+          "source": "https://wizard404.com/gear/1653426",
+          "status": "published indexed item page"
+        },
+        "maxTreasureCards": {
+          "value": 36,
+          "source": "https://wizard404.com/gear/1653426",
+          "status": "published indexed item page"
+        }
+      },
+      "confirmedAbsences": [
+        "May Cast",
+        "item set bonus"
+      ],
+      "unresolved": [
+        "full numerical completeness not certified from five displayed stats",
+        "item card identities, quantities and effects",
+        "tradeability",
+        "recipe ingredients and cost",
+        "pack eligibility and price",
+        "other acquisition routes",
+        "appearance and permissions"
+      ]
+    },
+    {
+      "canonicalId": "gear-firestarter's%20hood%7CFire%7CHat%7C60%7C%3F%7C",
+      "name": "Firestarter's Hood",
+      "school": "Fire",
+      "slot": "Hat",
+      "level": 60,
+      "itemId": "455356",
+      "source": "https://www.wizard404.com/gear/455356",
+      "retrieval": "indexed individual item page; numerical values independently checked against original card",
+      "priorCanonicalLevel": 60,
+      "identityResolution": "exact",
+      "stats": [
+        {
+          "label": "Max Health",
+          "value": 240,
+          "unit": "points"
+        },
+        {
+          "label": "Universal Accuracy",
+          "value": 6,
+          "unit": "percent"
+        },
+        {
+          "label": "Universal Resist",
+          "value": 9,
+          "unit": "percent"
+        },
+        {
+          "label": "Fire Critical",
+          "value": 77,
+          "unit": "rating"
+        },
+        {
+          "label": "Fire Damage",
+          "value": 16,
+          "unit": "percent"
+        },
+        {
+          "label": "Incoming Healing",
+          "value": 5,
+          "unit": "percent"
+        }
+      ],
+      "completePublishedDisplayedNumericalProfile": true,
+      "fields": {
+        "schoolOnly": {
+          "value": "Fire",
+          "source": "https://www.wizard404.com/gear/455356",
+          "status": "published indexed item page"
+        },
+        "minimumLevel": {
+          "value": 60,
+          "source": "https://www.wizard404.com/gear/455356",
+          "status": "published indexed item page"
+        },
+        "publishedType": {
+          "value": "Hat",
+          "source": "https://www.wizard404.com/gear/455356",
+          "status": "published indexed item page"
+        },
+        "auctionable": {
+          "value": false,
+          "source": "https://www.wizard404.com/gear/455356",
+          "status": "published indexed item page"
+        },
+        "vendorResale": {
+          "value": {
+            "amount": 24750,
+            "currency": "Gold"
+          },
+          "source": "https://www.wizard404.com/gear/455356",
+          "status": "published indexed item page"
+        },
+        "dropMob": {
+          "value": "Luska Charmbeak",
+          "source": "https://www.wizard404.com/gear/455356",
+          "status": "published indexed item page"
+        },
+        "sceneObject": {
+          "value": "Waterworks Chest",
+          "source": "https://www.wizard404.com/gear/455356",
+          "status": "published indexed item page"
+        }
+      },
+      "confirmedAbsences": [
+        "pins",
+        "item cards",
+        "May Cast",
+        "item set bonus"
+      ],
+      "acquisitionEvidence": {
+        "historical": [
+          {
+            "method": "Drop",
+            "location": "Waterworks, Wizard City",
+            "detail": "Luska Charmbeak; Sylster Glowstorm",
+            "status": "historical"
+          }
+        ],
+        "waterworksChest": {
+          "source": "https://wizard404.com/scene-object/1451879",
+          "firstPurchaseCrowns": 50,
+          "priceIncreasePercent": 100,
+          "resetHoursAfterLastUse": 24,
+          "status": "published chest association; not a guaranteed item purchase"
+        },
+        "alternateChest": null,
+        "note": "Historical Sylster drop remains separate; item page names Luska and chest, no proof of absence from Sylster."
+      },
+      "unresolved": [
+        "tradeability",
+        "other acquisition paths",
+        "Crowns Only not exposed; do not infer false",
+        "appearance permissions",
+        "current live validity"
+      ]
+    },
+    {
+      "canonicalId": "gear-firestarter's%20cape%7CFire%7CRobe%7C60%7C%3F%7C",
+      "name": "Firestarter's Cape",
+      "school": "Fire",
+      "slot": "Robe",
+      "level": 60,
+      "itemId": "455363",
+      "source": "https://www.wizard404.com/gear/455363",
+      "retrieval": "indexed individual item page; numerical values independently checked against original card",
+      "priorCanonicalLevel": 60,
+      "identityResolution": "exact",
+      "stats": [
+        {
+          "label": "Max Health",
+          "value": 340,
+          "unit": "points"
+        },
+        {
+          "label": "Universal Accuracy",
+          "value": 8,
+          "unit": "percent"
+        },
+        {
+          "label": "Universal Critical Block",
+          "value": 13,
+          "unit": "rating"
+        },
+        {
+          "label": "Universal Resist",
+          "value": 12,
+          "unit": "percent"
+        },
+        {
+          "label": "Fire Critical",
+          "value": 37,
+          "unit": "rating"
+        },
+        {
+          "label": "Fire Damage",
+          "value": 18,
+          "unit": "percent"
+        },
+        {
+          "label": "Incoming Healing",
+          "value": 5,
+          "unit": "percent"
+        }
+      ],
+      "completePublishedDisplayedNumericalProfile": true,
+      "fields": {
+        "schoolOnly": {
+          "value": "Fire",
+          "source": "https://www.wizard404.com/gear/455363",
+          "status": "published indexed item page"
+        },
+        "minimumLevel": {
+          "value": 60,
+          "source": "https://www.wizard404.com/gear/455363",
+          "status": "published indexed item page"
+        },
+        "publishedType": {
+          "value": "Robe",
+          "source": "https://www.wizard404.com/gear/455363",
+          "status": "published indexed item page"
+        },
+        "auctionable": {
+          "value": false,
+          "source": "https://www.wizard404.com/gear/455363",
+          "status": "published indexed item page"
+        },
+        "vendorResale": {
+          "value": {
+            "amount": 28140,
+            "currency": "Gold"
+          },
+          "source": "https://www.wizard404.com/gear/455363",
+          "status": "published indexed item page"
+        },
+        "dropMob": {
+          "value": "Sylster Glowstorm",
+          "source": "https://www.wizard404.com/gear/455363",
+          "status": "published indexed item page"
+        },
+        "sceneObject": {
+          "value": "Waterworks Chest",
+          "source": "https://www.wizard404.com/gear/455363",
+          "status": "published indexed item page"
+        }
+      },
+      "confirmedAbsences": [
+        "pins",
+        "item cards",
+        "May Cast",
+        "item set bonus"
+      ],
+      "acquisitionEvidence": {
+        "historical": [
+          {
+            "method": "Drop",
+            "location": "Waterworks, Wizard City",
+            "detail": "Sylster Glowstorm",
+            "status": "historical"
+          }
+        ],
+        "waterworksChest": {
+          "source": "https://wizard404.com/scene-object/1451879",
+          "firstPurchaseCrowns": 50,
+          "priceIncreasePercent": 100,
+          "resetHoursAfterLastUse": 24,
+          "status": "published chest association; not a guaranteed item purchase"
+        },
+        "alternateChest": {
+          "source": "https://www.wizard404.com/scene-object/1378011",
+          "status": "unreleased; do not certify live availability"
+        },
+        "note": null
+      },
+      "unresolved": [
+        "tradeability",
+        "other acquisition paths",
+        "Crowns Only not exposed; do not infer false",
+        "appearance permissions",
+        "current live validity"
+      ]
+    },
+    {
+      "canonicalId": "gear-firestarter's%20boots%7CFire%7CBoots%7C60%7C%3F%7C",
+      "name": "Firestarter's Boots",
+      "school": "Fire",
+      "slot": "Boots",
+      "level": 60,
+      "itemId": "455370",
+      "source": "https://www.wizard404.com/gear/455370",
+      "retrieval": "indexed individual item page; numerical values independently checked against original card",
+      "priorCanonicalLevel": 60,
+      "identityResolution": "exact",
+      "stats": [
+        {
+          "label": "Max Health",
+          "value": 120,
+          "unit": "points"
+        },
+        {
+          "label": "Universal Accuracy",
+          "value": 5,
+          "unit": "percent"
+        },
+        {
+          "label": "Universal Critical Block",
+          "value": 27,
+          "unit": "rating"
+        },
+        {
+          "label": "Universal Resist",
+          "value": 8,
+          "unit": "percent"
+        },
+        {
+          "label": "Fire Damage",
+          "value": 14,
+          "unit": "percent"
+        },
+        {
+          "label": "Incoming Healing",
+          "value": 5,
+          "unit": "percent"
+        }
+      ],
+      "completePublishedDisplayedNumericalProfile": true,
+      "fields": {
+        "schoolOnly": {
+          "value": "Fire",
+          "source": "https://www.wizard404.com/gear/455370",
+          "status": "published indexed item page"
+        },
+        "minimumLevel": {
+          "value": 60,
+          "source": "https://www.wizard404.com/gear/455370",
+          "status": "published indexed item page"
+        },
+        "publishedType": {
+          "value": "Boots",
+          "source": "https://www.wizard404.com/gear/455370",
+          "status": "published indexed item page"
+        },
+        "auctionable": {
+          "value": false,
+          "source": "https://www.wizard404.com/gear/455370",
+          "status": "published indexed item page"
+        },
+        "vendorResale": {
+          "value": {
+            "amount": 16810,
+            "currency": "Gold"
+          },
+          "source": "https://www.wizard404.com/gear/455370",
+          "status": "published indexed item page"
+        },
+        "dropMob": {
+          "value": "Sylster Glowstorm",
+          "source": "https://www.wizard404.com/gear/455370",
+          "status": "published indexed item page"
+        },
+        "sceneObject": {
+          "value": "Waterworks Chest",
+          "source": "https://www.wizard404.com/gear/455370",
+          "status": "published indexed item page"
+        }
+      },
+      "confirmedAbsences": [
+        "pins",
+        "item cards",
+        "May Cast",
+        "item set bonus"
+      ],
+      "acquisitionEvidence": {
+        "historical": [
+          {
+            "method": "Drop",
+            "location": "Waterworks, Wizard City",
+            "detail": "Sylster Glowstorm",
+            "status": "historical"
+          }
+        ],
+        "waterworksChest": {
+          "source": "https://wizard404.com/scene-object/1451879",
+          "firstPurchaseCrowns": 50,
+          "priceIncreasePercent": 100,
+          "resetHoursAfterLastUse": 24,
+          "status": "published chest association; not a guaranteed item purchase"
+        },
+        "alternateChest": {
+          "source": "https://www.wizard404.com/scene-object/1378011",
+          "status": "unreleased; do not certify live availability"
+        },
+        "note": null
+      },
+      "unresolved": [
+        "tradeability",
+        "other acquisition paths",
+        "Crowns Only not exposed; do not infer false",
+        "appearance permissions",
+        "current live validity"
+      ]
+    }
+  ],
+  "metrics": {
+    "newPublishedProfiles": 9,
+    "sourceHoldsResolved": 2,
+    "publishedNumericalObservations": 65,
+    "publishedOtherFields": 105,
+    "publishedConfirmedAbsences": 24,
+    "publishedLockedSockets": 7,
+    "completePublishedDisplayedProfiles": 7,
+    "completeScreenshotDisplayedProfiles": 6,
+    "screenshotNumericalObservations": 35,
+    "screenshotOnlyNewNumericalFields": 1,
+    "screenshotDeckLimits": 4,
+    "screenshotSpellIcons": 3,
+    "completeAcquisitionProfiles": 0,
+    "productionChanges": 0
+  },
+  "collection": {
+    "issued": [],
+    "status": "no new request; six existing cards suffice for visible stats; other previously supplied and missing leads await reasonable source exhaustion",
+    "protected": [
+      "Gold Frill Spike Horn",
+      "Primeval Eye"
+    ],
+    "protectedScope": "Monstrology; no changes or retry",
+    "sharedAppearanceGroups": "prior Equipment Box unchanged"
+  },
+  "sourceInventoryLeads": [
+    {
+      "url": "https://wizard404.com/mob/1616691",
+      "scope": "28 named armor and wand links, all seven schools"
+    },
+    {
+      "url": "https://wizard404.com/scene-object/1451879",
+      "scope": "21 named Waterworks school armor records; 3 inspected this checkpoint"
+    }
+  ]
+}
