@@ -1,0 +1,2557 @@
+{
+  "format": "Wizapedia independent equipment field review v1",
+  "assignment": "EQUIP-RESEARCH-01",
+  "batch": "002",
+  "mode": "review-only",
+  "date": "2026-12-05",
+  "baseline": {
+    "main": "3bcf55902353dfb74ac8e405b5c721e79d9e1fe4",
+    "canonicalBlob": "ce50d0f3487742e8da1cf634e5e0583beec24550",
+    "previousManifest": "fc7955ad601c918f4ef30f18f9c75cc87f004f4e"
+  },
+  "discovery": {
+    "source": "https://wizard404.com/mob/1616689",
+    "scope": "28 accessory links: 7 each Athame, Amulet, Ring, Deck; excludes 6 decorations",
+    "selected": "11 previously unreviewed identities; 9 readable, 2 holds"
+  },
+  "records": [
+    {
+      "canonicalId": "gear-chilling%20archival%20dirk%7CIce%7CAthame%7C%3F%7C%3F%7C",
+      "name": "Chilling Archival Dirk",
+      "school": "Ice",
+      "slot": "Athame",
+      "itemId": "1653787",
+      "recipeId": "4611686019648955198",
+      "retrieved": "2026-12-05",
+      "sourceRevision": "815541",
+      "identityResolution": "unique existing unlevelled family; proposed level only",
+      "historicalEvidence": {
+        "level": null,
+        "stats": [
+          {
+            "source": "historical-equipment#library",
+            "values": [
+              {
+                "label": "Max Health",
+                "value": 1135,
+                "unit": null,
+                "raw": "+1135 Max Health"
+              },
+              {
+                "label": "Max Mana",
+                "value": 232,
+                "unit": null,
+                "raw": "+232 Max Mana"
+              },
+              {
+                "label": "Crit Block",
+                "value": 146,
+                "unit": null,
+                "raw": "+146 Crit Block"
+              },
+              {
+                "label": "Universal Hit",
+                "value": 10,
+                "unit": null,
+                "raw": "+10 Universal Hit"
+              },
+              {
+                "label": "Ice Hit",
+                "value": 8,
+                "unit": null,
+                "raw": "+8 Ice Hit"
+              },
+              {
+                "label": "Outgoing Healing",
+                "value": 8,
+                "unit": null,
+                "raw": "+8 Outgoing Healing"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "page": "guides/historical-equipment.html#library-ice",
+            "raw": "+1135 Max Health\n+232 Max Mana\n+146 Crit Block\n+10 Universal Hit\n+8 Ice Hit\n+8 Outgoing Healing\n(Tear)\n(Circle)\n(Circle)\n(Square)",
+            "status": "historical",
+            "original": "100+ Level Gear / Forbidden Library"
+          }
+        ]
+      },
+      "fields": {
+        "name": {
+          "value": "Chilling Archival Dirk",
+          "source": "https://wizard404.com/gear/1653787",
+          "status": "published"
+        },
+        "schoolOnly": {
+          "value": "Ice",
+          "source": "https://wizard404.com/gear/1653787",
+          "status": "published"
+        },
+        "minimumLevel": {
+          "value": 170,
+          "source": "https://wizard404.com/gear/1653787",
+          "status": "published"
+        },
+        "slot": {
+          "value": "Athame",
+          "source": "https://wizard404.com/gear/1653787",
+          "status": "published"
+        },
+        "auctionable": {
+          "value": false,
+          "source": "https://wizard404.com/gear/1653787",
+          "status": "published"
+        },
+        "crownsOnly": {
+          "value": true,
+          "source": "https://wizard404.com/gear/1653787",
+          "status": "published"
+        },
+        "vendorResale": {
+          "value": {
+            "amount": 17435,
+            "currency": "Gold"
+          },
+          "source": "https://wizard404.com/gear/1653787",
+          "status": "published"
+        },
+        "socketShapes": {
+          "value": [
+            "Tear",
+            "Circle",
+            "Circle",
+            "Square"
+          ],
+          "source": "https://wizard404.com/gear/1653787",
+          "status": "published"
+        },
+        "socketState": {
+          "value": "locked",
+          "source": "https://wizard404.com/gear/1653787",
+          "status": "published"
+        },
+        "unlockWrench": {
+          "value": "Legendary Socket Wrench",
+          "source": "https://wizard404.com/gear/1653787",
+          "status": "published"
+        },
+        "unlockCrowns": {
+          "value": 200,
+          "source": "https://wizard404.com/gear/1653787",
+          "status": "published"
+        },
+        "dropMob": {
+          "value": "Imogen Nightgrove",
+          "source": "https://wizard404.com/gear/1653787",
+          "status": "published"
+        },
+        "recipeAssociation": {
+          "value": {
+            "name": "Chilling Archival Dirk",
+            "category": "Archival Gear Set (170)",
+            "url": "https://wizard404.com/recipe/4611686019648955198"
+          },
+          "source": "https://wizard404.com/gear/1653787",
+          "status": "published"
+        },
+        "recipeOutput": {
+          "value": "Chilling Archival Dirk",
+          "source": "https://wizard404.com/recipe/4611686019648955198",
+          "status": "published"
+        },
+        "recipePurchaseMinimumLevel": {
+          "value": 170,
+          "source": "https://wizard404.com/recipe/4611686019648955198",
+          "status": "published"
+        },
+        "craftingStation": {
+          "value": "NPC only",
+          "source": "https://wizard404.com/recipe/4611686019648955198",
+          "status": "published"
+        },
+        "npcCrafter": {
+          "value": "Wordsmith Archivist",
+          "source": "https://wizard404.com/recipe/4611686019648955198",
+          "status": "published"
+        },
+        "ingredient": {
+          "value": "Unreadable Ink",
+          "source": "https://wizard404.com/recipe/4611686019648955198",
+          "status": "published"
+        },
+        "ingredientQuantity": {
+          "value": 25,
+          "source": "https://wizard404.com/recipe/4611686019648955198",
+          "status": "published"
+        },
+        "cooldownMinutes": {
+          "value": 30,
+          "source": "https://wizard404.com/recipe/4611686019648955198",
+          "status": "published"
+        },
+        "memberCooldownMinutes": {
+          "value": 15,
+          "source": "https://wizard404.com/recipe/4611686019648955198",
+          "status": "published"
+        }
+      },
+      "stats": [
+        {
+          "label": "Max Health",
+          "value": 1135,
+          "unit": "points",
+          "source": "https://wizard404.com/gear/1653787",
+          "status": "published summary"
+        },
+        {
+          "label": "Max Mana",
+          "value": 232,
+          "unit": "points",
+          "source": "https://wizard404.com/gear/1653787",
+          "status": "published summary"
+        },
+        {
+          "label": "Ice Damage",
+          "value": 8,
+          "unit": "percent",
+          "source": "https://wizard404.com/gear/1653787",
+          "status": "published summary"
+        },
+        {
+          "label": "Universal Damage",
+          "value": 10,
+          "unit": "percent",
+          "source": "https://wizard404.com/gear/1653787",
+          "status": "published summary"
+        },
+        {
+          "label": "Universal Critical Block",
+          "value": 146,
+          "unit": "rating",
+          "source": "https://wizard404.com/gear/1653787",
+          "status": "published summary"
+        }
+      ],
+      "numericalProfile": {
+        "complete": false,
+        "summaryObserved": 5,
+        "explicitAdditionalOmitted": 1,
+        "note": "sixth value omitted"
+      },
+      "confirmedAbsences": [
+        {
+          "property": "May Cast",
+          "value": false,
+          "source": "https://wizard404.com/gear/1653787"
+        },
+        {
+          "property": "item set bonus",
+          "value": false,
+          "source": "https://wizard404.com/gear/1653787"
+        },
+        {
+          "property": "item cards",
+          "value": [],
+          "source": "https://wizard404.com/gear/1653787"
+        }
+      ],
+      "unresolved": [
+        "tradeability",
+        "pack eligibility and price",
+        "recipe purchase price if applicable",
+        "other acquisition routes and prices",
+        "physical socket positions",
+        "accessory/weapon/deck appearance permissions",
+        "sixth numerical statistic"
+      ],
+      "artwork": {
+        "canonical": [],
+        "fullCardRecorded": false,
+        "cardInspection": "existing card not freshly inspected in this batch",
+        "authorizedNewArtwork": [],
+        "appearance": "viewer placeholder not proof of in-game absence"
+      },
+      "source": "https://wizard404.com/gear/1653787",
+      "recipe": "https://wizard404.com/recipe/4611686019648955198"
+    },
+    {
+      "canonicalId": "gear-epic%20archival%20dirk%7CMyth%7CAthame%7C%3F%7C%3F%7C",
+      "name": "Epic Archival Dirk",
+      "school": "Myth",
+      "slot": "Athame",
+      "itemId": "1653789",
+      "recipeId": "4611686019648971582",
+      "retrieved": "2026-12-05",
+      "sourceRevision": "815541",
+      "identityResolution": "unique existing unlevelled family; proposed level only",
+      "historicalEvidence": {
+        "level": null,
+        "stats": [
+          {
+            "source": "historical-equipment#library",
+            "values": [
+              {
+                "label": "Max Health",
+                "value": 970,
+                "unit": null,
+                "raw": "+970 Max Health"
+              },
+              {
+                "label": "Max Mana",
+                "value": 232,
+                "unit": null,
+                "raw": "+232 Max Mana"
+              },
+              {
+                "label": "Crit Block",
+                "value": 119,
+                "unit": null,
+                "raw": "+119 Crit Block"
+              },
+              {
+                "label": "Universal Hit",
+                "value": 12,
+                "unit": null,
+                "raw": "+12 Universal Hit"
+              },
+              {
+                "label": "Myth Hit",
+                "value": 10,
+                "unit": null,
+                "raw": "+10 Myth Hit"
+              },
+              {
+                "label": "Outgoing Healing",
+                "value": 8,
+                "unit": null,
+                "raw": "+8 Outgoing Healing"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "page": "guides/historical-equipment.html#library-myth",
+            "raw": "+970 Max Health\n+232 Max Mana\n+119 Crit Block\n+12 Universal Hit\n+10 Myth Hit\n+8 Outgoing Healing\n(Tear)\n(Circle)\n(Circle)\n(Square)",
+            "status": "historical",
+            "original": "100+ Level Gear / Forbidden Library"
+          }
+        ]
+      },
+      "fields": {
+        "name": {
+          "value": "Epic Archival Dirk",
+          "source": "https://wizard404.com/gear/1653789",
+          "status": "published"
+        },
+        "schoolOnly": {
+          "value": "Myth",
+          "source": "https://wizard404.com/gear/1653789",
+          "status": "published"
+        },
+        "minimumLevel": {
+          "value": 170,
+          "source": "https://wizard404.com/gear/1653789",
+          "status": "published"
+        },
+        "slot": {
+          "value": "Athame",
+          "source": "https://wizard404.com/gear/1653789",
+          "status": "published"
+        },
+        "auctionable": {
+          "value": false,
+          "source": "https://wizard404.com/gear/1653789",
+          "status": "published"
+        },
+        "crownsOnly": {
+          "value": true,
+          "source": "https://wizard404.com/gear/1653789",
+          "status": "published"
+        },
+        "vendorResale": {
+          "value": {
+            "amount": 17435,
+            "currency": "Gold"
+          },
+          "source": "https://wizard404.com/gear/1653789",
+          "status": "published"
+        },
+        "socketShapes": {
+          "value": [
+            "Tear",
+            "Circle",
+            "Circle",
+            "Square"
+          ],
+          "source": "https://wizard404.com/gear/1653789",
+          "status": "published"
+        },
+        "socketState": {
+          "value": "locked",
+          "source": "https://wizard404.com/gear/1653789",
+          "status": "published"
+        },
+        "unlockWrench": {
+          "value": "Legendary Socket Wrench",
+          "source": "https://wizard404.com/gear/1653789",
+          "status": "published"
+        },
+        "unlockCrowns": {
+          "value": 200,
+          "source": "https://wizard404.com/gear/1653789",
+          "status": "published"
+        },
+        "dropMob": {
+          "value": "Imogen Nightgrove",
+          "source": "https://wizard404.com/gear/1653789",
+          "status": "published"
+        },
+        "recipeAssociation": {
+          "value": {
+            "name": "Epic Archival Dirk",
+            "category": "Archival Gear Set (170)",
+            "url": "https://wizard404.com/recipe/4611686019648971582"
+          },
+          "source": "https://wizard404.com/gear/1653789",
+          "status": "published"
+        },
+        "recipeOutput": {
+          "value": "Epic Archival Dirk",
+          "source": "https://wizard404.com/recipe/4611686019648971582",
+          "status": "published"
+        },
+        "recipePurchaseMinimumLevel": {
+          "value": 170,
+          "source": "https://wizard404.com/recipe/4611686019648971582",
+          "status": "published"
+        },
+        "craftingStation": {
+          "value": "NPC only",
+          "source": "https://wizard404.com/recipe/4611686019648971582",
+          "status": "published"
+        },
+        "npcCrafter": {
+          "value": "Wordsmith Archivist",
+          "source": "https://wizard404.com/recipe/4611686019648971582",
+          "status": "published"
+        },
+        "ingredient": {
+          "value": "Unreadable Ink",
+          "source": "https://wizard404.com/recipe/4611686019648971582",
+          "status": "published"
+        },
+        "ingredientQuantity": {
+          "value": 25,
+          "source": "https://wizard404.com/recipe/4611686019648971582",
+          "status": "published"
+        },
+        "cooldownMinutes": {
+          "value": 30,
+          "source": "https://wizard404.com/recipe/4611686019648971582",
+          "status": "published"
+        },
+        "memberCooldownMinutes": {
+          "value": 15,
+          "source": "https://wizard404.com/recipe/4611686019648971582",
+          "status": "published"
+        }
+      },
+      "stats": [
+        {
+          "label": "Max Health",
+          "value": 970,
+          "unit": "points",
+          "source": "https://wizard404.com/gear/1653789",
+          "status": "published summary"
+        },
+        {
+          "label": "Max Mana",
+          "value": 232,
+          "unit": "points",
+          "source": "https://wizard404.com/gear/1653789",
+          "status": "published summary"
+        },
+        {
+          "label": "Myth Damage",
+          "value": 10,
+          "unit": "percent",
+          "source": "https://wizard404.com/gear/1653789",
+          "status": "published summary"
+        },
+        {
+          "label": "Universal Damage",
+          "value": 12,
+          "unit": "percent",
+          "source": "https://wizard404.com/gear/1653789",
+          "status": "published summary"
+        },
+        {
+          "label": "Universal Critical Block",
+          "value": 119,
+          "unit": "rating",
+          "source": "https://wizard404.com/gear/1653789",
+          "status": "published summary"
+        }
+      ],
+      "numericalProfile": {
+        "complete": false,
+        "summaryObserved": 5,
+        "explicitAdditionalOmitted": 1,
+        "note": "sixth value omitted"
+      },
+      "confirmedAbsences": [
+        {
+          "property": "May Cast",
+          "value": false,
+          "source": "https://wizard404.com/gear/1653789"
+        },
+        {
+          "property": "item set bonus",
+          "value": false,
+          "source": "https://wizard404.com/gear/1653789"
+        },
+        {
+          "property": "item cards",
+          "value": [],
+          "source": "https://wizard404.com/gear/1653789"
+        }
+      ],
+      "unresolved": [
+        "tradeability",
+        "pack eligibility and price",
+        "recipe purchase price if applicable",
+        "other acquisition routes and prices",
+        "physical socket positions",
+        "accessory/weapon/deck appearance permissions",
+        "sixth numerical statistic"
+      ],
+      "artwork": {
+        "canonical": [],
+        "fullCardRecorded": false,
+        "cardInspection": "existing card not freshly inspected in this batch",
+        "authorizedNewArtwork": [],
+        "appearance": "viewer placeholder not proof of in-game absence"
+      },
+      "source": "https://wizard404.com/gear/1653789",
+      "recipe": "https://wizard404.com/recipe/4611686019648971582"
+    },
+    {
+      "canonicalId": "gear-fraught%20archival%20dirk%7CStorm%7CAthame%7C%3F%7C%3F%7C",
+      "name": "Fraught Archival Dirk",
+      "school": "Storm",
+      "slot": "Athame",
+      "itemId": "1653790",
+      "recipeId": "4611686019648848702",
+      "retrieved": "2026-12-05",
+      "sourceRevision": "815541",
+      "identityResolution": "exact canonical level",
+      "historicalEvidence": {
+        "level": 170,
+        "stats": [
+          {
+            "source": "historical-equipment#library",
+            "values": [
+              {
+                "label": "Max Health",
+                "value": 912,
+                "unit": null,
+                "raw": "+912 Max Health"
+              },
+              {
+                "label": "Max Mana",
+                "value": 232,
+                "unit": null,
+                "raw": "+232 Max Mana"
+              },
+              {
+                "label": "Crit Block",
+                "value": 107,
+                "unit": null,
+                "raw": "+107 Crit Block"
+              },
+              {
+                "label": "Universal Hit",
+                "value": 13,
+                "unit": null,
+                "raw": "+13 Universal Hit"
+              },
+              {
+                "label": "Storm Hit",
+                "value": 11,
+                "unit": null,
+                "raw": "+11 Storm Hit"
+              },
+              {
+                "label": "Outgoing Healing",
+                "value": 8,
+                "unit": null,
+                "raw": "+8 Outgoing Healing"
+              }
+            ]
+          },
+          {
+            "source": "../assets/reference/wallaru-gear/image16.png",
+            "status": "historical artwork transcription",
+            "values": [
+              {
+                "label": "Max Health",
+                "value": 912,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Max Mana",
+                "value": 232,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Critical Block",
+                "value": 107,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Universal Damage",
+                "value": 13,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Outgoing Healing",
+                "value": 8,
+                "unit": "percent",
+                "raw": ""
+              },
+              {
+                "label": "Storm Damage",
+                "value": 11,
+                "unit": null,
+                "raw": ""
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "page": "guides/historical-equipment.html#library-storm",
+            "raw": "+912 Max Health\n+232 Max Mana\n+107 Crit Block\n+13 Universal Hit\n+11 Storm Hit\n+8 Outgoing Healing\n(Tear)\n(Circle)\n(Circle)\n(Square)",
+            "status": "historical",
+            "original": "100+ Level Gear / Forbidden Library"
+          },
+          {
+            "page": "guides/wallaru-gear.html#original-equipment",
+            "raw": "Athame: Fraught Archival Dirk\nRecorded drop note: Imogen NightGrove\nFull size",
+            "status": "historical"
+          },
+          {
+            "page": "../assets/reference/wallaru-gear/image16.png",
+            "raw": "Original item card inspected; historical values.",
+            "status": "historical"
+          }
+        ]
+      },
+      "fields": {
+        "name": {
+          "value": "Fraught Archival Dirk",
+          "source": "https://wizard404.com/gear/1653790",
+          "status": "published"
+        },
+        "schoolOnly": {
+          "value": "Storm",
+          "source": "https://wizard404.com/gear/1653790",
+          "status": "published"
+        },
+        "minimumLevel": {
+          "value": 170,
+          "source": "https://wizard404.com/gear/1653790",
+          "status": "published"
+        },
+        "slot": {
+          "value": "Athame",
+          "source": "https://wizard404.com/gear/1653790",
+          "status": "published"
+        },
+        "auctionable": {
+          "value": false,
+          "source": "https://wizard404.com/gear/1653790",
+          "status": "published"
+        },
+        "crownsOnly": {
+          "value": true,
+          "source": "https://wizard404.com/gear/1653790",
+          "status": "published"
+        },
+        "vendorResale": {
+          "value": {
+            "amount": 17435,
+            "currency": "Gold"
+          },
+          "source": "https://wizard404.com/gear/1653790",
+          "status": "published"
+        },
+        "socketShapes": {
+          "value": [
+            "Tear",
+            "Circle",
+            "Circle",
+            "Square"
+          ],
+          "source": "https://wizard404.com/gear/1653790",
+          "status": "published"
+        },
+        "socketState": {
+          "value": "locked",
+          "source": "https://wizard404.com/gear/1653790",
+          "status": "published"
+        },
+        "unlockWrench": {
+          "value": "Legendary Socket Wrench",
+          "source": "https://wizard404.com/gear/1653790",
+          "status": "published"
+        },
+        "unlockCrowns": {
+          "value": 200,
+          "source": "https://wizard404.com/gear/1653790",
+          "status": "published"
+        },
+        "dropMob": {
+          "value": "Imogen Nightgrove",
+          "source": "https://wizard404.com/gear/1653790",
+          "status": "published"
+        },
+        "recipeAssociation": {
+          "value": {
+            "name": "Fraught Archival Dirk",
+            "category": "Archival Gear Set (170)",
+            "url": "https://wizard404.com/recipe/4611686019648848702"
+          },
+          "source": "https://wizard404.com/gear/1653790",
+          "status": "published"
+        },
+        "recipeOutput": {
+          "value": "Fraught Archival Dirk",
+          "source": "https://wizard404.com/recipe/4611686019648848702",
+          "status": "published"
+        },
+        "recipePurchaseMinimumLevel": {
+          "value": 170,
+          "source": "https://wizard404.com/recipe/4611686019648848702",
+          "status": "published"
+        },
+        "craftingStation": {
+          "value": "NPC only",
+          "source": "https://wizard404.com/recipe/4611686019648848702",
+          "status": "published"
+        },
+        "npcCrafter": {
+          "value": "Wordsmith Archivist",
+          "source": "https://wizard404.com/recipe/4611686019648848702",
+          "status": "published"
+        },
+        "ingredient": {
+          "value": "Unreadable Ink",
+          "source": "https://wizard404.com/recipe/4611686019648848702",
+          "status": "published"
+        },
+        "ingredientQuantity": {
+          "value": 25,
+          "source": "https://wizard404.com/recipe/4611686019648848702",
+          "status": "published"
+        },
+        "cooldownMinutes": {
+          "value": 30,
+          "source": "https://wizard404.com/recipe/4611686019648848702",
+          "status": "published"
+        },
+        "memberCooldownMinutes": {
+          "value": 15,
+          "source": "https://wizard404.com/recipe/4611686019648848702",
+          "status": "published"
+        }
+      },
+      "stats": [
+        {
+          "label": "Max Health",
+          "value": 912,
+          "unit": "points",
+          "source": "https://wizard404.com/gear/1653790",
+          "status": "published summary"
+        },
+        {
+          "label": "Max Mana",
+          "value": 232,
+          "unit": "points",
+          "source": "https://wizard404.com/gear/1653790",
+          "status": "published summary"
+        },
+        {
+          "label": "Storm Damage",
+          "value": 11,
+          "unit": "percent",
+          "source": "https://wizard404.com/gear/1653790",
+          "status": "published summary"
+        },
+        {
+          "label": "Universal Damage",
+          "value": 13,
+          "unit": "percent",
+          "source": "https://wizard404.com/gear/1653790",
+          "status": "published summary"
+        },
+        {
+          "label": "Universal Critical Block",
+          "value": 107,
+          "unit": "rating",
+          "source": "https://wizard404.com/gear/1653790",
+          "status": "published summary"
+        }
+      ],
+      "numericalProfile": {
+        "complete": false,
+        "summaryObserved": 5,
+        "explicitAdditionalOmitted": 1,
+        "note": "sixth value omitted"
+      },
+      "confirmedAbsences": [
+        {
+          "property": "May Cast",
+          "value": false,
+          "source": "https://wizard404.com/gear/1653790"
+        },
+        {
+          "property": "item set bonus",
+          "value": false,
+          "source": "https://wizard404.com/gear/1653790"
+        },
+        {
+          "property": "item cards",
+          "value": [],
+          "source": "https://wizard404.com/gear/1653790"
+        }
+      ],
+      "unresolved": [
+        "tradeability",
+        "pack eligibility and price",
+        "recipe purchase price if applicable",
+        "other acquisition routes and prices",
+        "physical socket positions",
+        "accessory/weapon/deck appearance permissions",
+        "sixth numerical statistic"
+      ],
+      "artwork": {
+        "canonical": [
+          {
+            "path": "../assets/reference/wallaru-gear/image16.png",
+            "kind": "item-card"
+          }
+        ],
+        "fullCardRecorded": true,
+        "cardInspection": "existing card not freshly inspected in this batch",
+        "authorizedNewArtwork": [],
+        "appearance": "viewer placeholder not proof of in-game absence"
+      },
+      "source": "https://wizard404.com/gear/1653790",
+      "recipe": "https://wizard404.com/recipe/4611686019648848702"
+    },
+    {
+      "canonicalId": "gear-illuminated%20archival%20dirk%7CFire%7CAthame%7C%3F%7C%3F%7C",
+      "name": "Illuminated Archival Dirk",
+      "school": "Fire",
+      "slot": "Athame",
+      "itemId": "1653786",
+      "recipeId": "4611686019648934718",
+      "retrieved": "2026-12-05",
+      "sourceRevision": "815541",
+      "identityResolution": "unique existing unlevelled family; proposed level only",
+      "historicalEvidence": {
+        "level": null,
+        "stats": [
+          {
+            "source": "historical-equipment#library",
+            "values": [
+              {
+                "label": "Max Health",
+                "value": 955,
+                "unit": null,
+                "raw": "+955 Max Health"
+              },
+              {
+                "label": "Max Mana",
+                "value": 232,
+                "unit": null,
+                "raw": "+232 Max Mana"
+              },
+              {
+                "label": "Crit Block",
+                "value": 126,
+                "unit": null,
+                "raw": "+126 Crit Block"
+              },
+              {
+                "label": "Universal Hit",
+                "value": 13,
+                "unit": null,
+                "raw": "+13 Universal Hit"
+              },
+              {
+                "label": "Fire Hit",
+                "value": 10,
+                "unit": null,
+                "raw": "+10 Fire Hit"
+              },
+              {
+                "label": "Outgoing Healing",
+                "value": 8,
+                "unit": null,
+                "raw": "+8 Outgoing Healing"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "page": "guides/historical-equipment.html#library-fire",
+            "raw": "+955 Max Health\n+232 Max Mana\n+126 Crit Block\n+13 Universal Hit\n+10 Fire Hit\n+8 Outgoing Healing\n(Tear)\n(Circle)\n(Circle)\n(Square)",
+            "status": "historical",
+            "original": "100+ Level Gear / Forbidden Library"
+          }
+        ]
+      },
+      "fields": {
+        "name": {
+          "value": "Illuminated Archival Dirk",
+          "source": "https://wizard404.com/gear/1653786",
+          "status": "published"
+        },
+        "schoolOnly": {
+          "value": "Fire",
+          "source": "https://wizard404.com/gear/1653786",
+          "status": "published"
+        },
+        "minimumLevel": {
+          "value": 170,
+          "source": "https://wizard404.com/gear/1653786",
+          "status": "published"
+        },
+        "slot": {
+          "value": "Athame",
+          "source": "https://wizard404.com/gear/1653786",
+          "status": "published"
+        },
+        "auctionable": {
+          "value": false,
+          "source": "https://wizard404.com/gear/1653786",
+          "status": "published"
+        },
+        "crownsOnly": {
+          "value": true,
+          "source": "https://wizard404.com/gear/1653786",
+          "status": "published"
+        },
+        "vendorResale": {
+          "value": {
+            "amount": 17435,
+            "currency": "Gold"
+          },
+          "source": "https://wizard404.com/gear/1653786",
+          "status": "published"
+        },
+        "socketShapes": {
+          "value": [
+            "Tear",
+            "Circle",
+            "Circle",
+            "Square"
+          ],
+          "source": "https://wizard404.com/gear/1653786",
+          "status": "published"
+        },
+        "socketState": {
+          "value": "locked",
+          "source": "https://wizard404.com/gear/1653786",
+          "status": "published"
+        },
+        "unlockWrench": {
+          "value": "Legendary Socket Wrench",
+          "source": "https://wizard404.com/gear/1653786",
+          "status": "published"
+        },
+        "unlockCrowns": {
+          "value": 200,
+          "source": "https://wizard404.com/gear/1653786",
+          "status": "published"
+        },
+        "dropMob": {
+          "value": "Imogen Nightgrove",
+          "source": "https://wizard404.com/gear/1653786",
+          "status": "published"
+        },
+        "recipeAssociation": {
+          "value": {
+            "name": "Illuminated Archival Dirk",
+            "category": "Archival Gear Set (170)",
+            "url": "https://wizard404.com/recipe/4611686019648934718"
+          },
+          "source": "https://wizard404.com/gear/1653786",
+          "status": "published"
+        },
+        "recipeOutput": {
+          "value": "Illuminated Archival Dirk",
+          "source": "https://wizard404.com/recipe/4611686019648934718",
+          "status": "published"
+        },
+        "recipePurchaseMinimumLevel": {
+          "value": 170,
+          "source": "https://wizard404.com/recipe/4611686019648934718",
+          "status": "published"
+        },
+        "craftingStation": {
+          "value": "NPC only",
+          "source": "https://wizard404.com/recipe/4611686019648934718",
+          "status": "published"
+        },
+        "npcCrafter": {
+          "value": "Wordsmith Archivist",
+          "source": "https://wizard404.com/recipe/4611686019648934718",
+          "status": "published"
+        },
+        "ingredient": {
+          "value": "Unreadable Ink",
+          "source": "https://wizard404.com/recipe/4611686019648934718",
+          "status": "published"
+        },
+        "ingredientQuantity": {
+          "value": 25,
+          "source": "https://wizard404.com/recipe/4611686019648934718",
+          "status": "published"
+        },
+        "cooldownMinutes": {
+          "value": 30,
+          "source": "https://wizard404.com/recipe/4611686019648934718",
+          "status": "published"
+        },
+        "memberCooldownMinutes": {
+          "value": 15,
+          "source": "https://wizard404.com/recipe/4611686019648934718",
+          "status": "published"
+        }
+      },
+      "stats": [
+        {
+          "label": "Max Health",
+          "value": 955,
+          "unit": "points",
+          "source": "https://wizard404.com/gear/1653786",
+          "status": "published summary"
+        },
+        {
+          "label": "Max Mana",
+          "value": 232,
+          "unit": "points",
+          "source": "https://wizard404.com/gear/1653786",
+          "status": "published summary"
+        },
+        {
+          "label": "Fire Damage",
+          "value": 10,
+          "unit": "percent",
+          "source": "https://wizard404.com/gear/1653786",
+          "status": "published summary"
+        },
+        {
+          "label": "Universal Damage",
+          "value": 13,
+          "unit": "percent",
+          "source": "https://wizard404.com/gear/1653786",
+          "status": "published summary"
+        },
+        {
+          "label": "Universal Critical Block",
+          "value": 126,
+          "unit": "rating",
+          "source": "https://wizard404.com/gear/1653786",
+          "status": "published summary"
+        }
+      ],
+      "numericalProfile": {
+        "complete": false,
+        "summaryObserved": 5,
+        "explicitAdditionalOmitted": 1,
+        "note": "sixth value omitted"
+      },
+      "confirmedAbsences": [
+        {
+          "property": "May Cast",
+          "value": false,
+          "source": "https://wizard404.com/gear/1653786"
+        },
+        {
+          "property": "item set bonus",
+          "value": false,
+          "source": "https://wizard404.com/gear/1653786"
+        },
+        {
+          "property": "item cards",
+          "value": [],
+          "source": "https://wizard404.com/gear/1653786"
+        }
+      ],
+      "unresolved": [
+        "tradeability",
+        "pack eligibility and price",
+        "recipe purchase price if applicable",
+        "other acquisition routes and prices",
+        "physical socket positions",
+        "accessory/weapon/deck appearance permissions",
+        "sixth numerical statistic"
+      ],
+      "artwork": {
+        "canonical": [],
+        "fullCardRecorded": false,
+        "cardInspection": "existing card not freshly inspected in this batch",
+        "authorizedNewArtwork": [],
+        "appearance": "viewer placeholder not proof of in-game absence"
+      },
+      "source": "https://wizard404.com/gear/1653786",
+      "recipe": "https://wizard404.com/recipe/4611686019648934718"
+    },
+    {
+      "canonicalId": "gear-epic%20archival%20ampul%7CMyth%7CAmulet%7C%3F%7C%3F%7C",
+      "name": "Epic Archival Ampul",
+      "school": "Myth",
+      "slot": "Amulet",
+      "itemId": "1653796",
+      "recipeId": "4611686020059293217",
+      "retrieved": "2026-12-05",
+      "sourceRevision": "815541",
+      "identityResolution": "unique existing unlevelled family; proposed level only",
+      "historicalEvidence": {
+        "level": null,
+        "stats": [
+          {
+            "source": "historical-equipment#library",
+            "values": [
+              {
+                "label": "Max Health",
+                "value": 544,
+                "unit": null,
+                "raw": "+544 Max Health"
+              },
+              {
+                "label": "Crit Block",
+                "value": 67,
+                "unit": null,
+                "raw": "+67 Crit Block"
+              },
+              {
+                "label": "Universal Hit",
+                "value": 11,
+                "unit": null,
+                "raw": "+11 Universal Hit"
+              },
+              {
+                "label": "Myth Pip Conversion",
+                "value": 98,
+                "unit": null,
+                "raw": "+98 Myth Pip Conversion"
+              },
+              {
+                "label": "Pip Conversion",
+                "value": 98,
+                "unit": null,
+                "raw": "+98 Pip Conversion"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "page": "guides/historical-equipment.html#library-myth",
+            "raw": "+544 Max Health\n+67 Crit Block\n+11 Universal Hit\n+98 Myth Pip Conversion\n+98 Pip Conversion\n(Square)\n(Triangle)",
+            "status": "historical",
+            "original": "100+ Level Gear / Forbidden Library"
+          }
+        ]
+      },
+      "fields": {
+        "name": {
+          "value": "Epic Archival Ampul",
+          "source": "https://wizard404.com/gear/1653796",
+          "status": "published"
+        },
+        "schoolOnly": {
+          "value": "Myth",
+          "source": "https://wizard404.com/gear/1653796",
+          "status": "published"
+        },
+        "minimumLevel": {
+          "value": 170,
+          "source": "https://wizard404.com/gear/1653796",
+          "status": "published"
+        },
+        "slot": {
+          "value": "Amulet",
+          "source": "https://wizard404.com/gear/1653796",
+          "status": "published"
+        },
+        "auctionable": {
+          "value": false,
+          "source": "https://wizard404.com/gear/1653796",
+          "status": "published"
+        },
+        "crownsOnly": {
+          "value": true,
+          "source": "https://wizard404.com/gear/1653796",
+          "status": "published"
+        },
+        "vendorResale": {
+          "value": {
+            "amount": 13945,
+            "currency": "Gold"
+          },
+          "source": "https://wizard404.com/gear/1653796",
+          "status": "published"
+        },
+        "socketShapes": {
+          "value": [
+            "Square",
+            "Triangle"
+          ],
+          "source": "https://wizard404.com/gear/1653796",
+          "status": "published"
+        },
+        "socketState": {
+          "value": "locked",
+          "source": "https://wizard404.com/gear/1653796",
+          "status": "published"
+        },
+        "unlockWrench": {
+          "value": "Legendary Socket Wrench",
+          "source": "https://wizard404.com/gear/1653796",
+          "status": "published"
+        },
+        "unlockCrowns": {
+          "value": 200,
+          "source": "https://wizard404.com/gear/1653796",
+          "status": "published"
+        },
+        "dropMob": {
+          "value": "Imogen Nightgrove",
+          "source": "https://wizard404.com/gear/1653796",
+          "status": "published"
+        },
+        "recipeAssociation": {
+          "value": {
+            "name": "Epic Archival Ampul",
+            "category": "Archival Gear Set (170)",
+            "url": "https://wizard404.com/recipe/4611686020059293217"
+          },
+          "source": "https://wizard404.com/gear/1653796",
+          "status": "published"
+        }
+      },
+      "stats": [
+        {
+          "label": "Max Health",
+          "value": 544,
+          "unit": "points",
+          "source": "https://wizard404.com/gear/1653796",
+          "status": "published summary"
+        },
+        {
+          "label": "Universal Critical Block",
+          "value": 67,
+          "unit": "rating",
+          "source": "https://wizard404.com/gear/1653796",
+          "status": "published summary"
+        },
+        {
+          "label": "Universal Resist",
+          "value": 11,
+          "unit": "percent",
+          "source": "https://wizard404.com/gear/1653796",
+          "status": "published summary"
+        },
+        {
+          "label": "Myth Pip Conversion",
+          "value": 98,
+          "unit": "rating",
+          "source": "https://wizard404.com/gear/1653796",
+          "status": "published summary"
+        },
+        {
+          "label": "Universal Pip Conversion",
+          "value": 98,
+          "unit": "rating",
+          "source": "https://wizard404.com/gear/1653796",
+          "status": "published summary"
+        }
+      ],
+      "numericalProfile": {
+        "complete": false,
+        "summaryObserved": 5,
+        "explicitAdditionalOmitted": null,
+        "note": "five visible stats, no omitted-count marker; full underlying profile not certified"
+      },
+      "confirmedAbsences": [
+        {
+          "property": "May Cast",
+          "value": false,
+          "source": "https://wizard404.com/gear/1653796"
+        },
+        {
+          "property": "item set bonus",
+          "value": false,
+          "source": "https://wizard404.com/gear/1653796"
+        }
+      ],
+      "unresolved": [
+        "tradeability",
+        "pack eligibility and price",
+        "recipe purchase price if applicable",
+        "other acquisition routes and prices",
+        "physical socket positions",
+        "accessory/weapon/deck appearance permissions",
+        "item card identities, quantities, effects",
+        "recipe ingredient and requirements detail not yet inspected"
+      ],
+      "artwork": {
+        "canonical": [],
+        "fullCardRecorded": false,
+        "cardInspection": "existing card not freshly inspected in this batch",
+        "authorizedNewArtwork": [],
+        "appearance": "viewer placeholder not proof of in-game absence"
+      },
+      "source": "https://wizard404.com/gear/1653796",
+      "recipe": "https://wizard404.com/recipe/4611686020059293217"
+    },
+    {
+      "canonicalId": "gear-fraught%20archival%20ampul%7CStorm%7CAmulet%7C%3F%7C%3F%7C",
+      "name": "Fraught Archival Ampul",
+      "school": "Storm",
+      "slot": "Amulet",
+      "itemId": "1653797",
+      "recipeId": "4611686020059293985",
+      "retrieved": "2026-12-05",
+      "sourceRevision": "815541",
+      "identityResolution": "exact canonical level",
+      "historicalEvidence": {
+        "level": 170,
+        "stats": [
+          {
+            "source": "historical-equipment#library",
+            "values": [
+              {
+                "label": "Max Health",
+                "value": 539,
+                "unit": null,
+                "raw": "+539 Max Health"
+              },
+              {
+                "label": "Crit Block",
+                "value": 59,
+                "unit": null,
+                "raw": "+59 Crit Block"
+              },
+              {
+                "label": "Universal Resist",
+                "value": 7,
+                "unit": null,
+                "raw": "+7 Universal Resist"
+              },
+              {
+                "label": "Storm Pip Conversion",
+                "value": 98,
+                "unit": null,
+                "raw": "+98 Storm Pip Conversion"
+              },
+              {
+                "label": "Pip Conversion",
+                "value": 98,
+                "unit": null,
+                "raw": "+98 Pip Conversion"
+              }
+            ]
+          },
+          {
+            "source": "../assets/reference/wallaru-gear/image13.png",
+            "status": "historical artwork transcription",
+            "values": [
+              {
+                "label": "Max Health",
+                "value": 539,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Universal Resistance",
+                "value": 7,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Storm Pip Conversion",
+                "value": 98,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Critical Block",
+                "value": 59,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Universal Pip Conversion",
+                "value": 98,
+                "unit": "rating",
+                "raw": ""
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "page": "guides/historical-equipment.html#library-storm",
+            "raw": "+539 Max Health\n+59 Crit Block\n+7 Universal Resist\n+98 Storm Pip Conversion\n+98 Pip Conversion\n(Square)\n(Triangle)",
+            "status": "historical",
+            "original": "100+ Level Gear / Forbidden Library"
+          },
+          {
+            "page": "guides/wallaru-gear.html#original-equipment",
+            "raw": "Amulet: Fraught Archival Ampul\nRecorded drop note: Imogen NightGrove\nFull size",
+            "status": "historical"
+          },
+          {
+            "page": "../assets/reference/wallaru-gear/image13.png",
+            "raw": "Original item card inspected; historical values.",
+            "status": "historical"
+          }
+        ]
+      },
+      "fields": {
+        "name": {
+          "value": "Fraught Archival Ampul",
+          "source": "https://wizard404.com/gear/1653797",
+          "status": "published"
+        },
+        "schoolOnly": {
+          "value": "Storm",
+          "source": "https://wizard404.com/gear/1653797",
+          "status": "published"
+        },
+        "minimumLevel": {
+          "value": 170,
+          "source": "https://wizard404.com/gear/1653797",
+          "status": "published"
+        },
+        "slot": {
+          "value": "Amulet",
+          "source": "https://wizard404.com/gear/1653797",
+          "status": "published"
+        },
+        "auctionable": {
+          "value": false,
+          "source": "https://wizard404.com/gear/1653797",
+          "status": "published"
+        },
+        "crownsOnly": {
+          "value": true,
+          "source": "https://wizard404.com/gear/1653797",
+          "status": "published"
+        },
+        "vendorResale": {
+          "value": {
+            "amount": 13945,
+            "currency": "Gold"
+          },
+          "source": "https://wizard404.com/gear/1653797",
+          "status": "published"
+        },
+        "socketShapes": {
+          "value": [
+            "Square",
+            "Triangle"
+          ],
+          "source": "https://wizard404.com/gear/1653797",
+          "status": "published"
+        },
+        "socketState": {
+          "value": "locked",
+          "source": "https://wizard404.com/gear/1653797",
+          "status": "published"
+        },
+        "unlockWrench": {
+          "value": "Legendary Socket Wrench",
+          "source": "https://wizard404.com/gear/1653797",
+          "status": "published"
+        },
+        "unlockCrowns": {
+          "value": 200,
+          "source": "https://wizard404.com/gear/1653797",
+          "status": "published"
+        },
+        "dropMob": {
+          "value": "Imogen Nightgrove",
+          "source": "https://wizard404.com/gear/1653797",
+          "status": "published"
+        },
+        "recipeAssociation": {
+          "value": {
+            "name": "Fraught Archival Ampul",
+            "category": "Archival Gear Set (170)",
+            "url": "https://wizard404.com/recipe/4611686020059293985"
+          },
+          "source": "https://wizard404.com/gear/1653797",
+          "status": "published"
+        }
+      },
+      "stats": [
+        {
+          "label": "Max Health",
+          "value": 539,
+          "unit": "points",
+          "source": "https://wizard404.com/gear/1653797",
+          "status": "published summary"
+        },
+        {
+          "label": "Universal Critical Block",
+          "value": 59,
+          "unit": "rating",
+          "source": "https://wizard404.com/gear/1653797",
+          "status": "published summary"
+        },
+        {
+          "label": "Universal Resist",
+          "value": 7,
+          "unit": "percent",
+          "source": "https://wizard404.com/gear/1653797",
+          "status": "published summary"
+        },
+        {
+          "label": "Storm Pip Conversion",
+          "value": 98,
+          "unit": "rating",
+          "source": "https://wizard404.com/gear/1653797",
+          "status": "published summary"
+        },
+        {
+          "label": "Universal Pip Conversion",
+          "value": 98,
+          "unit": "rating",
+          "source": "https://wizard404.com/gear/1653797",
+          "status": "published summary"
+        }
+      ],
+      "numericalProfile": {
+        "complete": false,
+        "summaryObserved": 5,
+        "explicitAdditionalOmitted": null,
+        "note": "five visible stats, no omitted-count marker; full underlying profile not certified"
+      },
+      "confirmedAbsences": [
+        {
+          "property": "May Cast",
+          "value": false,
+          "source": "https://wizard404.com/gear/1653797"
+        },
+        {
+          "property": "item set bonus",
+          "value": false,
+          "source": "https://wizard404.com/gear/1653797"
+        }
+      ],
+      "unresolved": [
+        "tradeability",
+        "pack eligibility and price",
+        "recipe purchase price if applicable",
+        "other acquisition routes and prices",
+        "physical socket positions",
+        "accessory/weapon/deck appearance permissions",
+        "item card identities, quantities, effects",
+        "recipe ingredient and requirements detail not yet inspected"
+      ],
+      "artwork": {
+        "canonical": [
+          {
+            "path": "../assets/reference/wallaru-gear/image13.png",
+            "kind": "item-card"
+          }
+        ],
+        "fullCardRecorded": true,
+        "cardInspection": "existing card not freshly inspected in this batch",
+        "authorizedNewArtwork": [],
+        "appearance": "viewer placeholder not proof of in-game absence"
+      },
+      "source": "https://wizard404.com/gear/1653797",
+      "recipe": "https://wizard404.com/recipe/4611686020059293985"
+    },
+    {
+      "canonicalId": "gear-illuminated%20archival%20ampul%7CFire%7CAmulet%7C%3F%7C%3F%7C",
+      "name": "Illuminated Archival Ampul",
+      "school": "Fire",
+      "slot": "Amulet",
+      "itemId": "1653793",
+      "recipeId": "4611686020059292577",
+      "retrieved": "2026-12-05",
+      "sourceRevision": "815541",
+      "identityResolution": "unique existing unlevelled family; proposed level only",
+      "historicalEvidence": {
+        "level": null,
+        "stats": [
+          {
+            "source": "historical-equipment#library",
+            "values": [
+              {
+                "label": "Max Health",
+                "value": 532,
+                "unit": null,
+                "raw": "+532 Max Health"
+              },
+              {
+                "label": "Universal Block",
+                "value": 8,
+                "unit": null,
+                "raw": "+8 Universal Block"
+              },
+              {
+                "label": "Crit Block",
+                "value": 71,
+                "unit": null,
+                "raw": "+71 Crit Block"
+              },
+              {
+                "label": "Fire Pip Conversion",
+                "value": 98,
+                "unit": null,
+                "raw": "+98 Fire Pip Conversion"
+              },
+              {
+                "label": "Pip Conversion",
+                "value": 98,
+                "unit": null,
+                "raw": "+98 Pip Conversion"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "page": "guides/historical-equipment.html#library-fire",
+            "raw": "+532 Max Health\n+8 Universal Block\n+71 Crit Block\n+98 Fire Pip Conversion\n+98 Pip Conversion\n(Square)\n(Triangle)",
+            "status": "historical",
+            "original": "100+ Level Gear / Forbidden Library"
+          }
+        ]
+      },
+      "fields": {
+        "name": {
+          "value": "Illuminated Archival Ampul",
+          "source": "https://wizard404.com/gear/1653793",
+          "status": "published"
+        },
+        "schoolOnly": {
+          "value": "Fire",
+          "source": "https://wizard404.com/gear/1653793",
+          "status": "published"
+        },
+        "minimumLevel": {
+          "value": 170,
+          "source": "https://wizard404.com/gear/1653793",
+          "status": "published"
+        },
+        "slot": {
+          "value": "Amulet",
+          "source": "https://wizard404.com/gear/1653793",
+          "status": "published"
+        },
+        "auctionable": {
+          "value": false,
+          "source": "https://wizard404.com/gear/1653793",
+          "status": "published"
+        },
+        "crownsOnly": {
+          "value": true,
+          "source": "https://wizard404.com/gear/1653793",
+          "status": "published"
+        },
+        "vendorResale": {
+          "value": {
+            "amount": 13945,
+            "currency": "Gold"
+          },
+          "source": "https://wizard404.com/gear/1653793",
+          "status": "published"
+        },
+        "socketShapes": {
+          "value": [
+            "Square",
+            "Triangle"
+          ],
+          "source": "https://wizard404.com/gear/1653793",
+          "status": "published"
+        },
+        "socketState": {
+          "value": "locked",
+          "source": "https://wizard404.com/gear/1653793",
+          "status": "published"
+        },
+        "unlockWrench": {
+          "value": "Legendary Socket Wrench",
+          "source": "https://wizard404.com/gear/1653793",
+          "status": "published"
+        },
+        "unlockCrowns": {
+          "value": 200,
+          "source": "https://wizard404.com/gear/1653793",
+          "status": "published"
+        },
+        "dropMob": {
+          "value": "Imogen Nightgrove",
+          "source": "https://wizard404.com/gear/1653793",
+          "status": "published"
+        },
+        "recipeAssociation": {
+          "value": {
+            "name": "Illuminated Archival Ampul",
+            "category": "Archival Gear Set (170)",
+            "url": "https://wizard404.com/recipe/4611686020059292577"
+          },
+          "source": "https://wizard404.com/gear/1653793",
+          "status": "published"
+        }
+      },
+      "stats": [
+        {
+          "label": "Max Health",
+          "value": 532,
+          "unit": "points",
+          "source": "https://wizard404.com/gear/1653793",
+          "status": "published summary"
+        },
+        {
+          "label": "Universal Critical Block",
+          "value": 71,
+          "unit": "rating",
+          "source": "https://wizard404.com/gear/1653793",
+          "status": "published summary"
+        },
+        {
+          "label": "Universal Resist",
+          "value": 8,
+          "unit": "percent",
+          "source": "https://wizard404.com/gear/1653793",
+          "status": "published summary"
+        },
+        {
+          "label": "Fire Pip Conversion",
+          "value": 98,
+          "unit": "rating",
+          "source": "https://wizard404.com/gear/1653793",
+          "status": "published summary"
+        },
+        {
+          "label": "Universal Pip Conversion",
+          "value": 98,
+          "unit": "rating",
+          "source": "https://wizard404.com/gear/1653793",
+          "status": "published summary"
+        }
+      ],
+      "numericalProfile": {
+        "complete": false,
+        "summaryObserved": 5,
+        "explicitAdditionalOmitted": null,
+        "note": "five visible stats, no omitted-count marker; full underlying profile not certified"
+      },
+      "confirmedAbsences": [
+        {
+          "property": "May Cast",
+          "value": false,
+          "source": "https://wizard404.com/gear/1653793"
+        },
+        {
+          "property": "item set bonus",
+          "value": false,
+          "source": "https://wizard404.com/gear/1653793"
+        }
+      ],
+      "unresolved": [
+        "tradeability",
+        "pack eligibility and price",
+        "recipe purchase price if applicable",
+        "other acquisition routes and prices",
+        "physical socket positions",
+        "accessory/weapon/deck appearance permissions",
+        "item card identities, quantities, effects",
+        "recipe ingredient and requirements detail not yet inspected"
+      ],
+      "artwork": {
+        "canonical": [],
+        "fullCardRecorded": false,
+        "cardInspection": "existing card not freshly inspected in this batch",
+        "authorizedNewArtwork": [],
+        "appearance": "viewer placeholder not proof of in-game absence"
+      },
+      "source": "https://wizard404.com/gear/1653793",
+      "recipe": "https://wizard404.com/recipe/4611686020059292577"
+    },
+    {
+      "canonicalId": "gear-chilling%20archival%20array%7CIce%7CDeck%7C%3F%7C%3F%7C",
+      "name": "Chilling Archival Array",
+      "school": "Ice",
+      "slot": "Deck",
+      "itemId": "1653423",
+      "recipeId": "4611686019803458821",
+      "retrieved": "2026-12-05",
+      "sourceRevision": "815541",
+      "identityResolution": "unique existing unlevelled family; proposed level only",
+      "historicalEvidence": {
+        "level": null,
+        "stats": [
+          {
+            "source": "historical-equipment#library",
+            "values": [
+              {
+                "label": "Max Spells",
+                "value": 64,
+                "unit": null,
+                "raw": "Max Spells 64"
+              },
+              {
+                "label": "Max Copies",
+                "value": 4,
+                "unit": null,
+                "raw": "Max Copies 4"
+              },
+              {
+                "label": "Max Balance Copies",
+                "value": 6,
+                "unit": null,
+                "raw": "Max Balance Copies 6"
+              },
+              {
+                "label": "Sideboard",
+                "value": 36,
+                "unit": null,
+                "raw": "Sideboard 36"
+              },
+              {
+                "label": "Max Health",
+                "value": 238,
+                "unit": null,
+                "raw": "+238 Max Health"
+              },
+              {
+                "label": "Crit Block",
+                "value": 91,
+                "unit": null,
+                "raw": "+91 Crit Block"
+              },
+              {
+                "label": "Ice Crit",
+                "value": 54,
+                "unit": null,
+                "raw": "+54 Ice Crit"
+              },
+              {
+                "label": "Starting Pip",
+                "value": 1,
+                "unit": null,
+                "raw": "+1 Starting Pip"
+              },
+              {
+                "label": "Archmastery Rating",
+                "value": 55,
+                "unit": null,
+                "raw": "+55 Archmastery Rating"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "page": "guides/historical-equipment.html#library-ice",
+            "raw": "Max Spells 64\nMax Copies 4\nMax Balance Copies 6\nSideboard 36\n+238 Max Health\n+91 Crit Block\n+54 Ice Crit\n+1 Starting Pip\n+55 Archmastery Rating\n(Square)",
+            "status": "historical",
+            "original": "100+ Level Gear / Forbidden Library"
+          }
+        ]
+      },
+      "fields": {
+        "name": {
+          "value": "Chilling Archival Array",
+          "source": "https://wizard404.com/gear/1653423",
+          "status": "published"
+        },
+        "schoolOnly": {
+          "value": "Ice",
+          "source": "https://wizard404.com/gear/1653423",
+          "status": "published"
+        },
+        "minimumLevel": {
+          "value": 170,
+          "source": "https://wizard404.com/gear/1653423",
+          "status": "published"
+        },
+        "slot": {
+          "value": "Deck",
+          "source": "https://wizard404.com/gear/1653423",
+          "status": "published"
+        },
+        "auctionable": {
+          "value": false,
+          "source": "https://wizard404.com/gear/1653423",
+          "status": "published"
+        },
+        "crownsOnly": {
+          "value": true,
+          "source": "https://wizard404.com/gear/1653423",
+          "status": "published"
+        },
+        "vendorResale": {
+          "value": {
+            "amount": 10460,
+            "currency": "Gold"
+          },
+          "source": "https://wizard404.com/gear/1653423",
+          "status": "published"
+        },
+        "socketShapes": {
+          "value": [
+            "Square"
+          ],
+          "source": "https://wizard404.com/gear/1653423",
+          "status": "published"
+        },
+        "socketState": {
+          "value": "locked",
+          "source": "https://wizard404.com/gear/1653423",
+          "status": "published"
+        },
+        "unlockWrench": {
+          "value": "Legendary Socket Wrench",
+          "source": "https://wizard404.com/gear/1653423",
+          "status": "published"
+        },
+        "unlockCrowns": {
+          "value": 200,
+          "source": "https://wizard404.com/gear/1653423",
+          "status": "published"
+        },
+        "dropMob": {
+          "value": "Imogen Nightgrove",
+          "source": "https://wizard404.com/gear/1653423",
+          "status": "published"
+        },
+        "recipeAssociation": {
+          "value": {
+            "name": "Chilling Archival Array",
+            "category": "Archival Gear Set (170)",
+            "url": "https://wizard404.com/recipe/4611686019803458821"
+          },
+          "source": "https://wizard404.com/gear/1653423",
+          "status": "published"
+        }
+      },
+      "stats": [
+        {
+          "label": "Max Health",
+          "value": 238,
+          "unit": "points",
+          "source": "https://wizard404.com/gear/1653423",
+          "status": "published summary"
+        },
+        {
+          "label": "Ice Critical",
+          "value": 54,
+          "unit": "rating",
+          "source": "https://wizard404.com/gear/1653423",
+          "status": "published summary"
+        },
+        {
+          "label": "Universal Critical Block",
+          "value": 91,
+          "unit": "rating",
+          "source": "https://wizard404.com/gear/1653423",
+          "status": "published summary"
+        },
+        {
+          "label": "Archmastery",
+          "value": 55,
+          "unit": "rating",
+          "source": "https://wizard404.com/gear/1653423",
+          "status": "published summary"
+        },
+        {
+          "label": "Starting Pip",
+          "value": 1,
+          "unit": "count",
+          "source": "https://wizard404.com/gear/1653423",
+          "status": "published summary"
+        }
+      ],
+      "numericalProfile": {
+        "complete": false,
+        "summaryObserved": 5,
+        "explicitAdditionalOmitted": null,
+        "note": "five visible stats, no omitted-count marker; full underlying profile not certified"
+      },
+      "confirmedAbsences": [
+        {
+          "property": "May Cast",
+          "value": false,
+          "source": "https://wizard404.com/gear/1653423"
+        },
+        {
+          "property": "item set bonus",
+          "value": false,
+          "source": "https://wizard404.com/gear/1653423"
+        }
+      ],
+      "unresolved": [
+        "tradeability",
+        "pack eligibility and price",
+        "recipe purchase price if applicable",
+        "other acquisition routes and prices",
+        "physical socket positions",
+        "accessory/weapon/deck appearance permissions",
+        "item card identities, quantities, effects",
+        "recipe ingredient and requirements detail not yet inspected",
+        "deck configuration limits"
+      ],
+      "artwork": {
+        "canonical": [],
+        "fullCardRecorded": false,
+        "cardInspection": "existing card not freshly inspected in this batch",
+        "authorizedNewArtwork": [],
+        "appearance": "viewer placeholder not proof of in-game absence"
+      },
+      "source": "https://wizard404.com/gear/1653423",
+      "recipe": "https://wizard404.com/recipe/4611686019803458821"
+    },
+    {
+      "canonicalId": "gear-epic%20archival%20array%7CMyth%7CDeck%7C%3F%7C%3F%7C",
+      "name": "Epic Archival Array",
+      "school": "Myth",
+      "slot": "Deck",
+      "itemId": "1653425",
+      "recipeId": "4611686019198800635",
+      "retrieved": "2026-12-05",
+      "sourceRevision": "815541",
+      "identityResolution": "exact canonical level",
+      "historicalEvidence": {
+        "level": 170,
+        "stats": [
+          {
+            "source": "historical-equipment#library",
+            "values": [
+              {
+                "label": "Max Spells",
+                "value": 64,
+                "unit": null,
+                "raw": "Max Spells 64"
+              },
+              {
+                "label": "Max Copies",
+                "value": 4,
+                "unit": null,
+                "raw": "Max Copies 4"
+              },
+              {
+                "label": "Max Balance Copies",
+                "value": 6,
+                "unit": null,
+                "raw": "Max Balance Copies 6"
+              },
+              {
+                "label": "Sideboard",
+                "value": 36,
+                "unit": null,
+                "raw": "Sideboard 36"
+              },
+              {
+                "label": "Max Health",
+                "value": 198,
+                "unit": null,
+                "raw": "+198 Max Health"
+              },
+              {
+                "label": "Crit Block",
+                "value": 71,
+                "unit": null,
+                "raw": "+71 Crit Block"
+              },
+              {
+                "label": "Balance Crit",
+                "value": 78,
+                "unit": null,
+                "raw": "+78 Balance Crit"
+              },
+              {
+                "label": "Starting Pip",
+                "value": 1,
+                "unit": null,
+                "raw": "+1 Starting Pip"
+              },
+              {
+                "label": "Archmastery Rating",
+                "value": 55,
+                "unit": null,
+                "raw": "+55 Archmastery Rating"
+              }
+            ]
+          },
+          {
+            "source": "../assets/reference/wallaru-gear/image15.png",
+            "status": "historical artwork transcription",
+            "values": [
+              {
+                "label": "Max Spells",
+                "value": 64,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Max Copies",
+                "value": 4,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Max Myth Copies",
+                "value": 6,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Sideboard",
+                "value": 36,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Max Health",
+                "value": 198,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Critical Block",
+                "value": 71,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Myth Critical",
+                "value": 78,
+                "unit": "rating",
+                "raw": ""
+              },
+              {
+                "label": "Starting Pip",
+                "value": 1,
+                "unit": null,
+                "raw": ""
+              },
+              {
+                "label": "Archmastery",
+                "value": 55,
+                "unit": "rating",
+                "raw": ""
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "page": "guides/historical-equipment.html#library-myth",
+            "raw": "Max Spells 64\nMax Copies 4\nMax Balance Copies 6\nSideboard 36\n+198 Max Health\n+71 Crit Block\n+78 Balance Crit\n+1 Starting Pip\n+55 Archmastery Rating\n(Square)",
+            "status": "historical",
+            "original": "100+ Level Gear / Forbidden Library"
+          },
+          {
+            "page": "guides/wallaru-gear.html#original-equipment",
+            "raw": "Deck: Epic Archival Array\nRecorded drop note: Mr. Montgomery in Doom Moon - Engineering\nFull size",
+            "status": "historical"
+          },
+          {
+            "page": "../assets/reference/wallaru-gear/image15.png",
+            "raw": "Original item card inspected; historical values.",
+            "status": "historical"
+          }
+        ]
+      },
+      "fields": {
+        "name": {
+          "value": "Epic Archival Array",
+          "source": "https://wizard404.com/gear/1653425",
+          "status": "published"
+        },
+        "schoolOnly": {
+          "value": "Myth",
+          "source": "https://wizard404.com/gear/1653425",
+          "status": "published"
+        },
+        "minimumLevel": {
+          "value": 170,
+          "source": "https://wizard404.com/gear/1653425",
+          "status": "published"
+        },
+        "slot": {
+          "value": "Deck",
+          "source": "https://wizard404.com/gear/1653425",
+          "status": "published"
+        },
+        "auctionable": {
+          "value": false,
+          "source": "https://wizard404.com/gear/1653425",
+          "status": "published"
+        },
+        "crownsOnly": {
+          "value": true,
+          "source": "https://wizard404.com/gear/1653425",
+          "status": "published"
+        },
+        "vendorResale": {
+          "value": {
+            "amount": 10460,
+            "currency": "Gold"
+          },
+          "source": "https://wizard404.com/gear/1653425",
+          "status": "published"
+        },
+        "socketShapes": {
+          "value": [
+            "Square"
+          ],
+          "source": "https://wizard404.com/gear/1653425",
+          "status": "published"
+        },
+        "socketState": {
+          "value": "locked",
+          "source": "https://wizard404.com/gear/1653425",
+          "status": "published"
+        },
+        "unlockWrench": {
+          "value": "Legendary Socket Wrench",
+          "source": "https://wizard404.com/gear/1653425",
+          "status": "published"
+        },
+        "unlockCrowns": {
+          "value": 200,
+          "source": "https://wizard404.com/gear/1653425",
+          "status": "published"
+        },
+        "dropMob": {
+          "value": "Imogen Nightgrove",
+          "source": "https://wizard404.com/gear/1653425",
+          "status": "published"
+        },
+        "recipeAssociation": {
+          "value": {
+            "name": "Epic Archival Array",
+            "category": "Archival Gear Set (170)",
+            "url": "https://wizard404.com/recipe/4611686019198800635"
+          },
+          "source": "https://wizard404.com/gear/1653425",
+          "status": "published"
+        }
+      },
+      "stats": [
+        {
+          "label": "Max Health",
+          "value": 198,
+          "unit": "points",
+          "source": "https://wizard404.com/gear/1653425",
+          "status": "published summary"
+        },
+        {
+          "label": "Myth Critical",
+          "value": 78,
+          "unit": "rating",
+          "source": "https://wizard404.com/gear/1653425",
+          "status": "published summary"
+        },
+        {
+          "label": "Universal Critical Block",
+          "value": 71,
+          "unit": "rating",
+          "source": "https://wizard404.com/gear/1653425",
+          "status": "published summary"
+        },
+        {
+          "label": "Archmastery",
+          "value": 55,
+          "unit": "rating",
+          "source": "https://wizard404.com/gear/1653425",
+          "status": "published summary"
+        },
+        {
+          "label": "Starting Pip",
+          "value": 1,
+          "unit": "count",
+          "source": "https://wizard404.com/gear/1653425",
+          "status": "published summary"
+        }
+      ],
+      "numericalProfile": {
+        "complete": false,
+        "summaryObserved": 5,
+        "explicitAdditionalOmitted": null,
+        "note": "five visible stats, no omitted-count marker; full underlying profile not certified"
+      },
+      "confirmedAbsences": [
+        {
+          "property": "May Cast",
+          "value": false,
+          "source": "https://wizard404.com/gear/1653425"
+        },
+        {
+          "property": "item set bonus",
+          "value": false,
+          "source": "https://wizard404.com/gear/1653425"
+        }
+      ],
+      "unresolved": [
+        "tradeability",
+        "pack eligibility and price",
+        "recipe purchase price if applicable",
+        "other acquisition routes and prices",
+        "physical socket positions",
+        "accessory/weapon/deck appearance permissions",
+        "item card identities, quantities, effects",
+        "recipe ingredient and requirements detail not yet inspected",
+        "deck configuration limits"
+      ],
+      "artwork": {
+        "canonical": [
+          {
+            "path": "../assets/reference/wallaru-gear/image15.png",
+            "kind": "item-card"
+          }
+        ],
+        "fullCardRecorded": true,
+        "cardInspection": "existing card not freshly inspected in this batch",
+        "authorizedNewArtwork": [],
+        "appearance": "viewer placeholder not proof of in-game absence"
+      },
+      "source": "https://wizard404.com/gear/1653425",
+      "recipe": "https://wizard404.com/recipe/4611686019198800635"
+    }
+  ],
+  "holds": [
+    {
+      "canonicalId": "gear-chilling%20archival%20ampul%7CIce%7CAmulet%7C%3F%7C%3F%7C",
+      "name": "Chilling Archival Ampul",
+      "school": "Ice",
+      "slot": "Amulet",
+      "itemId": "1653794",
+      "source": "https://wizard404.com/gear/1653794",
+      "discoverySource": "https://wizard404.com/mob/1616689",
+      "status": "detail inaccessible; no level or stats independently certified",
+      "fullCardRecorded": false
+    },
+    {
+      "canonicalId": "gear-fraught%20archival%20array%7CStorm%7CDeck%7C%3F%7C%3F%7C",
+      "name": "Fraught Archival Array",
+      "school": "Storm",
+      "slot": "Deck",
+      "itemId": "1653426",
+      "source": "https://wizard404.com/gear/1653426",
+      "discoverySource": "https://wizard404.com/mob/1616689",
+      "status": "detail inaccessible; no level or stats independently certified",
+      "fullCardRecorded": false
+    }
+  ],
+  "metrics": {
+    "newPartialProfiles": 9,
+    "sourceOnlyHolds": 2,
+    "itemSpecificSources": 11,
+    "readableItemProfiles": 9,
+    "recipeLinks": 9,
+    "recipeDetailsReviewed": 4,
+    "numericalObservations": 45,
+    "otherFieldObservations": 149,
+    "confirmedAbsences": 22,
+    "lockedSockets": 24,
+    "completeNumericalProfiles": 0,
+    "completeAcquisitionProfiles": 0,
+    "explicitOmittedStats": 4,
+    "unresolvedFieldGroups": 70,
+    "existingFullCards": 3,
+    "missingFullCards": 6,
+    "newArtwork": 0,
+    "productionChanges": 0
+  },
+  "managementCollection": {
+    "status": "consolidated leads, not requests; inspect existing cards first",
+    "leads": [
+      {
+        "name": "Chilling Archival Dirk",
+        "school": "Ice",
+        "level": 170,
+        "required": "full item statistics card where existing card inadequate; separate appearance only if justified",
+        "unresolved": [
+          "tradeability",
+          "pack eligibility and price",
+          "recipe purchase price if applicable",
+          "other acquisition routes and prices",
+          "physical socket positions",
+          "accessory/weapon/deck appearance permissions",
+          "sixth numerical statistic"
+        ],
+        "location": "Forbidden Library, Imogen Nightgrove drop or item-linked crafting",
+        "existingFullCard": false
+      },
+      {
+        "name": "Epic Archival Dirk",
+        "school": "Myth",
+        "level": 170,
+        "required": "full item statistics card where existing card inadequate; separate appearance only if justified",
+        "unresolved": [
+          "tradeability",
+          "pack eligibility and price",
+          "recipe purchase price if applicable",
+          "other acquisition routes and prices",
+          "physical socket positions",
+          "accessory/weapon/deck appearance permissions",
+          "sixth numerical statistic"
+        ],
+        "location": "Forbidden Library, Imogen Nightgrove drop or item-linked crafting",
+        "existingFullCard": false
+      },
+      {
+        "name": "Fraught Archival Dirk",
+        "school": "Storm",
+        "level": 170,
+        "required": "full item statistics card where existing card inadequate; separate appearance only if justified",
+        "unresolved": [
+          "tradeability",
+          "pack eligibility and price",
+          "recipe purchase price if applicable",
+          "other acquisition routes and prices",
+          "physical socket positions",
+          "accessory/weapon/deck appearance permissions",
+          "sixth numerical statistic"
+        ],
+        "location": "Forbidden Library, Imogen Nightgrove drop or item-linked crafting",
+        "existingFullCard": true
+      },
+      {
+        "name": "Illuminated Archival Dirk",
+        "school": "Fire",
+        "level": 170,
+        "required": "full item statistics card where existing card inadequate; separate appearance only if justified",
+        "unresolved": [
+          "tradeability",
+          "pack eligibility and price",
+          "recipe purchase price if applicable",
+          "other acquisition routes and prices",
+          "physical socket positions",
+          "accessory/weapon/deck appearance permissions",
+          "sixth numerical statistic"
+        ],
+        "location": "Forbidden Library, Imogen Nightgrove drop or item-linked crafting",
+        "existingFullCard": false
+      },
+      {
+        "name": "Epic Archival Ampul",
+        "school": "Myth",
+        "level": 170,
+        "required": "full item statistics card where existing card inadequate; separate appearance only if justified",
+        "unresolved": [
+          "tradeability",
+          "pack eligibility and price",
+          "recipe purchase price if applicable",
+          "other acquisition routes and prices",
+          "physical socket positions",
+          "accessory/weapon/deck appearance permissions",
+          "item card identities, quantities, effects",
+          "recipe ingredient and requirements detail not yet inspected"
+        ],
+        "location": "Forbidden Library, Imogen Nightgrove drop or item-linked crafting",
+        "existingFullCard": false
+      },
+      {
+        "name": "Fraught Archival Ampul",
+        "school": "Storm",
+        "level": 170,
+        "required": "full item statistics card where existing card inadequate; separate appearance only if justified",
+        "unresolved": [
+          "tradeability",
+          "pack eligibility and price",
+          "recipe purchase price if applicable",
+          "other acquisition routes and prices",
+          "physical socket positions",
+          "accessory/weapon/deck appearance permissions",
+          "item card identities, quantities, effects",
+          "recipe ingredient and requirements detail not yet inspected"
+        ],
+        "location": "Forbidden Library, Imogen Nightgrove drop or item-linked crafting",
+        "existingFullCard": true
+      },
+      {
+        "name": "Illuminated Archival Ampul",
+        "school": "Fire",
+        "level": 170,
+        "required": "full item statistics card where existing card inadequate; separate appearance only if justified",
+        "unresolved": [
+          "tradeability",
+          "pack eligibility and price",
+          "recipe purchase price if applicable",
+          "other acquisition routes and prices",
+          "physical socket positions",
+          "accessory/weapon/deck appearance permissions",
+          "item card identities, quantities, effects",
+          "recipe ingredient and requirements detail not yet inspected"
+        ],
+        "location": "Forbidden Library, Imogen Nightgrove drop or item-linked crafting",
+        "existingFullCard": false
+      },
+      {
+        "name": "Chilling Archival Array",
+        "school": "Ice",
+        "level": 170,
+        "required": "full item statistics card where existing card inadequate; separate appearance only if justified",
+        "unresolved": [
+          "tradeability",
+          "pack eligibility and price",
+          "recipe purchase price if applicable",
+          "other acquisition routes and prices",
+          "physical socket positions",
+          "accessory/weapon/deck appearance permissions",
+          "item card identities, quantities, effects",
+          "recipe ingredient and requirements detail not yet inspected",
+          "deck configuration limits"
+        ],
+        "location": "Forbidden Library, Imogen Nightgrove drop or item-linked crafting",
+        "existingFullCard": false
+      },
+      {
+        "name": "Epic Archival Array",
+        "school": "Myth",
+        "level": 170,
+        "required": "full item statistics card where existing card inadequate; separate appearance only if justified",
+        "unresolved": [
+          "tradeability",
+          "pack eligibility and price",
+          "recipe purchase price if applicable",
+          "other acquisition routes and prices",
+          "physical socket positions",
+          "accessory/weapon/deck appearance permissions",
+          "item card identities, quantities, effects",
+          "recipe ingredient and requirements detail not yet inspected",
+          "deck configuration limits"
+        ],
+        "location": "Forbidden Library, Imogen Nightgrove drop or item-linked crafting",
+        "existingFullCard": true
+      }
+    ]
+  }
+}
