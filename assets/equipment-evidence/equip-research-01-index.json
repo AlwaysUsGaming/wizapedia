@@ -28,7 +28,7 @@
     },
     "fallback": "Public mob inventories, equipment index, named item pages, recipe pages; source summaries can omit stats and dynamic cards/deck data; no bypass. Existing canonical full cards can be inspected later before Management requests.",
     "alternatives": "Wizard101 Central wrapper project reports restrictions; no working alternative verified in this checkpoint.",
-    "indexedFallback": "Batch 003 indexed item results recovered both earlier direct-open holds and additional detailed pages; distinguish indexed text from live direct retrieval. No new API attempts."
+    "indexedFallback": "Indexed item body full Stats list can differ from shorter summary or direct page. Batch 004 Firestarter recheck confirms 6/7/6 full indexed stats despite Supervisor direct-page count 5 each. Tricksy Hood one indexed version empty, other full six. Store exact source and per-field observations; no direct-page claims for indexed results."
   },
   "metrics": {
     "inventory": 1415,
@@ -40,16 +40,18 @@
     "priorReviewCandidateOnly": 20,
     "canonicalItemSourceLeads": 171,
     "fullCards": 58,
-    "independentPublishedDisplayedComplete": 7,
-    "independentPublishedReviewed": 22,
+    "independentPublishedDisplayedComplete": 25,
+    "independentPublishedReviewed": 40,
     "historicalSourceOnlyHolds": 2,
-    "screenshotDisplayedComplete": 6,
-    "screenshotCardsFreshlyInspected": 6,
-    "independentPublishedNumericalObservations": 130,
-    "independentPublishedOtherFields": 338,
-    "independentPublishedAbsences": 58,
+    "screenshotDisplayedComplete": 24,
+    "screenshotCardsFreshlyInspected": 24,
+    "independentPublishedNumericalObservations": 244,
+    "independentPublishedOtherFields": 464,
+    "independentPublishedAbsences": 130,
     "independentPublishedLockedSockets": 43,
-    "screenshotNumericalObservations": 35
+    "screenshotNumericalObservations": 149,
+    "completeDisplayedBothEvidenceOverlap": 21,
+    "uniqueCombinedCompleteDisplayedProfiles": 28
   },
   "records": [
     {
@@ -526,7 +528,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "published displayed numerical profile",
+          "level": 60,
+          "itemId": "455368"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 60,
+          "source": "assets/reference/waterworks/bff39ce81f937e4ab2008a4eed9c7786.jpg",
+          "gitBlobSha": "c85245e3a1de4074a9694d53a80967dc0730a6e9"
+        }
+      ]
     },
     {
       "id": "gear-astute%20hardback%20helmet%7CBalance%7CHat%7C60%7C%3F%7C",
@@ -554,7 +570,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "published displayed numerical profile",
+          "level": 60,
+          "itemId": "455354"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 60,
+          "source": "assets/reference/waterworks/c0584316121ab7ba2f51dda73efe79d6.jpg",
+          "gitBlobSha": "3df1a85ce28b1ba94daf71c1c4738b97bab4be60"
+        }
+      ]
     },
     {
       "id": "gear-astute%20plot%20armor%7CBalance%7CRobe%7C60%7C%3F%7C",
@@ -588,7 +618,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "published displayed numerical profile",
+          "level": 60,
+          "itemId": "455361"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 60,
+          "source": "assets/reference/waterworks/447584f0a2b670149ad8e798a39a147a.jpg",
+          "gitBlobSha": "9afdc75cc812fc94ab55c7b8be26373576795cbb"
+        }
+      ]
     },
     {
       "id": "gear-astute%20page%20treaders%7CBalance%7CBoots%7C70%7C%3F%7C",
@@ -3503,7 +3547,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "published displayed numerical profile",
+          "level": 60,
+          "itemId": "455369"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 60,
+          "source": "assets/reference/waterworks/40b3fd910d427efb110dd78325f42805.jpg",
+          "gitBlobSha": "6f4346d46d67ad47dce08692adb408634377a66e"
+        }
+      ]
     },
     {
       "id": "gear-hangman's%20hood%7CDeath%7CHat%7C60%7C%3F%7C",
@@ -3517,7 +3575,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "published displayed numerical profile",
+          "level": 60,
+          "itemId": "455355"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 60,
+          "source": "assets/reference/waterworks/67bd8162d6cf0e6bb3fb3cd240c19452.jpg",
+          "gitBlobSha": "83c644948b8ffc0fca31963e1a11aae30ba11b2b"
+        }
+      ]
     },
     {
       "id": "gear-hangman's%20cape%7CDeath%7CRobe%7C60%7C%3F%7C",
@@ -3531,7 +3603,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "published displayed numerical profile",
+          "level": 60,
+          "itemId": "455362"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 60,
+          "source": "assets/reference/waterworks/0189a49df236985a6479ec146134b258.jpg",
+          "gitBlobSha": "7187964acb432c25874176e5cf427a5a3243dc5a"
+        }
+      ]
     },
     {
       "id": "gear-poseidon's%20whirlpool%20boots%7CDeath%7CBoots%7C70%7C%3F%7C",
@@ -9091,7 +9177,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "published displayed numerical profile",
+          "level": 60,
+          "itemId": "455371"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 60,
+          "source": "assets/reference/waterworks/179173707565a0eb26b5e72e2e65dd2d.jpg",
+          "gitBlobSha": "7644c6ce720263415bb4c6ba1266e96e85b2c19c"
+        }
+      ]
     },
     {
       "id": "gear-frostbit%20hood%7CIce%7CHat%7C60%7C%3F%7C",
@@ -9105,7 +9205,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "published displayed numerical profile",
+          "level": 60,
+          "itemId": "455357"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 60,
+          "source": "assets/reference/waterworks/007aa915955c19a65bacc5def995b5bd.jpg",
+          "gitBlobSha": "a8e068bc39db261252f85c87f724fd7db5d13144"
+        }
+      ]
     },
     {
       "id": "gear-frostbit%20cape%7CIce%7CRobe%7C60%7C%3F%7C",
@@ -9119,7 +9233,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "published displayed numerical profile",
+          "level": 60,
+          "itemId": "455364"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 60,
+          "source": "assets/reference/waterworks/7dfb07a7420ec1f5acf8ceccfe8872dc.jpg",
+          "gitBlobSha": "2d99fed226bc4df198905da0be186ac37912794f"
+        }
+      ]
     },
     {
       "id": "gear-poseidon's%20frost%20runners%7CIce%7CBoots%7C70%7C%3F%7C",
@@ -11769,7 +11897,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "published displayed numerical profile",
+          "level": 60,
+          "itemId": "455372"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 60,
+          "source": "assets/reference/waterworks/97381532f306a4191f02c8765d1b0036.jpg",
+          "gitBlobSha": "ceb6eec01aa695b9944e7c13a646cae7b21edf7d"
+        }
+      ]
     },
     {
       "id": "gear-hood%20of%20esprit%7CLife%7CHat%7C60%7C%3F%7C",
@@ -11783,7 +11925,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "published displayed numerical profile",
+          "level": 60,
+          "itemId": "455358"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 60,
+          "source": "assets/reference/waterworks/28ac442127921130d100f504c834954d.jpg",
+          "gitBlobSha": "3f05e89bc24341782dd4c655f1c091aa27743ae2"
+        }
+      ]
     },
     {
       "id": "gear-cape%20of%20esprit%7CLife%7CRobe%7C60%7C%3F%7C",
@@ -11797,7 +11953,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "published displayed numerical profile",
+          "level": 60,
+          "itemId": "455365"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 60,
+          "source": "assets/reference/waterworks/6cc6452cb4ada342aeb1b954ee50bc36.jpg",
+          "gitBlobSha": "238f8764010afdcc6af8897497c8f236c1c09888"
+        }
+      ]
     },
     {
       "id": "gear-poseidon's%20waterwalkers%7CLife%7CBoots%7C70%7C%3F%7C",
@@ -14422,7 +14592,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "published displayed numerical profile",
+          "level": 60,
+          "itemId": "455373"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 60,
+          "source": "assets/reference/waterworks/a5a76eeb92165ada4b881d2683e66119.jpg",
+          "gitBlobSha": "076922b18bccebc786cf92dd9f2ba55f93bf1d51"
+        }
+      ]
     },
     {
       "id": "gear-tricksy%20hood%7CMyth%7CHat%7C60%7C%3F%7C",
@@ -14436,7 +14620,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "published displayed numerical profile",
+          "level": 60,
+          "itemId": "455359"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 60,
+          "source": "assets/reference/waterworks/ded21eb485ab10d6609cc3738a9f1f6a.jpg",
+          "gitBlobSha": "d404d24130227d1fd14472ce0270634041a276cd"
+        }
+      ]
     },
     {
       "id": "gear-tricksy%20cape%7CMyth%7CRobe%7C60%7C%3F%7C",
@@ -14450,7 +14648,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "published displayed numerical profile",
+          "level": 60,
+          "itemId": "455366"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 60,
+          "source": "assets/reference/waterworks/81784684ce04e102bce2d5f5b63330d6.jpg",
+          "gitBlobSha": "6e424dc3aaa1410113a58d7d134c846d04d1f339"
+        }
+      ]
     },
     {
       "id": "gear-poseidon's%20maritime%20boots%7CMyth%7CBoots%7C70%7C%3F%7C",
@@ -18146,7 +18358,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "published displayed numerical profile",
+          "level": 60,
+          "itemId": "455374"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 60,
+          "source": "assets/reference/waterworks/c96d897c2228ea70c31d860d904813e9.jpg",
+          "gitBlobSha": "a149a5b53dfdf254f0e104fea79482e5bc9fdd90"
+        }
+      ]
     },
     {
       "id": "gear-skyscream%20hood%7CStorm%7CHat%7C60%7C%3F%7C",
@@ -18160,7 +18386,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "published displayed numerical profile",
+          "level": 60,
+          "itemId": "455360"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 60,
+          "source": "assets/reference/waterworks/bf0f0d5ca3d4592d2d72ca9a16c4921f.jpg",
+          "gitBlobSha": "df66e8fa523170c1d2207fe9b39a34fd75a2bf22"
+        }
+      ]
     },
     {
       "id": "gear-skyscream%20cape%7CStorm%7CRobe%7C60%7C%3F%7C",
@@ -18174,7 +18414,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "published displayed numerical profile",
+          "level": 60,
+          "itemId": "455367"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 60,
+          "source": "assets/reference/waterworks/c2b91c16ace9b5795308b869d69b778b.jpg",
+          "gitBlobSha": "25d1fdf0ca66d5f4ca775c3099634853bab7ef49"
+        }
+      ]
     },
     {
       "id": "gear-poseidon's%20floodskimmers%7CStorm%7CBoots%7C70%7C%3F%7C",
@@ -21230,7 +21484,9 @@
       "paths": [
         "assets/reference/waterworks/97381532f306a4191f02c8765d1b0036.jpg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 004",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+      "gitBlobSha": "ceb6eec01aa695b9944e7c13a646cae7b21edf7d"
     },
     {
       "id": "gear-boots%20of%20judgment%7CBalance%7CBoots%7C60%7C%3F%7C",
@@ -21241,7 +21497,9 @@
       "paths": [
         "assets/reference/waterworks/bff39ce81f937e4ab2008a4eed9c7786.jpg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 004",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+      "gitBlobSha": "c85245e3a1de4074a9694d53a80967dc0730a6e9"
     },
     {
       "id": "gear-cape%20of%20esprit%7CLife%7CRobe%7C60%7C%3F%7C",
@@ -21252,7 +21510,9 @@
       "paths": [
         "assets/reference/waterworks/6cc6452cb4ada342aeb1b954ee50bc36.jpg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 004",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+      "gitBlobSha": "238f8764010afdcc6af8897497c8f236c1c09888"
     },
     {
       "id": "gear-cape%20of%20judgment%7CBalance%7CRobe%7C60%7C%3F%7C",
@@ -21263,7 +21523,9 @@
       "paths": [
         "assets/reference/waterworks/447584f0a2b670149ad8e798a39a147a.jpg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 004",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+      "gitBlobSha": "9afdc75cc812fc94ab55c7b8be26373576795cbb"
     },
     {
       "id": "gear-epic%20archival%20array%7CMyth%7CDeck%7C%3F%7C%3F%7C",
@@ -21483,7 +21745,9 @@
       "paths": [
         "assets/reference/waterworks/179173707565a0eb26b5e72e2e65dd2d.jpg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 004",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+      "gitBlobSha": "7644c6ce720263415bb4c6ba1266e96e85b2c19c"
     },
     {
       "id": "gear-frostbit%20cape%7CIce%7CRobe%7C60%7C%3F%7C",
@@ -21494,7 +21758,9 @@
       "paths": [
         "assets/reference/waterworks/7dfb07a7420ec1f5acf8ceccfe8872dc.jpg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 004",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+      "gitBlobSha": "2d99fed226bc4df198905da0be186ac37912794f"
     },
     {
       "id": "gear-frostbit%20hood%7CIce%7CHat%7C60%7C%3F%7C",
@@ -21505,7 +21771,9 @@
       "paths": [
         "assets/reference/waterworks/007aa915955c19a65bacc5def995b5bd.jpg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 004",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+      "gitBlobSha": "a8e068bc39db261252f85c87f724fd7db5d13144"
     },
     {
       "id": "gear-hangman's%20boots%7CDeath%7CBoots%7C60%7C%3F%7C",
@@ -21516,7 +21784,9 @@
       "paths": [
         "assets/reference/waterworks/40b3fd910d427efb110dd78325f42805.jpg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 004",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+      "gitBlobSha": "6f4346d46d67ad47dce08692adb408634377a66e"
     },
     {
       "id": "gear-hangman's%20cape%7CDeath%7CRobe%7C60%7C%3F%7C",
@@ -21527,7 +21797,9 @@
       "paths": [
         "assets/reference/waterworks/0189a49df236985a6479ec146134b258.jpg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 004",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+      "gitBlobSha": "7187964acb432c25874176e5cf427a5a3243dc5a"
     },
     {
       "id": "gear-hangman's%20hood%7CDeath%7CHat%7C60%7C%3F%7C",
@@ -21538,7 +21810,9 @@
       "paths": [
         "assets/reference/waterworks/67bd8162d6cf0e6bb3fb3cd240c19452.jpg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 004",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+      "gitBlobSha": "83c644948b8ffc0fca31963e1a11aae30ba11b2b"
     },
     {
       "id": "gear-helm%20of%20poseidon's%20acumen%7CMyth%7CHat%7C70%7C%3F%7C",
@@ -21560,7 +21834,9 @@
       "paths": [
         "assets/reference/waterworks/28ac442127921130d100f504c834954d.jpg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 004",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+      "gitBlobSha": "3f05e89bc24341782dd4c655f1c091aa27743ae2"
     },
     {
       "id": "gear-hood%20of%20judgment%7CBalance%7CHat%7C60%7C%3F%7C",
@@ -21571,7 +21847,9 @@
       "paths": [
         "assets/reference/waterworks/c0584316121ab7ba2f51dda73efe79d6.jpg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 004",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+      "gitBlobSha": "3df1a85ce28b1ba94daf71c1c4738b97bab4be60"
     },
     {
       "id": "gear-poseidon's%20backdraft%20helm%7CFire%7CHat%7C70%7C%3F%7C",
@@ -21791,7 +22069,9 @@
       "paths": [
         "assets/reference/waterworks/c96d897c2228ea70c31d860d904813e9.jpg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 004",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+      "gitBlobSha": "a149a5b53dfdf254f0e104fea79482e5bc9fdd90"
     },
     {
       "id": "gear-skyscream%20cape%7CStorm%7CRobe%7C60%7C%3F%7C",
@@ -21802,7 +22082,9 @@
       "paths": [
         "assets/reference/waterworks/c2b91c16ace9b5795308b869d69b778b.jpg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 004",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+      "gitBlobSha": "25d1fdf0ca66d5f4ca775c3099634853bab7ef49"
     },
     {
       "id": "gear-skyscream%20hood%7CStorm%7CHat%7C60%7C%3F%7C",
@@ -21813,7 +22095,9 @@
       "paths": [
         "assets/reference/waterworks/bf0f0d5ca3d4592d2d72ca9a16c4921f.jpg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 004",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+      "gitBlobSha": "df66e8fa523170c1d2207fe9b39a34fd75a2bf22"
     },
     {
       "id": "gear-tricksy%20boots%7CMyth%7CBoots%7C60%7C%3F%7C",
@@ -21824,7 +22108,9 @@
       "paths": [
         "assets/reference/waterworks/a5a76eeb92165ada4b881d2683e66119.jpg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 004",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+      "gitBlobSha": "076922b18bccebc786cf92dd9f2ba55f93bf1d51"
     },
     {
       "id": "gear-tricksy%20cape%7CMyth%7CRobe%7C60%7C%3F%7C",
@@ -21835,7 +22121,9 @@
       "paths": [
         "assets/reference/waterworks/81784684ce04e102bce2d5f5b63330d6.jpg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 004",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+      "gitBlobSha": "6e424dc3aaa1410113a58d7d134c846d04d1f339"
     },
     {
       "id": "gear-tricksy%20hood%7CMyth%7CHat%7C60%7C%3F%7C",
@@ -21846,7 +22134,9 @@
       "paths": [
         "assets/reference/waterworks/ded21eb485ab10d6609cc3738a9f1f6a.jpg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 004",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-004.json",
+      "gitBlobSha": "d404d24130227d1fd14472ce0270634041a276cd"
     },
     {
       "id": "gear-tunic%20of%20poseidon's%20mercy%7CLife%7CRobe%7C70%7C%3F%7C",
@@ -21860,5 +22150,6 @@
       "status": "existing recorded card; visual audit pending; no replacement request"
     }
   ],
-  "collectionPolicy": "Existing or previously supplied artwork first; no new Management request until sources reasonably exhausted. Missing canonical full-card status is not proof of unavailable artwork. Preserve protected restrictions and shared appearances."
+  "collectionPolicy": "Existing or previously supplied artwork first; no new Management request until sources reasonably exhausted. Missing canonical full-card status is not proof of unavailable artwork. Preserve protected restrictions and shared appearances.",
+  "completenessMetricPolicy": "Count unique stable canonical IDs with evidence status published displayed numerical profile and/or complete screenshot displayed numerical profile. Intersection counted once in union. Displayed completeness does not certify hidden stats, live validity, complete acquisition or other properties. Prior accepted pilot/Equipment Box excluded from independent counts unless separately researched."
 }
