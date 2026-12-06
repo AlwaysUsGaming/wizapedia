@@ -33,25 +33,25 @@
   "metrics": {
     "inventory": 1415,
     "uniqueIds": 1415,
-    "independentPartial": 15,
+    "independentPartial": 16,
     "independentHolds": 0,
     "priorAcceptedPilot": 8,
     "priorReviewExactOrUnique": 16,
     "priorReviewCandidateOnly": 20,
     "canonicalItemSourceLeads": 171,
     "fullCards": 58,
-    "independentPublishedDisplayedComplete": 34,
-    "independentPublishedReviewed": 49,
+    "independentPublishedDisplayedComplete": 46,
+    "independentPublishedReviewed": 62,
     "historicalSourceOnlyHolds": 2,
-    "screenshotDisplayedComplete": 33,
-    "screenshotCardsFreshlyInspected": 33,
-    "independentPublishedNumericalObservations": 316,
-    "independentPublishedOtherFields": 599,
-    "independentPublishedAbsences": 166,
+    "screenshotDisplayedComplete": 45,
+    "screenshotCardsFreshlyInspected": 45,
+    "independentPublishedNumericalObservations": 406,
+    "independentPublishedOtherFields": 802,
+    "independentPublishedAbsences": 213,
     "independentPublishedLockedSockets": 43,
-    "screenshotNumericalObservations": 221,
-    "completeDisplayedBothEvidenceOverlap": 30,
-    "uniqueCombinedCompleteDisplayedProfiles": 37
+    "screenshotNumericalObservations": 317,
+    "completeDisplayedBothEvidenceOverlap": 41,
+    "uniqueCombinedCompleteDisplayedProfiles": 50
   },
   "records": [
     {
@@ -9387,7 +9387,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+          "status": "published displayed numerical profile",
+          "level": 70,
+          "itemId": "1203015"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 70,
+          "source": "assets/reference/poseidon/7586f70d00b0c1c93441fe79e1051fdc.svg",
+          "gitBlobSha": "c538dffd08b28325f56a1e68e0807d64ce9f257b"
+        }
+      ]
     },
     {
       "id": "gear-poseidon's%20iceberg%20helm%7CIce%7CHat%7C70%7C%3F%7C",
@@ -9401,7 +9415,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+          "status": "published displayed numerical profile",
+          "level": 70,
+          "itemId": "819524"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 70,
+          "source": "assets/reference/poseidon/9dc8404c37fdb9a4aff053f8ef1a48e5.svg",
+          "gitBlobSha": "11bdcf6b3c3b1cd267cf54d5a13804c1a41e05a2"
+        }
+      ]
     },
     {
       "id": "gear-poseidon's%20icy%20seas%20armor%7CIce%7CRobe%7C70%7C%3F%7C",
@@ -9415,7 +9443,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+          "status": "published displayed numerical profile",
+          "level": 70,
+          "itemId": "819531"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 70,
+          "source": "assets/reference/poseidon/013a2d72be79ad3abe8cbfd684a846da.svg",
+          "gitBlobSha": "b008c65bcaaf50bcd6a37bd26a05eef472d39196"
+        }
+      ]
     },
     {
       "id": "gear-poseidon's%20polar%20trident%7CIce%7CWand%7C70%7C%3F%7C",
@@ -12107,7 +12149,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+          "status": "published displayed numerical profile",
+          "level": 70,
+          "itemId": "1203018"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 70,
+          "source": "assets/reference/poseidon/fe97a5d76ee9b35c4f3869e870653586.svg",
+          "gitBlobSha": "957ab0a86e8f3fb739667d80c595f41a0a6fefd6"
+        }
+      ]
     },
     {
       "id": "gear-poseidon's%20cover%20of%20vim%7CLife%7CHat%7C70%7C%3F%7C",
@@ -12121,7 +12177,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+          "status": "published displayed numerical profile",
+          "level": 70,
+          "itemId": "819527"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 70,
+          "source": "assets/reference/poseidon/e8f0ce67aa27b6fcfa5a8d332154a0a1.svg",
+          "gitBlobSha": "abd95b6dc5f8aa168a2bd922c27b02f12ef718c8"
+        }
+      ]
     },
     {
       "id": "gear-tunic%20of%20poseidon's%20mercy%7CLife%7CRobe%7C70%7C%3F%7C",
@@ -12135,7 +12205,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 2,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+          "status": "independent partial published profile",
+          "level": 70,
+          "itemId": "819534"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 70,
+          "source": "assets/reference/poseidon/7b301c15639f2b06cc39f29a0f2d3693.svg",
+          "gitBlobSha": "f515584d163f2b51d280378f0ca3edeb2b0b5a0a"
+        }
+      ]
     },
     {
       "id": "gear-poseidon's%20wavemaker%20staff%7CLife%7CWand%7C70%7C%3F%7C",
@@ -14802,7 +14886,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+          "status": "published displayed numerical profile",
+          "level": 70,
+          "itemId": "1203017"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 70,
+          "source": "assets/reference/poseidon/9a004edfdd4b0771f9afb4322ba9722c.svg",
+          "gitBlobSha": "4d65ff6cff7b929acb0a23eb476e53cbd6a18c2f"
+        }
+      ]
     },
     {
       "id": "gear-helm%20of%20poseidon's%20acumen%7CMyth%7CHat%7C70%7C%3F%7C",
@@ -14816,7 +14914,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+          "status": "published displayed numerical profile",
+          "level": 70,
+          "itemId": "819526"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 70,
+          "source": "assets/reference/poseidon/52c21db49061d8e72fa66c5683ae49ed.svg",
+          "gitBlobSha": "d682c8ce05c56c3629861413289fa27662d2011e"
+        }
+      ]
     },
     {
       "id": "gear-poseidon's%20fabled%20raiment%7CMyth%7CRobe%7C70%7C%3F%7C",
@@ -14830,7 +14942,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+          "status": "published displayed numerical profile",
+          "level": 70,
+          "itemId": "819533"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 70,
+          "source": "assets/reference/poseidon/15f82397bdd61c0cae275734e2631ba7.svg",
+          "gitBlobSha": "8d3fd4f221cb791416f089d49b17cebce9c203a3"
+        }
+      ]
     },
     {
       "id": "gear-poseidon's%20trident%20of%20lore%7CMyth%7CWand%7C70%7C%3F%7C",
@@ -14849,7 +14975,14 @@
       ],
       "historicalStatProfiles": 1,
       "fullCard": false,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+          "status": "published displayed numerical profile",
+          "level": 70,
+          "itemId": "819711"
+        }
+      ]
     },
     {
       "id": "gear-boots%20of%20unknown%20tartarus%7CMyth%7CBoots%7C90%7C%3F%7C",
@@ -18568,7 +18701,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+          "status": "published displayed numerical profile",
+          "level": 70,
+          "itemId": "1203016"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 70,
+          "source": "assets/reference/poseidon/e495a331245091fba53157a06a253d48.svg",
+          "gitBlobSha": "f294bfda124f4b119f9cd6c83f7c118c0268e80b"
+        }
+      ]
     },
     {
       "id": "gear-poseidon's%20typhoon%20helmet%7CStorm%7CHat%7C70%7C%3F%7C",
@@ -18582,7 +18729,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+          "status": "published displayed numerical profile",
+          "level": 70,
+          "itemId": "819525"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 70,
+          "source": "assets/reference/poseidon/3eea8280feb1d4db6ef52a7e45c9e9e0.svg",
+          "gitBlobSha": "f48c3ade2c0a5991124a368795ca823948af28ac"
+        }
+      ]
     },
     {
       "id": "gear-poseidon's%20tsunami%20garb%7CStorm%7CRobe%7C70%7C%3F%7C",
@@ -18596,7 +18757,21 @@
       "canonicalItemSources": [],
       "historicalStatProfiles": 1,
       "fullCard": true,
-      "evidence": []
+      "evidence": [
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+          "status": "published displayed numerical profile",
+          "level": 70,
+          "itemId": "819532"
+        },
+        {
+          "manifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+          "status": "complete screenshot displayed numerical profile",
+          "level": 70,
+          "source": "assets/reference/poseidon/ac03209d1e3ef959c2421b9cc4afe039.svg",
+          "gitBlobSha": "47dfcf47ac5e24608ae79d6efa0e111187bd1fee"
+        }
+      ]
     },
     {
       "id": "gear-poseidon's%20squalls%20trident%7CStorm%7CWand%7C70%7C%3F%7C",
@@ -21949,7 +22124,9 @@
       "paths": [
         "assets/reference/poseidon/52c21db49061d8e72fa66c5683ae49ed.svg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 007",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+      "gitBlobSha": "d682c8ce05c56c3629861413289fa27662d2011e"
     },
     {
       "id": "gear-hood%20of%20esprit%7CLife%7CHat%7C60%7C%3F%7C",
@@ -22012,7 +22189,9 @@
       "paths": [
         "assets/reference/poseidon/e8f0ce67aa27b6fcfa5a8d332154a0a1.svg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 007",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+      "gitBlobSha": "abd95b6dc5f8aa168a2bd922c27b02f12ef718c8"
     },
     {
       "id": "gear-poseidon's%20fabled%20raiment%7CMyth%7CRobe%7C70%7C%3F%7C",
@@ -22023,7 +22202,9 @@
       "paths": [
         "assets/reference/poseidon/15f82397bdd61c0cae275734e2631ba7.svg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 007",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+      "gitBlobSha": "8d3fd4f221cb791416f089d49b17cebce9c203a3"
     },
     {
       "id": "gear-poseidon's%20floodskimmers%7CStorm%7CBoots%7C70%7C%3F%7C",
@@ -22034,7 +22215,9 @@
       "paths": [
         "assets/reference/poseidon/e495a331245091fba53157a06a253d48.svg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 007",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+      "gitBlobSha": "f294bfda124f4b119f9cd6c83f7c118c0268e80b"
     },
     {
       "id": "gear-poseidon's%20frost%20runners%7CIce%7CBoots%7C70%7C%3F%7C",
@@ -22045,7 +22228,9 @@
       "paths": [
         "assets/reference/poseidon/7586f70d00b0c1c93441fe79e1051fdc.svg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 007",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+      "gitBlobSha": "c538dffd08b28325f56a1e68e0807d64ce9f257b"
     },
     {
       "id": "gear-poseidon's%20iceberg%20helm%7CIce%7CHat%7C70%7C%3F%7C",
@@ -22056,7 +22241,9 @@
       "paths": [
         "assets/reference/poseidon/9dc8404c37fdb9a4aff053f8ef1a48e5.svg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 007",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+      "gitBlobSha": "11bdcf6b3c3b1cd267cf54d5a13804c1a41e05a2"
     },
     {
       "id": "gear-poseidon's%20icy%20seas%20armor%7CIce%7CRobe%7C70%7C%3F%7C",
@@ -22067,7 +22254,9 @@
       "paths": [
         "assets/reference/poseidon/013a2d72be79ad3abe8cbfd684a846da.svg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 007",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+      "gitBlobSha": "b008c65bcaaf50bcd6a37bd26a05eef472d39196"
     },
     {
       "id": "gear-poseidon's%20maritime%20boots%7CMyth%7CBoots%7C70%7C%3F%7C",
@@ -22078,7 +22267,9 @@
       "paths": [
         "assets/reference/poseidon/9a004edfdd4b0771f9afb4322ba9722c.svg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 007",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+      "gitBlobSha": "4d65ff6cff7b929acb0a23eb476e53cbd6a18c2f"
     },
     {
       "id": "gear-poseidon's%20raging%20sea%20helm%7CDeath%7CHat%7C70%7C%3F%7C",
@@ -22128,7 +22319,9 @@
       "paths": [
         "assets/reference/poseidon/ac03209d1e3ef959c2421b9cc4afe039.svg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 007",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+      "gitBlobSha": "47dfcf47ac5e24608ae79d6efa0e111187bd1fee"
     },
     {
       "id": "gear-poseidon's%20typhoon%20helmet%7CStorm%7CHat%7C70%7C%3F%7C",
@@ -22139,7 +22332,9 @@
       "paths": [
         "assets/reference/poseidon/3eea8280feb1d4db6ef52a7e45c9e9e0.svg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 007",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+      "gitBlobSha": "f48c3ade2c0a5991124a368795ca823948af28ac"
     },
     {
       "id": "gear-poseidon's%20undertow%20robe%7CDeath%7CRobe%7C70%7C%3F%7C",
@@ -22163,7 +22358,9 @@
       "paths": [
         "assets/reference/poseidon/fe97a5d76ee9b35c4f3869e870653586.svg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 007",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+      "gitBlobSha": "957ab0a86e8f3fb739667d80c595f41a0a6fefd6"
     },
     {
       "id": "gear-poseidon's%20wave%20crest%20helm%7CBalance%7CHat%7C70%7C%3F%7C",
@@ -22291,7 +22488,9 @@
       "paths": [
         "assets/reference/poseidon/7b301c15639f2b06cc39f29a0f2d3693.svg"
       ],
-      "status": "existing recorded card; visual audit pending; no replacement request"
+      "status": "original inspected batch 007",
+      "inspectionManifest": "assets/equipment-evidence/equip-research-01-batch-007.json",
+      "gitBlobSha": "f515584d163f2b51d280378f0ca3edeb2b0b5a0a"
     }
   ],
   "collectionPolicy": "Existing or previously supplied artwork first; no new Management request until sources reasonably exhausted. Missing canonical full-card status is not proof of unavailable artwork. Preserve protected restrictions and shared appearances.",
