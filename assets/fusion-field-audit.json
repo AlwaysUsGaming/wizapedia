@@ -277,6 +277,19 @@
           "state": "partial_individual_evidence",
           "value": null
         }
+      },
+      "current": {
+        "targeting": {
+          "state": "individual_target_evidence",
+          "value": "one enemy"
+        },
+        "evidence": {
+          "source": "https://www.wizard404.com/spell/315017702",
+          "source_revision": 815541,
+          "details": "Two separate Storm hits, 115 and 1015, each to one enemy; clear three DOTs on self in exchange for +35% Myth jinx on one enemy.",
+          "retrieved": "2026-12-05",
+          "qualification": "Published individual description, not live runtime; exact rank and reciprocal components unresolved."
+        }
       }
     },
     {
@@ -2321,6 +2334,18 @@
           "state": "partial_individual_evidence",
           "value": null
         }
+      },
+      "current": {
+        "targeting": {
+          "state": "individual_target_evidence",
+          "value": "one enemy"
+        },
+        "evidence": {
+          "source": "https://www.wizard404.com/spell/1406001609",
+          "details": "475 Balance damage to one enemy; distinct +40% Fire jinx applications on one enemy at ward thresholds 1, 2 and 3.",
+          "retrieved": "2026-12-05",
+          "qualification": "Published individual description, not live runtime; exact rank and reciprocal components unresolved."
+        }
       }
     },
     {
@@ -3403,6 +3428,19 @@
         "conditional_structure": {
           "state": "partial_individual_evidence",
           "value": null
+        }
+      },
+      "current": {
+        "targeting": {
+          "state": "individual_target_evidence",
+          "value": "one enemy"
+        },
+        "evidence": {
+          "source": "https://www.wizard404.com/spell/1302435345",
+          "source_revision": 815541,
+          "details": "255 Balance damage to one enemy; two separate +40% Ice jinxes on one enemy if target has a charm.",
+          "retrieved": "2026-12-05",
+          "qualification": "Published individual description, not live runtime; exact rank and reciprocal components unresolved."
         }
       }
     },
@@ -7610,5 +7648,40 @@
         }
       }
     }
-  ]
+  ],
+  "latest_checkpoint": {
+    "revision": "d8884190d8d80c323a79374fb0808c92f2076d52",
+    "combat_blob": "714199a063a23ce63c39d1ce57d73ee05a98c4d7",
+    "source": "https://github.com/AlwaysUsGaming/wizapedia/blob/d8884190d8d80c323a79374fb0808c92f2076d52/guides/combat-systems.html",
+    "date": "2026-12-05",
+    "method": "Prior baseline and updated pinned snapshots remain unchanged. Effective current record is updated with any fields in current overlaid; only three targeting classifications changed. Recount targeting states across all 41 unique records; all other measurements unchanged. Not a complete effect-target or runtime certification.",
+    "measurements": {
+      "named": 41,
+      "result_ids": 23,
+      "named_associations": 52,
+      "two_named": 16,
+      "one_named": 20,
+      "neither_named": 5,
+      "trainers": 41,
+      "one_point": 40,
+      "individual_pip_cost": 23,
+      "retained_cost_unclear": 0,
+      "individual_accuracy": 23,
+      "individual_primary_target_evidence": 23,
+      "partial_target_evidence": 0,
+      "some_individual_effect_quantities": 23,
+      "some_individual_duration_evidence": 6,
+      "some_individual_delay_evidence": 1,
+      "some_individual_conditional_structure": 22,
+      "exact_rank": 0,
+      "component_paths": 0,
+      "component_tiers": 0,
+      "numerical_formula_id": 0,
+      "runtime_eligibility": 0,
+      "runtime_behavior": 0,
+      "reciprocal_slots_unaudited": 41,
+      "release_cost_records": 27,
+      "release_effect_records": 26
+    }
+  }
 }
